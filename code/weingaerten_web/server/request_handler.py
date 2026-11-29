@@ -6,7 +6,7 @@ from http.server import BaseHTTPRequestHandler
 from typing import Any, Dict, Optional
 from urllib.parse import parse_qs
 
-from ..constants import LIBRARY_FILES, REDIRECTS
+from ..constants import ID_RE, LARGE_BODY_ROUTES, LIBRARY_FILES, MAX_BODY_BYTES, MAX_IFC_BODY_BYTES, REDIRECTS
 from .photo_sender import PhotoSender
 from .post_request_reader import PostRequestReader
 
@@ -61,6 +61,8 @@ class RequestHandler(BaseHTTPRequestHandler):
                 if photo is not None:
                     return self._send(200, photo[0], photo[1], {"Cache-Control": "max-age=3600"})
                 return self._send(404, application.pages.render_not_found())
+            if path.startswith("/api/ifc/download/"):
+                return self._send_ifc_download(application, path[len("/api/ifc/download/"):])
             if application.pages.has(path):
                 return self._send(200, application.pages.render(path, self._query(query_text)))
             self._send(404, application.pages.render_not_found())
@@ -86,12 +88,22 @@ class RequestHandler(BaseHTTPRequestHandler):
             self._send(200, handle.read(), "text/javascript; charset=utf-8", {"Cache-Control": "max-age=86400"})
         return True
 
+    def _send_ifc_download(self, application: Any, version_id: str) -> None:
+        if not ID_RE.match(version_id) or not application.core.available:
+            return self._send(404, application.pages.render_not_found())
+        answer = application.core.ask("IFC_DOWNLOAD", id=version_id)
+        if not isinstance(answer, dict) or "error" in answer:
+            return self._send(404, application.pages.render_not_found())
+        headers = {"Content-Disposition": 'attachment; filename="%s"' % answer["filename"]}
+        self._send(200, answer["content"], "application/x-step; charset=utf-8", headers)
+
     def do_POST(self) -> None:
         """Check the request (host, origin, type, size, JSON) and answer the API call."""
         application = self.server.application
         path = self.path.split("?", 1)[0]
         try:
-            request, rejection = PostRequestReader(application.settings.port).read(self.headers, self.rfile)
+            limit = MAX_IFC_BODY_BYTES if path in LARGE_BODY_ROUTES else MAX_BODY_BYTES
+            request, rejection = PostRequestReader(application.settings.port).read(self.headers, self.rfile, limit)
             if rejection is not None:
                 return self._send_json(*rejection)
             self._send_json(*application.api.answer(path, request))

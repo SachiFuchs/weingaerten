@@ -1,10 +1,11 @@
 @echo off
 rem Start, stop, restart, or manage the Weingaerten web server as a Windows service.
-rem Usage: start.cmd [-port ####] [-stop | -restart | -service start|stop|restart|auto|manual|status|uninstall]   (default port 8008)
+rem Usage: start.cmd [-port ####] [-home original^|training^|<path>] [-stop | -restart | -service start|stop|restart|auto|manual|status|uninstall]   (default port 8008)
 rem The generated server code lives in code\weingaerten_web (run weingaerten-web.md once to create it).
 setlocal
 set "PORT=8008"
 set "PORT_EXPLICIT=0"
+set "HOME_ARG=original"
 set "ACTION=start"
 set "SERVICE_CMD="
 :args
@@ -13,6 +14,12 @@ if /i "%~1"=="-port" (
   if "%~2"=="" goto usage
   set "PORT=%~2"
   set "PORT_EXPLICIT=1"
+  shift & shift
+  goto args
+)
+if /i "%~1"=="-home" (
+  if "%~2"=="" goto usage
+  set "HOME_ARG=%~2"
   shift & shift
   goto args
 )
@@ -85,10 +92,12 @@ if not exist "%SERVER%\__main__.py" (
   exit /b 1
 )
 set "WEINGAERTEN_HOME=%HERE%"
+if /i "%HOME_ARG%"=="training" set "WEINGAERTEN_HOME=%HERE%\tests\training_home"
+if /i not "%HOME_ARG%"=="original" if /i not "%HOME_ARG%"=="training" set "WEINGAERTEN_HOME=%HOME_ARG%"
 set "PYTHON=python"
 if exist "%HERE%\.env\Scripts\python.exe" set "PYTHON=%HERE%\.env\Scripts\python.exe"
-start "Weingaerten web :%PORT%" /min "%PYTHON%" "%SERVER%" %PORT%
-echo Weingaerten web server starting on http://localhost:%PORT%/haus3d
+start "Weingaerten web :%PORT% (%HOME_ARG%)" /min "%PYTHON%" "%SERVER%" %PORT%
+echo Weingaerten web server starting on http://localhost:%PORT%/haus3d [home=%WEINGAERTEN_HOME%]
 endlocal
 exit /b 0
 

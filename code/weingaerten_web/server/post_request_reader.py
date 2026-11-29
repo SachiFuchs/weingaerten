@@ -19,12 +19,14 @@ class PostRequestReader:
         """
         self._hosts = ("localhost:%d" % port, "127.0.0.1:%d" % port)
 
-    def read(self, headers: Any, body_stream: Any) -> Tuple[Optional[Dict[str, Any]], Optional[Rejection]]:
+    def read(self, headers: Any, body_stream: Any,
+             max_bytes: int = MAX_BODY_BYTES) -> Tuple[Optional[Dict[str, Any]], Optional[Rejection]]:
         """Read the request body.
 
         Args:
             headers: the request headers.
             body_stream: the request body stream.
+            max_bytes: maximum allowed request body size in bytes.
 
         Returns:
             (request dict, None) or (None, (status, error body)).
@@ -37,7 +39,7 @@ class PostRequestReader:
         if headers.get("Content-Type", "").split(";")[0].strip().lower() != "application/json":
             return None, (415, {"error": "unsupported media type"})
         length = headers.get("Content-Length", "")
-        if not length.isdigit() or int(length) > MAX_BODY_BYTES:
+        if not length.isdigit() or int(length) > max_bytes:
             return None, (400, {"error": "invalid request"})
         raw = body_stream.read(int(length))
         try:

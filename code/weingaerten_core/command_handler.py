@@ -10,6 +10,7 @@ from .editing.opening_editor import OpeningEditor
 from .editing.part_editor import PartEditor
 from .editing.room_editor import RoomEditor
 from .editing.walls_editor import WallsEditor
+from .ifc.ifc_command_service import IfcCommandService
 from .json_values import JsonValues
 from .model.model_cache import ModelCache
 from .queries.bill_of_materials import BillOfMaterials
@@ -39,6 +40,7 @@ class CommandHandler:
         self._walls = WallsEditor(cache)
         self._rooms = RoomEditor(cache)
         self._parts = PartEditor(cache)
+        self._ifc = IfcCommandService(cache)
 
     def handle(self, command_json: str) -> str:
         """Answer one JSON command; every failure becomes `{"error": ...}`."""
@@ -58,6 +60,8 @@ class CommandHandler:
             if model is None:
                 return self._dump({"error": HOME_MISSING})
             logger.debug("command %s", command)
+            if command.startswith("IFC_"):
+                return self._dump(self._ifc.handle(command, request, model))
             if command in WRITE_COMMANDS:
                 return self._dump(self._write(command, request))
             return self._dump(self._read(command, request, model))

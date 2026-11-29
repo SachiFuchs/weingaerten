@@ -23,7 +23,7 @@ MENU = [("Haus 3D", "/haus3d", 0),
         ("Bauteile", "/katalog/bauteile", 1),
         ("Klassen", "/katalog/klassen", 1), ("Firmen", "/katalog/firmen", 1),
         ("Dokumente", "/katalog/dokumente", 1), ("TGA", "/katalog/tga", 1),
-        ("Mengen", "/mengen", 0), ("Benutzerhandbuch", "/handbuch", 0), ("Tech.Doku", "/techdoku", 0), ("About", "/about", 0)]
+        ("Mengen", "/mengen", 0), ("IFC", "/ifc", 0), ("Benutzerhandbuch", "/handbuch", 0), ("Tech.Doku", "/techdoku", 0), ("About", "/about", 0)]
 
 # catalog page slug -> (element type, title, label of the "new" button)
 CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufbauten": ("assembly", "Aufbauten", "+ Aufbau"),
@@ -40,6 +40,12 @@ API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve"
                 "/api/lining/save": "LINING_SAVE", "/api/lining/delete": "LINING_DELETE",
                 "/api/walls/save": "WALLS_SAVE", "/api/room/save": "ROOM_SAVE", "/api/room/delete": "ROOM_DELETE",
                 "/api/shaft/save": "SHAFT_SAVE", "/api/shaft/delete": "SHAFT_DELETE",
-                "/api/part/save": "PART_SAVE", "/api/part/delete": "PART_DELETE"}
+                "/api/part/save": "PART_SAVE", "/api/part/delete": "PART_DELETE",
+                "/api/ifc/list": "IFC_LIST", "/api/ifc/export": "IFC_EXPORT",
+                "/api/ifc/upload": "IFC_UPLOAD", "/api/ifc/preview": "IFC_PREVIEW",
+                "/api/ifc/import": "IFC_IMPORT", "/api/ifc/check": "IFC_CHECK",
+                "/api/ifc/delete": "IFC_DELETE"}
 
 MAX_BODY_BYTES = 65536
+MAX_IFC_BODY_BYTES = 32 * 1024 * 1024
+LARGE_BODY_ROUTES = ("/api/ifc/upload", "/api/ifc/preview")

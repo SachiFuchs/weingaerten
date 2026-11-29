@@ -32,6 +32,8 @@ class ApiArguments:
             return ApiArguments._room_item(path, request)
         if path in ("/api/part/save", "/api/part/delete"):
             return ApiArguments._parts(path, request)
+        if path.startswith("/api/ifc/"):
+            return ApiArguments._ifc(path, request)
         return {}
 
     @staticmethod
@@ -124,3 +126,35 @@ class ApiArguments:
             return None
         return {"storey": request.get("storey"), "upsert": request.get("upsert") or [],
                 "delete": request.get("delete") or [], "rooms": rooms, "height": height}
+
+    @staticmethod
+    def _ifc(path: str, request: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        if path == "/api/ifc/list":
+            return {}
+        if path == "/api/ifc/export":
+            scope = request.get("catalog_scope", "used")
+            if scope not in ("used", "full"):
+                return None
+            return {"name": str(request.get("name") or ""), "note": str(request.get("note") or ""),
+                    "catalog_scope": scope}
+        if path == "/api/ifc/upload":
+            content = request.get("content")
+            if not isinstance(content, str) or not content.strip():
+                return None
+            return {"content": content, "filename": str(request.get("filename") or "upload.ifc"),
+                    "name": str(request.get("name") or ""), "note": str(request.get("note") or "")}
+        if path in ("/api/ifc/delete", "/api/ifc/check", "/api/ifc/preview"):
+            vid, content = request.get("id"), request.get("content")
+            if isinstance(vid, str) and ApiArguments._is_id(vid):
+                return {"id": vid}
+            if path != "/api/ifc/delete" and isinstance(content, str) and content.strip():
+                return {"content": content}
+            return None
+        if path == "/api/ifc/import":
+            vid = request.get("id")
+            if not isinstance(vid, str) or not ApiArguments._is_id(vid):
+                return None
+            return {"id": vid, "create_backup": bool(request.get("create_backup", True)),
+                    "overwrite_catalog": bool(request.get("overwrite_catalog", True)),
+                    "confirm_original": bool(request.get("confirm_original", False))}
+        return None
