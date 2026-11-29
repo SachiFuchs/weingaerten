@@ -1,0 +1,25 @@
+{
+  "id": "el-herd-rohr-dose",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-kueche-kammer",
+    "face": "left"
+  },
+  "u": 1.985,
+  "z": 0.44,
+  "depth": 0.0185,
+  "rot": {
+    "plane": 270.0,
+    "tilt": 180.0
+  },
+  "length": 0.1,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m",
+  "circuit": "Herd",
+  "system": "electrical-kueche",
+  "estimated": true,
+  "connections": {
+    "a": "el-dose-herd.top",
+    "b": "el-herd-bogen-1.a"
+  }
+}

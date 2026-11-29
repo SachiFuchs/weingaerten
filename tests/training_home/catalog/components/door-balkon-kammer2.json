@@ -1,7 +1,10 @@
 {
   "id": "door-balkon-kammer2",
   "name": "Balkontür Kammer 2 0,80 × 2,00",
-  "ifc": { "entity": "IfcDoor", "predefined_type": "DOOR" },
+  "ifc": {
+    "entity": "IfcDoor",
+    "predefined_type": "DOOR"
+  },
   "description": "Tür Kammer 2 – Balkon (Grundriss DG 25.11.2022); Maße und Ausführung geschätzt (Kunststoff, 1-teilig Dreh-Kipp links)",
   "class": "class:window",
   "opening_capable": true,

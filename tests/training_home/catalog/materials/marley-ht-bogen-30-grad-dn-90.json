@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644091273_marley-ht-bogen-30-grad-dn-90"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.105,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2838886",
+      "raw": "Gewicht: 105 g"
+    },
+    "height": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838886",
+      "raw": "Höhe: 11,0 cm"
+    },
+    "width": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838886",
+      "raw": "Breite: 11,0 cm"
+    },
+    "depth": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838886",
+      "raw": "Tiefe: 10,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Bogen 30 Grad DN 90",
@@ -57,5 +83,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644091273_1.webp"
+  ]
 }

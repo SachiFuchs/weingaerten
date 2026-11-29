@@ -7,5 +7,9 @@
   "density": 7900,
   "fire_class": "A1",
   "values_source": "Richtwert Edelstahl (DIN EN ISO 10456)",
-  "appearance": { "color": "#B4B8BC", "roughness": 0.3, "hatch": "none" }
+  "appearance": {
+    "color": "#B4B8BC",
+    "roughness": 0.3,
+    "hatch": "none"
+  }
 }

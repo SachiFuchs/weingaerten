@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4250244300305_marley-kanalgrundrohr-bogen-15-grad-dn-110"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.28,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7456528",
+      "raw": "Gewicht: 280 g"
+    },
+    "height": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456528",
+      "raw": "Höhe: 12,5 cm"
+    },
+    "width": {
+      "value": 0.16,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456528",
+      "raw": "Breite: 16,0 cm"
+    },
+    "depth": {
+      "value": 0.16,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456528",
+      "raw": "Tiefe: 16,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley Kanalgrundrohr-Bogen 15 Grad DN 110",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4250244300305_1.webp"
+  ]
 }

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644091693_marley-ht-einfachabzweig-rohr-45-grad-dn-90-90"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.236,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2839009",
+      "raw": "Gewicht: 236 g"
+    },
+    "height": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2839009",
+      "raw": "Höhe: 11,0 cm"
+    },
+    "width": {
+      "value": 0.21,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2839009",
+      "raw": "Breite: 21,0 cm"
+    },
+    "depth": {
+      "value": 0.24,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2839009",
+      "raw": "Tiefe: 24,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Einfachabzweig-Rohr 45 Grad DN 90/90",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644091693_1.webp"
+  ]
 }

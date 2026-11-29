@@ -1,7 +1,10 @@
 {
   "id": "ceiling-lining-cl1",
   "name": "Deckenbekleidung EG: Lattung 30 mm, GKB 12,5 mm, weiß gestrichen",
-  "ifc": { "entity": "IfcCovering", "predefined_type": "CEILING" },
+  "ifc": {
+    "entity": "IfcCovering",
+    "predefined_type": "CEILING"
+  },
   "category": "slab",
   "din276": "354",
   "description": "Neue Deckenbekleidung EG unter den Bestands-Deckenbalken (W-O). Lattung 30 mm Süd-Nord unten an die Balken geschraubt, darunter Gipskarton Standard 12,5 mm, weiß gestrichen. Balken nicht Teil des Aufbaus (siehe Geschoss ceilings[].joists).",

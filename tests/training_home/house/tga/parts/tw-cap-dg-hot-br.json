@@ -1,0 +1,18 @@
+{
+  "id": "tw-cap-dg-hot-br",
+  "component": "tga-component:ppr-cap-20",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 3.002,
+  "z": 0.011,
+  "depth": 0.05,
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-stub-dg-hot.b"
+  }
+}

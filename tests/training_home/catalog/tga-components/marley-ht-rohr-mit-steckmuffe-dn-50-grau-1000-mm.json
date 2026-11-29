@@ -38,5 +38,128 @@
         "flow": "out"
       }
     ]
+  },
+  "photos": [
+    "4002644090436_1.webp"
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "cut": {
+    "max_length": 1.0,
+    "default_length": 1.0
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.05,
+    "stretch": {
+      "max_length": 1.0,
+      "default_length": 1.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "at_length": true,
+        "line": "ht",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.5225,
+          "y": 0,
+          "w": 0.955,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0225,
+          "y": 0,
+          "w": 0.045,
+          "h": 0.0675,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": 0.3554,
+          "y": 0,
+          "x2": 0.6896,
+          "y2": 0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.6896,
+          "y": 0,
+          "x2": 0.6736,
+          "y2": 0.0112,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.6896,
+          "y": 0,
+          "x2": 0.6736,
+          "y2": -0.0112,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0.5225,
+          "y": 0.0513,
+          "text": "HT DN 50",
+          "size": 0.018,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

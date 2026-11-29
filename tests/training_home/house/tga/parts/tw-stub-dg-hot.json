@@ -1,0 +1,20 @@
+{
+  "id": "tw-stub-dg-hot",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 2.972,
+  "z": 0.011,
+  "depth": 0.05,
+  "length": 0.03,
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-tee-dg-hot.c",
+    "b": "tw-cap-dg-hot-br.a"
+  }
+}

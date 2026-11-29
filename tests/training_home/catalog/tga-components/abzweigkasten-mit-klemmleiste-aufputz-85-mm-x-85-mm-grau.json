@@ -15,6 +15,32 @@
   "imported_from": [
     "ean-4007873915413_abzweigkasten-mit-klemmleiste-aufputz-85-mm-x-85-mm-grau"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.035,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7532286",
+      "raw": "Gewicht: 35 g"
+    },
+    "height": {
+      "value": 0.085,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7532286",
+      "raw": "Höhe: 8,5 cm"
+    },
+    "width": {
+      "value": 0.085,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7532286",
+      "raw": "Breite: 8,5 cm"
+    },
+    "depth": {
+      "value": 0.038,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7532286",
+      "raw": "Tiefe: 3,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Abzweigkasten mit Klemmleiste Aufputz 85 mm x 85 mm Grau IP54",
@@ -178,5 +204,8 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "4007873915413_1.webp"
+  ]
 }

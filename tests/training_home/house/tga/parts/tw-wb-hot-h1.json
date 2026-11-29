@@ -1,0 +1,24 @@
+{
+  "id": "tw-wb-hot-h1",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 2.636,
+  "z": 0.25,
+  "depth": 0.05,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0
+  },
+  "length": 1.976,
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-tee-wb-hot.c",
+    "b": "tw-loop-wb-w1.a"
+  }
+}

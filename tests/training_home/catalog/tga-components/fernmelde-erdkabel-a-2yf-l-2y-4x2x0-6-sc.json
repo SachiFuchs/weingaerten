@@ -13,6 +13,80 @@
   "imported_from": [
     "hornbach-5770928_fernmelde-erdkabel-a-2yf-l-2y-4x2x0-6-sc"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen, Außen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Einsatzbereich: Innen, Außen, Feuchtraum"
+    },
+    "article_type": {
+      "value": "Leitung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Artikeltyp: Leitung"
+    },
+    "design": {
+      "value": "Telefonleitung, Erdkabel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Ausführung: Telefonleitung, Erdkabel"
+    },
+    "installation_position": {
+      "value": "Aufputz, Erdreich, In Installationsrohr, In Wellrohr, Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Verlegung: Aufputz, Erdreich, In Installationsrohr, In Wellrohr, Unterputz"
+    },
+    "cable_type": {
+      "value": "Kommunikationskabel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Kabelart: Kommunikationskabel"
+    },
+    "sales_unit": {
+      "value": "Meter",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Einheit: Meter"
+    },
+    "features": {
+      "value": "Starr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Eigenschaft: Starr"
+    },
+    "conductor_cross_section": {
+      "value": 0.25,
+      "unit": "mm²",
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Leiterquerschnitt: 0,25mm²"
+    },
+    "dimensions_text": {
+      "value": "4x2x0,6mm²",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Kabelmaß: 4x2x0,6mm²"
+    },
+    "cores": {
+      "value": "4x2",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "Anzahl Adern: 4x2"
+    },
+    "short_article_no": {
+      "value": "HRRX",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "AKN (Artikelkurznummer): HRRX"
+    },
+    "ean_codes": {
+      "value": "4022873056195",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/fernmelde-erdkabel-a-2yfl2y-4x2x0-6-schwarz-meterware/5770928/",
+      "raw": "EAN: 4022873056195"
+    }
+  },
   "product": {
     "model": "Fernmelde-Erdkabel A-2YF(L)2Y 4x2x0,6 schwarz Meterware",
     "article_no": "5770928",

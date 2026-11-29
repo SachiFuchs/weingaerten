@@ -1,0 +1,22 @@
+{
+  "id": "el-dose-bogen-1",
+  "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 4.55,
+  "z": 0.58,
+  "depth": 0.02,
+  "rot": {
+    "plane": 180,
+    "tilt": 180
+  },
+  "connections": {
+    "a": "el-dose-rohr-h.a",
+    "b": "el-dose-rohr-v.b"
+  },
+  "system": "electrical-kueche",
+  "estimated": true
+}

@@ -1,0 +1,24 @@
+{
+  "id": "tw-tee-spuele-hot",
+  "component": "tga-component:ppr-tee-20",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 3.85,
+  "z": 0.25,
+  "depth": 0.05,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0
+  },
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-eg-hot-2.b",
+    "b": "tw-eg-hot-3.a",
+    "c": "tw-spuele-hot-r.a"
+  }
+}

@@ -8,6 +8,98 @@
   "imported_from": [
     "hornbach-267323_kg-ueberschiebmuffe-dn-110-mm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Hausentwässerung, Hofentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Anwendung: Hausentwässerung, Hofentwässerung"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "nominal_diameter": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Nennweite: 110 mm"
+    },
+    "thickness": {
+      "value": 0.0032,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Materialstärke (s): 3,2 mm"
+    },
+    "ring_stiffness": {
+      "value": "SN4",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Ringsteifigkeit: SN4"
+    },
+    "colour": {
+      "value": "Orange",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Farbton: Orange"
+    },
+    "outer_diameter": {
+      "value": 0.127,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Durchmesser außen (D): 127 mm"
+    },
+    "article_type": {
+      "value": "Formteil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Artikeltyp: Formteil"
+    },
+    "variant": {
+      "value": "KG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Variante: KG"
+    },
+    "design": {
+      "value": "Muffe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Ausführung: Muffe"
+    },
+    "features": {
+      "value": "Säurebeständig, Laugenbeständig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "Eigenschaft: Säurebeständig, Laugenbeständig"
+    },
+    "short_article_no": {
+      "value": "96YM",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "AKN (Artikelkurznummer): 96YM"
+    },
+    "ean_codes": {
+      "value": "2000267323001, 4002644095721, 4002644806631, 4022804050650, 4025075283000, 4036494106740, 4052836017253, 4052836205001, 8586019765717, 8594157260193, 8594169672113, 8600198021065, 9003844007205",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-ueberschiebmuffe-dn-110-mm/267323/",
+      "raw": "EAN: 2000267323001, 4002644095721, 4002644806631, 4022804050650, 4025075283000, 4036494106740, 4052836017253, 4052836205001, 8586019765717, 8594157260193, 8594169672113, 8600198021065, 9003844007205"
+    }
+  },
   "product": {
     "manufacturer": "company:ostendorf-kunststoffe",
     "model": "KG Überschiebmuffe DN 110 mm",

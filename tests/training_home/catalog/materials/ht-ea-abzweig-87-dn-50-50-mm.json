@@ -8,6 +8,116 @@
   "imported_from": [
     "hornbach-266342_ht-ea-abzweig-87-dn-50-50-mm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Hausentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Anwendung: Hausentwässerung"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "Polypropylen (PP)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Materialspezifizierung: Polypropylen (PP)"
+    },
+    "angle": {
+      "value": 87.0,
+      "unit": "°",
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Winkel: 87 °"
+    },
+    "nominal_diameter": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Nennweite: 50 mm"
+    },
+    "thickness": {
+      "value": 0.0018,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Materialstärke (s): 1,8 mm"
+    },
+    "standard": {
+      "value": "DIN EN 1451-1",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Norm: DIN EN 1451-1"
+    },
+    "ring_stiffness": {
+      "value": "SN2",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Ringsteifigkeit: SN2"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Farbton: Grau"
+    },
+    "outer_diameter": {
+      "value": 0.063,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Durchmesser außen (D): 63 mm"
+    },
+    "article_type": {
+      "value": "Formteil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Artikeltyp: Formteil"
+    },
+    "variant": {
+      "value": "HT",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Variante: HT"
+    },
+    "design": {
+      "value": "Einfachabzweig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Ausführung: Einfachabzweig"
+    },
+    "features": {
+      "value": "Heißwasserbeständig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Eigenschaft: Heißwasserbeständig"
+    },
+    "short_article_no": {
+      "value": "YYY9",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "AKN (Artikelkurznummer): YYY9"
+    },
+    "ean_codes": {
+      "value": "2000266342003, 4002644091938, 4025075141102, 4052836124005, 4052836124050, 5902650652156, 5907660710209, 8023857033764, 8028025014316, 8586019761078, 8594169670768, 8595156224216, 8600198010229, 9003844002170",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "EAN: 2000266342003, 4002644091938, 4025075141102, 4052836124005, 4052836124050, 5902650652156, 5907660710209, 8023857033764, 8028025014316, 8586019761078, 8594169670768, 8595156224216, 8600198010229, 9003844002170"
+    },
+    "branch_diameter": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/ht-ea-abzweig-87-dn-50-50-mm/266342/",
+      "raw": "Durchmesser Abzweig: 50 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:ostendorf-kunststoffe",
     "model": "HT-EA Abzweig 87° DN 50/50 mm",

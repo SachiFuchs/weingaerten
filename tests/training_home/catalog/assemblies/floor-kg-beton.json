@@ -1,7 +1,10 @@
 {
   "id": "floor-kg-beton",
   "name": "Kellerboden Beton 20 cm",
-  "ifc": { "entity": "IfcSlab", "predefined_type": "FLOOR" },
+  "ifc": {
+    "entity": "IfcSlab",
+    "predefined_type": "FLOOR"
+  },
   "category": "slab",
   "din276": "320",
   "description": "Betonboden des Kellers 20 cm (Bestand)",

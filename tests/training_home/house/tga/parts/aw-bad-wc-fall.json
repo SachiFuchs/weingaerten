@@ -1,0 +1,24 @@
+{
+  "id": "aw-bad-wc-fall",
+  "component": "tga-component:ht-pipe-90",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "outside"
+  },
+  "u": 0.65,
+  "z": 0.1276,
+  "depth": 0.2024,
+  "rot": {
+    "plane": 90.0,
+    "tilt": 180.0,
+    "turn": 90.0
+  },
+  "length": 0.1276,
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "a": "aw-bad-wc-bogen-2.b"
+  }
+}

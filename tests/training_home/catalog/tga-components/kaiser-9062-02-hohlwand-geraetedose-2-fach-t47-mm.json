@@ -11,6 +11,92 @@
     "size": "139 × 68 × 47 mm"
   },
   "note": "Hohlwand-Gerätedose 2-fach für 2 Geräteeinsätze oder 1 Blockeinsatz, auch als Geräte-Verbindungsdose, mit Halterand; Stromkreistrennung mit Trennwand 9062-22. Plattenstärke 7–40 mm.; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "mounting": {
+      "value": "Hohlwand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Montageart: Hohlwand"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Durchmesser: 68 mm"
+    },
+    "depth": {
+      "value": 0.047,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Tiefe: 47 mm"
+    },
+    "article_type": {
+      "value": "Schalterdose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Artikeltyp: Schalterdose"
+    },
+    "design": {
+      "value": "Gerätedose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Ausführung: Gerätedose"
+    },
+    "drill_diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Bohrdurchmesser: 68 mm"
+    },
+    "cable_entries": {
+      "value": 12,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Kabeleinführungen: 12"
+    },
+    "device_fixing": {
+      "value": "Schrauben",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Befestigung der Geräte: Schrauben"
+    },
+    "suitable_for": {
+      "value": "zur Stromkreistrennung Trennwand 9062-22 einsetzen, Plattenstärke: 7 - 40 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Geeignet für: zur Stromkreistrennung Trennwand 9062-22 einsetzen, Plattenstärke: 7 - 40 mm"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "NP7T",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "AKN (Artikelkurznummer): NP7T"
+    },
+    "ean_codes": {
+      "value": "2007005763099, 4260484710161, 9008243007269",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9062-02-hohlwand-geraetedose-2-fach-t47-mm/6060682/",
+      "raw": "EAN: 2007005763099, 4260484710161, 9008243007269"
+    }
+  },
   "product": {
     "manufacturer": "company:kaiser",
     "model": "Kaiser 9062-02 Hohlwand Gerätedose 2-fach T47 mm",

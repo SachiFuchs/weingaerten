@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-8022452365713_mapei-flexmoertel-c2te-s1-5-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 5.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8302390",
+      "raw": "Gewicht: 5,0 kg"
+    },
+    "height": {
+      "value": 0.36,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8302390",
+      "raw": "Höhe: 36,0 cm"
+    },
+    "width": {
+      "value": 0.21,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8302390",
+      "raw": "Breite: 21,0 cm"
+    },
+    "depth": {
+      "value": 0.13,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8302390",
+      "raw": "Tiefe: 13,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:mapei",
     "model": "Mapei Flexmörtel C2TE S1 5 kg",
@@ -49,5 +75,9 @@
     "color": "#D9D4CC",
     "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "8022452365713_1.webp",
+    "8022452365713_2.webp"
+  ]
 }

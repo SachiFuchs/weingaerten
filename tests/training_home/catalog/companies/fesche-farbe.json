@@ -1,6 +1,8 @@
 {
   "id": "fesche-farbe",
   "name": "Fesche Farbe",
-  "roles": ["manufacturer"],
+  "roles": [
+    "manufacturer"
+  ],
   "description": "Hersteller Lehmfarbe (Anstrich der Innendämmung)"
 }

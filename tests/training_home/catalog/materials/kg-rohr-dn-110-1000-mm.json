@@ -8,6 +8,98 @@
   "imported_from": [
     "hornbach-267298_kg-rohr-dn-110-1000-mm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Hausentwässerung, Hofentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Anwendung: Hausentwässerung, Hofentwässerung"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "nominal_diameter": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Nennweite: 110 mm"
+    },
+    "thickness": {
+      "value": 0.0032,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Materialstärke (s): 3,2 mm"
+    },
+    "ring_stiffness": {
+      "value": "SN4",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Ringsteifigkeit: SN4"
+    },
+    "colour": {
+      "value": "Orange",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Farbton: Orange"
+    },
+    "outer_diameter": {
+      "value": 0.127,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Durchmesser außen (D): 127 mm"
+    },
+    "length": {
+      "value": 1.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Länge: 1.000 mm"
+    },
+    "article_type": {
+      "value": "Rohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Artikeltyp: Rohr"
+    },
+    "variant": {
+      "value": "KG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Variante: KG"
+    },
+    "design": {
+      "value": "Abflussrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "Ausführung: Abflussrohr"
+    },
+    "short_article_no": {
+      "value": "4RVW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "AKN (Artikelkurznummer): 4RVW"
+    },
+    "ean_codes": {
+      "value": "2000267298002, 4002644095226, 4002644806549, 4005046825101, 4022804010050, 4025075203404, 4036494164528, 4052836200105, 5907565630213, 8028025007097, 8028025007974, 8586019764017, 8590830258266, 8594169670027, 8600198007366, 8600198383675, 8600198397498, 9003844006017, 9003844045382",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-rohr-dn-110-1000-mm/267298/",
+      "raw": "EAN: 2000267298002, 4002644095226, 4002644806549, 4005046825101, 4022804010050, 4025075203404, 4036494164528, 4052836200105, 5907565630213, 8028025007097, 8028025007974, 8586019764017, 8590830258266, 8594169670027, 8600198007366, 8600198383675, 8600198397498, 9003844006017, 9003844045382"
+    }
+  },
   "product": {
     "manufacturer": "company:ostendorf-kunststoffe",
     "model": "KG Rohr DN 110 1000 mm",

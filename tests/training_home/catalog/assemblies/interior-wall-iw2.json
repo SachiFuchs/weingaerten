@@ -1,7 +1,10 @@
 {
   "id": "interior-wall-iw2",
   "name": "Innenwand Ziegel 28 cm (ehem. Außenwand), beidseitig verputzt",
-  "ifc": { "entity": "IfcWall", "predefined_type": "STANDARD" },
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
   "category": "interior_wall",
   "din276": "340",
   "description": "Ehemalige Nordwand vor Anbau Eingang/Bad ca. 1960; Wandstärke 30 cm laut Grundriss, Aufbau angenommen",

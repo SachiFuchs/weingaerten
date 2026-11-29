@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644096629_marley-kanalgrundrohr-muffenstopfen-dn-110"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.11,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7456676",
+      "raw": "Gewicht: 110 g"
+    },
+    "height": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456676",
+      "raw": "Höhe: 4,0 cm"
+    },
+    "width": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456676",
+      "raw": "Breite: 12,0 cm"
+    },
+    "depth": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456676",
+      "raw": "Tiefe: 12,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley Kanalgrundrohr-Muffenstopfen DN 110",
@@ -57,5 +83,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644096629_1.webp"
+  ]
 }

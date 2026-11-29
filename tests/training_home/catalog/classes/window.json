@@ -1,7 +1,10 @@
 {
   "id": "window",
   "name": "Fenster",
-  "ifc": { "entity": "IfcWindow", "predefined_type": "WINDOW" },
+  "ifc": {
+    "entity": "IfcWindow",
+    "predefined_type": "WINDOW"
+  },
   "description": "Fenster mit Rahmen, Verglasung und 0–2 Flügeln",
   "geometry": "window",
   "opening_capable": true,

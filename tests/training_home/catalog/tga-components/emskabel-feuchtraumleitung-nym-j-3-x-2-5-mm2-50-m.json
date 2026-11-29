@@ -15,6 +15,14 @@
   "imported_from": [
     "ean-4010480002216_emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 7.6,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8041824",
+      "raw": "Gewicht: 7,6 kg"
+    }
+  },
   "product": {
     "manufacturer": "company:emskabel",
     "model": "Emskabel Feuchtraumleitung NYM-J 3 x 2,5 mm² 50 m",
@@ -76,5 +84,8 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "4010480002216_1.webp"
+  ]
 }

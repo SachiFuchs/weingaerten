@@ -36,5 +36,19 @@
         "flow": "in"
       }
     ]
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "cut": {
+    "max_length": 50,
+    "default_length": 1
   }
 }

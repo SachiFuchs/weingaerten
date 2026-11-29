@@ -1,0 +1,43 @@
+{
+  "id": "interior-wall-iw1-holz",
+  "name": "Trennwand Balkon DG Ziegel 10 cm, Holzfassade Stülpschalung",
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "PARTITIONING"
+  },
+  "category": "interior_wall",
+  "din276": "340",
+  "description": "Trennwand am Balkon vor Kammer 2: Ziegel 10 cm, außen Stülpschalung Fichte 500 x 20 x 2,5 cm, 3 cm überlappt, ohne Unterkonstruktion, Anstrich taubenblau; zum Balkon 1 cm verputzt",
+  "layer_order": "left_right",
+  "layers": [
+    {
+      "material": "material:facade-paint-taubenblau",
+      "thickness": 0.001
+    },
+    {
+      "material": "material:facade-board-spruce",
+      "thickness": 0.025,
+      "cladding": {
+        "kind": "lap_siding",
+        "component": "component:facade-lap-siding-spruce",
+        "board_length": 5.0,
+        "board_width": 0.2,
+        "overlap": 0.03,
+        "bottom": 0.0,
+        "estimated": true
+      }
+    },
+    {
+      "material": "material:hollow-brick",
+      "thickness": 0.1
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

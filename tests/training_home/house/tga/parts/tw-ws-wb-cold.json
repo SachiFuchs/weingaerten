@@ -1,0 +1,21 @@
+{
+  "id": "tw-ws-wb-cold",
+  "component": "tga-component:ppr-wall-plate-20",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 0.605,
+  "z": 0.5,
+  "depth": 0.05,
+  "open_ok": [
+    "out"
+  ],
+  "system": "water-supply-eg",
+  "medium": "cold_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-wb-cold-v.b"
+  }
+}

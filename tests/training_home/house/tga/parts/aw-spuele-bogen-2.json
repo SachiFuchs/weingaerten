@@ -1,0 +1,23 @@
+{
+  "id": "aw-spuele-bogen-2",
+  "component": "tga-component:ht-bend-50-45",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 5.0,
+  "z": 0.426,
+  "depth": 0.222,
+  "rot": {
+    "plane": 45.0,
+    "tilt": -90.0
+  },
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "a": "aw-spuele-bogen-1.b",
+    "b": "aw-kueche-spuele-anschluss.a"
+  }
+}

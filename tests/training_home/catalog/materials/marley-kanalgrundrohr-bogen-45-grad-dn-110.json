@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006395660337_marley-kanalgrundrohr-bogen-45-grad-dn-110"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.31,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7457096",
+      "raw": "Gewicht: 310 g"
+    },
+    "height": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7457096",
+      "raw": "Höhe: 12,5 cm"
+    },
+    "width": {
+      "value": 0.195,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7457096",
+      "raw": "Breite: 19,5 cm"
+    },
+    "depth": {
+      "value": 0.195,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7457096",
+      "raw": "Tiefe: 19,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:peter-van-eyk",
     "model": "Marley Kanalgrundrohr-Bogen 45 Grad DN 110",
@@ -57,5 +83,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4006395660337_1.webp"
+  ]
 }

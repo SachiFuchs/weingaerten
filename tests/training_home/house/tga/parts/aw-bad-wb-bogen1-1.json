@@ -1,0 +1,22 @@
+{
+  "id": "aw-bad-wb-bogen1-1",
+  "component": "tga-component:ht-bend-50-45",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 0.5338,
+  "z": 0.1424,
+  "depth": 0.1,
+  "rot": {
+    "plane": 270.0
+  },
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "b": "aw-bad-wb-bogen1-2.a",
+    "a": "aw-bad-wb-v.b"
+  }
+}

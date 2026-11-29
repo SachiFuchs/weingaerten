@@ -11,6 +11,14 @@
     "size": "68 × 68 × 49 mm"
   },
   "note": "Hohlwand-Gerätedose, 49 mm tief, orange. Laschenschrauben, ausbrechbare Einführungen für Leitungen und Rohre, über Verbindungsstutzen kombinierbar, vormontierte Geräteschrauben, VDE-zertifiziert.; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "depth": {
+      "value": 0.049,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8999484",
+      "raw": "Tiefe: 49 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:kaiser",
     "model": "Kaiser Hohlwand-Gerätedose 9063-02 O-range 49 mm",

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644091174_marley-ht-bogen-15-grad-dn-90"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.099,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2838845",
+      "raw": "Gewicht: 99 g"
+    },
+    "height": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838845",
+      "raw": "Höhe: 11,0 cm"
+    },
+    "width": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838845",
+      "raw": "Breite: 11,0 cm"
+    },
+    "depth": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838845",
+      "raw": "Tiefe: 14,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Bogen 15 Grad DN 90",
@@ -65,5 +91,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644091174_1.webp"
+  ]
 }

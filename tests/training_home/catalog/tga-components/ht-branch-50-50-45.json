@@ -70,7 +70,10 @@
         "gender": "socket",
         "flow": "in"
       }
-    ]
+    ],
+    "layout": {
+      "symbol": "pipe"
+    }
   },
   "connection": {
     "line": "ht",
@@ -93,6 +96,15 @@
         "gender": "socket",
         "flow": "in"
       }
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "in",
+      "on"
     ]
   }
 }

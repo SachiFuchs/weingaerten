@@ -1,7 +1,10 @@
 {
   "id": "base-slab-bs1",
   "name": "Bodenplatte Stahlbeton 25 cm",
-  "ifc": { "entity": "IfcSlab", "predefined_type": "BASESLAB" },
+  "ifc": {
+    "entity": "IfcSlab",
+    "predefined_type": "BASESLAB"
+  },
   "category": "base_slab",
   "description": "Vorläufige Bodenplatte, Aufbau folgt",
   "din276": "320",

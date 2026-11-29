@@ -1,0 +1,23 @@
+{
+  "id": "tw-bogen-wb-cold",
+  "component": "tga-component:ppr-bend-20-90",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 0.605,
+  "z": 0.2,
+  "depth": 0.05,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0
+  },
+  "system": "water-supply-eg",
+  "medium": "cold_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-wb-cold-h.b",
+    "b": "tw-wb-cold-v.a"
+  }
+}

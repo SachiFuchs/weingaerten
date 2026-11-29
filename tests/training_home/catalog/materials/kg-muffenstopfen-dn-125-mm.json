@@ -8,6 +8,86 @@
   "imported_from": [
     "hornbach-267583_kg-muffenstopfen-dn-125-mm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Hausentwässerung, Hofentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Anwendung: Hausentwässerung, Hofentwässerung"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "nominal_diameter": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Nennweite: 125 mm"
+    },
+    "thickness": {
+      "value": 0.0032,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Materialstärke (s): 3,2 mm"
+    },
+    "ring_stiffness": {
+      "value": "SN4",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Ringsteifigkeit: SN4"
+    },
+    "colour": {
+      "value": "Orange",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Farbton: Orange"
+    },
+    "article_type": {
+      "value": "Formteil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Artikeltyp: Formteil"
+    },
+    "variant": {
+      "value": "KG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Variante: KG"
+    },
+    "design": {
+      "value": "Muffenstopfen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "Ausführung: Muffenstopfen"
+    },
+    "short_article_no": {
+      "value": "FZVP",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "AKN (Artikelkurznummer): FZVP"
+    },
+    "ean_codes": {
+      "value": "2000267583009, 4002644096636, 4002644806822, 4022804050902, 4025075274206, 4036494106955, 4052836017451, 4052836216205, 8586019765915, 8594157260742, 8594169671512, 9003844007113",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-muffenstopfen-dn-125-mm/267583/",
+      "raw": "EAN: 2000267583009, 4002644096636, 4002644806822, 4022804050902, 4025075274206, 4036494106955, 4052836017451, 4052836216205, 8586019765915, 8594157260742, 8594169671512, 9003844007113"
+    }
+  },
   "product": {
     "manufacturer": "company:ostendorf-kunststoffe",
     "model": "KG Muffenstopfen DN 125 mm",

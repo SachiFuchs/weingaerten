@@ -1,0 +1,1419 @@
+{
+  "description": "Register der freien Eigenschaften (Feld `properties` an Material, Bauteil, TGA-Bauteil). Schlüssel = snake_case-Name; type number|text|bool; unit = SI-Einheit, in der `value` gespeichert wird; aliases = Original-Beschriftungen (Händler, Belege), die auf diesen Schlüssel abgebildet werden. Neue Eigenschaften zuerst hier eintragen (verhindert Dubletten wie lambda / waermeleitfaehigkeit).",
+  "keys": {
+    "width": {
+      "label": "Breite",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Breite"
+      ]
+    },
+    "height": {
+      "label": "Höhe",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Höhe"
+      ]
+    },
+    "depth": {
+      "label": "Tiefe",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Tiefe"
+      ]
+    },
+    "length": {
+      "label": "Länge",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Länge"
+      ]
+    },
+    "thickness": {
+      "label": "Stärke",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Stärke",
+        "Materialstärke",
+        "Materialstärke (s)",
+        "Dicke"
+      ]
+    },
+    "weight": {
+      "label": "Gewicht",
+      "type": "number",
+      "unit": "kg",
+      "aliases": [
+        "Gewicht",
+        "Gewicht pro Stück"
+      ]
+    },
+    "nominal_diameter": {
+      "label": "Nennweite",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Nennweite"
+      ]
+    },
+    "diameter": {
+      "label": "Durchmesser",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Durchmesser"
+      ]
+    },
+    "outer_diameter": {
+      "label": "Außendurchmesser",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Durchmesser außen",
+        "Durchmesser außen (d1)",
+        "Durchmesser außen (D)"
+      ]
+    },
+    "inner_diameter": {
+      "label": "Innendurchmesser",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Durchmesser innen"
+      ]
+    },
+    "angle": {
+      "label": "Winkel",
+      "type": "number",
+      "unit": "°",
+      "aliases": [
+        "Winkel"
+      ]
+    },
+    "nominal_voltage": {
+      "label": "Nennspannung",
+      "type": "number",
+      "unit": "V",
+      "aliases": [
+        "Nennspannung"
+      ]
+    },
+    "container_volume": {
+      "label": "Gebindegröße",
+      "type": "number",
+      "unit": "l",
+      "aliases": [
+        "Gebindegröße",
+        "Inhalt in ml",
+        "Mögliche Gebindegrößen in ml/l"
+      ]
+    },
+    "coverage": {
+      "label": "Reichweite je Anstrich",
+      "type": "number",
+      "unit": "m²/l",
+      "aliases": [
+        "Reichweite (ca.) bei einmaligem Anstrich"
+      ]
+    },
+    "drying_time": {
+      "label": "Trockendauer",
+      "type": "number",
+      "unit": "h",
+      "aliases": [
+        "Trockendauer ca."
+      ]
+    },
+    "coats_recommended": {
+      "label": "Empfohlene Anstriche",
+      "type": "number",
+      "unit": null,
+      "aliases": [
+        "Empfohlene Anzahl Anstriche"
+      ]
+    },
+    "thermal_conductivity": {
+      "label": "Wärmeleitfähigkeit λ",
+      "type": "number",
+      "unit": "W/(m·K)",
+      "aliases": [
+        "Wärmeleitgruppe",
+        "Wärmeleitfähigkeit",
+        "Nennwert der Wärmeleitfähigkeit λD"
+      ]
+    },
+    "density": {
+      "label": "Rohdichte",
+      "type": "number",
+      "unit": "kg/m³",
+      "aliases": [
+        "Rohdichte",
+        "Rohdichteklasse"
+      ]
+    },
+    "material": {
+      "label": "Material",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Material"
+      ]
+    },
+    "material_spec": {
+      "label": "Materialspezifizierung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Materialspezifizierung"
+      ]
+    },
+    "wood_species": {
+      "label": "Holzart",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Holzart"
+      ]
+    },
+    "colour": {
+      "label": "Farbton",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Farbton"
+      ]
+    },
+    "base_colour": {
+      "label": "Grundfarbe",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Grundfarbe"
+      ]
+    },
+    "surface": {
+      "label": "Oberfläche",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Oberfläche/Oberflächenbehandlung",
+        "Oberfläche/Kanten",
+        "Oberfläche",
+        "Behandlung"
+      ]
+    },
+    "mounting": {
+      "label": "Montageart",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Montageart"
+      ]
+    },
+    "usage_area": {
+      "label": "Einsatzbereich",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Einsatzbereich"
+      ]
+    },
+    "application": {
+      "label": "Anwendung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Anwendung",
+        "Anwendungsbereich",
+        "Anwendungsgebiete"
+      ]
+    },
+    "standard": {
+      "label": "Norm",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Norm"
+      ]
+    },
+    "protection_rating": {
+      "label": "Schutzart",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Schutzart"
+      ]
+    },
+    "ring_stiffness": {
+      "label": "Ringsteifigkeit",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Ringsteifigkeit"
+      ]
+    },
+    "fire_class_text": {
+      "label": "Baustoffklasse (Text)",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Baustoffklasse",
+        "Brandschutzklasse",
+        "Brandklasse"
+      ]
+    },
+    "emission_class": {
+      "label": "Emissionsklasse",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Emissionsklasse"
+      ]
+    },
+    "glue_class": {
+      "label": "Verleimung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Art der Verleimung"
+      ]
+    },
+    "gloss": {
+      "label": "Glanzgrad",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Glanzgrad"
+      ]
+    },
+    "binder_base": {
+      "label": "Basis",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Basis"
+      ]
+    },
+    "series": {
+      "label": "Serie",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Serie"
+      ]
+    },
+    "manufacturer_article_no": {
+      "label": "Herstellerartikelnummer",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Herstellerartikelnummer",
+        "Hersteller-Code"
+      ]
+    },
+    "connection": {
+      "label": "Anschluss",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Anschluss"
+      ]
+    },
+    "thread_type": {
+      "label": "Gewinde-Typ",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Gewinde-Typ"
+      ]
+    },
+    "processing_temperature": {
+      "label": "Verarbeitungstemperatur",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Verarbeitungstemperatur"
+      ]
+    },
+    "ean_codes": {
+      "label": "EAN-Codes",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "EAN"
+      ]
+    },
+    "short_article_no": {
+      "label": "Artikelkurznummer",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "AKN (Artikelkurznummer)"
+      ]
+    },
+    "supplier_article_no": {
+      "label": "Lieferanten-Artikelnummer",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Lieferanten-Artikel-Nummer"
+      ]
+    },
+    "customs_tariff_no": {
+      "label": "Zolltarifnummer",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Zolltarifnummer"
+      ]
+    },
+    "dvgw_certificate": {
+      "label": "DVGW-Zertifikat",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "DVGW Zertifikat"
+      ]
+    },
+    "spare_parts": {
+      "label": "Passendes Ersatzteil",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Passendes Ersatzteil"
+      ]
+    },
+    "article_type": {
+      "label": "Artikeltyp",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Artikeltyp",
+        "Art"
+      ]
+    },
+    "design": {
+      "label": "Ausführung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Ausführung"
+      ]
+    },
+    "variant": {
+      "label": "Variante",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Variante"
+      ]
+    },
+    "model": {
+      "label": "Modell",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Modell"
+      ]
+    },
+    "features": {
+      "label": "Eigenschaften / Merkmale",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Eigenschaft",
+        "Eigenschaften",
+        "Merkmale",
+        "Besonderheiten",
+        "Artikelvorteil",
+        "Funktion",
+        "Funktionen"
+      ]
+    },
+    "suitable_for": {
+      "label": "Geeignet für",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Geeignet für",
+        "Ideal geeignet für",
+        "Verwendbar für"
+      ]
+    },
+    "suitable_substrate": {
+      "label": "Geeigneter Untergrund",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Geeignet für Untergrund"
+      ]
+    },
+    "rooms": {
+      "label": "Räume",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Räume"
+      ]
+    },
+    "notes": {
+      "label": "Hinweise",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Hinweis",
+        "Hinweis zur Reichweite",
+        "Hinweis zur Norm",
+        "Hinweis zum RAL- Farbton"
+      ]
+    },
+    "order_notes": {
+      "label": "Bestell- und Lieferhinweise",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Bestellhinweis",
+        "Anlieferhinweis",
+        "Hinweis Zuschnitt",
+        "Transporthinweis"
+      ]
+    },
+    "disposal_notes": {
+      "label": "Entsorgungshinweise",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Hinweis zur Entsorgung",
+        "Entsorgungshinweis"
+      ]
+    },
+    "processing_notes": {
+      "label": "Verarbeitungshinweise",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Verarbeitungshinweis",
+        "Hinweis zur Untergrundvorbehandlung",
+        "Notwendige Vorbehandlung",
+        "Untergrundbeschaffenheit",
+        "Hinweis zur Montage",
+        "Benötigtes Zubehör"
+      ]
+    },
+    "manual": {
+      "label": "Bedienungsanleitung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Bedienungsanleitung"
+      ]
+    },
+    "description_text": {
+      "label": "Beschreibung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Beschreibung"
+      ]
+    },
+    "hazard_signal_word": {
+      "label": "Signalwort",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Signalwort"
+      ]
+    },
+    "hazard_statements": {
+      "label": "Gefahrenhinweise (H-Sätze)",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Gefahrenhinweise (H-Sätze)"
+      ]
+    },
+    "precautionary_statements": {
+      "label": "Sicherheitshinweise (P-Sätze)",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Sicherheitshinweise (P-Sätze)"
+      ]
+    },
+    "euh_statements": {
+      "label": "EUH-Sätze",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Ergänzende Gefahrenmerkmale (EUH-Sätze)"
+      ]
+    },
+    "isocyanate_content": {
+      "label": "Isocyanatgehalt",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Isocyanatgehalt"
+      ]
+    },
+    "ingredients": {
+      "label": "Inhaltsstoffe",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Inhaltsstoffe",
+        "Material Inhaltsstoffe",
+        "Zusammensetzung"
+      ]
+    },
+    "content": {
+      "label": "Inhalt",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Inhalt"
+      ]
+    },
+    "pack_content": {
+      "label": "Paketinhalt",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Paketinhalt"
+      ]
+    },
+    "scope_of_delivery": {
+      "label": "Lieferumfang",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Im Lieferumfang enthalten"
+      ]
+    },
+    "processing_method": {
+      "label": "Verarbeitung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Verarbeitung"
+      ]
+    },
+    "edge_shape": {
+      "label": "Kantenausprägung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Kantenausprägung"
+      ]
+    },
+    "country_of_origin": {
+      "label": "Herkunftsland",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Herkunftsland"
+      ]
+    },
+    "equipment": {
+      "label": "Ausstattung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Ausstattung"
+      ]
+    },
+    "quality": {
+      "label": "Qualität",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Qualität",
+        "Qualitätsmerkmal",
+        "Sortierung"
+      ]
+    },
+    "hiding_power": {
+      "label": "Deckkraft",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Deckkraft"
+      ]
+    },
+    "dimensions_text": {
+      "label": "Maße (Text)",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Dimension",
+        "Maße (LxB)",
+        "Nennmaß (LxB)",
+        "Maße (LxBxH)",
+        "Kabelmaß"
+      ]
+    },
+    "curing_time": {
+      "label": "Aushärtungszeit",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Aushärtungszeit"
+      ]
+    },
+    "shape": {
+      "label": "Form",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Form",
+        "Querschnitt",
+        "Rinnenform",
+        "Profil",
+        "Auslaufform"
+      ]
+    },
+    "flow_rate_3bar": {
+      "label": "Durchflussmenge bei 3 bar",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Durchflussmenge bei 3 bar"
+      ]
+    },
+    "installation_position": {
+      "label": "Einbau",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Einbau",
+        "Verlegung"
+      ]
+    },
+    "device_fixing": {
+      "label": "Befestigung der Geräte",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Befestigung der Geräte"
+      ]
+    },
+    "engine": {
+      "label": "Motor",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Motor"
+      ]
+    },
+    "battery_system": {
+      "label": "Akkusystem",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Akkusystem"
+      ]
+    },
+    "attachments": {
+      "label": "Aufsätze",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Aufsätze"
+      ]
+    },
+    "wet_abrasion_class": {
+      "label": "Nassabriebklasse (DIN EN 13300)",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Nassabriebbeständigkeit nach DIN EN 13300 Klasse"
+      ]
+    },
+    "coating_type": {
+      "label": "Anstrichart",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Anstrichart"
+      ]
+    },
+    "roof_area_range": {
+      "label": "Dachgrundfläche bis",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Dachgrundfläche bis"
+      ]
+    },
+    "aerator": {
+      "label": "Perlator/Mischdüse",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Perlator/Mischdüse"
+      ]
+    },
+    "drain_set": {
+      "label": "Ablaufgarnitur",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "System der Ablaufgarnitur"
+      ]
+    },
+    "connection_type": {
+      "label": "Anschlussart",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Anschlussart",
+        "Brauseanschluss",
+        "Armaturenanschluss",
+        "Durchmesser Innengewinde",
+        "Wasseranschluß",
+        "Ablauf"
+      ]
+    },
+    "ral_colour": {
+      "label": "RAL-Farbton",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Entspricht RAL-Farbton"
+      ]
+    },
+    "strength_class": {
+      "label": "Festigkeitsklasse",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Festigkeit"
+      ]
+    },
+    "grain_size": {
+      "label": "Körnung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Körnung"
+      ]
+    },
+    "weather_resistance": {
+      "label": "Wetterbeständigkeit",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Wetterbeständigkeit"
+      ]
+    },
+    "long_term_protection": {
+      "label": "Langzeitschutz",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Langzeitschutz"
+      ]
+    },
+    "vapour_permeability": {
+      "label": "Wasserdampfdurchlässigkeit",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Wasserdampfdurchlässigkeit"
+      ]
+    },
+    "laying_system": {
+      "label": "Verlegesystem",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Verlegesystem"
+      ]
+    },
+    "foam_yield": {
+      "label": "Schaumausbeute",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Schaumausbeute"
+      ]
+    },
+    "removability": {
+      "label": "Ablösbarkeit",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Ablösbarkeit"
+      ]
+    },
+    "thermal_conductivity_note": {
+      "label": "Wärmeleitzahl (Text)",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Wärmeleitzahl"
+      ]
+    },
+    "wood_colour": {
+      "label": "Farbe Holz",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Farbe Holz"
+      ]
+    },
+    "look": {
+      "label": "Optik",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Optik"
+      ]
+    },
+    "tile_surface": {
+      "label": "Fliesenoberfläche",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Fliesenoberfläche"
+      ]
+    },
+    "core_material": {
+      "label": "Material Kern",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Material Kern",
+        "Mittellage"
+      ]
+    },
+    "coating_material": {
+      "label": "Material Beschichtung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Material Beschichtung"
+      ]
+    },
+    "operating_temperature": {
+      "label": "Einsatztemperatur",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Einsatztemperatur"
+      ]
+    },
+    "glass": {
+      "label": "Glas",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Glas"
+      ]
+    },
+    "lock": {
+      "label": "Schloss",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Schloß"
+      ]
+    },
+    "hinge_side": {
+      "label": "Anschlagrichtung",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Anschlagrichtung"
+      ]
+    },
+    "lock_dimensions": {
+      "label": "Vierkant/Dornmaß Schloss",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Vierkant/Dornmaß Schloß"
+      ]
+    },
+    "flush_volume": {
+      "label": "Spülmenge",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Spülmenge"
+      ]
+    },
+    "spray_modes": {
+      "label": "Strahlarten",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Strahlarten",
+        "Handbrause - Anzahl Strahlarten"
+      ]
+    },
+    "cable_type": {
+      "label": "Kabeltyp",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Kabeltyp",
+        "Kabelart"
+      ]
+    },
+    "sales_unit": {
+      "label": "Verkaufseinheit",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Einheit"
+      ]
+    },
+    "cores": {
+      "label": "Adern",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Anzahl Adern"
+      ]
+    },
+    "fitting_size": {
+      "label": "Armaturengröße",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Armaturengröße"
+      ]
+    },
+    "operating_pressure": {
+      "label": "Zulässiger Betriebsdruck",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Zulässiger Betriebsdruck"
+      ]
+    },
+    "compressive_strength_text": {
+      "label": "Druckfestigkeit (Text)",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Druckfestigkeit"
+      ]
+    },
+    "primer_recommended": {
+      "label": "Grundierung empfohlen",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Grundierung empfohlen"
+      ]
+    },
+    "tintable": {
+      "label": "Abtönbar",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Abtönbar im HORNBACH-Farbmischcenter"
+      ]
+    },
+    "weather_uv_resistant": {
+      "label": "Wetter- und UV-beständig",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Wetter- und UV-Beständigkeit"
+      ]
+    },
+    "blue_angel": {
+      "label": "Blauer Engel",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Blauer Engel"
+      ]
+    },
+    "preservative_free": {
+      "label": "Ohne Konservierungsmittel",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Ohne Zusatz von Konservierungsmitteln"
+      ]
+    },
+    "moisture_regulating": {
+      "label": "Feuchtigkeitsregulierend",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Feuchtigkeitsregulierend"
+      ]
+    },
+    "ready_to_use": {
+      "label": "Gebrauchsfertig",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Gebrauchsfertig"
+      ]
+    },
+    "glazing_cutout": {
+      "label": "Lichtausschnitt",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Lichtausschnitt"
+      ]
+    },
+    "anti_twist": {
+      "label": "Verdrehschutz",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Verdrehschutz"
+      ]
+    },
+    "space_saving": {
+      "label": "Raumsparend",
+      "type": "bool",
+      "unit": null,
+      "aliases": [
+        "Raumsparend"
+      ]
+    },
+    "quantity": {
+      "label": "Anzahl",
+      "type": "number",
+      "unit": null,
+      "aliases": [
+        "Anzahl"
+      ]
+    },
+    "pack_quantity": {
+      "label": "Packinhalt",
+      "type": "number",
+      "unit": null,
+      "aliases": [
+        "Packinhalt"
+      ]
+    },
+    "pieces_per_pallet": {
+      "label": "Stück pro Palette",
+      "type": "number",
+      "unit": null,
+      "aliases": [
+        "Stück pro Palette"
+      ]
+    },
+    "cable_entries": {
+      "label": "Kabeleinführungen",
+      "type": "number",
+      "unit": null,
+      "aliases": [
+        "Kabeleinführungen"
+      ]
+    },
+    "size": {
+      "label": "Größe",
+      "type": "text",
+      "unit": null,
+      "aliases": [
+        "Größe"
+      ]
+    },
+    "area_per_pallet": {
+      "label": "m² pro Palette",
+      "type": "number",
+      "unit": "m²",
+      "aliases": [
+        "m² pro Palette"
+      ]
+    },
+    "weight_per_pallet": {
+      "label": "Gewicht pro Palette",
+      "type": "number",
+      "unit": "kg",
+      "aliases": [
+        "Gewicht pro Palette"
+      ]
+    },
+    "weight_per_area": {
+      "label": "Gewicht je m²",
+      "type": "number",
+      "unit": "kg/m²",
+      "aliases": [
+        "Totalgewicht per Qm"
+      ]
+    },
+    "drill_diameter": {
+      "label": "Bohrdurchmesser",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Bohrdurchmesser"
+      ]
+    },
+    "branch_diameter": {
+      "label": "Durchmesser Abzweig",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Durchmesser Abzweig"
+      ]
+    },
+    "layer_thickness": {
+      "label": "Putzstärke",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Putzstärke"
+      ]
+    },
+    "max_layer_thickness": {
+      "label": "Max. Schichtdicke",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Max. Schichtdicke"
+      ]
+    },
+    "max_layer_thickness_per_pass": {
+      "label": "Max. Schichtdicke je Arbeitsgang",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Schichtdicke max. je Arbeitsgang in mm"
+      ]
+    },
+    "leg_length": {
+      "label": "Schenkellänge",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Schenkellänge"
+      ]
+    },
+    "projection": {
+      "label": "Ausladung",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Ausladung"
+      ]
+    },
+    "joint_width": {
+      "label": "Fugenbreite",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Fugenbreite"
+      ]
+    },
+    "bar_length": {
+      "label": "Schwertlänge",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Schwertlänge"
+      ]
+    },
+    "max_shortening": {
+      "label": "Max. kürzbar",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Max. Kürzbar"
+      ]
+    },
+    "door_leaf_height": {
+      "label": "Türblatt Höhe",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Türblatt Höhe"
+      ]
+    },
+    "door_leaf_width": {
+      "label": "Türblatt Breite",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Türblatt Breite"
+      ]
+    },
+    "rough_opening_height": {
+      "label": "Rohbaumaß Höhe",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Rohbaumaß Höhe"
+      ]
+    },
+    "rough_opening_width": {
+      "label": "Rohbaumaß Breite",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Rohbaumaß Breite"
+      ]
+    },
+    "shower_rail_length": {
+      "label": "Brausestange Länge",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Brausestange - Länge"
+      ]
+    },
+    "shower_rail_depth": {
+      "label": "Brausestange Tiefe",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Brausestange - Tiefe"
+      ]
+    },
+    "hole_spacing": {
+      "label": "Bohrlochabstand",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Bohrlochabstand"
+      ]
+    },
+    "hose_length": {
+      "label": "Schlauchlänge",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Brauseschlauchlänge",
+        "Länge Anschlussschlauch"
+      ]
+    },
+    "hand_shower_width": {
+      "label": "Handbrause Breite",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Handbrause - Breite"
+      ]
+    },
+    "spout_height": {
+      "label": "Auslaufhöhe",
+      "type": "number",
+      "unit": "m",
+      "aliases": [
+        "Auslaufhöhe"
+      ]
+    },
+    "pot_life": {
+      "label": "Verarbeitungszeit",
+      "type": "number",
+      "unit": "h",
+      "aliases": [
+        "Verarbeitungszeit ca."
+      ]
+    },
+    "skin_time": {
+      "label": "Hautbildungszeit",
+      "type": "number",
+      "unit": "h",
+      "aliases": [
+        "Ca. Hautbildungszeit"
+      ]
+    },
+    "walkable_after": {
+      "label": "Begehbar nach",
+      "type": "number",
+      "unit": "h",
+      "aliases": [
+        "Begehbar nach ca."
+      ]
+    },
+    "loadable_after": {
+      "label": "Belastbar nach",
+      "type": "number",
+      "unit": "h",
+      "aliases": [
+        "Belastbar nach"
+      ]
+    },
+    "full_strength_after": {
+      "label": "Endfestigkeit nach",
+      "type": "number",
+      "unit": "h",
+      "aliases": [
+        "Endfestigkeit nach ca."
+      ]
+    },
+    "max_operating_temperature": {
+      "label": "Max. Betriebstemperatur",
+      "type": "number",
+      "unit": "°C",
+      "aliases": [
+        "Max. Betriebstemperatur"
+      ]
+    },
+    "compressive_load": {
+      "label": "Druckbelastung",
+      "type": "number",
+      "unit": "kPa",
+      "aliases": [
+        "Druckbelastung"
+      ]
+    },
+    "consumption": {
+      "label": "Verbrauch",
+      "type": "number",
+      "unit": "kg/m²",
+      "aliases": [
+        "Verbrauch"
+      ]
+    },
+    "consumption_per_mm": {
+      "label": "Verbrauch je mm Schichtdicke",
+      "type": "number",
+      "unit": "kg/m²",
+      "aliases": [
+        "Verbrauch je mm Schichtdicke"
+      ]
+    },
+    "water_addition": {
+      "label": "Wasserzugabe",
+      "type": "number",
+      "unit": "l/kg",
+      "aliases": [
+        "Wasserzugabe"
+      ]
+    },
+    "yield_volume": {
+      "label": "Ergiebigkeit",
+      "type": "number",
+      "unit": "l/kg",
+      "aliases": [
+        "Ergiebigkeit"
+      ]
+    },
+    "coverage_per_kg": {
+      "label": "Reichweite je kg",
+      "type": "number",
+      "unit": "m²/kg",
+      "aliases": [
+        "Reichweite (ca.)"
+      ]
+    },
+    "conductor_cross_section": {
+      "label": "Leiterquerschnitt",
+      "type": "number",
+      "unit": "mm²",
+      "aliases": [
+        "Leiterquerschnitt"
+      ]
+    }
+  }
+}

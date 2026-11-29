@@ -7,5 +7,9 @@
   "density": 2700,
   "fire_class": "A1",
   "values_source": "Richtwert Aluminium (DIN EN ISO 10456)",
-  "appearance": { "color": "#606E8C", "roughness": 0.4, "hatch": "none" }
+  "appearance": {
+    "color": "#606E8C",
+    "roughness": 0.4,
+    "hatch": "none"
+  }
 }

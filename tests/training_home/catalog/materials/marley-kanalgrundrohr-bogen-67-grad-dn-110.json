@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4250244300336_marley-kanalgrundrohr-bogen-67-grad-dn-110"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.37,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7456619",
+      "raw": "Gewicht: 370 g"
+    },
+    "height": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456619",
+      "raw": "Höhe: 12,5 cm"
+    },
+    "width": {
+      "value": 0.18,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456619",
+      "raw": "Breite: 18,0 cm"
+    },
+    "depth": {
+      "value": 0.195,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456619",
+      "raw": "Tiefe: 19,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley Kanalgrundrohr-Bogen 67 Grad DN 110",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4250244300336_1.webp"
+  ]
 }

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006395640728_marley-ht-bogen-30deg-dn-50-grau"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.05,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7436132",
+      "raw": "Gewicht: 50 g"
+    },
+    "height": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7436132",
+      "raw": "Höhe: 6,4 cm"
+    },
+    "width": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7436132",
+      "raw": "Breite: 8,0 cm"
+    },
+    "depth": {
+      "value": 0.122,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7436132",
+      "raw": "Tiefe: 12,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Bogen 30° DN 50 Grau",
@@ -81,5 +107,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4006395640728_1.webp"
+  ]
 }

@@ -1,7 +1,10 @@
 {
   "id": "interior-wall-kw2",
   "name": "Kellerinnenwand Beton 12 cm",
-  "ifc": { "entity": "IfcWall", "predefined_type": "PARTITIONING" },
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "PARTITIONING"
+  },
   "category": "interior_wall",
   "din276": "340",
   "description": "Beton 12 cm, Schutzwände vor dem Öltank (Bestand, Dicke geschätzt)",

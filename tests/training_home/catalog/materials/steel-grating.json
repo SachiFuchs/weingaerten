@@ -7,5 +7,9 @@
   "density": 7850,
   "fire_class": "A1",
   "values_source": "Richtwert Stahl (DIN EN ISO 10456)",
-  "appearance": { "color": "#8C939A", "roughness": 0.5, "hatch": "none" }
+  "appearance": {
+    "color": "#8C939A",
+    "roughness": 0.5,
+    "hatch": "none"
+  }
 }

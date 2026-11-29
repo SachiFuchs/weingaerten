@@ -1,7 +1,10 @@
 {
   "id": "roof-r1",
   "name": "Steildach Aufsparrendämmung PIR 140 mm, Tondachziegel",
-  "ifc": { "entity": "IfcSlab", "predefined_type": "ROOF" },
+  "ifc": {
+    "entity": "IfcSlab",
+    "predefined_type": "ROOF"
+  },
   "category": "roof",
   "din276": "360",
   "description": "Dachsanierung Juli 2023 (Schuck Dach RE 17.07.2023), 130 m²: Braas Rubin 13 V auf Trag- und Konterlattung, DivoDämm Top 140 mm auf Dampfbremse DivoDämm Membran über den Sparren; Ziegelverklammerung 50 m². Sparren (Bestand) nicht Teil des Aufbaus – Maße unbekannt.",

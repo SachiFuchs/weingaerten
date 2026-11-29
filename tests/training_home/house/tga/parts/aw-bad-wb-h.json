@@ -1,0 +1,20 @@
+{
+  "id": "aw-bad-wb-h",
+  "component": "tga-component:ht-pipe-50",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 0.6062,
+  "z": 0.1,
+  "depth": 0.1,
+  "length": 1.6264,
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "a": "aw-bad-wb-bogen1-2.b",
+    "b": "aw-bad-wb-bogen2-1.a"
+  }
+}

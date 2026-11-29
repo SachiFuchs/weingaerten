@@ -8,5 +8,9 @@
   "vapour_resistance": 50000,
   "fire_class": "B1",
   "values_source": "Richtwert PVC-U (DIN EN ISO 10456)",
-  "appearance": { "color": "#F4F4F2", "roughness": 0.4, "hatch": "none" }
+  "appearance": {
+    "color": "#F4F4F2",
+    "roughness": 0.4,
+    "hatch": "none"
+  }
 }

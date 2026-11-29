@@ -38,5 +38,128 @@
         "flow": "out"
       }
     ]
+  },
+  "photos": [
+    "4002644095141_1.webp"
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "cut": {
+    "max_length": 0.5,
+    "default_length": 0.5
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.16,
+    "stretch": {
+      "max_length": 0.5,
+      "default_length": 0.5
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 160,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "at_length": true,
+        "line": "kg",
+        "dn": 160,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.302,
+          "y": 0,
+          "w": 0.396,
+          "h": 0.16,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "rect",
+          "x": 0.052,
+          "y": 0,
+          "w": 0.104,
+          "h": 0.216,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "line",
+          "x": 0.19,
+          "y": 0,
+          "x2": 0.414,
+          "y2": 0,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.414,
+          "y": 0,
+          "x2": 0.3628,
+          "y2": 0.0358,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.414,
+          "y": 0,
+          "x2": 0.3628,
+          "y2": -0.0358,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "text",
+          "x": 0.302,
+          "y": 0.164,
+          "text": "KG DN 160",
+          "size": 0.0512,
+          "stroke": "#4A1F08"
+        }
+      ]
+    }
   }
 }

@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-4017280034713_jung-steckdose-1-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.285,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2788198",
+      "raw": "Gewicht: 285 g"
+    },
+    "height": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2788198",
+      "raw": "Höhe: 5,8 cm"
+    },
+    "width": {
+      "value": 0.075,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2788198",
+      "raw": "Breite: 7,5 cm"
+    },
+    "depth": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2788198",
+      "raw": "Tiefe: 5,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:albrecht-jung",
     "model": "Jung Steckdose 1 Stück",
@@ -84,5 +110,8 @@
       "N",
       "PE"
     ]
-  }
+  },
+  "photos": [
+    "4017280034713_1.webp"
+  ]
 }

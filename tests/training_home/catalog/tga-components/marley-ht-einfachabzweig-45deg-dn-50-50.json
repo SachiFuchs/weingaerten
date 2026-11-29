@@ -40,5 +40,18 @@
         "flow": "in"
       }
     ]
+  },
+  "photos": [
+    "4006395641237_1.webp"
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
   }
 }

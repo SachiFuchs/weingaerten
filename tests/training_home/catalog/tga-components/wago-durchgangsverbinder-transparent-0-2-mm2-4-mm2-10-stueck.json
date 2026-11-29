@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873161827_wago-durchgangsverbinder-transparent-0-2-mm2-4-mm2-10-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.052,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8036840",
+      "raw": "Gewicht: 52 g"
+    },
+    "height": {
+      "value": 0.097,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8036840",
+      "raw": "Höhe: 9,7 cm"
+    },
+    "width": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8036840",
+      "raw": "Breite: 5,5 cm"
+    },
+    "depth": {
+      "value": 0.029,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8036840",
+      "raw": "Tiefe: 2,9 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Wago Durchgangsverbinder Transparent Ø 0,2 mm² - 4 mm² 10 Stück",
@@ -65,5 +91,10 @@
     ],
     "may_be_end": true,
     "partial_use": true
-  }
+  },
+  "photos": [
+    "4007873161827_1.webp",
+    "4007873161827_2.webp",
+    "4007873161827_3.webp"
+  ]
 }

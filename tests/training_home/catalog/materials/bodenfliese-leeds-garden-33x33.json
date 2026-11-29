@@ -20,8 +20,16 @@
     ]
   },
   "appearance": {
-    "color": "#B5654A",
-    "roughness": 0.3,
-    "hatch": "none"
-  }
+    "color": "#CCD9CB",
+    "roughness": 0.75,
+    "hatch": "none",
+    "texture": {
+      "photo": "leeds-garden-33x33.jpg",
+      "width": 0.33,
+      "height": 0.33
+    }
+  },
+  "photos": [
+    "leeds-garden-33x33.jpg"
+  ]
 }

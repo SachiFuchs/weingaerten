@@ -40,5 +40,14 @@
         "gender": "socket"
       }
     ]
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
   }
 }

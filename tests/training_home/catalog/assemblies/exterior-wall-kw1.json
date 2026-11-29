@@ -1,7 +1,10 @@
 {
   "id": "exterior-wall-kw1",
   "name": "Kelleraußenwand Beton 30 cm",
-  "ifc": { "entity": "IfcWall", "predefined_type": "STANDARD" },
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
   "category": "exterior_wall",
   "din276": "330",
   "description": "Kellerwand Beton 30 cm, ohne Dämmung und Putz (Bestand, Dicke aus Skizze geschätzt)",

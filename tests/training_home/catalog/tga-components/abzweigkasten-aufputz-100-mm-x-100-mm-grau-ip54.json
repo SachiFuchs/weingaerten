@@ -15,6 +15,32 @@
   "imported_from": [
     "ean-4008297184430_abzweigkasten-aufputz-100-mm-x-100-mm-grau-ip54"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.108,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3600418",
+      "raw": "Gewicht: 108 g"
+    },
+    "height": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3600418",
+      "raw": "Höhe: 10,0 cm"
+    },
+    "width": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3600418",
+      "raw": "Breite: 10,0 cm"
+    },
+    "depth": {
+      "value": 0.037,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3600418",
+      "raw": "Tiefe: 3,7 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Abzweigkasten Aufputz 100 mm x 100 mm Grau IP54",
@@ -178,5 +204,9 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "4008297184430_1.webp",
+    "4008297184430_2.webp"
+  ]
 }

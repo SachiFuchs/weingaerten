@@ -20,8 +20,16 @@
     ]
   },
   "appearance": {
-    "color": "#B5654A",
-    "roughness": 0.3,
-    "hatch": "none"
-  }
+    "color": "#C9D6E5",
+    "roughness": 0.75,
+    "hatch": "none",
+    "texture": {
+      "photo": "leeds-blue-33x33.jpg",
+      "width": 0.33,
+      "height": 0.33
+    }
+  },
+  "photos": [
+    "leeds-blue-33x33.jpg"
+  ]
 }

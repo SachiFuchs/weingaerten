@@ -14,6 +14,104 @@
   "imported_from": [
     "hornbach-5005528_steckmuffe-m20-fuer-installationsrohr-5"
   ],
+  "properties": {
+    "protection_rating": {
+      "value": "IP 40",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Schutzart: IP 40"
+    },
+    "application": {
+      "value": "Befestigung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Anwendung: Befestigung"
+    },
+    "mounting": {
+      "value": "Aufputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Montageart: Aufputz"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Farbton: Grau"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "diameter": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Durchmesser: 20 mm"
+    },
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Breite: 20 mm"
+    },
+    "length": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Länge: 0,064 m"
+    },
+    "article_type": {
+      "value": "Muffe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Artikeltyp: Muffe"
+    },
+    "features": {
+      "value": "Zubehör, Weite Ausführung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Eigenschaft: Zubehör, Weite Ausführung"
+    },
+    "suitable_for": {
+      "value": "Installationsrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Geeignet für: Installationsrohr"
+    },
+    "size": {
+      "value": "M20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Größe: M20"
+    },
+    "quantity": {
+      "value": 5,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "Anzahl: 5 Stück"
+    },
+    "short_article_no": {
+      "value": "UE57",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "AKN (Artikelkurznummer): UE57"
+    },
+    "ean_codes": {
+      "value": "2005005528007, 4029624101173, 8027788360388",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+      "raw": "EAN: 2005005528007, 4029624101173, 8027788360388"
+    }
+  },
   "product": {
     "model": "Steckmuffe M20 für Installationsrohr 5 Stück grau",
     "article_no": "5005528",

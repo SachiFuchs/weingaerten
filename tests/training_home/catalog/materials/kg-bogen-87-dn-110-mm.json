@@ -8,6 +8,98 @@
   "imported_from": [
     "hornbach-267378_kg-bogen-87-dn-110-mm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Hausentwässerung, Hofentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Anwendung: Hausentwässerung, Hofentwässerung"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "angle": {
+      "value": 87.0,
+      "unit": "°",
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Winkel: 87 °"
+    },
+    "nominal_diameter": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Nennweite: 110 mm"
+    },
+    "thickness": {
+      "value": 0.0032,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Materialstärke (s): 3,2 mm"
+    },
+    "ring_stiffness": {
+      "value": "SN4",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Ringsteifigkeit: SN4"
+    },
+    "colour": {
+      "value": "Orange",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Farbton: Orange"
+    },
+    "outer_diameter": {
+      "value": 0.127,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Durchmesser außen (D): 127 mm"
+    },
+    "article_type": {
+      "value": "Formteil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Artikeltyp: Formteil"
+    },
+    "variant": {
+      "value": "KG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Variante: KG"
+    },
+    "design": {
+      "value": "Bogen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "Ausführung: Bogen"
+    },
+    "short_article_no": {
+      "value": "44US",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "AKN (Artikelkurznummer): 44US"
+    },
+    "ean_codes": {
+      "value": "2000267378001, 4002644096520, 4002644806785, 4022804050209, 4025075213502, 4036494106795, 4052836017222, 4052836202406, 8586019764543, 8594157260056, 8594169671185, 8600198021102, 9003844006444",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kg-bogen-87-dn-110-mm/267378/",
+      "raw": "EAN: 2000267378001, 4002644096520, 4002644806785, 4022804050209, 4025075213502, 4036494106795, 4052836017222, 4052836202406, 8586019764543, 8594157260056, 8594169671185, 8600198021102, 9003844006444"
+    }
+  },
   "product": {
     "manufacturer": "company:ostendorf-kunststoffe",
     "model": "KG Bogen 87° DN 110 mm",

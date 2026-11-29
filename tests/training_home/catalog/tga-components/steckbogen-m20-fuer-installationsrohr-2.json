@@ -14,6 +14,110 @@
   "imported_from": [
     "hornbach-5005533_steckbogen-m20-fuer-installationsrohr-2"
   ],
+  "properties": {
+    "protection_rating": {
+      "value": "IP 40",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Schutzart: IP 40"
+    },
+    "application": {
+      "value": "Befestigung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Anwendung: Befestigung"
+    },
+    "mounting": {
+      "value": "Aufputz, Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Montageart: Aufputz, Unterputz"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Farbton: Grau"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "diameter": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Durchmesser: 20 mm"
+    },
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Breite: 20 mm"
+    },
+    "length": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Länge: 0,1 m"
+    },
+    "article_type": {
+      "value": "Bogen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Artikeltyp: Bogen"
+    },
+    "design": {
+      "value": "Steckbogen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Ausführung: Steckbogen"
+    },
+    "features": {
+      "value": "Zubehör, Weite Ausführung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Eigenschaft: Zubehör, Weite Ausführung"
+    },
+    "suitable_for": {
+      "value": "Installationsrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Geeignet für: Installationsrohr"
+    },
+    "size": {
+      "value": "M20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Größe: M20"
+    },
+    "quantity": {
+      "value": 2,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "Anzahl: 2 Stück"
+    },
+    "short_article_no": {
+      "value": "VC8E",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "AKN (Artikelkurznummer): VC8E"
+    },
+    "ean_codes": {
+      "value": "2005005533001, 4029624100299, 8027788360432",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+      "raw": "EAN: 2005005533001, 4029624100299, 8027788360432"
+    }
+  },
   "product": {
     "manufacturer": "company:pm-flex",
     "model": "Steckbogen M20 für Installationsrohr 2 Stück grau",

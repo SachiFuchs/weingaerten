@@ -1,0 +1,23 @@
+{
+  "id": "tw-loop-wb-w1",
+  "component": "tga-component:ppr-winkel-45deg-dn-20",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 0.655,
+  "z": 0.25,
+  "depth": 0.05,
+  "rot": {
+    "plane": 180.0,
+    "tilt": -90.0
+  },
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-wb-hot-h1.b",
+    "b": "tw-loop-wb-s1.a"
+  }
+}

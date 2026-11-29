@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873152986_wago-hebelklemme-25-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.13,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8492993",
+      "raw": "Gewicht: 130 g"
+    },
+    "height": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8492993",
+      "raw": "Höhe: 4,0 cm"
+    },
+    "width": {
+      "value": 0.085,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8492993",
+      "raw": "Breite: 8,5 cm"
+    },
+    "depth": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8492993",
+      "raw": "Tiefe: 11,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Wago Hebelklemme 25 Stück",
@@ -58,5 +84,10 @@
     "may_be_end": true,
     "partial_use": true,
     "note": "Sortiment 2/3/5-polig, Polzahl gemischt (3 angenommen)"
-  }
+  },
+  "photos": [
+    "4007873152986_1.webp",
+    "4007873152986_2.webp",
+    "4007873152986_3.webp"
+  ]
 }

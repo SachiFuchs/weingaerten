@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006395643729_marley-ht-anschlussstueck-an-metallrohr-dn-50-40"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.02,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7455561",
+      "raw": "Gewicht: 20 g"
+    },
+    "height": {
+      "value": 0.056,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7455561",
+      "raw": "Höhe: 5,6 cm"
+    },
+    "width": {
+      "value": 0.056,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7455561",
+      "raw": "Breite: 5,6 cm"
+    },
+    "depth": {
+      "value": 0.076,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7455561",
+      "raw": "Tiefe: 7,6 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Anschlussstück an Metallrohr DN 50 / 40",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4006395643729_1.webp"
+  ]
 }
