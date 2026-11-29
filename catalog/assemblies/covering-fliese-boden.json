@@ -1,6 +1,6 @@
 {
   "id": "covering-fliese-boden",
-  "name": "Bodenbelag Fliese 33 × 33 im Dünnbett",
+  "name": "Bodenbelag Fliese Leeds Blue 33 × 33 im Dünnbett",
   "ifc": { "entity": "IfcCovering", "predefined_type": "FLOORING" },
   "category": "covering",
   "din276": "352",

@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-4007873914621_feuchtraum-aus-wechselschalter-ip44-grau"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.089,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Gewicht: 89 g"
+    },
+    "height": {
+      "value": 0.077,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Höhe: 7,7 cm"
+    },
+    "width": {
+      "value": 0.069,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Breite: 6,9 cm"
+    },
+    "depth": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Tiefe: 5,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Feuchtraum Aus-Wechselschalter IP44 Grau",
@@ -54,5 +80,8 @@
     "accepts": [
       "L"
     ]
-  }
+  },
+  "photos": [
+    "4007873914621_1.webp"
+  ]
 }

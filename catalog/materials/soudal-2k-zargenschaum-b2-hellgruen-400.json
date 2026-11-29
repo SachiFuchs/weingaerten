@@ -8,6 +8,146 @@
   "imported_from": [
     "hornbach-5125627_soudal-2k-zargenschaum-b2-hellgruen-400"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Einsatzbereich: Außen, Innen"
+    },
+    "application": {
+      "value": "Boden, Decke, Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Anwendungsbereich: Boden, Decke, Wand"
+    },
+    "base_colour": {
+      "value": "Grün",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Grundfarbe: Grün"
+    },
+    "emission_class": {
+      "value": "EC1 plus",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Emissionsklasse: EC1 plus"
+    },
+    "processing_temperature": {
+      "value": "5 °C - 30 °C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Verarbeitungstemperatur: 5 °C - 30 °C"
+    },
+    "fire_class_text": {
+      "value": "B2 normal entflammbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Baustoffklasse: B2 normal entflammbar"
+    },
+    "density": {
+      "value": 35.0,
+      "unit": "kg/m³",
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Rohdichteklasse: 35 kg/m³"
+    },
+    "article_type": {
+      "value": "Schaum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Artikeltyp: Schaum"
+    },
+    "design": {
+      "value": "PU-Schaum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Ausführung: PU-Schaum"
+    },
+    "features": {
+      "value": "Schwindarm, Schnellerhärtend, Ohne Zusatz von Lösemitteln, Überstreichbar, Überputzbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Eigenschaft: Schwindarm, Schnellerhärtend, Ohne Zusatz von Lösemitteln, Überstreichbar, Überputzbar"
+    },
+    "content": {
+      "value": "400 ml",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Inhalt: 400 ml"
+    },
+    "ingredients": {
+      "value": "Polyurethan (PU)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Inhaltsstoffe: Polyurethan (PU)"
+    },
+    "isocyanate_content": {
+      "value": "> 1 %",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Isocyanatgehalt: > 1 %"
+    },
+    "suitable_for": {
+      "value": "Zimmertür, Haustür, Badewannen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Geeignet für: Zimmertür, Haustür, Badewannen"
+    },
+    "order_notes": {
+      "value": "Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Transporthinweis: Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond"
+    },
+    "processing_notes": {
+      "value": "Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Verarbeitungshinweis: Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen"
+    },
+    "disposal_notes": {
+      "value": "Bitte beachte die Hinweise zur Entsorgung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Hinweis zur Entsorgung: Bitte beachte die Hinweise zur Entsorgung"
+    },
+    "notes": {
+      "value": "Twist & Click Einfachste Aktivierung:  Die neue SOUDAL 2K-Dose ist höchst einfach zu aktivieren. Hierzu wird das innere Rändelrad am Boden der Dose 5x mal nach rechts gedreht. Ähnlich wie das Aufziehen einer \"Eieruhr\".  Wenn korrekt aktiviert wird, ist zum Abschluss ein “click” in der Dose zu hören. 100% sicher, da der äußere Ring am Dosenboden fixiert ist, kann es nicht mehr zu einer versehentlichen Aktivierung kommen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Hinweis: Twist & Click Einfachste Aktivierung:  Die neue SOUDAL 2K-Dose ist höchst einfach zu aktivieren. Hierzu wird das innere Rändelrad am Boden der Dose 5x mal nach rechts gedreht. Ähnlich wie das Aufziehen einer \"Eieruhr\".  Wenn korrekt aktiviert wird, ist zum Abschluss ein “click” in der Dose zu hören. 100% sicher, da der äußere Ring am Dosenboden fixiert ist, kann es nicht mehr zu einer versehentlichen Aktivierung kommen."
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H332) Gesundheitsschädlich bei Einatmen., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H332) Gesundheitsschädlich bei Einatmen., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "short_article_no": {
+      "value": "WNXN",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "AKN (Artikelkurznummer): WNXN"
+    },
+    "ean_codes": {
+      "value": "2005125627000, 5411183005136",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+      "raw": "EAN: 2005125627000, 5411183005136"
+    }
+  },
   "product": {
     "manufacturer": "company:soudal",
     "model": "Soudal 2K Zargenschaum B2 hellgrün 400 ml",

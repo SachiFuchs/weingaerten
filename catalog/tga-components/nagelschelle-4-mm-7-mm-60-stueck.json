@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007872908102_nagelschelle-4-mm-7-mm-60-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.001,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5462049",
+      "raw": "Gewicht: 1 g"
+    },
+    "height": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5462049",
+      "raw": "Höhe: 2,3 cm"
+    },
+    "width": {
+      "value": 0.007,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5462049",
+      "raw": "Breite: 7 mm"
+    },
+    "depth": {
+      "value": 0.012,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5462049",
+      "raw": "Tiefe: 1,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Nagelschelle Ø 4 mm - Ø 7 mm 60 Stück",
@@ -55,5 +81,9 @@
         "source": "Kassenbon 2024-05-14, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007872908102_1.webp",
+    "4007872908102_2.webp"
+  ]
 }

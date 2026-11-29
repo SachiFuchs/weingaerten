@@ -8,6 +8,158 @@
   "imported_from": [
     "hornbach-7196552_baumit-kalkzementputz-leicht-unter-und-o"
   ],
+  "properties": {
+    "application": {
+      "value": "Außen, Decke, Innen, Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Anwendungsbereich: Außen, Decke, Innen, Wand"
+    },
+    "usage_area": {
+      "value": "Außen, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Einsatzbereich: Außen, Innen"
+    },
+    "material": {
+      "value": "Kalk, Zement, Sand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Material: Kalk, Zement, Sand"
+    },
+    "base_colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Grundfarbe: Grau"
+    },
+    "gloss": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Glanzgrad: Matt"
+    },
+    "processing_temperature": {
+      "value": "5 °C - 30 °C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Verarbeitungstemperatur: 5 °C - 30 °C"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Farbton: Grau"
+    },
+    "article_type": {
+      "value": "Putz, Mörtel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Artikeltyp: Putz, Mörtel"
+    },
+    "design": {
+      "value": "Kalkzementputz, Filzputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Ausführung: Kalkzementputz, Filzputz"
+    },
+    "content": {
+      "value": "25 kg",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Inhalt: 25 kg"
+    },
+    "consumption_per_mm": {
+      "value": 1.2,
+      "unit": "kg/m²",
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Verbrauch je mm Schichtdicke: 1,2 kg/m²"
+    },
+    "max_layer_thickness": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Max. Schichtdicke: 15 mm"
+    },
+    "grain_size": {
+      "value": "0-1,2 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Körnung: 0-1,2 mm"
+    },
+    "weather_resistance": {
+      "value": "Sehr hoch",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Wetterbeständigkeit: Sehr hoch"
+    },
+    "suitable_substrate": {
+      "value": "Außenputze, Innenputze",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Geeignet für Untergrund: Außenputze, Innenputze"
+    },
+    "coverage_per_kg": {
+      "value": 0.8,
+      "unit": "m²/kg",
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Reichweite (ca.): 0,8 m²/kg"
+    },
+    "processing_notes": {
+      "value": "Siehe Abreißblock (Innen- und Außenputz)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Notwendige Vorbehandlung: Siehe Abreißblock (Innen- und Außenputz)"
+    },
+    "suitable_for": {
+      "value": "Decken, Wände",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Ideal geeignet für: Decken, Wände"
+    },
+    "features": {
+      "value": "Filzbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Eigenschaft: Filzbar"
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H318) Verursacht schwere Augenschäden., (H315) Verursacht Hautreizungen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H318) Verursacht schwere Augenschäden., (H315) Verursacht Hautreizungen."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "pieces_per_pallet": {
+      "value": 42,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "Stück pro Palette: 42 Stück"
+    },
+    "short_article_no": {
+      "value": "8WX7",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "AKN (Artikelkurznummer): 8WX7"
+    },
+    "ean_codes": {
+      "value": "4005893016837",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+      "raw": "EAN: 4005893016837"
+    }
+  },
   "product": {
     "manufacturer": "company:baumit",
     "model": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwerk für innen und aussen 25 kg",

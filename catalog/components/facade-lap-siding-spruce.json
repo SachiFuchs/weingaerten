@@ -1,0 +1,20 @@
+{
+  "id": "facade-lap-siding-spruce",
+  "name": "Holzfassade Stülpschalung Fichte 500 × 20 × 2,5 cm",
+  "ifc": {
+    "entity": "IfcCovering",
+    "predefined_type": "CLADDING"
+  },
+  "description": "Fassadenbrett Fichte 500 x 20 x 2,5 cm, waagerecht als Stülpschalung, 3 cm überlappt, ohne Unterkonstruktion (Maße vom Eigentümer, geschätzt); Anstrich taubenblau separat (Sorwat Rechnung 061). Fassadenschicht des Aufbaus exterior-wall-ew1-holz; Brettanzahl und Zuschnitt rechnet der Core (Mengen › Fassade)",
+  "class": "class:facade-part",
+  "opening_capable": false,
+  "params": {
+    "width": 5.0,
+    "height": 0.2,
+    "depth": 0.025,
+    "unit": "pcs"
+  },
+  "materials": {
+    "main": "material:facade-board-spruce"
+  }
+}

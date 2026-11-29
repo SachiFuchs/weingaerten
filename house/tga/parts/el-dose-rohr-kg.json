@@ -1,0 +1,25 @@
+{
+  "id": "el-dose-rohr-kg",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.79,
+  "z": 2.0,
+  "depth": 0.048,
+  "rot": {
+    "plane": 270.0,
+    "turn": 90.0
+  },
+  "length": 0.35,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "circuit": "Küche",
+  "system": "electrical-kueche",
+  "open_ok": [
+    "b"
+  ],
+  "estimated": true,
+  "note": "Keller, offen gelassen – Anschluss Sicherungskasten später"
+}

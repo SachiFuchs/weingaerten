@@ -13,8 +13,8 @@
   },
   "stock": {
     "lengths": [
-      2.0,
-      1.0,
+      2,
+      1,
       0.5
     ],
     "cuttable": true
@@ -35,6 +35,16 @@
         "gender": "spigot",
         "flow": "out"
       }
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
     ]
   }
 }

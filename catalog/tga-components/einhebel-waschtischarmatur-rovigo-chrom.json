@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007874157034_einhebel-waschtischarmatur-rovigo-chrom"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.65,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3978020",
+      "raw": "Gewicht: 650 g"
+    },
+    "height": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3978020",
+      "raw": "Höhe: 14,0 cm"
+    },
+    "width": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3978020",
+      "raw": "Breite: 5,0 cm"
+    },
+    "depth": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3978020",
+      "raw": "Tiefe: 12,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Einhebel-Waschtischarmatur Rovigo Chrom",
@@ -47,5 +73,10 @@
         "source": "Kassenbon 2023-10-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874157034_1.webp",
+    "4007874157034_2.webp",
+    "4007874157034_3.webp"
+  ]
 }

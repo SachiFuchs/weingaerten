@@ -11,6 +11,98 @@
   "imported_from": [
     "hornbach-10328064_veporit-trinkwasser-kugelhahn-3-4-ig-x-a"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Absperrung vom Rohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Anwendung: Absperrung vom Rohr"
+    },
+    "material": {
+      "value": "Messing",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Material: Messing"
+    },
+    "surface": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Matt"
+    },
+    "connection": {
+      "value": "3/4\" I/A",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Anschluss: 3/4\" I/A"
+    },
+    "base_colour": {
+      "value": "Chrom",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Grundfarbe: Chrom"
+    },
+    "article_type": {
+      "value": "Ventil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Artikeltyp: Ventil"
+    },
+    "design": {
+      "value": "Kugelhahn",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Ausführung: Kugelhahn"
+    },
+    "variant": {
+      "value": "Durchgangsventil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Variante: Durchgangsventil"
+    },
+    "rooms": {
+      "value": "Hauswirtschaftsraum, Keller, Garten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Räume: Hauswirtschaftsraum, Keller, Garten"
+    },
+    "suitable_for": {
+      "value": "Wasser",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Geeignet für: Wasser"
+    },
+    "description_text": {
+      "value": "Einsatztemperaturen -10°C -  +65°C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "Beschreibung: Einsatztemperaturen -10°C -  +65°C"
+    },
+    "dvgw_certificate": {
+      "value": "DW-6102CU0310",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "DVGW Zertifikat: DW-6102CU0310"
+    },
+    "short_article_no": {
+      "value": "WHHN",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "AKN (Artikelkurznummer): WHHN"
+    },
+    "ean_codes": {
+      "value": "4306517554866",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-geprueft/10328064/",
+      "raw": "EAN: 4306517554866"
+    }
+  },
   "product": {
     "manufacturer": "company:veporit",
     "model": "veporit. Trinkwasser-Kugelhahn 3/4\" IG x AG, DVGW geprüft",

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-5411183117587_obi-sanitaer-silikon-transparent-310-ml"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.358,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8215659",
+      "raw": "Gewicht: 358 g"
+    },
+    "height": {
+      "value": 0.23,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8215659",
+      "raw": "Höhe: 23,0 cm"
+    },
+    "width": {
+      "value": 0.041,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8215659",
+      "raw": "Breite: 4,1 cm"
+    },
+    "depth": {
+      "value": 0.041,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8215659",
+      "raw": "Tiefe: 4,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:aerotrim",
     "model": "OBI Sanitär-Silikon Transparent 310 ml",
@@ -49,5 +75,8 @@
     "color": "#D9D4CC",
     "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "5411183117587_1.webp"
+  ]
 }

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644090139_marley-ht-rohr-mit-steckmuffe-dn-50-grau-250-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.1,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7436777",
+      "raw": "Gewicht: 100 g"
+    },
+    "height": {
+      "value": 0.065,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7436777",
+      "raw": "Höhe: 6,5 cm"
+    },
+    "width": {
+      "value": 0.065,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7436777",
+      "raw": "Breite: 6,5 cm"
+    },
+    "depth": {
+      "value": 0.312,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7436777",
+      "raw": "Tiefe: 31,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Rohr mit Steckmuffe DN 50 Grau 250 mm",
@@ -57,5 +83,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644090139_1.webp"
+  ]
 }

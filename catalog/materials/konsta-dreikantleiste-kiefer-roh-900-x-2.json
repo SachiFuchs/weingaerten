@@ -8,6 +8,80 @@
   "imported_from": [
     "hornbach-5491098_konsta-dreikantleiste-kiefer-roh-900-x-2"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "material": {
+      "value": "Holz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Material: Holz"
+    },
+    "material_spec": {
+      "value": "Kiefer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Materialspezifizierung: Kiefer"
+    },
+    "surface": {
+      "value": "Blank",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Blank"
+    },
+    "width": {
+      "value": 0.022,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Breite: 22 mm"
+    },
+    "height": {
+      "value": 0.022,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Höhe: 22 mm"
+    },
+    "length": {
+      "value": 0.9,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Länge: 900 mm"
+    },
+    "article_type": {
+      "value": "Leiste",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Artikeltyp: Leiste"
+    },
+    "design": {
+      "value": "Dreikantleiste",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Ausführung: Dreikantleiste"
+    },
+    "quality": {
+      "value": "Astfrei",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "Qualitätsmerkmal: Astfrei"
+    },
+    "short_article_no": {
+      "value": "J3WC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "AKN (Artikelkurznummer): J3WC"
+    },
+    "ean_codes": {
+      "value": "9003719073069",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-dreikantleiste-kiefer-roh-900-x-22-x-22-mm/5491098/",
+      "raw": "EAN: 9003719073069"
+    }
+  },
   "product": {
     "manufacturer": "company:konsta",
     "model": "Konsta Dreikantleiste Kiefer roh 900 x 22 x 22 mm",

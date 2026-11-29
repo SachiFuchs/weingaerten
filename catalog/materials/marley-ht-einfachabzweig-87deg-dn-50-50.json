@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006395641435_marley-ht-einfachabzweig-87deg-dn-50-50"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.08,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7434384",
+      "raw": "Gewicht: 80 g"
+    },
+    "height": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7434384",
+      "raw": "Höhe: 6,4 cm"
+    },
+    "width": {
+      "value": 0.112,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7434384",
+      "raw": "Breite: 11,2 cm"
+    },
+    "depth": {
+      "value": 0.15,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7434384",
+      "raw": "Tiefe: 15,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Einfachabzweig 87° DN 50/50",
@@ -57,5 +83,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4006395641435_1.webp"
+  ]
 }

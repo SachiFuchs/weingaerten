@@ -8,6 +8,146 @@
   "imported_from": [
     "hornbach-6697269_remmers-eco-hartwachsoel-farblos-2-5-l"
   ],
+  "properties": {
+    "colour": {
+      "value": "Farblos",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Farbton: Farblos"
+    },
+    "gloss": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Glanzgrad: Matt"
+    },
+    "coats_recommended": {
+      "value": 2,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Empfohlene Anzahl Anstriche: 2"
+    },
+    "coverage": {
+      "value": 20.0,
+      "unit": "m²/l",
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Reichweite (ca.) bei einmaligem Anstrich: 20 m²/l"
+    },
+    "container_volume": {
+      "value": 2.5,
+      "unit": "l",
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Gebindegröße: 2,5 l"
+    },
+    "binder_base": {
+      "value": "Wasserbasierend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Basis: Wasserbasierend"
+    },
+    "drying_time": {
+      "value": 24.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Trockendauer ca.: 24 h"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "article_type": {
+      "value": "Holzöl, Holzwachs",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Artikeltyp: Holzöl, Holzwachs"
+    },
+    "suitable_for": {
+      "value": "Böden, Kinderspielgeräte, Möbel, Treppen, Kinderspielzeug",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Ideal geeignet für: Böden, Kinderspielgeräte, Möbel, Treppen, Kinderspielzeug"
+    },
+    "suitable_substrate": {
+      "value": "Holz, Kork",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Geeignet für Untergrund: Holz, Kork"
+    },
+    "tintable": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Abtönbar im HORNBACH-Farbmischcenter: Nein"
+    },
+    "features": {
+      "value": "Kinderspielzeug geeignet, Fleckenschutz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Eigenschaften: Kinderspielzeug geeignet, Fleckenschutz"
+    },
+    "coating_type": {
+      "value": "Ölend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Anstrichart: Ölend"
+    },
+    "moisture_regulating": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Feuchtigkeitsregulierend: Ja"
+    },
+    "blue_angel": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Blauer Engel: Nein"
+    },
+    "weather_uv_resistant": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Wetter- und UV-Beständigkeit: Nein"
+    },
+    "rooms": {
+      "value": "Flur / Diele, Kinderzimmer, Schlafzimmer, Wohnzimmer, Arbeitszimmer, Küche",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Räume: Flur / Diele, Kinderzimmer, Schlafzimmer, Wohnzimmer, Arbeitszimmer, Küche"
+    },
+    "processing_method": {
+      "value": "Rollen, Streichen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Verarbeitung: Rollen, Streichen"
+    },
+    "euh_statements": {
+      "value": "(EUH211) Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH211) Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen."
+    },
+    "wood_colour": {
+      "value": "Farblos",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "Farbe Holz: Farblos"
+    },
+    "short_article_no": {
+      "value": "M8XV",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "AKN (Artikelkurznummer): M8XV"
+    },
+    "ean_codes": {
+      "value": "4004707222952",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/remmers-eco-hartwachsoel-farblos-2-5-l/6697269/",
+      "raw": "EAN: 4004707222952"
+    }
+  },
   "product": {
     "manufacturer": "company:remmers-eco",
     "model": "Remmers eco Hartwachsöl farblos 2,5 l",

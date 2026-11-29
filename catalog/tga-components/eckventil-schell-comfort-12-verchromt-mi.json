@@ -11,6 +11,116 @@
   "imported_from": [
     "hornbach-3829149_eckventil-schell-comfort-12-verchromt-mi"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Absperrung von Armaturen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Anwendung: Absperrung von Armaturen"
+    },
+    "material": {
+      "value": "Messing",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Material: Messing"
+    },
+    "surface": {
+      "value": "Glänzend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Glänzend"
+    },
+    "connection": {
+      "value": "1/2 Zoll",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Anschluss: 1/2 Zoll"
+    },
+    "base_colour": {
+      "value": "Chrom",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Grundfarbe: Chrom"
+    },
+    "manufacturer_article_no": {
+      "value": "049170699",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Herstellerartikelnummer: 049170699"
+    },
+    "article_type": {
+      "value": "Ventil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Artikeltyp: Ventil"
+    },
+    "design": {
+      "value": "Eckventil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Ausführung: Eckventil"
+    },
+    "rooms": {
+      "value": "Badezimmer, Gäste-WC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Räume: Badezimmer, Gäste-WC"
+    },
+    "features": {
+      "value": "Selbstdichtend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Funktionen: Selbstdichtend"
+    },
+    "suitable_for": {
+      "value": "Wasser",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Geeignet für: Wasser"
+    },
+    "description_text": {
+      "value": "Werkstoff: Messing konform TrinkwV, Prüfzeichen: P-IX 212/IA, Geräuschklasse: I, Gewicht: 0.15 kg/St, Durchflussklasse A",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Beschreibung: Werkstoff: Messing konform TrinkwV, Prüfzeichen: P-IX 212/IA, Geräuschklasse: I, Gewicht: 0.15 kg/St, Durchflussklasse A"
+    },
+    "scope_of_delivery": {
+      "value": "Langer Schubschaft, Schubrosette Durchmesser 54 mm, Zugfeste SCHELL Messing-Konus-Quetschverschraubung mit Längenausgleich",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Im Lieferumfang enthalten: Langer Schubschaft, Schubrosette Durchmesser 54 mm, Zugfeste SCHELL Messing-Konus-Quetschverschraubung mit Längenausgleich"
+    },
+    "model": {
+      "value": "Comfort",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Modell: Comfort"
+    },
+    "connection_type": {
+      "value": "3/8 Zoll",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "Armaturenanschluss: 3/8 Zoll"
+    },
+    "short_article_no": {
+      "value": "2W6W",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "AKN (Artikelkurznummer): 2W6W"
+    },
+    "ean_codes": {
+      "value": "2003829149002, 4021163105582, 4021163131918",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+      "raw": "EAN: 2003829149002, 4021163105582, 4021163131918"
+    }
+  },
   "product": {
     "manufacturer": "company:schell",
     "model": "Eckventil SCHELL Comfort ½\" verchromt mit Dichtung",

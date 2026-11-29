@@ -46,6 +46,7 @@ class RaeumePage:
                 '<span id="katcount" class="note"></span></div>'
                 '<div id="katlist"><div id="roomlist"></div></div></div>'
                 '<div id="katsplit" title="Breite ändern"></div><div id="katmain"><div id="kathead">'
+                '<button class="btn2" id="planback" type="button" style="display:none">← Zurück</button>'
                 '<b id="katname"></b><span class="note" id="rtitle"></span><span id="katbtns">'
                 '<button class="btn" id="redmode">Bearbeiten</button>'
                 '<button class="btn" id="rsave" style="display:none">Speichern und zurück</button>'

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014000110_glattkantbrett-fichte-tanne-gehobelt-gefast-100-mm-x-18-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.37,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4725289",
+      "raw": "Gewicht: 1,37 kg"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4725289",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4725289",
+      "raw": "Breite: 10,0 cm"
+    },
+    "depth": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4725289",
+      "raw": "Tiefe: 1,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Glattkantbrett Fichte/Tanne gehobelt gefast 100 mm x 18 mm x 2000 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014000110_1.webp"
+  ]
 }

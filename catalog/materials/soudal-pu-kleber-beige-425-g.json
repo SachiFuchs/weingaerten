@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-5411183154087_soudal-pu-kleber-beige-425-g"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.455,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7779952",
+      "raw": "Gewicht: 455 g"
+    },
+    "height": {
+      "value": 0.23,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7779952",
+      "raw": "Höhe: 23,0 cm"
+    },
+    "width": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7779952",
+      "raw": "Breite: 5,0 cm"
+    },
+    "depth": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7779952",
+      "raw": "Tiefe: 5,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:soudal",
     "model": "Soudal PU-Kleber Beige 425 g",
@@ -49,5 +75,8 @@
     "color": "#D9D4CC",
     "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "5411183154087_1.webp"
+  ]
 }

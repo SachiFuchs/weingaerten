@@ -11,6 +11,14 @@
   "imported_from": [
     "ean-4007874169860_lux-tools-flex-armaturenschlauch-14-9-mm-g-3-8-x-16-7-mm-r"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.13,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1736420",
+      "raw": "Gewicht: 130 g"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "LUX-TOOLS Flex-Armaturenschlauch 14,9 mm (G 3/8) x 16,7 mm (R 3/8) x 1000 mm",
@@ -35,5 +43,10 @@
         "source": "Kassenbon 2026-05-30, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874169860_1.webp",
+    "4007874169860_2.webp",
+    "4007874169860_3.webp"
+  ]
 }

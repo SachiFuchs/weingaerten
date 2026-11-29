@@ -8,6 +8,164 @@
   "imported_from": [
     "hornbach-5210785_baufan-kalkfarbe-streichkalk-mineralfarb"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen, Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Einsatzbereich: Innen, Außen"
+    },
+    "base_colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Grundfarbe: Weiß"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Farbton: Weiß"
+    },
+    "coats_recommended": {
+      "value": 2,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Empfohlene Anzahl Anstriche: 2"
+    },
+    "container_volume": {
+      "value": 10.0,
+      "unit": "l",
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Gebindegröße: 10 l"
+    },
+    "coverage": {
+      "value": 6.5,
+      "unit": "m²/l",
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Reichweite (ca.) bei einmaligem Anstrich: 6,5 m²/l"
+    },
+    "drying_time": {
+      "value": 4.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Trockendauer ca.: 4 h"
+    },
+    "gloss": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Glanzgrad: Matt"
+    },
+    "binder_base": {
+      "value": "Wasserbasierend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Basis: Wasserbasierend"
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H315) Verursacht Hautreizungen., (H318) Verursacht schwere Augenschäden., (H335) Kann die Atemwege reizen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H315) Verursacht Hautreizungen., (H318) Verursacht schwere Augenschäden., (H335) Kann die Atemwege reizen."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "article_type": {
+      "value": "Wandfarbe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Artikeltyp: Wandfarbe"
+    },
+    "design": {
+      "value": "Kalkfarbe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Ausführung: Kalkfarbe"
+    },
+    "features": {
+      "value": "Schimmelschutz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Eigenschaften: Schimmelschutz"
+    },
+    "suitable_for": {
+      "value": "Wände, Decken",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Ideal geeignet für: Wände, Decken"
+    },
+    "suitable_substrate": {
+      "value": "Putz, Beton",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Geeignet für Untergrund: Putz, Beton"
+    },
+    "rooms": {
+      "value": "Kinderzimmer, Schlafzimmer, Wohnzimmer, Arbeitszimmer, Küche, Flur / Diele, Keller, Garage",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Räume: Kinderzimmer, Schlafzimmer, Wohnzimmer, Arbeitszimmer, Küche, Flur / Diele, Keller, Garage"
+    },
+    "primer_recommended": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Grundierung empfohlen: Ja"
+    },
+    "processing_method": {
+      "value": "Rollen, Streichen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Verarbeitung: Rollen, Streichen"
+    },
+    "hiding_power": {
+      "value": "2 - hohe Deckkraft",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Deckkraft: 2 - hohe Deckkraft"
+    },
+    "wet_abrasion_class": {
+      "value": "5",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Nassabriebbeständigkeit nach DIN EN 13300 Klasse: 5"
+    },
+    "tintable": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Abtönbar im HORNBACH-Farbmischcenter: Nein"
+    },
+    "preservative_free": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "Ohne Zusatz von Konservierungsmitteln: Nein"
+    },
+    "short_article_no": {
+      "value": "E2RG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "AKN (Artikelkurznummer): E2RG"
+    },
+    "ean_codes": {
+      "value": "2005210785004, 4016215100035",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+      "raw": "EAN: 2005210785004, 4016215100035"
+    }
+  },
   "product": {
     "manufacturer": "company:baufan",
     "model": "Baufan Kalkfarbe Streichkalk Mineralfarbe weiß 10 l",

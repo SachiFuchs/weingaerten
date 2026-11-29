@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4000868800329_zaundiele-fassadendiele-douglasie-glatt-1-8cm-x-9cm-x-200cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.6,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8401390",
+      "raw": "Gewicht: 1,60 kg"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8401390",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8401390",
+      "raw": "Breite: 9,0 cm"
+    },
+    "depth": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8401390",
+      "raw": "Tiefe: 1,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rettenmeier-holzindustrie-wilburgstetten",
     "model": "Zaundiele / Fassadendiele Douglasie glatt 1,8cm x 9cm x 200cm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4000868800329_1.webp"
+  ]
 }

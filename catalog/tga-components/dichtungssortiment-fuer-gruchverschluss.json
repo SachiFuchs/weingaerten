@@ -11,6 +11,98 @@
   "imported_from": [
     "hornbach-10257144_dichtungssortiment-fuer-gruchverschluss"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Siphon, Abläufe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Anwendungsbereich: Siphon, Abläufe"
+    },
+    "material": {
+      "value": "Gummi",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Material: Gummi"
+    },
+    "base_colour": {
+      "value": "Schwarz, Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Grundfarbe: Schwarz, Weiß"
+    },
+    "manufacturer_article_no": {
+      "value": "176404977",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Herstellerartikelnummer: 176404977"
+    },
+    "outer_diameter": {
+      "value": 0.0445,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Durchmesser außen: 44,5 mm"
+    },
+    "inner_diameter": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Durchmesser innen: 30 mm"
+    },
+    "article_type": {
+      "value": "Dichtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Artikeltyp: Dichtung"
+    },
+    "design": {
+      "value": "Dichtungssatz, Keildichtung, Flachdichtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Ausführung: Dichtungssatz, Keildichtung, Flachdichtung"
+    },
+    "rooms": {
+      "value": "Badezimmer, Küche, Gäste-WC, Hauswirtschaftsraum, Keller",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Räume: Badezimmer, Küche, Gäste-WC, Hauswirtschaftsraum, Keller"
+    },
+    "suitable_for": {
+      "value": "Abwasser",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Geeignet für: Abwasser"
+    },
+    "content": {
+      "value": "17 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Inhalt: 17 Stück"
+    },
+    "scope_of_delivery": {
+      "value": "Flachdichtung 2x 30 x 39 x 2 mm, 2x 35 x 45 x 2 mm, 1 x 45 x 55 x 2 mm, Kunststoffdichtung 2x 32 x 37 x 3 mm, 2x 40,5 x 44,5 x 1,6 mm, Keildichtung 2x 1 1/4\" - 32 mm, 2x 1 1/2\" - 40 mm, Klemmdichtung 2x 31 x 38 x 4 mm, 2x 39 x 30 x 3 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "Im Lieferumfang enthalten: Flachdichtung 2x 30 x 39 x 2 mm, 2x 35 x 45 x 2 mm, 1 x 45 x 55 x 2 mm, Kunststoffdichtung 2x 32 x 37 x 3 mm, 2x 40,5 x 44,5 x 1,6 mm, Keildichtung 2x 1 1/4\" - 32 mm, 2x 1 1/2\" - 40 mm, Klemmdichtung 2x 31 x 38 x 4 mm, 2x 39 x 30 x 3 mm"
+    },
+    "short_article_no": {
+      "value": "VCWN",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "AKN (Artikelkurznummer): VCWN"
+    },
+    "ean_codes": {
+      "value": "8711962031217",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-gruchverschluss-17-teilig-fuer-1-1-2-1-1-4/10257144/",
+      "raw": "EAN: 8711962031217"
+    }
+  },
   "product": {
     "manufacturer": "company:koero",
     "model": "Dichtungssortiment für Gruchverschluss 17 teilig für 1 1/2\" + 1 1/4\"",

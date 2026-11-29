@@ -8,6 +8,80 @@
   "imported_from": [
     "hornbach-5490989_konsta-rechteckleiste-fichte-kiefer-roh"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "material": {
+      "value": "Holz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Material: Holz"
+    },
+    "material_spec": {
+      "value": "Fichte, Kiefer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Materialspezifizierung: Fichte, Kiefer"
+    },
+    "surface": {
+      "value": "Blank",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Blank"
+    },
+    "thickness": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Stärke: 20 mm"
+    },
+    "width": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Breite: 30 mm"
+    },
+    "length": {
+      "value": 0.9,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Länge: 900 mm"
+    },
+    "article_type": {
+      "value": "Leiste",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Artikeltyp: Leiste"
+    },
+    "design": {
+      "value": "Rechteckleiste",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Ausführung: Rechteckleiste"
+    },
+    "quality": {
+      "value": "Astfrei",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "Qualitätsmerkmal: Astfrei"
+    },
+    "short_article_no": {
+      "value": "GSGJ",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "AKN (Artikelkurznummer): GSGJ"
+    },
+    "ean_codes": {
+      "value": "9003719071102",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+      "raw": "EAN: 9003719071102"
+    }
+  },
   "product": {
     "manufacturer": "company:konsta",
     "model": "Konsta Rechteckleiste Fichte/Kiefer roh 900 x 30 x 20 mm",

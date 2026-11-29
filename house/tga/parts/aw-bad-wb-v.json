@@ -1,0 +1,26 @@
+{
+  "id": "aw-bad-wb-v",
+  "component": "tga-component:ht-pipe-50",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 0.5338,
+  "z": 0.45,
+  "depth": 0.1,
+  "rot": {
+    "plane": 270.0
+  },
+  "length": 0.2776,
+  "open_ok": [
+    "a"
+  ],
+  "note": "Waschbecken Bad EG",
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "b": "aw-bad-wb-bogen1-1.a"
+  }
+}

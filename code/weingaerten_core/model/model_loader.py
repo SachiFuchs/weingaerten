@@ -11,6 +11,7 @@ from .tga_loader import TgaLoader
 logger = logging.getLogger(__name__)
 
 SCHEMA_SUFFIX = ".schema.json"
+PROPERTY_KEYS_FILE = "property-keys.json"
 
 
 class ModelLoader:
@@ -59,6 +60,7 @@ class ModelLoader:
         issues = IssueLog(model)
         catalog = os.path.join(self._home, "catalog")
         self._load_schemas(model, issues, os.path.join(catalog, "schema"))
+        self._load_property_keys(model, issues, os.path.join(catalog, "reference", PROPERTY_KEYS_FILE))
         for folder, element_type in CATALOG_FOLDERS.items():
             self._load_catalog_folder(model, issues, catalog, folder, element_type)
         self._load_house(model, issues)
@@ -67,6 +69,19 @@ class ModelLoader:
         TgaLoader(self._home, self.read_json).load(model, issues)
         logger.debug("loaded %d elements, %d storeys from %s", len(model["elements"]), len(model["storeys"]), self._home)
         return model
+
+    def _load_property_keys(self, model: Dict[str, Any], issues: IssueLog, path: str) -> None:
+        """Read the register of free property keys (`properties` field); missing file = empty register."""
+        model["property_keys"] = {}
+        if not os.path.isfile(path):
+            return
+        try:
+            keys = self.read_json(path).get("keys")
+        except Exception:
+            issues.error("catalog/reference/" + PROPERTY_KEYS_FILE, "kein gültiges JSON")
+            return
+        if isinstance(keys, dict):
+            model["property_keys"] = keys
 
     def _load_schemas(self, model: Dict[str, Any], issues: IssueLog, schema_dir: str) -> None:
         if not os.path.isdir(schema_dir):

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4004637266217_quick-mix-moertel-ruck-zuck-beton-25-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 25.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8071318",
+      "raw": "Gewicht: 25,0 kg"
+    },
+    "height": {
+      "value": 0.55,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8071318",
+      "raw": "Höhe: 55,0 cm"
+    },
+    "width": {
+      "value": 0.26,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8071318",
+      "raw": "Breite: 26,0 cm"
+    },
+    "depth": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8071318",
+      "raw": "Tiefe: 12,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:sievert-baustoffe",
     "model": "Quick-Mix Mörtel Ruck-Zuck Beton 25 kg",
@@ -57,5 +83,10 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4004637266217_1.webp",
+    "4004637266217_2.webp",
+    "4004637266217_3.webp"
+  ]
 }

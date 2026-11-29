@@ -11,6 +11,20 @@
   "imported_from": [
     "ean-4011377117501_jung-abdeckrahmen-2-fach-ls990-alpinweiss"
   ],
+  "properties": {
+    "height": {
+      "value": 0.152,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5841507",
+      "raw": "Höhe: 15,2 cm"
+    },
+    "width": {
+      "value": 0.081,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5841507",
+      "raw": "Breite: 8,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rev-ritter",
     "model": "Jung Abdeckrahmen 2-fach LS990 Alpinweiß",
@@ -71,5 +85,8 @@
         "source": "Kassenbon 2026-09-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4011377117501_1.webp"
+  ]
 }

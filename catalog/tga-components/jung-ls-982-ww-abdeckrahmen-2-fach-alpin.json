@@ -11,6 +11,92 @@
   "imported_from": [
     "hornbach-7790536_jung-ls-982-ww-abdeckrahmen-2-fach-alpin"
   ],
+  "properties": {
+    "series": {
+      "value": "LS990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Serie: LS990"
+    },
+    "manufacturer_article_no": {
+      "value": "LS982WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Herstellerartikelnummer: LS982WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 44",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Schutzart: IP 44"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "width": {
+      "value": 0.081,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Breite: 81 mm"
+    },
+    "height": {
+      "value": 0.152,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Höhe: 152 mm"
+    },
+    "article_type": {
+      "value": "Rahmen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Artikeltyp: Rahmen"
+    },
+    "variant": {
+      "value": "2-Fach",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Variante: 2-Fach"
+    },
+    "installation_position": {
+      "value": "Senkrecht, Waagerecht",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Einbau: Senkrecht, Waagerecht"
+    },
+    "notes": {
+      "value": "Schutzgrad IP44 nur mit Dichtungsflansch 551WU",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Hinweis: Schutzgrad IP44 nur mit Dichtungsflansch 551WU"
+    },
+    "short_article_no": {
+      "value": "6FXG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "AKN (Artikelkurznummer): 6FXG"
+    },
+    "ean_codes": {
+      "value": "4011377117501",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "EAN: 4011377117501"
+    }
+  },
   "product": {
     "manufacturer": "company:jung",
     "model": "Jung LS 982 WW Abdeckrahmen 2-fach alpinweiß LS990",
@@ -108,6 +194,7 @@
   },
   "photos": [
     "hornbach-7790536_1.jpg",
-    "hornbach-7790536_2.jpg"
+    "hornbach-7790536_2.jpg",
+    "4011377117501_1.webp"
   ]
 }

@@ -11,11 +11,13 @@ from .layer_svg import LayerSvg
 from .opening_svg import OpeningSvg
 from .outdoor_area_svg import OutdoorAreaSvg
 from .light_well_svg import LightWellSvg
+from .railing_svg import RailingSvg
 from .stair_svg import StairSvg
 from .structure_svg import StructureSvg
 from .waste_water_svg import WasteWaterSvg
 from .water_supply_svg import WaterSupplySvg
 from .electrical_svg import ElectricalSvg
+from .installation_svg import InstallationSvg
 
 logger = logging.getLogger(__name__)
 
@@ -72,10 +74,12 @@ class PlanSvg:
         svg.append(OpeningSvg(house, self.to_x, self.to_y, SCALE).render(cut))
         svg.append(StructureSvg(house, self.to_x, self.to_y).render(storey, storey["elevation"] + cut))
         svg.append(LightWellSvg(self.to_x, self.to_y).render(storey))
+        svg.append(RailingSvg(self.to_x, self.to_y).render(storey))
         ground = abs(storey["elevation"] - (house.get("foundation") or {}).get("top", 0.0)) < 1e-6
         svg.append(WasteWaterSvg(self.to_x, self.to_y, SCALE).render(house.get("waste_water"), storey, ground))
         svg.append(WaterSupplySvg(self.to_x, self.to_y, SCALE).render(house.get("water_supply"), storey))
         svg.append(ElectricalSvg(self.to_x, self.to_y, SCALE).render(house.get("electrical"), storey))
+        svg.append(InstallationSvg(self.to_x, self.to_y, SCALE).render(house.get("installation"), storey))
         svg.append(self._foundation_outline())
         svg.append(self._two_metre_lines())
         for room in storey["rooms"]:

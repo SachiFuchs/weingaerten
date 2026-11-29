@@ -8,6 +8,80 @@
   "imported_from": [
     "hornbach-1009978_konsta-schalbrett-fichte-3000-x-150-x-20"
   ],
+  "properties": {
+    "application": {
+      "value": "Wand, Boden, Decke, Fussboden",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Anwendungsbereich: Wand, Boden, Decke, Fussboden"
+    },
+    "wood_species": {
+      "value": "Fichte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Holzart: Fichte"
+    },
+    "surface": {
+      "value": "3-seitig gehobelt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Oberfläche/Kanten: 3-seitig gehobelt"
+    },
+    "thickness": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Stärke: 20 mm"
+    },
+    "width": {
+      "value": 0.15,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Breite: 150 mm"
+    },
+    "length": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Länge: 3.000 mm"
+    },
+    "article_type": {
+      "value": "Brett",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Artikeltyp: Brett"
+    },
+    "design": {
+      "value": "Schalbrett",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Ausführung: Schalbrett"
+    },
+    "country_of_origin": {
+      "value": "Europa",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Herkunftsland: Europa"
+    },
+    "order_notes": {
+      "value": "Vor Bestellung muss vom Kunden sichergestellt sein, dass die Entladestelle mit einem 40 Tonnen - LKW erreichbar ist., Weitere Informationen entnehmen Sie bitte dem Datenblatt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "Anlieferhinweis: Vor Bestellung muss vom Kunden sichergestellt sein, dass die Entladestelle mit einem 40 Tonnen - LKW erreichbar ist., Weitere Informationen entnehmen Sie bitte dem Datenblatt"
+    },
+    "short_article_no": {
+      "value": "TVXX",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "AKN (Artikelkurznummer): TVXX"
+    },
+    "ean_codes": {
+      "value": "2001009978008, 4005014009823, 4007622013087, 4049868001275, 4250821000598, 4260031143022, 4260162490729",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-schalbrett-fichte-3000-x-150-x-20-mm/1009978/",
+      "raw": "EAN: 2001009978008, 4005014009823, 4007622013087, 4049868001275, 4250821000598, 4260031143022, 4260162490729"
+    }
+  },
   "product": {
     "manufacturer": "company:konsta",
     "model": "Konsta Schalbrett Fichte 3000 x 150 x 20 mm",

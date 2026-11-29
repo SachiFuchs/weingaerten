@@ -8,6 +8,158 @@
   "imported_from": [
     "hornbach-10703356_hornbach-fluessigkunststoff-ral7030-stei"
   ],
+  "properties": {
+    "base_colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Grundfarbe: Grau"
+    },
+    "colour": {
+      "value": "Steingrau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Farbton: Steingrau"
+    },
+    "coats_recommended": {
+      "value": 2,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Empfohlene Anzahl Anstriche: 2"
+    },
+    "coverage": {
+      "value": 12.0,
+      "unit": "m²/l",
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Reichweite (ca.) bei einmaligem Anstrich: 12 m²/l"
+    },
+    "container_volume": {
+      "value": 2.5,
+      "unit": "l",
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Gebindegröße: 2,5 l"
+    },
+    "gloss": {
+      "value": "Seidenmatt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Glanzgrad: Seidenmatt"
+    },
+    "binder_base": {
+      "value": "Lösemittelhaltig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Basis: Lösemittelhaltig"
+    },
+    "usage_area": {
+      "value": "Im überdachten Außenbereich, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Einsatzbereich: Im überdachten Außenbereich, Innen"
+    },
+    "drying_time": {
+      "value": 72.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Trockendauer ca.: 72 h"
+    },
+    "article_type": {
+      "value": "Bodenbeschichtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Artikeltyp: Bodenbeschichtung"
+    },
+    "design": {
+      "value": "Betonfarbe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Ausführung: Betonfarbe"
+    },
+    "suitable_for": {
+      "value": "Böden, Treppen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Ideal geeignet für: Böden, Treppen"
+    },
+    "suitable_substrate": {
+      "value": "Beton",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Geeignet für Untergrund: Beton"
+    },
+    "tintable": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Abtönbar im HORNBACH-Farbmischcenter: Nein"
+    },
+    "processing_method": {
+      "value": "Rollen, Streichen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Verarbeitung: Rollen, Streichen"
+    },
+    "hiding_power": {
+      "value": "2 - hohe Deckkraft",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Deckkraft: 2 - hohe Deckkraft"
+    },
+    "features": {
+      "value": "Hoch abriebfest, Schimmelschutz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Eigenschaften: Hoch abriebfest, Schimmelschutz"
+    },
+    "weather_uv_resistant": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Wetter- und UV-Beständigkeit: Ja"
+    },
+    "rooms": {
+      "value": "Flur / Diele, Keller",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Räume: Flur / Diele, Keller"
+    },
+    "primer_recommended": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Grundierung empfohlen: Ja"
+    },
+    "hazard_signal_word": {
+      "value": "Achtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Signalwort: Achtung"
+    },
+    "hazard_statements": {
+      "value": "(H226) Flüssigkeit und Dampf entzündbar.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H226) Flüssigkeit und Dampf entzündbar."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "euh_statements": {
+      "value": "(EUH066) Wiederholter Kontakt kann zu spröder oder rissiger Haut führen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH066) Wiederholter Kontakt kann zu spröder oder rissiger Haut führen."
+    },
+    "ean_codes": {
+      "value": "4306517585761",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+      "raw": "EAN: 4306517585761"
+    }
+  },
   "product": {
     "manufacturer": "company:hornbach",
     "model": "HORNBACH Flüssigkunststoff RAL7030 steingrau 2,5 l",

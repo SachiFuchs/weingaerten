@@ -11,6 +11,14 @@
   "imported_from": [
     "ean-4007874115706_waschgeraete-ventil-schlauchverschraubung-eckventil-16-7-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.26,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7401664",
+      "raw": "Gewicht: 260 g"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Waschgeräte-Ventil Schlauchverschraubung Eckventil 16,7 mm (R 3/8) x10x20 mm",
@@ -35,5 +43,8 @@
         "source": "Kassenbon 2025-10-21, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874115706_1.webp"
+  ]
 }

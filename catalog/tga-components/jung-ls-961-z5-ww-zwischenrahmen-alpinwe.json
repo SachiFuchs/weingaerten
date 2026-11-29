@@ -11,6 +11,68 @@
   "imported_from": [
     "hornbach-7790524_jung-ls-961-z5-ww-zwischenrahmen-alpinwe"
   ],
+  "properties": {
+    "series": {
+      "value": "LS990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Serie: LS990"
+    },
+    "manufacturer_article_no": {
+      "value": "LS961Z5WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Herstellerartikelnummer: LS961Z5WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Schutzart: IP 20"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "article_type": {
+      "value": "Rahmen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Artikeltyp: Rahmen"
+    },
+    "design": {
+      "value": "Zwischenrahmen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "Ausführung: Zwischenrahmen"
+    },
+    "short_article_no": {
+      "value": "4Y63",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "AKN (Artikelkurznummer): 4Y63"
+    },
+    "ean_codes": {
+      "value": "4011377985018",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+      "raw": "EAN: 4011377985018"
+    }
+  },
   "product": {
     "manufacturer": "company:jung",
     "model": "Jung LS 961 Z5 WW Zwischenrahmen alpinweiß LS990 LS-Design",

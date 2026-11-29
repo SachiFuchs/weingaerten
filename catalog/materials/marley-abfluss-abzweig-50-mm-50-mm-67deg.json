@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644091839_marley-abfluss-abzweig-50-mm-50-mm-67deg"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.08,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7433782",
+      "raw": "Gewicht: 80 g"
+    },
+    "height": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7433782",
+      "raw": "Höhe: 6,4 cm"
+    },
+    "width": {
+      "value": 0.126,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7433782",
+      "raw": "Breite: 12,6 cm"
+    },
+    "depth": {
+      "value": 0.161,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7433782",
+      "raw": "Tiefe: 16,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley Abfluss-Abzweig 50 mm / 50 mm 67°",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644091839_1.webp"
+  ]
 }

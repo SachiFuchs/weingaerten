@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873916854_isolierbogen-en-20-grau-3-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.05,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5372081",
+      "raw": "Gewicht: 50 g"
+    },
+    "height": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372081",
+      "raw": "Höhe: 12,5 cm"
+    },
+    "width": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372081",
+      "raw": "Breite: 2,4 cm"
+    },
+    "depth": {
+      "value": 0.072,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372081",
+      "raw": "Tiefe: 7,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rev-ritter",
     "model": "Isolierbogen EN 20 Grau 3 Stück",
@@ -111,5 +137,10 @@
         "source": "Kassenbon 2026-09-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873916854_1.webp",
+    "4007873916854_2.webp",
+    "4007873916854_3.webp"
+  ]
 }

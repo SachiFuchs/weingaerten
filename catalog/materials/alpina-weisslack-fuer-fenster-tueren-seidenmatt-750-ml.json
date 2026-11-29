@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4001244752508_alpina-weisslack-fuer-fenster-tueren-seidenmatt-750-ml"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.01,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5484936",
+      "raw": "Gewicht: 1,01 kg"
+    },
+    "height": {
+      "value": 0.119,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5484936",
+      "raw": "Höhe: 11,9 cm"
+    },
+    "width": {
+      "value": 0.099,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5484936",
+      "raw": "Breite: 9,9 cm"
+    },
+    "depth": {
+      "value": 0.099,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5484936",
+      "raw": "Tiefe: 9,9 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:alpina-farben",
     "model": "Alpina Weißlack für Fenster & Türen seidenmatt 750 ml",
@@ -49,5 +75,9 @@
     "color": "#F2F2EE",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4001244752508_1.webp",
+    "4001244752508_2.webp"
+  ]
 }

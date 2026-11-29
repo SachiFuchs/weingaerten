@@ -16,6 +16,122 @@
   "imported_from": [
     "hornbach-5715556_installationsrohr-m20-starr-lichtgrau-dr"
   ],
+  "properties": {
+    "protection_rating": {
+      "value": "Keine",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Schutzart: Keine"
+    },
+    "application": {
+      "value": "Schutz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Anwendung: Schutz"
+    },
+    "mounting": {
+      "value": "Aufputz, Einbau, Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Montageart: Aufputz, Einbau, Unterputz"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Farbton: Grau"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "usage_area": {
+      "value": "Feuchtraum, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Einsatzbereich: Feuchtraum, Innen"
+    },
+    "diameter": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Durchmesser: 20 mm"
+    },
+    "inner_diameter": {
+      "value": 0.0175,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Durchmesser innen: 17,5 mm"
+    },
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Breite: 20 mm"
+    },
+    "length": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Länge: 3 m"
+    },
+    "article_type": {
+      "value": "Rohr, Installationsrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Artikeltyp: Rohr, Installationsrohr"
+    },
+    "design": {
+      "value": "Steckmuffe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Ausführung: Steckmuffe"
+    },
+    "features": {
+      "value": "Starr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Eigenschaft: Starr"
+    },
+    "suitable_for": {
+      "value": "Kabel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Geeignet für: Kabel"
+    },
+    "size": {
+      "value": "M20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Größe: M20"
+    },
+    "compressive_strength_text": {
+      "value": "320 N/5 cm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Druckfestigkeit: 320 N/5 cm"
+    },
+    "quantity": {
+      "value": 1,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Anzahl: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "PJY2",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "AKN (Artikelkurznummer): PJY2"
+    },
+    "ean_codes": {
+      "value": "9002579005241, 9010749000118",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "EAN: 9002579005241, 9010749000118"
+    }
+  },
   "product": {
     "model": "Installationsrohr M20 starr lichtgrau Druckfestigkeit 320N/5cm 3m",
     "article_no": "5715556",

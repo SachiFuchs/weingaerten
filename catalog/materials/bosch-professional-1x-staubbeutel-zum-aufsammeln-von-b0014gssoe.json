@@ -1,0 +1,32 @@
+{
+  "id": "bosch-professional-1x-staubbeutel-zum-aufsammeln-von-b0014gssoe",
+  "name": "Bosch Professional 1x Staubbeutel (zum Aufsammeln von Schleifstaub, inkl.",
+  "category": "Metall",
+  "description": "Bosch Professional 1x Staubbeutel (zum Aufsammeln von Schleifstaub, inkl. Adapter, Zubehör Handhobel)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bosch Professional 1x Staubbeutel (zum Aufsammeln von Schleifstaub, inkl.",
+    "article_no": "B0014GSSOE",
+    "url": "https://www.amazon.de/dp/B0014GSSOE?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 26.57,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-09-03",
+        "source": "Auftragsbestätigung 304-4873839-6917141, Pos. 1, je Stk",
+        "document": "document:2023-09-03-amazon-304-4873839-6917141-bosch-professional-1x-staubbeute"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0014GSSOE_1.jpg"
+  ]
+}

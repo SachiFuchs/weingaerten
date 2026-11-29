@@ -1,0 +1,11 @@
+{
+  "id": "intratec",
+  "name": "Intratec Warenhandels GmbH",
+  "roles": [
+    "manufacturer",
+    "supplier"
+  ],
+  "description": "Hersteller und Lieferant für Elektroinstallationsmaterial (Bestellung über Amazon Germany / intratec-shop.de)",
+  "address": "Grützmühlenweg 46, 22339 Hamburg, Deutschland",
+  "web": "https://www.intratec-shop.de"
+}

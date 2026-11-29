@@ -1,0 +1,34 @@
+{
+  "id": "2026-04-13-amazon-305-5481762-1545959-alphamount-tv-wandhalterung-schw",
+  "name": "Amazon 305-5481762-1545959 – Alphamount TV Wandhalterung Schwenkbar für 37-80",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2026-04-13",
+  "number": "305-5481762-1545959",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 305-5481762-1545959 vom 2026-04-13 (Gesamtbetrag 29.93 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Alphamount TV Wandhalterung Schwenkbar für 37-80 Zoll Fernseher, Neigbar Ausfahren Wandhalterung Fernseher, TV Halterung Max Gewicht 45kg, VESA 200x100 zu 600x400mm (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 29.93,
+      "total_price": 29.93,
+      "ref": "material:alphamount-tv-wandhalterung-schwenkbar-fuer-37-80-zo-b0c3lq8vzq"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 25.15,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 25.15,
+  "vat_rate": 19.0,
+  "vat_amount": 4.78,
+  "total_gross": 29.93,
+  "currency": "EUR",
+  "pdf": null
+}

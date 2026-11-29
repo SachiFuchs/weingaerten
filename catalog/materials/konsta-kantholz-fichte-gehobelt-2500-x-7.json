@@ -8,6 +8,80 @@
   "imported_from": [
     "hornbach-5146383_konsta-kantholz-fichte-gehobelt-2500-x-7"
   ],
+  "properties": {
+    "application": {
+      "value": "Wand, Boden, Decke, Fussboden",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Anwendungsbereich: Wand, Boden, Decke, Fussboden"
+    },
+    "wood_species": {
+      "value": "Fichte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Holzart: Fichte"
+    },
+    "surface": {
+      "value": "4-seitig gehobelt, Gefast",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Oberfläche/Kanten: 4-seitig gehobelt, Gefast"
+    },
+    "thickness": {
+      "value": 0.054,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Stärke: 54 mm"
+    },
+    "width": {
+      "value": 0.074,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Breite: 74 mm"
+    },
+    "length": {
+      "value": 2.5,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Länge: 2.500 mm"
+    },
+    "article_type": {
+      "value": "Balken",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Artikeltyp: Balken"
+    },
+    "design": {
+      "value": "Kantholz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Ausführung: Kantholz"
+    },
+    "country_of_origin": {
+      "value": "Europa",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Herkunftsland: Europa"
+    },
+    "order_notes": {
+      "value": "Vor Bestellung muss vom Kunden sichergestellt sein, dass die Entladestelle mit einem 40 Tonnen - LKW erreichbar ist., Weitere Informationen entnehmen Sie bitte dem Datenblatt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "Anlieferhinweis: Vor Bestellung muss vom Kunden sichergestellt sein, dass die Entladestelle mit einem 40 Tonnen - LKW erreichbar ist., Weitere Informationen entnehmen Sie bitte dem Datenblatt"
+    },
+    "short_article_no": {
+      "value": "PJGJ",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "AKN (Artikelkurznummer): PJGJ"
+    },
+    "ean_codes": {
+      "value": "2005146383008, 4005014417154, 4007622012318, 4015504018501, 4049868001039, 4250821000529, 4260031143169, 4260162496493",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-gehobelt-2500-x-74-x-54-mm/5146383/",
+      "raw": "EAN: 2005146383008, 4005014417154, 4007622012318, 4015504018501, 4049868001039, 4250821000529, 4260031143169, 4260162496493"
+    }
+  },
   "product": {
     "manufacturer": "company:konsta",
     "model": "Konsta Kantholz Fichte gehobelt 2500 x 74 x 54 mm",

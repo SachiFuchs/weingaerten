@@ -51,6 +51,7 @@ class WaendePage:
                 '<span id="katcount" class="note"></span></div>'
                 '<div id="katlist"><div id="wallist"></div></div></div>'
                 '<div id="katsplit" title="Breite ändern"></div><div id="katmain"><div id="kathead">'
+                '<button class="btn2" id="planback" type="button" style="display:none">← Zurück</button>'
                 '<b id="katname"></b><span class="note" id="wtitle"></span><span id="katbtns">'
                 '<button class="btn" id="wedmode">Bearbeiten</button>'
                 '<button class="btn2" id="opnew" style="display:none">+ Öffnung</button>'
@@ -78,7 +79,7 @@ class WaendePage:
                 '<div id="kattoast"></div>' + INSTALL_STYLE,
                 '<script type="application/json" id="wanddata">%s</script>' % HtmlTools.embed_json(data),
                 '<script>%s</script>' % (assets.text("tip.js") + assets.text("common.js") + assets.text("front.js")
-                                         + assets.text("katalog_layout.js") + assets.text("waende_layout.js") + assets.text("wand.js") + assets.text("lining.js")
-                                         + assets.text("install_tree.js") + assets.text("install.js") + assets.text("parts3d.js")),
+                                         + assets.text("katalog_layout.js") + assets.text("waende_layout.js") + assets.text("wand.js") + assets.text("lining.js") + assets.text("tga_wall.js")
+                                         + assets.text("install_tree.js") + assets.text("install.js") + assets.text("waste3d.js") + assets.text("water3d.js") + assets.text("electric3d.js") + assets.text("parts3d.js")),
                 '<script type="module">%s</script>' % assets.text("install3d.js")]
         return context.model_page(TITLE, URL, "".join(body), house, IMPORT_MAP)

@@ -1,0 +1,23 @@
+{
+  "id": "aw-bad-dusche",
+  "component": "tga-component:ht-pipe-50",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 1.68,
+  "z": 0.1,
+  "depth": 0.362,
+  "rot": {
+    "turn": 90.0
+  },
+  "length": 0.84,
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "a": "aw-bad-dusche-abzweig.b",
+    "b": "aw-bad-sammel-abzweig.c"
+  }
+}

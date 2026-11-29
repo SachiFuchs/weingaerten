@@ -89,11 +89,17 @@ class SchemaValidator:
                 if key not in value:
                     findings.append((path, "%s fehlt" % key))
         properties = schema.get("properties", {})
+        additional = schema.get("additionalProperties")
+        name_rule = schema.get("propertyNames")
         for key, item in value.items():
+            if isinstance(name_rule, dict):
+                self._check_string(key, name_rule, path + "." + key, findings)
             if key in properties:
                 self._check(item, properties[key], path + "." + key, findings)
-            elif schema.get("additionalProperties") is False:
+            elif additional is False:
                 findings.append((path, "unbekannter Schlüssel '%s'" % key))
+            elif isinstance(additional, dict):
+                self._check(item, additional, path + "." + key, findings)
 
     def _check_array(self, value: List[Any], schema: Dict[str, Any], path: str, findings: List[Finding]) -> None:
         if "minItems" in schema and len(value) < schema["minItems"]:

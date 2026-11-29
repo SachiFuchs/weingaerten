@@ -11,6 +11,104 @@
   "imported_from": [
     "hornbach-10257140_gummi-ringe-3-4-15-x-24-x3-mm-selbstkleb"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Verschraubung, Siphon, Schlauchkupplungen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Anwendungsbereich: Verschraubung, Siphon, Schlauchkupplungen"
+    },
+    "material": {
+      "value": "Gummi",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Material: Gummi"
+    },
+    "base_colour": {
+      "value": "Schwarz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Grundfarbe: Schwarz"
+    },
+    "manufacturer_article_no": {
+      "value": "152480977",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Herstellerartikelnummer: 152480977"
+    },
+    "thickness": {
+      "value": 0.003,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Stärke: 3 mm"
+    },
+    "outer_diameter": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Durchmesser außen: 24 mm"
+    },
+    "inner_diameter": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Durchmesser innen: 15 mm"
+    },
+    "article_type": {
+      "value": "Dichtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Artikeltyp: Dichtung"
+    },
+    "design": {
+      "value": "Dichtungsring",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Ausführung: Dichtungsring"
+    },
+    "rooms": {
+      "value": "Badezimmer, Küche, Gäste-WC, Hauswirtschaftsraum, Keller",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Räume: Badezimmer, Küche, Gäste-WC, Hauswirtschaftsraum, Keller"
+    },
+    "suitable_for": {
+      "value": "Wasser, Abwasser",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Geeignet für: Wasser, Abwasser"
+    },
+    "size": {
+      "value": "3/4 \"",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Größe: 3/4 \""
+    },
+    "content": {
+      "value": "4 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "Inhalt: 4 Stück"
+    },
+    "short_article_no": {
+      "value": "3RN5",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "AKN (Artikelkurznummer): 3RN5"
+    },
+    "ean_codes": {
+      "value": "8711962032627",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend/10257140/",
+      "raw": "EAN: 8711962032627"
+    }
+  },
   "product": {
     "manufacturer": "company:koero",
     "model": "Gummi-Ringe 3/4\" 15 x 24 x3 mm Selbstklebend",

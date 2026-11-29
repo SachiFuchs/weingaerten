@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002626503220_aco-rinne-hexaline-2-0-aus-schwarzem-kunststoff-mit"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.5,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3336682",
+      "raw": "Gewicht: 1,50 kg"
+    },
+    "height": {
+      "value": 0.075,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3336682",
+      "raw": "Höhe: 7,5 cm"
+    },
+    "width": {
+      "value": 1.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3336682",
+      "raw": "Breite: 100,0 cm"
+    },
+    "depth": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3336682",
+      "raw": "Tiefe: 12,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:aco-selbstbau-vertrieb",
     "model": "ACO Rinne Hexaline 2.0 aus schwarzem Kunststoff mit stahlverzinktem Stegrost 1 m",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002626503220_1.webp"
+  ]
 }

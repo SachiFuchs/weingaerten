@@ -14,6 +14,32 @@
   "imported_from": [
     "ean-4007872529666_obo-hohlwanddose-luftdicht-68-mm-x-47-mm-orange"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.23,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Gewicht: 230 g"
+    },
+    "height": {
+      "value": 0.047,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Höhe: 4,7 cm"
+    },
+    "width": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Breite: 6,8 cm"
+    },
+    "depth": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Tiefe: 6,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "OBO Hohlwanddose Luftdicht Ø 68 mm x 47 mm Orange",
@@ -169,5 +195,8 @@
       "in"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "4007872529666_1.webp"
+  ]
 }

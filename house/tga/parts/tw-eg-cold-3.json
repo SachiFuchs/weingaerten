@@ -1,0 +1,24 @@
+{
+  "id": "tw-eg-cold-3",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 2.019,
+  "z": 0.2,
+  "depth": 0.05,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0
+  },
+  "length": 0.278,
+  "system": "water-supply-eg",
+  "medium": "cold_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-tee-wb-cold.b",
+    "b": "tw-tee-dusche-cold.a"
+  }
+}

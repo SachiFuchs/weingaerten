@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4006596181044_schlauchverbinder-13-mm-1-2-x-19-mm-3-4-messing"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.058,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7401813",
+      "raw": "Gewicht: 58 g"
+    },
+    "height": {
+      "value": 0.115,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7401813",
+      "raw": "Höhe: 11,5 cm"
+    },
+    "width": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7401813",
+      "raw": "Breite: 4,5 cm"
+    },
+    "depth": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7401813",
+      "raw": "Tiefe: 2,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Schlauchverbinder 13 mm (1/2\") x 19 mm (3/4\") Messing",
@@ -47,5 +73,8 @@
         "source": "Kassenbon 2022-08-06, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4006596181044_1.webp"
+  ]
 }

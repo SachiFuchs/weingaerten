@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007872908775_luesterklemme-2-5-mm-weiss-2-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.025,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3192903",
+      "raw": "Gewicht: 25 g"
+    },
+    "height": {
+      "value": 0.139,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3192903",
+      "raw": "Höhe: 13,9 cm"
+    },
+    "width": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3192903",
+      "raw": "Breite: 4,5 cm"
+    },
+    "depth": {
+      "value": 0.014,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3192903",
+      "raw": "Tiefe: 1,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Lüsterklemme Ø 2,5 mm Weiß 2 Stück",
@@ -58,5 +84,8 @@
     "may_be_end": true,
     "partial_use": true,
     "note": "Lüsterklemme: je Klemmstelle 2 Adern"
-  }
+  },
+  "photos": [
+    "4007872908775_1.webp"
+  ]
 }

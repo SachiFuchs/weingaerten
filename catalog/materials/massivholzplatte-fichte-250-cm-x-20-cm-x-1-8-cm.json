@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014001391_massivholzplatte-fichte-250-cm-x-20-cm-x-1-8-cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 4.03,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3352788",
+      "raw": "Gewicht: 4,03 kg"
+    },
+    "height": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3352788",
+      "raw": "Höhe: 1,8 cm"
+    },
+    "width": {
+      "value": 0.2,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3352788",
+      "raw": "Breite: 20,0 cm"
+    },
+    "depth": {
+      "value": 2.5,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3352788",
+      "raw": "Tiefe: 2,50 m"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Massivholzplatte Fichte 250 cm x 20 cm x 1,8 cm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014001391_1.webp"
+  ]
 }

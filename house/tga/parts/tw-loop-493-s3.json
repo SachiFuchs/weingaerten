@@ -1,0 +1,25 @@
+{
+  "id": "tw-loop-493-s3",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 4.9014,
+  "z": 0.25,
+  "depth": 0.0765,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0,
+    "turn": -45.0
+  },
+  "length": 0.0325,
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "b": "tw-loop-493-w4.a",
+    "a": "tw-loop-493-w3.b"
+  }
+}

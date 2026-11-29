@@ -12,6 +12,104 @@
   "imported_from": [
     "hornbach-4685159_roth-lange-kabelkanal-bxh-15-x-15-mm-rei"
   ],
+  "properties": {
+    "protection_rating": {
+      "value": "IP 20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Schutzart: IP 20"
+    },
+    "application": {
+      "value": "Schutz, Befestigung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Anwendung: Schutz, Befestigung"
+    },
+    "mounting": {
+      "value": "Aufputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Montageart: Aufputz"
+    },
+    "colour": {
+      "value": "Reinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Farbton: Reinweiß"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "width": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Breite: 15 mm"
+    },
+    "height": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Höhe: 15 mm"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Länge: 2 m"
+    },
+    "article_type": {
+      "value": "Kabelkanal",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Artikeltyp: Kabelkanal"
+    },
+    "design": {
+      "value": "Steckklemmschelle",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Ausführung: Steckklemmschelle"
+    },
+    "features": {
+      "value": "Starr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Eigenschaft: Starr"
+    },
+    "suitable_for": {
+      "value": "Kabel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Geeignet für: Kabel"
+    },
+    "size": {
+      "value": "15 x 15 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Größe: 15 x 15 mm"
+    },
+    "quantity": {
+      "value": 1,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "Anzahl: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "NR19",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "AKN (Artikelkurznummer): NR19"
+    },
+    "ean_codes": {
+      "value": "4306517395766",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+      "raw": "EAN: 4306517395766"
+    }
+  },
   "product": {
     "manufacturer": "company:roth-lange",
     "model": "ROTH LANGE Kabelkanal BxH 15 x 15 mm reinweiß 2 m",

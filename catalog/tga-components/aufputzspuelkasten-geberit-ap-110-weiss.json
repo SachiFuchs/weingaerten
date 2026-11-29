@@ -12,6 +12,122 @@
   "imported_from": [
     "hornbach-7768464_aufputzspuelkasten-geberit-ap-110-weiss"
   ],
+  "properties": {
+    "application": {
+      "value": "WC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Anwendungsbereich: WC"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Material: Kunststoff"
+    },
+    "base_colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Grundfarbe: Weiß"
+    },
+    "series": {
+      "value": "AP 110",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Serie: AP 110"
+    },
+    "manufacturer_article_no": {
+      "value": "136.610.11.1",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Herstellerartikelnummer: 136.610.11.1"
+    },
+    "surface": {
+      "value": "Glänzend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Glänzend"
+    },
+    "width": {
+      "value": 0.41,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Breite: 410 mm"
+    },
+    "height": {
+      "value": 0.39,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Höhe: 390 mm"
+    },
+    "depth": {
+      "value": 0.135,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Tiefe: 135 mm"
+    },
+    "article_type": {
+      "value": "Spülkasten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Artikeltyp: Spülkasten"
+    },
+    "design": {
+      "value": "Aufputzspülkasten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Ausführung: Aufputzspülkasten"
+    },
+    "rooms": {
+      "value": "Gäste-WC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Räume: Gäste-WC"
+    },
+    "flush_volume": {
+      "value": "6 l - 9 l",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Spülmenge: 6 l - 9 l"
+    },
+    "connection_type": {
+      "value": "Links, Rechts, Mitte hinten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Wasseranschluß: Links, Rechts, Mitte hinten"
+    },
+    "features": {
+      "value": "Start/Stop",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Funktionen: Start/Stop"
+    },
+    "equipment": {
+      "value": "Schwitzwasservollisoliert",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Ausstattung: Schwitzwasservollisoliert"
+    },
+    "scope_of_delivery": {
+      "value": "Spülbogen 23 x 23 cm, ø 50/ 44 mm, Spülrohrinnenverbinder ø 44/55 mm, Befestigungsmaterial",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "Im Lieferumfang enthalten: Spülbogen 23 x 23 cm, ø 50/ 44 mm, Spülrohrinnenverbinder ø 44/55 mm, Befestigungsmaterial"
+    },
+    "short_article_no": {
+      "value": "YH69",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "AKN (Artikelkurznummer): YH69"
+    },
+    "ean_codes": {
+      "value": "4025416587323, 4025416728719, 4025416802082, 5999547041834, 9008090900010",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/aufputzspuelkasten-geberit-ap-110-weiss-136-610-11-1/7768464/",
+      "raw": "EAN: 4025416587323, 4025416728719, 4025416802082, 5999547041834, 9008090900010"
+    }
+  },
   "product": {
     "manufacturer": "company:geberit",
     "model": "Aufputzspülkasten Geberit AP 110 weiß 136.610.11.1",

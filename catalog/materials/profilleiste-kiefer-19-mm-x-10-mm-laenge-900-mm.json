@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4012102320043_profilleiste-kiefer-19-mm-x-10-mm-laenge-900-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.077,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1039742",
+      "raw": "Gewicht: 77 g"
+    },
+    "height": {
+      "value": 0.019,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1039742",
+      "raw": "Höhe: 1,9 cm"
+    },
+    "width": {
+      "value": 0.9,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1039742",
+      "raw": "Breite: 90,0 cm"
+    },
+    "depth": {
+      "value": 0.01,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1039742",
+      "raw": "Tiefe: 10 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:doellken-profiles",
     "model": "Profilleiste Kiefer 19 mm x 10 mm Länge 900 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4012102320043_1.webp"
+  ]
 }

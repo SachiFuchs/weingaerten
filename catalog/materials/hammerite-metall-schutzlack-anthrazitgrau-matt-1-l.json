@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4007591722850_hammerite-metall-schutzlack-anthrazitgrau-matt-1-l"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.1,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/9651936",
+      "raw": "Gewicht: 1,10 kg"
+    },
+    "height": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9651936",
+      "raw": "Höhe: 12,0 cm"
+    },
+    "width": {
+      "value": 0.113,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9651936",
+      "raw": "Breite: 11,3 cm"
+    },
+    "depth": {
+      "value": 0.113,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9651936",
+      "raw": "Tiefe: 11,3 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:akzo-nobel-deco",
     "model": "Hammerite Metall-Schutzlack Anthrazitgrau matt 1 l",
@@ -49,5 +75,8 @@
     "color": "#C8C2B8",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4007591722850_1.webp"
+  ]
 }

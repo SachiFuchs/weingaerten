@@ -18,7 +18,8 @@
       "quantity": 1,
       "unit": "Stk",
       "unit_price": 806.46,
-      "total_price": 806.46
+      "total_price": 806.46,
+      "ref": "material:greenbay-gb-wrc-100-h-benzin-haecksler-k602900"
     },
     {
       "position": "2",

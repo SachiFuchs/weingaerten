@@ -1,0 +1,43 @@
+{
+  "id": "2026-06-19-amazon-306-5485477-1213124-automatisches-solar-tropfbewaess",
+  "name": "Amazon 306-5485477-1213124 – Automatisches Solar-Tropfbewässerungssystem, una",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2026-06-19",
+  "number": "306-5485477-1213124",
+  "customer_number": null,
+  "category": "garten-baustoffe",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 306-5485477-1213124 vom 2026-06-19 (Ursprungsbetrag 79,96 EUR brutto; Hinweis: 1 von 2 Stueck ueber 39,98 EUR retourniert/erstattet).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Automatisches Solar-Tropfbewässerungssystem, unabhängiger Timer, Bewässerungsset, System für 15 Topfpflanzen, geeignet für die Bewässerung von Topfpflanzen im Innenbereich, Garten und Balkon (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 39.98,
+      "total_price": 39.98,
+      "ref": "material:automatisches-solar-tropfbewaesserungssystem-unabhae-b0d9416kx8"
+    },
+    {
+      "position": "2",
+      "description": "Automatisches Solar-Tropfbewässerungssystem, unabhängiger Timer, Bewässerungsset, System für 15 Topfpflanzen, geeignet für die Bewässerung von Topfpflanzen im Innenbereich, Garten und Balkon (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 39.98,
+      "total_price": 39.98,
+      "ref": "material:automatisches-solar-tropfbewaesserungssystem-unabhae-b0d9416kx8"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 67.19,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 67.19,
+  "vat_rate": 19.0,
+  "vat_amount": 12.77,
+  "total_gross": 79.96,
+  "currency": "EUR",
+  "pdf": null
+}

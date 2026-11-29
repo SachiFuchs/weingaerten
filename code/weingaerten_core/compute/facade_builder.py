@@ -12,7 +12,7 @@ from .facade_cutting import FacadeCutting
 logger = logging.getLogger(__name__)
 
 SIZE_KEYS = ("board_length", "board_width", "board_thickness")
-SHIFTS = {"outside_face": 0.0, "center": 0.5, "inside_face": 1.0}
+SHIFTS = {"outside_face": 0.0, "left_face": 0.0, "center": 0.5, "inside_face": 1.0, "right_face": 1.0}
 # visible shadow joint between two rows (3D only, quantities use the full board)
 SHADOW = 0.004
 EPS = 1e-6
@@ -55,7 +55,7 @@ class FacadeBuilder:
     def _cladding(self, where: str, wall: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         # the board facade is the first layer with `cladding` (layer_order outside_in); thin layers in front of
         # it (paint) are its coating: they give the colour and push the boards inwards by their thickness
-        if wall["category"] != "exterior_wall":
+        if wall["category"] not in ("exterior_wall", "interior_wall"):
             return None
         layers = [l for l in (self._model["elements"].get(wall["assembly"]) or {}).get("layers") or []
                   if isinstance(l, dict)]
@@ -75,6 +75,11 @@ class FacadeBuilder:
             if not ClassValidator.is_material(self._model, ref):
                 self._issues.error(where, "unbekannt: %s" % ref)
                 return False
+        component = spec.get("component")
+        if component is not None and not (isinstance(component, str) and component.startswith("component:")
+                                          and component in self._model["elements"]):
+            self._issues.error(where, "unbekannt: %s" % component)
+            return False
         sizes = [spec.get(k) for k in SIZE_KEYS]
         overlap, bottom = spec.get("overlap"), spec.get("bottom", 0.0)
         if not (all(JsonValues.is_number(s) and s > 0 for s in sizes) and JsonValues.is_number(overlap)
@@ -91,7 +96,7 @@ class FacadeBuilder:
         cutting = FacadeCutting.plan(lengths, float(spec["board_length"]))
         board_area = area * width / cover
         return {"kind": spec.get("kind", "lap_siding"), "assembly": spec["assembly"], "material": spec["material"],
-                "paint": spec.get("paint"), "estimated": bool(spec.get("estimated")),
+                "paint": spec.get("paint"), "component": spec.get("component"), "estimated": bool(spec.get("estimated")),
                 "board": {"length": float(spec["board_length"]), "width": width, "thickness": thickness},
                 "overlap": float(spec["overlap"]), "cover": cover, "bottom": float(spec.get("bottom", 0.0)),
                 "walls": walls, "parts": parts, "pieces": len(lengths), "length": cutting["used_length"],
@@ -105,7 +110,7 @@ class FacadeBuilder:
         cover, width = float(spec["board_width"]) - float(spec["overlap"]), float(spec["board_width"])
         bottom, board_length = float(spec.get("bottom", 0.0)), float(spec["board_length"])
         self._frame(wall)
-        u_a, u_b = wall["u_range"]["outside"]
+        u_a, u_b = wall["u_range"].get("outside") or wall["u_range"]["left"]
         profile = [(float(u), float(z)) for u, z in wall["profile"]]
         top = max(z for _, z in profile)
         holes = [(o["rough"]["u0"], o["rough"]["u1"], o["rough"]["zb"], o["rough"]["zt"]) for o in wall["openings"]]
@@ -208,7 +213,7 @@ class FacadeBuilder:
         z_top = max(t0, t1)
         part = {"id": "%s-r%d-%d" % (wall["id"], row + 1, index + 1), "wall": wall["id"], "row": row + 1,
                 "layer": self._spec["layer"],
-                "material": self._spec["material"], "footprint": [list(p) for p in footprint],
+                "material": self._spec["material"], "component": self._spec.get("component"), "footprint": [list(p) for p in footprint],
                 "z0": self._z0 + z_lo, "z1": self._z0 + (z_top - SHADOW if z_top >= z_hi - EPS else z_top),
                 "top_plane": None, "length": u1 - u0, "color": self._color()}
         if abs(t1 - t0) > EPS:

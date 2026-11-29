@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-8013237980900_arcansas-u-profil-aluminium-23-mm-x-23-mm-x-1-000-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.331,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4514089",
+      "raw": "Gewicht: 331 g"
+    },
+    "height": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4514089",
+      "raw": "Höhe: 2,3 cm"
+    },
+    "width": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4514089",
+      "raw": "Breite: 2,3 cm"
+    },
+    "depth": {
+      "value": 1.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4514089",
+      "raw": "Tiefe: 100,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:arcansas-profili",
     "model": "Arcansas U-Profil Aluminium 23 mm x 23 mm x 1.000 mm",
@@ -49,5 +75,9 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "8013237980900_1.webp",
+    "8013237980900_2.webp"
+  ]
 }

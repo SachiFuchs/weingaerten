@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644092874_marley-ht-muffenstopfen-dn-90"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.04,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2839223",
+      "raw": "Gewicht: 40 g"
+    },
+    "height": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2839223",
+      "raw": "Höhe: 10,0 cm"
+    },
+    "width": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2839223",
+      "raw": "Breite: 10,0 cm"
+    },
+    "depth": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2839223",
+      "raw": "Tiefe: 4,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Muffenstopfen DN 90",
@@ -57,5 +83,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644092874_1.webp"
+  ]
 }

@@ -11,8 +11,10 @@ const SHAPES={box:'Dose',insert:'Einsatz',fitting:'Formteil',valve:'Ventil',cap:
 let st={};
 const r4=v=>Math.round(v*1e4)/1e4,snap=v=>Math.round(v/SNAP)*SNAP,mm=v=>v==null?'':String(Math.round(v*10000)/10).replace('.',',');
 const fromMm=s=>{const t=String(s).trim().replace(',','.');return t===''?null:+t/1000};
+const pipeLen=e=>{const s=((e||st.e)&&((e||st.e).cut||((e||st.e).install||{}).stretch))||{};return s.default_length||s.max_length||0};
+const portDisp=(p,e)=>[r4(p.pos[0]+(p.at_length?pipeLen(e):0)),p.pos[1]];
 // cable: smooth curve (Catmull-Rom) through end a, bend points, end b; ends follow the ports (from/to), cached in `ends`
-function portXY(id){const q=(st.e.install.ports||[]).find(p=>p.id===id);return q?[q.pos[0],q.pos[1]]:null}
+function portXY(id){const q=(st.e.install.ports||[]).find(p=>p.id===id);return q?portDisp(q):null}
 function cablePts(f){const a=portXY(f.from)||(f.ends||[])[0],b=portXY(f.to)||(f.ends||[])[1];return a&&b?[a,...(f.points||[]),b]:null}
 function curve(P){if(P.length<3)return 'M'+P.map(p=>p.join(' ')).join(' L');let d='M'+P[0].join(' ');
  for(let i=0;i<P.length-1;i++){const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||p2;
@@ -45,7 +47,8 @@ function move(dx,dy,o){const p=st.pick;if(p.t==='port'){const q=st.e.install.por
  f.x=r4(o.x+dx);f.y=r4(o.y+dy);if(f.kind==='line'){f.x2=r4(o.x2+dx);f.y2=r4(o.y2+dy)}}
 function sv(tag,a){const e=document.createElementNS(NS,tag);for(const k in a||{})if(a[k]!=null)e.setAttribute(k,a[k]);return e}
 // render(box, element, editable, onChange): draws into box; onChange() marks the form dirty
-function render(box,e,editable,onChange){st={box,e,editable,onChange:onChange||(()=>{}),tool:'select',pick:null,cableFrom:null,zoom:st.zoom||2500};box.textContent='';keys();
+function render(box,e,editable,onChange){const same=Boolean(st.e&&e&&st.e.id===e.id&&!!st.e.install===!!e.install);
+ st={box,e,editable,onChange:onChange||(()=>{}),tool:'select',pick:null,cableFrom:null,zoom:same&&st.zoom?st.zoom:null};box.textContent='';keys();
  box.style.display='block';box.style.overflow='auto';
  if(!e||!String(e.class||'').startsWith('tga-class:')||e.abstract||e.assembly){box.appendChild(h('p',{class:'note',text:e&&e.assembly?'Baugruppe – Darstellung kommt vom Hauptobjekt.':e&&e.abstract?'Abstraktes Objekt (veraltet) – Darstellung kommt vom konkreten Bauteil.':'Darstellung nur für TGA-Bauteile.'}));return}
  if(!e.install){box.appendChild(h('p',{class:'note',text:'Keine Einbaudaten (Darstellung, Anschlusspunkte).'}));
@@ -53,27 +56,40 @@ function render(box,e,editable,onChange){st={box,e,editable,onChange:onChange||(
    box.append(h('span',{style:'display:inline-flex;gap:6px;align-items:center'},'Gewerk',tr,'Form',sh,h('button',{class:'btn2',text:'Darstellung anlegen',onclick:()=>{
     e.install={trade:tr.value,shape:sh.value,size:[0.07,0.07,0.04],ports:[{id:'a',pos:[0,0.035,-0.02],dir:[0,1,0],line:'power',dn:3,gender:'any'}]};st.onChange();render(box,e,editable,onChange)}})))}
   return}
+ if(!st.zoom){const b=bounds(e);st.zoom=Math.max(150,Math.min(2500,Math.floor(Math.min(520/(b.x1-b.x0),360/(b.y1-b.y0)))))}
  draw()}
 function shapes(){const l=st.e.install.layout=st.e.install.layout||{};l.shapes=l.shapes||[];return l.shapes}
 function changed(){syncEnds();const l=st.e.install.layout;if(l&&l.shapes&&!l.shapes.length)delete l.shapes;if(l&&!Object.keys(l).length)delete st.e.install.layout;st.onChange()}
-function extent(){const xs=[0.1,-0.1],ys=[0.1,-0.1],s=st.e.install.size;if(s){xs.push(s[0]/2,-s[0]/2);ys.push(s[1]/2,-s[1]/2)}
- ((st.e.install.layout||{}).shapes||[]).forEach(f=>{if(f.kind==='cable'){(cablePts(f)||[]).forEach(q=>{xs.push(q[0]);ys.push(q[1])});return}
-  xs.push(f.x+(f.w||f.r||0),f.x-(f.w||f.r||0),f.x2||f.x);ys.push(f.y+(f.h||f.r||0),f.y-(f.h||f.r||0),f.y2||f.y)});
- (st.e.install.ports||[]).forEach(p=>{xs.push(p.pos[0]);ys.push(p.pos[1])});
- const m=Math.max(...xs.map(Math.abs),...ys.map(Math.abs))+0.02;return m}
+function bounds(e){const xs=[0],ys=[0],s=e.install.size;if(s){xs.push(s[0]/2,-s[0]/2);ys.push(s[1]/2,-s[1]/2)}
+ ((e.install.layout||{}).shapes||[]).forEach(f=>{
+  if(f.kind==='cable'){(cablePts(f)||[]).forEach(q=>{xs.push(q[0]);ys.push(q[1])});return}
+  if(f.kind==='text'){const sz=f.size||0.01,hw=Math.max(sz,(f.text||'T').length*sz*0.6)/2;xs.push(f.x-hw,f.x+hw);ys.push(f.y-sz/2,f.y+sz/2);return}
+  if(f.kind==='line'){xs.push(f.x,f.x2!=null?f.x2:f.x);ys.push(f.y,f.y2!=null?f.y2:f.y);return}
+  const hw=f.kind==='circle'?(f.r||0):(f.w||0)/2,hh=f.kind==='circle'?(f.r||0):(f.h||0)/2;
+  xs.push(f.x-hw,f.x+hw);ys.push(f.y-hh,f.y+hh)});
+ (e.install.ports||[]).forEach(p=>{const [px,py]=portDisp(p,e);xs.push(px,px+p.dir[0]*0.03);ys.push(py,py+p.dir[1]*0.03)});
+ let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const minX=0.20,minY=Math.max(0.20,(x1-x0)*0.22);
+ if(x1-x0<minX){const cx=(x0+x1)/2;x0=cx-minX/2;x1=cx+minX/2}
+ if(y1-y0<minY){const cy=(y0+y1)/2;y0=cy-minY/2;y1=cy+minY/2}
+ const pad=Math.max(0.025,0.06*Math.max(x1-x0,y1-y0));
+ return {x0:x0-pad,y0:y0-pad,x1:x1+pad,y1:y1+pad}}
 function draw(){const {box,e,editable}=st;box.textContent='';
  const bar=h('div',{style:'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-bottom:4px'},h('b',{text:'Darstellung'}));
  if(editable)Object.entries(TOOLS).forEach(([k,l])=>bar.appendChild(h('button',{class:'btn2',text:l,style:st.tool===k?'border-color:#1C69D4;font-weight:bold':null,onclick:()=>{st.tool=k;st.cableFrom=null;draw()}})));
  bar.appendChild(h('span',{class:'note',text:editable?(st.tool==='cable'?(st.cableFrom?' Kabel: zweiten Anschlusspunkt anklicken (Esc = abbrechen)':' Kabel: ersten Anschlusspunkt anklicken'):' Anklicken = auswählen, Ziehen = zeichnen/verschieben, Entf = löschen, Pfeiltasten = 1 mm (Shift 1 cm), Kabel: Klick auf Kurve = Biegepunkt, Doppelklick = entfernen, Mausrad = Zoom'):' (Ansicht in der Wandebene, Mausrad = Zoom)'}));
- const m=st.dragM||extent(),px=Math.round(2*m*st.zoom);
- const svg=sv('svg',{width:px,height:px,viewBox:[-m,-m,2*m,2*m].join(' '),style:'background:#fff;border:1px solid #ddd;touch-action:none;flex:none'});
- st.svg=svg;st.m=m;
+ const b=st.dragB||bounds(e),W=b.x1-b.x0,H=b.y1-b.y0,px=Math.round(W*st.zoom),py=Math.round(H*st.zoom);
+ const svg=sv('svg',{width:px,height:py,viewBox:[b.x0,-b.y1,W,H].join(' '),style:'background:#fff;border:1px solid #ddd;touch-action:none;flex:none'});
+ st.svg=svg;st.b=b;
  const g=sv('g',{transform:'scale(1,-1)'});svg.appendChild(g);
- for(let v=Math.ceil(-m/GRID)*GRID;v<=m;v+=GRID){const major=Math.abs(Math.round(v*100)%10)===0,c=major?'#E0E0E0':'#F2F2F2';
-  g.append(sv('line',{x1:v,y1:-m,x2:v,y2:m,stroke:c,'stroke-width':m/400}),sv('line',{x1:-m,y1:v,x2:m,y2:v,stroke:c,'stroke-width':m/400}))}
- g.append(sv('line',{x1:-m,y1:0,x2:m,y2:0,stroke:'#BDBDBD','stroke-width':m/300}),sv('line',{x1:0,y1:-m,x2:0,y2:m,stroke:'#BDBDBD','stroke-width':m/300}));
- const s=e.install.size;if(s)g.appendChild(sv('rect',{x:-s[0]/2,y:-s[1]/2,width:s[0],height:s[1],fill:'none',stroke:'#90A4AE','stroke-dasharray':m/50,'stroke-width':m/250}));
- const sw=m/200,hit=m/40,HL='#1C69D4';
+ const u=1/st.zoom,step=GRID*st.zoom>=5?GRID:0.1;
+ for(let v=Math.ceil(b.x0/step)*step;v<=b.x1+1e-9;v+=step){const major=Math.abs(Math.round(v*100)%10)===0,c=major?'#E0E0E0':'#F2F2F2';
+  g.append(sv('line',{x1:v,y1:b.y0,x2:v,y2:b.y1,stroke:c,'stroke-width':0.7*u}))}
+ for(let v=Math.ceil(b.y0/step)*step;v<=b.y1+1e-9;v+=step){const major=Math.abs(Math.round(v*100)%10)===0,c=major?'#E0E0E0':'#F2F2F2';
+  g.append(sv('line',{x1:b.x0,y1:v,x2:b.x1,y2:v,stroke:c,'stroke-width':0.7*u}))}
+ g.append(sv('line',{x1:b.x0,y1:0,x2:b.x1,y2:0,stroke:'#BDBDBD','stroke-width':u}),sv('line',{x1:0,y1:b.y0,x2:0,y2:b.y1,stroke:'#BDBDBD','stroke-width':u}));
+ const s=e.install.size;if(s)g.appendChild(sv('rect',{x:-s[0]/2,y:-s[1]/2,width:s[0],height:s[1],fill:'none',stroke:'#90A4AE','stroke-dasharray':6*u,'stroke-width':1.2*u}));
+ const sw=1.5*u,hit=12*u,HL='#1C69D4';
  // areas (rect/circle) below, thin elements (line/cable/text) on top so they stay clickable
  const all=(e.install.layout||{}).shapes||[],order=all.map((f,i)=>i).sort((a,b)=>(/rect|circle/.test(all[a].kind)?0:1)-(/rect|circle/.test(all[b].kind)?0:1)||a-b);
  order.forEach(i=>{const f=all[i],on=st.pick&&(st.pick.t==='shape'||st.pick.t==='bend')&&st.pick.i===i,stroke=on?HL:(f.stroke||'#455A64'),fill=f.fill||'none',w=on?sw*2.5:sw;
@@ -86,22 +102,22 @@ function draw(){const {box,e,editable}=st;box.textContent='';
   else{const t=sv('text',{x:f.x,y:-f.y,transform:'scale(1,-1)','font-size':f.size||0.01,fill:stroke,'text-anchor':'middle','dominant-baseline':'middle','font-weight':on?'bold':null});t.textContent=f.text||'T';n.appendChild(t)}
   g.appendChild(n)});
  const pk=st.pick,sf=pk&&(pk.t==='shape'||pk.t==='bend')?shapes()[pk.i]:null;
- if(sf){const hs=m/70,handle=(x,y,k,round)=>g.appendChild(round?sv('circle',{cx:x,cy:y,r:hs*0.7,fill:'#fff',stroke:HL,'stroke-width':sw,'data-handle':k,style:'cursor:crosshair'})
+ if(sf){const hs=7*u,handle=(x,y,k,round)=>g.appendChild(round?sv('circle',{cx:x,cy:y,r:hs*0.7,fill:'#fff',stroke:HL,'stroke-width':sw,'data-handle':k,style:'cursor:crosshair'})
    :sv('rect',{x:x-hs/2,y:y-hs/2,width:hs,height:hs,fill:'#fff',stroke:HL,'stroke-width':sw,'data-handle':k,style:'cursor:nwse-resize'}));
-  const box=(x0,y0,x1,y1)=>g.appendChild(sv('rect',{x:Math.min(x0,x1)-hs/2,y:Math.min(y0,y1)-hs/2,width:Math.abs(x1-x0)+hs,height:Math.abs(y1-y0)+hs,fill:'none',stroke:HL,'stroke-width':sw/2,'stroke-dasharray':m/80,'pointer-events':'none'}));
+  const box=(x0,y0,x1,y1)=>g.appendChild(sv('rect',{x:Math.min(x0,x1)-hs/2,y:Math.min(y0,y1)-hs/2,width:Math.abs(x1-x0)+hs,height:Math.abs(y1-y0)+hs,fill:'none',stroke:HL,'stroke-width':sw/2,'stroke-dasharray':4*u,'pointer-events':'none'}));
   if(sf.kind==='rect'){box(sf.x-sf.w/2,sf.y-sf.h/2,sf.x+sf.w/2,sf.y+sf.h/2);if(editable)[[-1,-1],[1,-1],[1,1],[-1,1]].forEach(([a,b])=>handle(sf.x+a*sf.w/2,sf.y+b*sf.h/2,'size'))}
   else if(sf.kind==='circle'){box(sf.x-sf.r,sf.y-sf.r,sf.x+sf.r,sf.y+sf.r);if(editable)handle(sf.x+sf.r,sf.y,'size')}
   else if(sf.kind==='line'){if(editable){handle(sf.x,sf.y,'p1');handle(sf.x2,sf.y2,'p2')}}
   else if(sf.kind==='cable'){(sf.points||[]).forEach((q,j)=>{const c=sv('circle',{cx:q[0],cy:q[1],r:hs*0.8,fill:pk.t==='bend'&&pk.j===j?HL:'#fff',stroke:HL,'stroke-width':sw,'data-bend':j,style:'cursor:move'});g.appendChild(c)})}
   else box(sf.x-(sf.size||0.01),sf.y-(sf.size||0.01)/2,sf.x+(sf.size||0.01),sf.y+(sf.size||0.01)/2)}
- (e.install.ports||[]).forEach((p,i)=>{const on=st.pick&&st.pick.t==='port'&&st.pick.i===i||st.cableFrom===p.id,c=on?'#1C69D4':'#C62828',[x,y]=p.pos,[dx,dy]=p.dir,L=m/8;
+ (e.install.ports||[]).forEach((p,i)=>{const on=st.pick&&st.pick.t==='port'&&st.pick.i===i||st.cableFrom===p.id,c=on?'#1C69D4':'#C62828',[x,y]=portDisp(p),[dx,dy]=p.dir,L=20*u;
   const pg=sv('g',{'data-port':i,style:'cursor:'+(editable?'move':'pointer')});
-  if(Math.abs(dx)+Math.abs(dy)>0.01)pg.append(sv('line',{x1:x,y1:y,x2:x+dx*L,y2:y+dy*L,stroke:c,'stroke-width':sw*1.5}),sv('circle',{cx:x+dx*L,cy:y+dy*L,r:m/120,fill:c}));
-  else pg.append(sv('circle',{cx:x,cy:y,r:m/40,fill:'none',stroke:c,'stroke-width':sw}),sv(p.dir[2]>0?'circle':'line',p.dir[2]>0?{cx:x,cy:y,r:m/200,fill:c}:{x1:x-m/60,y1:y-m/60,x2:x+m/60,y2:y+m/60,stroke:c,'stroke-width':sw}));
-  pg.append(sv('circle',{cx:x,cy:y,r:m/70,fill:c}),sv('circle',{cx:x,cy:y,r:m/30,fill:'transparent','pointer-events':'all'}));
-  const t=sv('text',{x,y:-(y+m/30),transform:'scale(1,-1)','font-size':m/22,fill:c,'text-anchor':'middle'});t.textContent=p.id+(p.angle==='any'||(!p.angle&&p.line==='power')?' ∠':'');pg.appendChild(t);g.appendChild(pg)});
- svg.addEventListener('wheel',ev=>{ev.preventDefault();st.zoom=Math.max(500,Math.min(12000,st.zoom*(ev.deltaY<0?1.2:1/1.2)));draw()},{passive:false});
- mouse(svg,m);
+  if(Math.abs(dx)+Math.abs(dy)>0.01)pg.append(sv('line',{x1:x,y1:y,x2:x+dx*L,y2:y+dy*L,stroke:c,'stroke-width':sw*1.5}),sv('circle',{cx:x+dx*L,cy:y+dy*L,r:2.5*u,fill:c}));
+  else pg.append(sv('circle',{cx:x,cy:y,r:7*u,fill:'none',stroke:c,'stroke-width':sw}),sv(p.dir[2]>0?'circle':'line',p.dir[2]>0?{cx:x,cy:y,r:1.5*u,fill:c}:{x1:x-4*u,y1:y-4*u,x2:x+4*u,y2:y+4*u,stroke:c,'stroke-width':sw}));
+  pg.append(sv('circle',{cx:x,cy:y,r:4*u,fill:c}),sv('circle',{cx:x,cy:y,r:10*u,fill:'transparent','pointer-events':'all'}));
+  const t=sv('text',{x,y:-(y+10*u),transform:'scale(1,-1)','font-size':11*u,fill:c,'text-anchor':'middle'});t.textContent=p.id+(p.angle==='any'||(!p.angle&&p.line==='power')?' ∠':'');pg.appendChild(t);g.appendChild(pg)});
+ svg.addEventListener('wheel',ev=>{ev.preventDefault();st.zoom=Math.max(120,Math.min(12000,st.zoom*(ev.deltaY<0?1.2:1/1.2)));draw()},{passive:false});
+ mouse(svg,b);
  const props=h('div',{style:'min-width:260px;flex:1'});propPanel(props);
  box.append(bar,h('div',{style:'display:flex;gap:10px;align-items:flex-start'},svg,props))}
 // pointer position in local m; always on the CURRENT svg (draw() replaces it while dragging)
@@ -119,7 +135,7 @@ function hitTest(x,y){const tol=7/st.zoom,all=(st.e.install.layout||{}).shapes||
   if(sf.kind==='circle'&&near(sf.x+sf.r,sf.y))return {dataset:{handle:'size'}};
   if(sf.kind==='line'){if(near(sf.x,sf.y))return {dataset:{handle:'p1'}};if(near(sf.x2,sf.y2))return {dataset:{handle:'p2'}}}}
  if(sf&&sf.kind==='cable'){const j=(sf.points||[]).findIndex(q=>near(q[0],q[1]));if(j>=0)return {dataset:{bend:j}}}
- const ps=st.e.install.ports||[];let best=-1,bd=1e9;ps.forEach((q,i)=>{const d=Math.hypot(q.pos[0]-x,q.pos[1]-y);if(d<=tol*1.5&&d<bd){bd=d;best=i}});
+ const ps=st.e.install.ports||[];let best=-1,bd=1e9;ps.forEach((q,i)=>{const [qx,qy]=portDisp(q),d=Math.hypot(qx-x,qy-y);if(d<=tol*1.5&&d<bd){bd=d;best=i}});
  if(best>=0)return {dataset:{port:best}};
  for(let i=all.length-1;i>=0;i--){const f=all[i];
   if(f.kind==='line'&&segDist(x,y,[f.x,f.y],[f.x2,f.y2])<=tol)return {dataset:{shape:i}};
@@ -160,9 +176,9 @@ function mouse(svg,m){
    else if(f.kind==='circle')f.r=r4(Math.max(SNAP,Math.hypot(cx-x,cy-y)));else if(f.kind==='line'){f.x2=cx;f.y2=cy}})})}
 // drag: view extent frozen until the pointer is released (no jumping), then redrawn to fit
 // ev0: pointerdown event -> nothing moves before the pointer travelled 3 px (a plain click only selects)
-function drag(svg,ev0,move){st.dragM=st.m;let live=!ev0,moved=!ev0;
+function drag(svg,ev0,move){st.dragB=st.b;let live=!ev0,moved=!ev0;
  const mv=ev=>{ev.preventDefault();if(!live&&Math.hypot(ev.clientX-ev0.clientX,ev.clientY-ev0.clientY)<3)return;live=moved=true;const [x,y]=pt(svg,ev);move(x,y);draw()};
- const up=()=>{document.removeEventListener('pointermove',mv);document.removeEventListener('pointerup',up);st.dragM=null;if(moved)changed();draw()};
+ const up=()=>{document.removeEventListener('pointermove',mv);document.removeEventListener('pointerup',up);st.dragB=null;if(moved)changed();draw()};
  document.addEventListener('pointermove',mv);document.addEventListener('pointerup',up)}
 // list of all drawing elements: row click / Bearbeiten selects, Löschen removes; selected row highlighted
 function elementList(){const {e,editable}=st,wrap=h('div',{style:'margin:6px 0;max-height:220px;overflow:auto;border:1px solid #ddd'});
@@ -175,7 +191,7 @@ function elementList(){const {e,editable}=st,wrap=h('div',{style:'margin:6px 0;m
  const pos=v=>mm(v[0])+' / '+mm(v[1]);
  ((e.install.layout||{}).shapes||[]).forEach((f,i)=>row({t:'shape',i},TOOLS[f.kind]||f.kind,
   f.kind==='cable'?f.from+' → '+f.to+', '+(f.points||[]).length+' Biegepunkte':f.kind==='text'?'„'+(f.text||'')+'“':f.kind==='line'?pos([f.x,f.y])+' → '+pos([f.x2,f.y2]):pos([f.x,f.y])));
- (e.install.ports||[]).forEach((q,i)=>row({t:'port',i},'Anschluss '+q.id,pos(q.pos)));
+ (e.install.ports||[]).forEach((q,i)=>row({t:'port',i},'Anschluss '+q.id,pos(portDisp(q))+(q.at_length?' (Rohrende)':'')));
  if(!t.children.length)t.appendChild(h('tr',{},h('td',{class:'note',text:'keine Elemente'})));
  return h('div',{},h('b',{text:'Elemente'}),wrap)}
 // property panel of the selected shape / port (lengths in mm)
@@ -207,7 +223,7 @@ function propPanel(box){const {e,editable}=st,ro=!editable;
   const pos=h('span',{style:'display:inline-flex;gap:4px;align-items:center'});
   ['x','y','Tiefe w'].forEach((l,j)=>{const i=inp(mm(q.pos[j]),{size:5,disabled:ro?'disabled':null});i.onchange=()=>{const v=fromMm(i.value);if(v!=null){q.pos[j]=r4(v);changed();draw()}};pos.append(l,i)});
   const dirKey=q.dir.join(','),dirs=Object.assign({},DIRS);if(!dirs[dirKey])dirs[dirKey]='frei ('+q.dir.map(v=>Math.round(v*100)/100).join(', ')+')';
-  box.append(h('h4',{text:'Anschlusspunkt'}),txt(q,'id','id'),field('Lage mm',pos),
+  box.append(h('h4',{text:'Anschlusspunkt'}),txt(q,'id','id'),field('Lage mm',pos,q.at_length?'am Rohrende (+'+mm(pipeLen(e))+' mm)':null),
    pick(q,'dir','Richtung',dirs,v=>v.split(',').map(Number)),pick(q,'angle','Winkel',ANGLE),pick(q,'line','Leitungssystem',LINES),
    field('DN / Adern',(()=>{const i=inp(q.dn,{size:5,disabled:ro?'disabled':null});i.onchange=()=>{const v=+String(i.value).replace(',','.');if(v>0){q.dn=v;changed()}};return i})()),
    pick(q,'gender','Art',GEND),pick(q,'flow','Fluss',{'':'–',in:'rein',out:'raus',none:'keiner'}),

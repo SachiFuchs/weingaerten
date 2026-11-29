@@ -1,0 +1,22 @@
+{
+  "id": "el-herd-bogen-1",
+  "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-kueche-kammer",
+    "face": "left"
+  },
+  "u": 1.985,
+  "z": 0.6,
+  "depth": 0.0185,
+  "rot": {
+    "plane": 270.0,
+    "tilt": 180.0
+  },
+  "system": "electrical-kueche",
+  "estimated": true,
+  "connections": {
+    "a": "el-herd-rohr-dose.b",
+    "b": "el-herd-rohr-wand.a"
+  }
+}

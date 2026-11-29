@@ -1,0 +1,8 @@
+{
+  "id": "gorenje",
+  "name": "Gorenje",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller von Haushaltsgeräten (Kühl-Gefrierkombinationen)"
+}

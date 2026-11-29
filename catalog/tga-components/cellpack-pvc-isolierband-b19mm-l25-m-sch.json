@@ -11,6 +11,62 @@
   "imported_from": [
     "hornbach-8366444_cellpack-pvc-isolierband-b19mm-l25-m-sch"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen, Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "Einsatzbereich: Innen, Außen"
+    },
+    "application": {
+      "value": "Schutz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "Anwendung: Schutz"
+    },
+    "base_colour": {
+      "value": "Schwarz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "Grundfarbe: Schwarz"
+    },
+    "width": {
+      "value": 0.019,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "Breite: 19 mm"
+    },
+    "length": {
+      "value": 25.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "Länge: 25.000 mm"
+    },
+    "article_type": {
+      "value": "Klebeband",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "Artikeltyp: Klebeband"
+    },
+    "design": {
+      "value": "Isolierband",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "Ausführung: Isolierband"
+    },
+    "short_article_no": {
+      "value": "2TU2",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "AKN (Artikelkurznummer): 2TU2"
+    },
+    "ean_codes": {
+      "value": "4010311013626",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/cellpack-pvc-isolierband-b19mm-l25-m-schwarz/8366444/",
+      "raw": "EAN: 4010311013626"
+    }
+  },
   "product": {
     "manufacturer": "company:cellpack",
     "model": "Cellpack PVC Isolierband B19mm L25 m schwarz",

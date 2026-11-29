@@ -11,6 +11,62 @@
   "imported_from": [
     "hornbach-6060672_kaiser-1184-90-signaldeckel-92-mm"
   ],
+  "properties": {
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "Montageart: Unterputz"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "Farbton: Weiß"
+    },
+    "article_type": {
+      "value": "Deckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "Artikeltyp: Deckel"
+    },
+    "design": {
+      "value": "Federdeckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "Ausführung: Federdeckel"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "7F14",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "AKN (Artikelkurznummer): 7F14"
+    },
+    "ean_codes": {
+      "value": "2007005763075, 4260484710130, 9008243007191",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+      "raw": "EAN: 2007005763075, 4260484710130, 9008243007191"
+    }
+  },
   "product": {
     "manufacturer": "company:kaiser",
     "model": "Kaiser 1184-90 Signaldeckel 92 mm",

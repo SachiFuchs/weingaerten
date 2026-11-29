@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873670428_kabelbinder-set-650-teilig"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.7,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2550366",
+      "raw": "Gewicht: 700 g"
+    },
+    "height": {
+      "value": 0.315,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2550366",
+      "raw": "Höhe: 31,5 cm"
+    },
+    "width": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2550366",
+      "raw": "Breite: 12,0 cm"
+    },
+    "depth": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2550366",
+      "raw": "Tiefe: 12,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Kabelbinder-Set 650-teilig",
@@ -55,5 +81,10 @@
         "source": "Kassenbon 2024-04-29, OBI München-Westend, Westendstr. 221, 80686 München, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873670428_1.webp",
+    "4007873670428_2.webp",
+    "4007873670428_3.webp"
+  ]
 }

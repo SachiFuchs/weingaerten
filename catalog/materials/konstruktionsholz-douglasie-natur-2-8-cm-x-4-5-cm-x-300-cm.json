@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4000868800299_konstruktionsholz-douglasie-natur-2-8-cm-x-4-5-cm-x-300-cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.89,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1410893",
+      "raw": "Gewicht: 1,89 kg"
+    },
+    "height": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1410893",
+      "raw": "Höhe: 3,00 m"
+    },
+    "width": {
+      "value": 0.145,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1410893",
+      "raw": "Breite: 14,5 cm"
+    },
+    "depth": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1410893",
+      "raw": "Tiefe: 2,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rettenmeier-holzindustrie-ramstein",
     "model": "Konstruktionsholz Douglasie Natur 2,8 cm x 4,5 cm x 300 cm",
@@ -49,5 +75,10 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4000868800299_1.webp",
+    "4000868800299_2.webp",
+    "4000868800299_3.webp"
+  ]
 }

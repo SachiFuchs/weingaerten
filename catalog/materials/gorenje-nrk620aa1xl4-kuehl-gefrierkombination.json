@@ -1,0 +1,30 @@
+{
+  "id": "gorenje-nrk620aa1xl4-kuehl-gefrierkombination",
+  "name": "Gorenje NRK620AA1XL4 Kühl-Gefrierkombination",
+  "category": "Metall",
+  "description": "Freistehende Kühl-Gefrierkombination, 336 l Gesamtvolumen, 35 dB, EEK A, NoFrost Plus, CrispZone mit HumidityControl, FastFreeze, Inverter-Kompressor, B × H × T: 59,5 × 201,7 × 57,9 cm",
+  "conductivity": null,
+  "values_source": "aus Beleg; Kennwerte sonst offen",
+  "product": {
+    "manufacturer": "company:gorenje",
+    "model": "NRK620AA1XL4",
+    "article_no": "B0D5VLHZXL",
+    "url": "https://www.amazon.de/dp/B0D5VLHZXL",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 849.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-17",
+        "source": "Auftragsbestätigung 306-9085213-1785131, Pos. 1, je Stk",
+        "document": "document:2026-05-17-amazon-306-9085213-1785131-kuehl-gefrierkombination-gorenje"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  }
+}

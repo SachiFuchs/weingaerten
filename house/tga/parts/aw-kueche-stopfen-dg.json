@@ -1,0 +1,21 @@
+{
+  "id": "aw-kueche-stopfen-dg",
+  "component": "tga-component:ht-plug-90",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 2.931,
+  "z": 0.1,
+  "depth": 0.142,
+  "rot": {
+    "plane": 90.0
+  },
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "a": "aw-kueche-fall-dg.a"
+  }
+}

@@ -3,7 +3,7 @@
 const PlanTip=(function(){let frozen=false,timer=0,el=null;const T=()=>{if(!el){el=document.getElementById('tip');el.addEventListener('mouseleave',()=>idle())}return el};
  function unfreeze(){clearTimeout(timer);frozen=false;T().classList.remove('live')}
  function idle(){unfreeze();hideTip()}
- function link(label,url){const d=document.createElement('div');d.className='tiplinks';const a=document.createElement('a');a.textContent=label;a.href=url;d.appendChild(a);T().appendChild(d);
+ function link(label,url){const d=document.createElement('div');d.className='tiplinks';const a=document.createElement('a');a.textContent=label;a.href=url;a.addEventListener('click',()=>{if(window.PlanNav)PlanNav.push('Grundriss')});d.appendChild(a);T().appendChild(d);
   timer=setTimeout(()=>{if(T().style.display==='block'){frozen=true;T().classList.add('live')}},300)}
  // true while frozen and the pointer is near the box (the plan must not update the tooltip then)
  function held(e){if(!frozen)return false;const r=T().getBoundingClientRect();

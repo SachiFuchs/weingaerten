@@ -1,0 +1,24 @@
+{
+  "id": "tw-tee-dg-cold",
+  "component": "tga-component:ppr-tee-20",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 2.861,
+  "z": 0.011,
+  "depth": 0.05,
+  "rot": {
+    "plane": 90.0,
+    "tilt": 180.0
+  },
+  "system": "water-supply-eg",
+  "medium": "cold_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-steig-dg-cold.b",
+    "b": "tw-steig-eg-cold-o.a",
+    "c": "tw-stub-dg-cold.a"
+  }
+}

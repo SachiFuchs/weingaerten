@@ -8,6 +8,80 @@
   "imported_from": [
     "hornbach-7567636_ponal-parkett-laminat-fugenfueller-eiche"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Kleben",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Anwendung: Kleben"
+    },
+    "article_type": {
+      "value": "Füllstoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Artikeltyp: Füllstoff"
+    },
+    "design": {
+      "value": "Fugendichtstoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Ausführung: Fugendichtstoff"
+    },
+    "suitable_substrate": {
+      "value": "Holz, Holzwerkstoffe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Geeignet für Untergrund: Holz, Holzwerkstoffe"
+    },
+    "features": {
+      "value": "Wohnraumgeeignet",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Eigenschaften: Wohnraumgeeignet"
+    },
+    "content": {
+      "value": "280 ml",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Inhalt: 280 ml"
+    },
+    "removability": {
+      "value": "Mechanische Entfernung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Ablösbarkeit: Mechanische Entfernung"
+    },
+    "suitable_for": {
+      "value": "Laminat, Parkett",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Ideal geeignet für: Laminat, Parkett"
+    },
+    "euh_statements": {
+      "value": "(EUH208) Enthält Trimethoxyvinylsilan (CAS: 2768-02-7). Kann allergische Reaktionen hervorrufen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH208) Enthält Trimethoxyvinylsilan (CAS: 2768-02-7). Kann allergische Reaktionen hervorrufen."
+    },
+    "full_strength_after": {
+      "value": 72.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "Endfestigkeit nach ca.: 72 h"
+    },
+    "ean_codes": {
+      "value": "4015000073448",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ponal-parkett-laminat-fugenfueller-eiche-280-ml/7567636/",
+      "raw": "EAN: 4015000073448"
+    }
+  },
   "product": {
     "manufacturer": "company:ponal",
     "model": "Ponal Parkett & Laminat Fugenfüller eiche 280 ml",

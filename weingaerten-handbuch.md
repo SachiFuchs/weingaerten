@@ -32,12 +32,16 @@ Das ganze Haus als 3D-Modell mit allen Schichten, Öffnungen, Decken, Dach und T
 
 | Aktion | Bedienung |
 |---|---|
-| drehen | linke Maustaste ziehen |
-| verschieben | rechte Maustaste ziehen |
-| zoomen | Mausrad (jede Raste ±10 %) |
-| vorwärts / rückwärts bewegen | Strg + Mausrad (jede Raste 0,5 m in Blickrichtung, ohne Zoom) |
-| umschauen (um die eigene Position drehen) | Alt + linke Maustaste ziehen |
+| bewegen (rechts / links / hoch / runter) | linke Maustaste ziehen |
+| vorwärts / rückwärts bewegen | Mausrad (oder linke Maustaste + Mausrad; 0,5 m je Raste in Blickrichtung) |
+| umschauen (Kopf drehen: rechts / links / hoch / runter) | rechte Maustaste ziehen |
+| Ansicht zoomen (+ / −) | rechte Maustaste + Mausrad (optischer Zoom) |
+| um das Haus / den Fokuspunkt drehen | beide Maustasten (links + rechts) gleichzeitig ziehen |
+| Ansicht zurücksetzen | Schaltfläche **Ansicht zurücksetzen** oder Taste `Pos1` / `R` (Kamera, Zoom und gespeicherte Stockwerke-Einstellungen auf Standardansicht zurücksetzen) |
+| Standardansicht speichern | Schaltfläche **Als Standard speichern** (speichert aktuelle Sicht inkl. **Stockwerke**-Häkchen im Browser); **Werksstandard** stellt die ursprüngliche Vorgabe wieder her |
 | Höhe der Ansicht | Ecke unten rechts des Bildes ziehen |
+
+Beim Gedrückthalten der Maustasten (und kurz beim Drehen des Mausrads) erscheint unten rechts in der 3D-Ansicht ein Aktionssymbol, das die gewählte Betriebsart anzeigt und den gerade aktiven Richtungspfeil bzw. das Mausrad hervorhebt.
 
 Unter dem Bild stehen nebeneinander zwei aufklappbare Kästen: **Legende Materialien** und **Bedienung 3D-Ansicht** (diese Tasten- und Mausübersicht).
 
@@ -47,11 +51,11 @@ Die Kästen über dem Bild schalten Teile ein und aus (die Auswahl bleibt gespei
 
 - **Stockwerke:** ein Kästchen je Geschoss (KG, EG, DG …), dazu **Decke**, **Dachstuhl**, **Dach**, **Innendämmung**, **Beläge** (Boden- und Wandbeläge), **Schächte** (violett, durch alle Geschosse des Schachts). Ausgegraute Kästchen: „noch nicht vorhanden“.
 - **Technik:** **Heizung** zeigt die Fußbodenheizung (orange Rohre, Verteiler); darüber liegende Bodenschichten werden dann ausgeblendet. **Abwasser** zeigt die Abwasserleitungen (HT grau, KG braun), Formteile als kurze Muffen (orange = Platzhalter, nicht im gemeldeten Sortiment), Durchbrüche als rote Ringe und Anschlüsse (WC, Dusche …) als blaue Kugeln. **Wandheizung** zeigt die Lehm-Wandheizung im DG: die Heizplatten (Typ D–L) als helle Platten vor der Wand, die Rohrschleifen und Anbindeleitungen orange, den Verteiler als graue Box.
-- **Details:** **transparent** (Wände durchsichtig), **Beschriftungen** (Raumnamen), **Details** (Detailfenster rechts).
+- **Details:** **transparent** (Wände durchsichtig), **Beschriftungen** (Raumnamen), **Details** (Detailfenster rechts), **Ansicht zurücksetzen**, **Als Standard speichern** (speichert aktuelle Kamerasicht inkl. **Stockwerke**-Häkchen) und **Werksstandard** (erscheint, sobald eine eigene Standardansicht gespeichert ist).
 
 ### Informationen zu einem Objekt
 
-1. Mit der Maus über ein Objekt fahren – ein Hinweisfeld zeigt z. B. Wand, Aufbau, Schicht und Material.
+1. Mit der Maus über ein Objekt fahren – ein Hinweisfeld zeigt z. B. Wand, Aufbau, Schicht und Material. Bei Wänden und allem, was an einer Wand sitzt (Fassade, Fenster/Tür, Innendämmung, Einbauteile), stehen darunter die Links **Wände** (die Wand) und **Aufbau** bzw. **Wand-Aufbau** (der Wandaufbau im Katalog), bei Fenstern/Türen und der Fassade zusätzlich **Bauteil**.
 2. Bleibt die Maus kurz stehen, „friert“ das Feld ein; jetzt kann man auf die Links **Wände**, **Material** oder **Bauteil** klicken.
 3. Der Link öffnet das Objekt im **Detailfenster** rechts. Die Breite des Fensters lässt sich am Trennbalken ziehen, `<|>` klappt es ein und aus.
 4. **Doppelklick** auf ein Fenster oder eine Tür öffnet das Bauteil im Katalog.
@@ -169,7 +173,7 @@ Raumdaten, Beläge und Schächte eines Raums. Die Form des Raums wird im **Grund
 
 - Links die **Raumliste** aller Geschosse (Nummer, Name, Fläche, Nutzung); oben nach **Geschoss** filtern oder **Suchen …**.
 - Oben stehen Fläche, Umfang, lichte Höhe und Volumen. Die Höhe ergibt sich aus Geschosshöhe minus Bodenaufbau, wenn keine eigene eingetragen ist.
-- Der Plan zeigt den Raum mit den Wänden, den Belägen (farbig) und den Schächten (violett schraffiert).
+- Der Plan zeigt den Raum mit den Wänden, den Belägen (farbig) und den Schächten (violett schraffiert). Fährt man mit der Maus über eine Wand, zeigt ein Hinweisfeld Aufbau und Maße mit dem Link **Wand anzeigen / bearbeiten** zur Seite **Wände**; dort führt **← Zurück** wieder genau zu diesem Raum zurück.
 
 ### Raumdaten ändern
 
@@ -215,6 +219,7 @@ Der Katalog enthält alle Bausteine des Hauses. Jede Unterseite ist gleich aufge
 
 - Eintrag in der Liste anklicken; Pfeil hoch/runter wechselt den Eintrag.
 - Den Trennbalken zwischen Liste und Details kann man ziehen; vorhandene Fotos erscheinen unten (Klick öffnet das Foto groß).
+- **Materialien:** Über der Liste filtern **Kategorie** (`Alle Kategorien`) und **Lieferant** (`Alle Lieferanten`) über Vorschlagslisten mit Suchfunktion (Eintippen filtert Vorschläge und Materialliste live, `×` oder `Esc` setzt zurück, die Anzahlen passen sich gegenseitig an und kombinieren sich mit der Suche).
 - **Dokumente:** Über der Liste filtern Typ, Kategorie, Firma und Jahr (zusammen mit der Suche, die auch Positionstexte durchsucht). Die Details zeigen Kopfdaten, Positionen mit Link zum Material/Bauteil, Summen und zugehörige Dokumente. Firmen, Materialien und Bauteile zeigen ihre **Belege**; in der Angebotstabelle führt die Spalte „Beleg“ zum Dokument.
 
 ### Anlegen, ändern, kopieren, löschen

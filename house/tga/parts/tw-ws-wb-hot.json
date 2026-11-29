@@ -1,0 +1,21 @@
+{
+  "id": "tw-ws-wb-hot",
+  "component": "tga-component:ppr-wall-plate-20",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-ost",
+    "face": "left"
+  },
+  "u": 0.505,
+  "z": 0.5,
+  "depth": 0.05,
+  "open_ok": [
+    "out"
+  ],
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-wb-hot-v.b"
+  }
+}

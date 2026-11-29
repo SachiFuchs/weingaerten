@@ -11,6 +11,20 @@
   "imported_from": [
     "ean-4007873957703_gewindedichtband-0-1-mm-x-12-mm-x-12-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.017,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7218282",
+      "raw": "Gewicht: 17 g"
+    },
+    "width": {
+      "value": 0.012,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7218282",
+      "raw": "Breite: 1,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Gewindedichtband 0,1 mm x 12 mm x 12 m",
@@ -39,5 +53,10 @@
         "source": "Kassenbon 2022-08-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873957703_1.webp",
+    "4007873957703_2.webp",
+    "4007873957703_3.webp"
+  ]
 }

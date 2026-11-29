@@ -8,6 +8,86 @@
   "imported_from": [
     "hornbach-10133927_marley-fallrohr-aluminium-rund-60-mm-l-2"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Dachentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Anwendung: Dachentwässerung"
+    },
+    "material": {
+      "value": "Metall",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Material: Metall"
+    },
+    "material_spec": {
+      "value": "Aluminium",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Materialspezifizierung: Aluminium"
+    },
+    "nominal_diameter": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Nennweite: 60 mm"
+    },
+    "base_colour": {
+      "value": "Silber",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Grundfarbe: Silber"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Länge: 2.000 mm"
+    },
+    "diameter": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Durchmesser: 60 mm"
+    },
+    "article_type": {
+      "value": "Rohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Artikeltyp: Rohr"
+    },
+    "design": {
+      "value": "Fallrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Ausführung: Fallrohr"
+    },
+    "features": {
+      "value": "Witterungsbeständig, UV-beständig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Eigenschaft: Witterungsbeständig, UV-beständig"
+    },
+    "suitable_for": {
+      "value": "Garagen, Kleine Dächer, Hausanbauten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "Geeignet für: Garagen, Kleine Dächer, Hausanbauten"
+    },
+    "ean_codes": {
+      "value": "4002644342436",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/marley-fallrohr-aluminium-rund-o-60-mm-l-2000-mm/10133927/",
+      "raw": "EAN: 4002644342436"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley Fallrohr Aluminium rund Ø 60 mm L = 2000 mm",

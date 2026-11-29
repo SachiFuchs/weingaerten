@@ -1,0 +1,24 @@
+{
+  "id": "tw-tee-spuele-cold",
+  "component": "tga-component:ppr-tee-20",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 3.95,
+  "z": 0.2,
+  "depth": 0.05,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0
+  },
+  "system": "water-supply-eg",
+  "medium": "cold_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-eg-cold-1.b",
+    "b": "tw-eg-cold-2.a",
+    "c": "tw-spuele-cold-r.a"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ayao-bandsaegeblatt-1400-mm-x-9-5-mm-x-12-tpi-2-stue-b0b4k8jlcv",
+  "name": "AYAO bandsägeblatt, 1400 mm x 9,5 mm x 12 TPI (2 Stück)",
+  "category": "Metall",
+  "description": "AYAO bandsägeblatt, 1400 mm x 9,5 mm x 12 TPI (2 Stück)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "AYAO bandsägeblatt, 1400 mm x 9,5 mm x 12 TPI (2 Stück)",
+    "article_no": "B0B4K8JLCV",
+    "url": "https://www.amazon.de/dp/B0B4K8JLCV?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 16.5,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-01-15",
+        "source": "Auftragsbestätigung 302-2042056-2465966, Pos. 1, je Stk",
+        "document": "document:2024-01-15-amazon-302-2042056-2465966-ayao-bandsaegeblatt-1400-mm-x-9"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0B4K8JLCV_1.jpg"
+  ]
+}

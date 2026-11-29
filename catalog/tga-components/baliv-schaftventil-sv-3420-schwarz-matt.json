@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4048122154160_baliv-schaftventil-sv-3420-schwarz-matt"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.215,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8571416",
+      "raw": "Gewicht: 215 g"
+    },
+    "height": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8571416",
+      "raw": "Höhe: 9,0 cm"
+    },
+    "width": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8571416",
+      "raw": "Breite: 7,0 cm"
+    },
+    "depth": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8571416",
+      "raw": "Tiefe: 7,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "baliv Schaftventil SV-3420 Schwarz-Matt",
@@ -47,5 +73,10 @@
         "source": "Kassenbon 2026-06-16, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4048122154160_1.webp",
+    "4048122154160_2.webp",
+    "4048122154160_3.webp"
+  ]
 }

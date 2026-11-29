@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4008297197539_isolierbogen-en-25-grau"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.025,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5372156",
+      "raw": "Gewicht: 25 g"
+    },
+    "height": {
+      "value": 0.15,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372156",
+      "raw": "Höhe: 15,0 cm"
+    },
+    "width": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372156",
+      "raw": "Breite: 3,0 cm"
+    },
+    "depth": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372156",
+      "raw": "Tiefe: 2,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Isolierbogen EN 25 Grau",
@@ -47,5 +73,9 @@
         "source": "Kassenbon 2024-06-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4008297197539_1.webp",
+    "4008297197539_2.webp"
+  ]
 }

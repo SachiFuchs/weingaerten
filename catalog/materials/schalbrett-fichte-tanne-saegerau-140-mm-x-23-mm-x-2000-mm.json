@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014011345_schalbrett-fichte-tanne-saegerau-140-mm-x-23-mm-x-2000-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 3.13,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8003055",
+      "raw": "Gewicht: 3,13 kg"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8003055",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8003055",
+      "raw": "Breite: 14,0 cm"
+    },
+    "depth": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8003055",
+      "raw": "Tiefe: 2,3 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Schalbrett Fichte/Tanne sägerau 140 mm x 23 mm x 2000 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014011345_1.webp"
+  ]
 }

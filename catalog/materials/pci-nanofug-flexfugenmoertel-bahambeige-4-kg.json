@@ -8,6 +8,20 @@
   "imported_from": [
     "ean-4083200031209_pci-nanofug-flexfugenmoertel-bahambeige-4-kg"
   ],
+  "properties": {
+    "application": {
+      "value": "Innen & Außen",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/8569352",
+      "raw": "Anwendungsbereich: Innen & Außen"
+    },
+    "article_type": {
+      "value": "Fugenmörtel",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/8569352",
+      "raw": "Art: Fugenmörtel"
+    }
+  },
   "product": {
     "manufacturer": "company:pci-augsburg",
     "model": "PCI Nanofug Flexfugenmörtel Bahambeige 4 kg",
@@ -41,5 +55,10 @@
     "color": "#D9D4CC",
     "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4083200031209_1.webp",
+    "4083200031209_2.webp",
+    "4083200031209_3.webp"
+  ]
 }

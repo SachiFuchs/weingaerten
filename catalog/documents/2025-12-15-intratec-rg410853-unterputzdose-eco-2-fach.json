@@ -1,0 +1,34 @@
+{
+  "id": "2025-12-15-intratec-rg410853-unterputzdose-eco-2-fach",
+  "name": "Intratec RG410853 – Unterputzdose ECO 2-fach",
+  "doc_type": "invoice",
+  "supplier": "company:intratec",
+  "date": "2025-12-15",
+  "number": "RG410853",
+  "customer_number": "467284",
+  "category": "anschluss-elektrik-strom",
+  "object": "weingaerten-8",
+  "project": "Lieferadresse: Monika Bernas, Vorderer Berg 20, 73035 Göppingen (Rechnungsadresse: Nadja Bernas, Blumenauer Straße 20, 80689 München; Auftragsnr. 483472, Amazon-Bestellnr. 302-4797892-6345914)",
+  "description": "Rechnung der Intratec Warenhandels GmbH (Hamburg) vom 15.12.2025 über 2 Stück Intratec Unterputzdosen ECO 2-fach (Ø 68 mm, 60 mm tief, WPC-Rohstoff aus Holzfasern und Recyclingkunststoff, IP30 hellbraun/schwarz). Bestellt über Amazon Germany (302-4797892-6345914), Zahlungseingang am 14.12.2025, DHL-Versand an Monika Bernas, Vorderer Berg 20, Göppingen.",
+  "prices_are_net": true,
+  "items": [
+    {
+      "position": "1",
+      "description": "SQGPOWD2X68x60-ECO [SQGPOWD2X68x60-ECO] Intratec Unterputzdose ECO 2-fach - nachhaltiger WPC-Rohstoff aus Holzfasern & Recyclingkunststoff IP30 hellbraun/schwarz, Ø68 mm, 60 mm tief",
+      "quantity": 2,
+      "unit": "Stk",
+      "unit_price": 3.78,
+      "total_price": 7.56,
+      "ref": "material:intratec-unterputzdose-eco-2-fach-68x60"
+    }
+  ],
+  "subtotal_net": 7.56,
+  "discount_net": 0.0,
+  "shipping_net": 4.12,
+  "total_net": 11.68,
+  "vat_rate": 19,
+  "vat_amount": 2.22,
+  "total_gross": 13.9,
+  "currency": "EUR",
+  "pdf": null
+}

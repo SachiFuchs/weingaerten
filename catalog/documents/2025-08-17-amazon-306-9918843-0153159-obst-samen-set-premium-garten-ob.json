@@ -1,0 +1,34 @@
+{
+  "id": "2025-08-17-amazon-306-9918843-0153159-obst-samen-set-premium-garten-ob",
+  "name": "Amazon 306-9918843-0153159 – Obst Samen Set: Premium Garten Obst Saatgut mit",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2025-08-17",
+  "number": "306-9918843-0153159",
+  "customer_number": null,
+  "category": "garten-baustoffe",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 306-9918843-0153159 vom 2025-08-17 (Gesamtbetrag 16.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Obst Samen Set: Premium Garten Obst Saatgut mit 8 Sorten Obst Pflanzen für Garten und Balkon – Wassermelone Samen, Erdbeeren Samen, Andenbeere, Rhabarber uvm. – Obstsamen Geschenk Set von OwnGrown (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 16.99,
+      "total_price": 16.99,
+      "ref": "material:obst-samen-set-premium-garten-obst-saatgut-mit-8-sor-b08n566bnz"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 14.28,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 14.28,
+  "vat_rate": 19.0,
+  "vat_amount": 2.71,
+  "total_gross": 16.99,
+  "currency": "EUR",
+  "pdf": null
+}

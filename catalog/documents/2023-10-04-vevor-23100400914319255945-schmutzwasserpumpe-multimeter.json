@@ -1,0 +1,43 @@
+{
+  "id": "2023-10-04-vevor-23100400914319255945-schmutzwasserpumpe-multimeter",
+  "name": "VEVOR 23100400914319255945 – Schmutzwasserpumpe & Multimeter",
+  "doc_type": "order_confirmation",
+  "supplier": "company:vevor",
+  "date": "2023-10-04",
+  "number": "23100400914319255945",
+  "customer_number": null,
+  "category": "wasser-abwasser",
+  "object": "weingaerten-8",
+  "description": "VEVOR.de-Bestellung 23100400914319255945 vom 2023-10-04 (Gesamtbetrag 80,74 EUR brutto; Prämienpunkte -4,24 EUR brutto (-3,57 EUR netto); Status: Geliefert-zugestellt; Zahlung: PayPal).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "VEVOR Schmutzwasserpumpe 550W Tauchpumpe 230V Gartenpumpe Durchfluss 9500L/h Schmutzwassertauchpumpe IPX8 CE-zertifiziert Auslass zuschneidbar zum Pumpen von Wasser aus Schwimmbädern Teichen Kellern (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 59.99,
+      "total_price": 59.99,
+      "ref": "material:vevor-schmutzwasserpumpe-550w-9500lh"
+    },
+    {
+      "position": "2",
+      "description": "VEVOR Digital Multimeter 6000 Counts Voltmeter Batterietester Spannungsprüfer Durchgangsprüfer Ohm Volt Ampere Messgerät AC/DC Spannung Strom Widerstand Diode Großes LCD-Anzeige und Hintergrundlicht (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 24.99,
+      "total_price": 24.99,
+      "ref": "material:vevor-digital-multimeter-6000-counts"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 71.41,
+  "discount_net": 3.57,
+  "shipping_net": 0.0,
+  "total_net": 67.84,
+  "vat_rate": 19.0,
+  "vat_amount": 12.9,
+  "total_gross": 80.74,
+  "currency": "EUR",
+  "pdf": null
+}

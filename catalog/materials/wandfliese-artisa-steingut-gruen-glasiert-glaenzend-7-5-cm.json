@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4330542112746_wandfliese-artisa-steingut-gruen-glasiert-glaenzend-7-5-cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.311,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1519842",
+      "raw": "Gewicht: 311 g"
+    },
+    "height": {
+      "value": 0.007,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1519842",
+      "raw": "Höhe: 7 mm"
+    },
+    "width": {
+      "value": 0.075,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1519842",
+      "raw": "Breite: 7,5 cm"
+    },
+    "depth": {
+      "value": 0.3,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1519842",
+      "raw": "Tiefe: 30,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:happe-handelszentrale",
     "model": "Wandfliese Artisa Steingut Grün Glasiert Glänzend 7,5 cm x 30 cm",
@@ -49,5 +75,9 @@
     "color": "#D9D4CC",
     "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4330542112746_1.webp",
+    "4330542112746_2.webp"
+  ]
 }

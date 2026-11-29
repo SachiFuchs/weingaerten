@@ -60,11 +60,16 @@ class HouseSummary:
             materials.update(element["material"] for element in storey["structure"])
             materials.update(stair["material"] for stair in storey["stairs"])
             materials.update(part["material"] for well in storey.get("light_wells") or [] for part in well["parts"])
+            for railing in storey.get("railings") or []:
+                materials.add(railing["material"])
+                if railing.get("paint"):
+                    materials.add(railing["paint"])
             if storey.get("roof_structure"):
                 materials.add(storey["roof_structure"]["material"])
             facade = storey.get("facade")
             if facade:
                 materials.update(ref for ref in (facade["material"], facade["paint"]) if ref)
+                components.update(part["component"] for part in facade["parts"] if part.get("component"))
             for lining in storey.get("linings") or []:
                 assemblies.add(lining["assembly"])
                 materials.update(layer["material"] for layer in lining["layers"])

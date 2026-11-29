@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-5702160051599_bondex-dauerschutz-farbe-schneeweiss-seidenglaenzend-4-l"
   ],
+  "properties": {
+    "weight": {
+      "value": 5.3,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5016159",
+      "raw": "Gewicht: 5,3 kg"
+    },
+    "height": {
+      "value": 0.205,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5016159",
+      "raw": "Höhe: 20,5 cm"
+    },
+    "width": {
+      "value": 0.195,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5016159",
+      "raw": "Breite: 19,5 cm"
+    },
+    "depth": {
+      "value": 0.205,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5016159",
+      "raw": "Tiefe: 20,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:ppg-coatings",
     "model": "Bondex Dauerschutz-Farbe Schneeweiß seidenglänzend 4 l",
@@ -57,5 +83,10 @@
     "color": "#F2F2EE",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "5702160051599_1.webp",
+    "5702160051599_2.webp",
+    "5702160051599_3.webp"
+  ]
 }

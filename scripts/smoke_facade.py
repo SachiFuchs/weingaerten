@@ -54,12 +54,13 @@ upper = next(s for s in house["storeys"] if s["id"] == "upper")
 facade = upper["facade"]
 walls = {w["wall"]: w for w in facade["walls"]}
 check("Balkonwände ohne Fassade", "w-dg-south-balkon" not in walls and "w-dg-kammer-ost" not in walls, list(walls))
-check("4 Fassadenwände", set(walls) == {"w-dg-north", "w-dg-east", "w-dg-south-kammer", "w-dg-west"}, list(walls))
+check("5 Fassadenwände", set(walls) == {"w-dg-north", "w-dg-east", "w-dg-south-kammer", "w-dg-west", "iw-dg-balkon-trenn"}, list(walls))
 check("Deckbreite 0,17", abs(facade["cover"] - 0.17) < 1e-6, facade["cover"])
 check("kein Stück länger als 5 m", all(p["length"] <= 5.0 + 1e-6 for p in facade["parts"]))
 check("andere Geschosse ohne Fassade", all(not s.get("facade") for s in house["storeys"] if s["id"] != "upper"))
 wall_out = {w["id"]: w for w in upper["walls"]}
-check("Wanddicke 0,339 (Farbe 1 mm + Brett 2,5 cm + Mauerwerk)", all(abs(wall_out[w]["thickness"] - 0.339) < 1e-6 for w in walls))
+check("Wanddicke 0,339 (Außenwände) bzw. 0,136 (Trennwand)", all(
+    abs(wall_out[w]["thickness"] - (0.136 if w == "iw-dg-balkon-trenn" else 0.339)) < 1e-6 for w in walls))
 check("Farbe und Brett getrennte Schichten", all(
     [l["material"] for l in wall_out[w]["layers"][:2]] == ["material:facade-paint-taubenblau", "material:facade-board-spruce"]
     for w in walls))
@@ -74,7 +75,7 @@ for wall_id, row in walls.items():
     top = max(z for _, z in wall["profile"])
     expected = math.ceil((top - 1e-3) / 0.17)
     check("Reihen %s = %d" % (wall_id, expected), row["rows"] == expected, row["rows"])
-    u_a, u_b = wall["u_range"]["outside"]
+    u_a, u_b = wall["u_range"].get("outside") or wall["u_range"]["left"]
     profile = wall["profile"]
     gross = sum((b[0] - a[0]) * (a[1] + b[1]) / 2.0 for a, b in zip(profile, profile[1:]))
     holes = sum(o["rough"]["area"] for o in wall["openings"])

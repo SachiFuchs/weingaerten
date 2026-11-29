@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4011361119634_weber-dur-110-kalkzementputz-30-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 30.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1435221",
+      "raw": "Gewicht: 30,0 kg"
+    },
+    "height": {
+      "value": 0.55,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1435221",
+      "raw": "Höhe: 55,0 cm"
+    },
+    "width": {
+      "value": 0.38,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1435221",
+      "raw": "Breite: 38,0 cm"
+    },
+    "depth": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1435221",
+      "raw": "Tiefe: 11,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:saint-gobain-weber",
     "model": "weber.dur 110 Kalkzementputz 30 kg",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4011361119634_1.webp"
+  ]
 }

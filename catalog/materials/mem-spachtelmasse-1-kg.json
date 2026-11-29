@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4010327506990_mem-spachtelmasse-1-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/9253717",
+      "raw": "Gewicht: 1,00 kg"
+    },
+    "height": {
+      "value": 0.131,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9253717",
+      "raw": "Höhe: 13,1 cm"
+    },
+    "width": {
+      "value": 0.132,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9253717",
+      "raw": "Breite: 13,2 cm"
+    },
+    "depth": {
+      "value": 0.132,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9253717",
+      "raw": "Tiefe: 13,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:bostik",
     "model": "MEM Spachtelmasse 1 kg",
@@ -49,5 +75,9 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4010327506990_1.webp",
+    "4010327506990_2.webp"
+  ]
 }

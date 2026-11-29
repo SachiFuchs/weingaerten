@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007874003225_panzer-isolierrohr-flexibel-en25-grau-50-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 5.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5586607",
+      "raw": "Gewicht: 5,0 kg"
+    },
+    "height": {
+      "value": 0.22,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5586607",
+      "raw": "Höhe: 22,0 cm"
+    },
+    "width": {
+      "value": 0.515,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5586607",
+      "raw": "Breite: 51,5 cm"
+    },
+    "depth": {
+      "value": 0.515,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5586607",
+      "raw": "Tiefe: 51,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Panzer-Isolierrohr Flexibel EN25 Grau 50 m",
@@ -55,5 +81,8 @@
         "source": "Kassenbon 2023-02-18, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874003225_1.webp"
+  ]
 }

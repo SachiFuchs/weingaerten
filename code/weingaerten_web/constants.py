@@ -12,8 +12,12 @@ EDIT_RE = re.compile(r"^(material|assembly|class|component|company|tga-class|tga
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CATALOG_TYPES = ("material", "assembly", "class", "component", "company", "document")
 
+PLANUNG_URLS = ("/grundriss", "/waende", "/raeume")
+
 # (label, url, is sub entry)
-MENU = [("Haus 3D", "/haus3d", 0), ("Grundriss", "/grundriss", 0), ("Wände", "/waende", 0), ("Räume", "/raeume", 0),
+MENU = [("Haus 3D", "/haus3d", 0),
+        ("Planung", "/planung", 0),
+        ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1),
         ("Katalog", "/katalog", 0),
         ("Materialien", "/katalog/materialien", 1), ("Aufbauten", "/katalog/aufbauten", 1),
         ("Bauteile", "/katalog/bauteile", 1),
@@ -27,7 +31,7 @@ CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufb
                  "firmen": ("company", "Firmen", "+ Firma"),
                  "dokumente": ("document", "Dokumente", "")}  # documents are read-only: no "new" button
 
-REDIRECTS = {"/": "/haus3d", "/katalog": "/katalog/materialien", "/doku": "/handbuch"}
+REDIRECTS = {"/": "/haus3d", "/planung": "/grundriss", "/katalog": "/katalog/materialien", "/doku": "/handbuch"}
 
 API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve": "RESOLVE",
                 "/api/validate": "VALIDATE", "/api/bom": "BOM", "/api/usage": "USAGE",

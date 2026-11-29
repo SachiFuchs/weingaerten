@@ -1,0 +1,32 @@
+{
+  "id": "automatisches-solar-tropfbewaesserungssystem-unabhae-b0d9416kx8",
+  "name": "Automatisches Solar-Tropfbewässerungssystem, unabhängiger Timer",
+  "category": "Kunststoff",
+  "description": "Automatisches Solar-Tropfbewässerungssystem, unabhängiger Timer, Bewässerungsset, System für 15 Topfpflanzen, geeignet für die Bewässerung von Topfpflanzen im Innenbereich, Garten und Balkon",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Automatisches Solar-Tropfbewässerungssystem, unabhängiger Timer",
+    "article_no": "B0D9416KX8",
+    "url": "https://www.amazon.de/dp/B0D9416KX8?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 39.98,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-19",
+        "source": "Auftragsbestätigung 306-5485477-1213124, Pos. 1, je Stk",
+        "document": "document:2026-06-19-amazon-306-5485477-1213124-automatisches-solar-tropfbewaess"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0D9416KX8_1.jpg"
+  ]
+}

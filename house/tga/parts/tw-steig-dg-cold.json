@@ -1,0 +1,24 @@
+{
+  "id": "tw-steig-dg-cold",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 2.861,
+  "z": 0.3,
+  "depth": 0.05,
+  "rot": {
+    "plane": 270.0,
+    "turn": 90.0
+  },
+  "length": 0.278,
+  "system": "water-supply-eg",
+  "medium": "cold_water",
+  "estimated": true,
+  "connections": {
+    "b": "tw-tee-dg-cold.a",
+    "a": "tw-cap-dg-cold.a"
+  }
+}

@@ -11,6 +11,80 @@
   "imported_from": [
     "hornbach-1395535_kappe-3-8-messing-verchromt"
   ],
+  "properties": {
+    "application": {
+      "value": "Trinkwasser, Heizung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Anwendungsbereich: Trinkwasser, Heizung"
+    },
+    "thread_type": {
+      "value": "Innengewinde",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Gewinde-Typ: Innengewinde"
+    },
+    "material": {
+      "value": "Messing",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Material: Messing"
+    },
+    "surface": {
+      "value": "Verchromt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Verchromt"
+    },
+    "article_type": {
+      "value": "Fitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Artikeltyp: Fitting"
+    },
+    "design": {
+      "value": "Kappe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Ausführung: Kappe"
+    },
+    "size": {
+      "value": "3/8 \"",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Größe: 3/8 \""
+    },
+    "variant": {
+      "value": "Schraubfitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Variante: Schraubfitting"
+    },
+    "suitable_for": {
+      "value": "Edelstahlrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Geeignet für: Edelstahlrohr"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "WJ4K",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "AKN (Artikelkurznummer): WJ4K"
+    },
+    "ean_codes": {
+      "value": "2001395535007, 4002071812076, 4007111124300, 4007111943116, 4023199940533, 4029719030098, 4035300478606",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+      "raw": "EAN: 2001395535007, 4002071812076, 4007111124300, 4007111943116, 4023199940533, 4029719030098, 4035300478606"
+    }
+  },
   "product": {
     "model": "Kappe 3/8\" messing verchromt",
     "article_no": "1395535",

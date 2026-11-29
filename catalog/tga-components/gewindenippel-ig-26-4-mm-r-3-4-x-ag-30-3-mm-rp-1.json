@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4078500726405_gewindenippel-ig-26-4-mm-r-3-4-x-ag-30-3-mm-rp-1"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.058,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8394926",
+      "raw": "Gewicht: 58 g"
+    },
+    "height": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394926",
+      "raw": "Höhe: 2,0 cm"
+    },
+    "width": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394926",
+      "raw": "Breite: 3,0 cm"
+    },
+    "depth": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394926",
+      "raw": "Tiefe: 2,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:gardena-germany-ab",
     "model": "Gewindenippel IG 26,4 mm (R 3/4) x AG 30,3 mm (Rp 1)",
@@ -55,5 +81,8 @@
         "source": "Kassenbon 2026-07-25, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4078500726405_1.webp"
+  ]
 }

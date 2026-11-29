@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4012102319504_tapetenleiste-kiefer-18-mm-x-4-mm-laenge-900-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.029,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1041680",
+      "raw": "Gewicht: 29 g"
+    },
+    "height": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1041680",
+      "raw": "Höhe: 1,8 cm"
+    },
+    "width": {
+      "value": 0.9,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1041680",
+      "raw": "Breite: 90,0 cm"
+    },
+    "depth": {
+      "value": 0.004,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1041680",
+      "raw": "Tiefe: 4 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:doellken-profiles",
     "model": "Tapetenleiste Kiefer 18 mm x 4 mm Länge 900 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4012102319504_1.webp"
+  ]
 }

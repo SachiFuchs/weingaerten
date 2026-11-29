@@ -11,6 +11,74 @@
   "imported_from": [
     "hornbach-1395739_kappe-12-messing"
   ],
+  "properties": {
+    "application": {
+      "value": "Trinkwasser, Heizung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Anwendungsbereich: Trinkwasser, Heizung"
+    },
+    "thread_type": {
+      "value": "Innengewinde",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Gewinde-Typ: Innengewinde"
+    },
+    "material": {
+      "value": "Messing",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Material: Messing"
+    },
+    "article_type": {
+      "value": "Fitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Artikeltyp: Fitting"
+    },
+    "design": {
+      "value": "Kappe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Ausführung: Kappe"
+    },
+    "size": {
+      "value": "1/2 \"",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Größe: 1/2 \""
+    },
+    "variant": {
+      "value": "Schraubfitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Variante: Schraubfitting"
+    },
+    "suitable_for": {
+      "value": "Verzinktes Stahlrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Geeignet für: Verzinktes Stahlrohr"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "CFSU",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "AKN (Artikelkurznummer): CFSU"
+    },
+    "ean_codes": {
+      "value": "2001395739009, 4002071812168, 4007111021623, 4007111074391, 4007111943239, 4023199940359, 4029719030142, 4035300478767",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-12-messing/1395739/",
+      "raw": "EAN: 2001395739009, 4002071812168, 4007111021623, 4007111074391, 4007111943239, 4023199940359, 4029719030142, 4035300478767"
+    }
+  },
   "product": {
     "model": "Kappe ½\" messing",
     "article_no": "1395739",

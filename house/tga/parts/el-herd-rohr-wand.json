@@ -1,0 +1,21 @@
+{
+  "id": "el-herd-rohr-wand",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-kueche-kammer",
+    "face": "left"
+  },
+  "u": 2.045,
+  "z": 0.6,
+  "depth": 0.0185,
+  "length": 0.255,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m",
+  "circuit": "Herd",
+  "system": "electrical-kueche",
+  "estimated": true,
+  "connections": {
+    "a": "el-herd-bogen-1.b",
+    "b": "el-herd-bogen-2.a"
+  }
+}

@@ -8,6 +8,104 @@
   "imported_from": [
     "hornbach-10131310_soudal-soudaseal-fensterdichtstoff-ausse"
   ],
+  "properties": {
+    "processing_temperature": {
+      "value": "5 °C - 35 °C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Verarbeitungstemperatur: 5 °C - 35 °C"
+    },
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Anwendungsbereich: Wand"
+    },
+    "base_colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Grundfarbe: Weiß"
+    },
+    "emission_class": {
+      "value": "EC1 plus",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Emissionsklasse: EC1 plus"
+    },
+    "article_type": {
+      "value": "Dichtstoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Artikeltyp: Dichtstoff"
+    },
+    "design": {
+      "value": "Dichtmasse",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Ausführung: Dichtmasse"
+    },
+    "ingredients": {
+      "value": "Hybrid Polymer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Inhaltsstoffe: Hybrid Polymer"
+    },
+    "features": {
+      "value": "Dauerelastisch, Anstrichverträglich, UV-beständig, Witterungsbeständig und schlagregendicht",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Eigenschaft: Dauerelastisch, Anstrichverträglich, UV-beständig, Witterungsbeständig und schlagregendicht"
+    },
+    "skin_time": {
+      "value": 0.166667,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Ca. Hautbildungszeit: 10 min"
+    },
+    "content": {
+      "value": "290 ml",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Inhalt: 290 ml"
+    },
+    "suitable_for": {
+      "value": "Aluminium, Fugen, Kunststoff, Mauerwerk, Beton",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Verwendbar für: Aluminium, Fugen, Kunststoff, Mauerwerk, Beton"
+    },
+    "processing_notes": {
+      "value": "Staubfrei, Sauber, Fettfrei, Tragfähig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Untergrundbeschaffenheit: Staubfrei, Sauber, Fettfrei, Tragfähig"
+    },
+    "euh_statements": {
+      "value": "(EUH210) Sicherheitsdatenblatt auf Anfrage erhältlich.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH210) Sicherheitsdatenblatt auf Anfrage erhältlich."
+    },
+    "curing_time": {
+      "value": "2 mm pro Tag",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "Aushärtungszeit: 2 mm pro Tag"
+    },
+    "ean_codes": {
+      "value": "5411183158719",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-soudaseal-fensterdichtstoff-aussen-weiss-290-ml/10131310/",
+      "raw": "EAN: 5411183158719"
+    }
+  },
   "product": {
     "manufacturer": "company:soudal",
     "model": "Soudal Soudaseal Fensterdichtstoff aussen weiß 290 ml",

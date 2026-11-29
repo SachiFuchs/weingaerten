@@ -12,6 +12,14 @@
   "imported_from": [
     "ean-4007873220333_feuchtraum-schalterserie-basic-wechselschalter-grau"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.116,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1698141",
+      "raw": "Gewicht: 116 g"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Feuchtraum-Schalterserie Basic Wechselschalter Grau",
@@ -42,5 +50,9 @@
     "accepts": [
       "L"
     ]
-  }
+  },
+  "photos": [
+    "4007873220333_1.webp",
+    "4007873220333_2.webp"
+  ]
 }

@@ -11,6 +11,98 @@
   "imported_from": [
     "hornbach-6074340_gf-kappe-verzinkt-nr-300-1-2"
   ],
+  "properties": {
+    "application": {
+      "value": "Druckluft, Heizung, Trinkwasser, Wasser, Gasleitung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Anwendungsbereich: Druckluft, Heizung, Trinkwasser, Wasser, Gasleitung"
+    },
+    "thread_type": {
+      "value": "Innengewinde",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Gewinde-Typ: Innengewinde"
+    },
+    "material": {
+      "value": "Temperguss",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Material: Temperguss"
+    },
+    "surface": {
+      "value": "Verzinkt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Verzinkt"
+    },
+    "weight": {
+      "value": 0.057,
+      "unit": "kg",
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Gewicht: 57 g"
+    },
+    "article_type": {
+      "value": "Fitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Artikeltyp: Fitting"
+    },
+    "design": {
+      "value": "Kappe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Ausführung: Kappe"
+    },
+    "size": {
+      "value": "1/2 \"",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Größe: 1/2 \""
+    },
+    "variant": {
+      "value": "Schraubfitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Variante: Schraubfitting"
+    },
+    "suitable_for": {
+      "value": "Verzinktes Stahlrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Geeignet für: Verzinktes Stahlrohr"
+    },
+    "model": {
+      "value": "300",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Modell: 300"
+    },
+    "max_operating_temperature": {
+      "value": 120.0,
+      "unit": "°C",
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Max. Betriebstemperatur: 120 °C"
+    },
+    "operating_pressure": {
+      "value": "0 bar - 25 bar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "Zulässiger Betriebsdruck: 0 bar - 25 bar"
+    },
+    "short_article_no": {
+      "value": "23ZS",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "AKN (Artikelkurznummer): 23ZS"
+    },
+    "ean_codes": {
+      "value": "7611205430658",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/gf-kappe-verzinkt-nr-300-1-2/6074340/",
+      "raw": "EAN: 7611205430658"
+    }
+  },
   "product": {
     "manufacturer": "company:georg-fischer-gf",
     "model": "GF-Kappe verzinkt Nr. 300 1/2\"",

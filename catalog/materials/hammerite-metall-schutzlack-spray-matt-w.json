@@ -8,6 +8,122 @@
   "imported_from": [
     "hornbach-10546091_hammerite-metall-schutzlack-spray-matt-w"
   ],
+  "properties": {
+    "base_colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Grundfarbe: Weiß"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Farbton: Weiß"
+    },
+    "coverage": {
+      "value": 1.25,
+      "unit": "m²/l",
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Reichweite (ca.) bei einmaligem Anstrich: 1,25 m²/l"
+    },
+    "container_volume": {
+      "value": 0.4,
+      "unit": "l",
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Gebindegröße: 0,4 l"
+    },
+    "gloss": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Glanzgrad: Matt"
+    },
+    "binder_base": {
+      "value": "Lösemittelhaltig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Basis: Lösemittelhaltig"
+    },
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "drying_time": {
+      "value": 0.167,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Trockendauer ca.: 0,167 h"
+    },
+    "article_type": {
+      "value": "Sprühlack",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Artikeltyp: Sprühlack"
+    },
+    "design": {
+      "value": "Metallschutzlack",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Ausführung: Metallschutzlack"
+    },
+    "suitable_for": {
+      "value": "Geländer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Ideal geeignet für: Geländer"
+    },
+    "suitable_substrate": {
+      "value": "Metall",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Geeignet für Untergrund: Metall"
+    },
+    "processing_method": {
+      "value": "Sprühen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Verarbeitung: Sprühen"
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H336) Kann Schläfrigkeit und Benommenheit verursachen., (H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H315) Verursacht Hautreizungen., (H411) Giftig für Wasserorganismen, mit langfristiger Wirkung.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H336) Kann Schläfrigkeit und Benommenheit verursachen., (H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H315) Verursacht Hautreizungen., (H411) Giftig für Wasserorganismen, mit langfristiger Wirkung."
+    },
+    "precautionary_statements": {
+      "value": "(P103) Vor Gebrauch Kennzeichnungsetikett lesen., (P102) Darf nicht in die Hände von Kindern gelangen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P103) Vor Gebrauch Kennzeichnungsetikett lesen., (P102) Darf nicht in die Hände von Kindern gelangen."
+    },
+    "euh_statements": {
+      "value": "(EUH211) Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH211) Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen."
+    },
+    "short_article_no": {
+      "value": "AMKU",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "AKN (Artikelkurznummer): AMKU"
+    },
+    "ean_codes": {
+      "value": "4007591725554",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+      "raw": "EAN: 4007591725554"
+    }
+  },
   "product": {
     "manufacturer": "company:hammerite",
     "model": "Hammerite Metall Schutzlack Spray matt weiß 400 ml",

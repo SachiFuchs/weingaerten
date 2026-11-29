@@ -14,6 +14,32 @@
   "imported_from": [
     "ean-4008297183808_abzweigkasten-unterputz-95-mm-x-95-mm-schwarz-weiss-ip20"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.045,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7523772",
+      "raw": "Gewicht: 45 g"
+    },
+    "height": {
+      "value": 0.095,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7523772",
+      "raw": "Höhe: 9,5 cm"
+    },
+    "width": {
+      "value": 0.095,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7523772",
+      "raw": "Breite: 9,5 cm"
+    },
+    "depth": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7523772",
+      "raw": "Tiefe: 5,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rev-ritter",
     "model": "Abzweigkasten Unterputz 95 mm x 95 mm Schwarz-Weiß IP20",
@@ -220,5 +246,8 @@
       "in"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "4008297183808_1.webp"
+  ]
 }

@@ -12,6 +12,26 @@
   "imported_from": [
     "ean-4008224175937_kopp-steckdose-mit-beruehrungsschutz-1-fach-europa"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.09,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4169595",
+      "raw": "Gewicht: 90 g"
+    },
+    "height": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4169595",
+      "raw": "Höhe: 4,0 cm"
+    },
+    "width": {
+      "value": 0.071,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4169595",
+      "raw": "Breite: 7,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:heinrich-kopp",
     "model": "Kopp Steckdose mit Berührungsschutz 1-fach Europa Arktisweiß",
@@ -52,5 +72,8 @@
       "N",
       "PE"
     ]
-  }
+  },
+  "photos": [
+    "4008224175937_1.webp"
+  ]
 }

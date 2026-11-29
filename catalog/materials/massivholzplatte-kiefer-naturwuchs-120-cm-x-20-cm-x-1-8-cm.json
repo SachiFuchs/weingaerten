@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014559281_massivholzplatte-kiefer-naturwuchs-120-cm-x-20-cm-x-1-8-cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 2.2,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4542924",
+      "raw": "Gewicht: 2,20 kg"
+    },
+    "height": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4542924",
+      "raw": "Höhe: 1,8 cm"
+    },
+    "width": {
+      "value": 0.2,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4542924",
+      "raw": "Breite: 20,0 cm"
+    },
+    "depth": {
+      "value": 1.2,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4542924",
+      "raw": "Tiefe: 120,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Massivholzplatte Kiefer Naturwuchs 120 cm x 20 cm x 1,8 cm",
@@ -57,5 +83,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014559281_1.webp"
+  ]
 }

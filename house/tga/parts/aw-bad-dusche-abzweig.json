@@ -1,0 +1,27 @@
+{
+  "id": "aw-bad-dusche-abzweig",
+  "component": "tga-component:ht-branch-50-50-90",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 1.68,
+  "z": 0.1,
+  "depth": 0.392,
+  "rot": {
+    "plane": 270.0,
+    "tilt": 90.0
+  },
+  "open_ok": [
+    "a"
+  ],
+  "note": "Duschablauf Bad EG",
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "b": "aw-bad-dusche.a",
+    "c": "aw-bad-wb-du.b"
+  }
+}

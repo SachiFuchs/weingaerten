@@ -8,6 +8,86 @@
   "imported_from": [
     "hornbach-1000686_konsta-latte-fichte-3000-x-48-x-24-mm"
   ],
+  "properties": {
+    "application": {
+      "value": "Wand, Boden, Decke, Fussboden",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Anwendungsbereich: Wand, Boden, Decke, Fussboden"
+    },
+    "wood_species": {
+      "value": "Fichte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Holzart: Fichte"
+    },
+    "surface": {
+      "value": "Sägerau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Oberfläche/Kanten: Sägerau"
+    },
+    "thickness": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Stärke: 24 mm"
+    },
+    "width": {
+      "value": 0.048,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Breite: 48 mm"
+    },
+    "length": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Länge: 3.000 mm"
+    },
+    "article_type": {
+      "value": "Latte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Artikeltyp: Latte"
+    },
+    "design": {
+      "value": "Holzlatte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Ausführung: Holzlatte"
+    },
+    "country_of_origin": {
+      "value": "Europa",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Herkunftsland: Europa"
+    },
+    "notes": {
+      "value": "Ist dieser Artikel in Ihrem Markt nicht am Lager, ist nur eine Palettenweise (= 330 Stück) Abnahme möglich",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Hinweis: Ist dieser Artikel in Ihrem Markt nicht am Lager, ist nur eine Palettenweise (= 330 Stück) Abnahme möglich"
+    },
+    "order_notes": {
+      "value": "Vor Bestellung muss vom Kunden sichergestellt sein, dass die Entladestelle mit einem 40 Tonnen - LKW erreichbar ist., Weitere Informationen entnehmen Sie bitte dem Datenblatt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "Anlieferhinweis: Vor Bestellung muss vom Kunden sichergestellt sein, dass die Entladestelle mit einem 40 Tonnen - LKW erreichbar ist., Weitere Informationen entnehmen Sie bitte dem Datenblatt"
+    },
+    "short_article_no": {
+      "value": "6WED",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "AKN (Artikelkurznummer): 6WED"
+    },
+    "ean_codes": {
+      "value": "2001000686001, 4005014000851, 4007622012493, 4049868000148, 4250821000031, 4260031140045, 4260162495175, 5945880050873",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-latte-fichte-3000-x-48-x-24-mm/1000686/",
+      "raw": "EAN: 2001000686001, 4005014000851, 4007622012493, 4049868000148, 4250821000031, 4260031140045, 4260162495175, 5945880050873"
+    }
+  },
   "product": {
     "manufacturer": "company:konsta",
     "model": "Konsta Latte Fichte 3000 x 48 x 24 mm",

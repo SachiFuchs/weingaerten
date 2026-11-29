@@ -1,0 +1,23 @@
+{
+  "id": "aw-kueche-spuele-anschluss",
+  "component": "tga-component:ht-pipe-50",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 5.0,
+  "z": 0.426,
+  "depth": 0.192,
+  "rot": {
+    "turn": 90.0
+  },
+  "length": 0.02,
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "b": "aw-kueche-abzweig.c",
+    "a": "aw-spuele-bogen-2.b"
+  }
+}

@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-4007873106101_steckdosen-a-w-schalter-kombi-gwn-17b2-1-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.169,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5177738",
+      "raw": "Gewicht: 169 g"
+    },
+    "height": {
+      "value": 0.16,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5177738",
+      "raw": "Höhe: 16,0 cm"
+    },
+    "width": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5177738",
+      "raw": "Breite: 6,4 cm"
+    },
+    "depth": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5177738",
+      "raw": "Tiefe: 5,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Steckdosen- & A/W-Schalter-Kombi GWN-17B2 1 Stück",
@@ -56,5 +82,9 @@
       "N",
       "PE"
     ]
-  }
+  },
+  "photos": [
+    "4007873106101_1.webp",
+    "4007873106101_2.webp"
+  ]
 }

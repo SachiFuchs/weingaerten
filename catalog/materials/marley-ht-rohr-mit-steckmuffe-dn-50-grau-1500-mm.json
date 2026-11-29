@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644090634_marley-ht-rohr-mit-steckmuffe-dn-50-grau-1500-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.43,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7435415",
+      "raw": "Gewicht: 430 g"
+    },
+    "height": {
+      "value": 0.065,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7435415",
+      "raw": "Höhe: 6,5 cm"
+    },
+    "width": {
+      "value": 0.065,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7435415",
+      "raw": "Breite: 6,5 cm"
+    },
+    "depth": {
+      "value": 1.57,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7435415",
+      "raw": "Tiefe: 157,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Rohr mit Steckmuffe DN 50 Grau 1500 mm",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644090634_1.webp"
+  ]
 }

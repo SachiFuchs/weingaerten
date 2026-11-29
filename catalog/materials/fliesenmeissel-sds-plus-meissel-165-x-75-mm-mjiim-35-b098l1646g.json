@@ -1,0 +1,32 @@
+{
+  "id": "fliesenmeissel-sds-plus-meissel-165-x-75-mm-mjiim-35-b098l1646g",
+  "name": "Fliesenmeißel SDS Plus Meißel - 165 x 75 mm, MJIIM 35° Abgewinkelter",
+  "category": "Metall",
+  "description": "Fliesenmeißel SDS Plus Meißel - 165 x 75 mm, MJIIM 35° Abgewinkelter Breitmeißel Meißel für Bohrhammer, Professional Hochwertige Turbo Fliesenmeißel Meißel für Keramik und Bodenfliesen",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Fliesenmeißel SDS Plus Meißel - 165 x 75 mm, MJIIM 35° Abgewinkelter",
+    "article_no": "B098L1646G",
+    "url": "https://www.amazon.de/dp/B098L1646G?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 12.74,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-08-13",
+        "source": "Auftragsbestätigung 304-0617251-7603515, Pos. 1, je Stk",
+        "document": "document:2023-08-13-amazon-304-0617251-7603515-fliesenmeissel-sds-plus-meissel"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B098L1646G_1.jpg"
+  ]
+}

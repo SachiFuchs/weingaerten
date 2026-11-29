@@ -1,0 +1,35 @@
+{
+  "id": "2026-05-17-amazon-306-9085213-1785131-kuehl-gefrierkombination-gorenje",
+  "name": "Amazon 306-9085213-1785131 – Kühl-Gefrierkombination Gorenje",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2026-05-17",
+  "number": "306-9085213-1785131",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "project": "Versandadresse: Nadja Bernas, Weingärten 8, 73037 Göppingen, Deutschland (Zahlungsart: Deutsche Kreditbank AG •••329)",
+  "description": "Amazon.de-Bestellübersicht vom 17.05.2026 (Bestellnummer 306-9085213-1785131, Verkauf durch Amazon.de) über eine freistehende Gorenje NRK620AA1XL4 Kühl-Gefrierkombination (336 l, 35 dB, EEK A, NoFrost Plus, 59,5 × 201,7 × 57,9 cm) für Weingärten 8. Versandkostenfrei, bezahlt über Deutsche Kreditbank AG (•••329), Gesamtbetrag 849,00 € brutto (713,45 € netto zzgl. 135,55 € USt.).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Gorenje NRK620AA1XL4 Kühl-Gefrierkombination, Freistehend, 336 l Gesamtvolumen, 35 dB, EEK A, NoFrost Plus, CrispZone mit HumidityControl, FastFreeze, Inverter-Kompressor, (BxHxT) 59,5 × 201,7 × 57,9 cm (Bruttopreis)",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 849.0,
+      "total_price": 849.0,
+      "ref": "material:gorenje-nrk620aa1xl4-kuehl-gefrierkombination"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 713.45,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 713.45,
+  "vat_rate": 19,
+  "vat_amount": 135.55,
+  "total_gross": 849.0,
+  "currency": "EUR",
+  "pdf": null
+}

@@ -8,6 +8,74 @@
   "imported_from": [
     "hornbach-6738285_lugato-duschabdichtung-4-kg"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "An Wand und Boden, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Einsatzbereich: An Wand und Boden, Innen"
+    },
+    "ingredients": {
+      "value": "Kunstharzdispersion, Calcitische Füllstoffe, Pigmente, Entschäumer, Verdickungsmittel, Netzmittel, Konservierungsmittel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Material Inhaltsstoffe: Kunstharzdispersion, Calcitische Füllstoffe, Pigmente, Entschäumer, Verdickungsmittel, Netzmittel, Konservierungsmittel"
+    },
+    "content": {
+      "value": "4 kg",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Inhalt: 4 kg"
+    },
+    "notes": {
+      "value": "DIN 18195: Abdichtung von Bauwerken, DIN 18534-1: Abdichtung von Innenräumen, Anforderungen, Planungs- und Ausführungsgrundsätze, DIN 18534-3: Abdichtung von Innenräumen, Abdichtung mit flüssig zu verarbeitenden Abdichtungsstoffen im Verbund mit Fliesen und Platten (AIV-F)., Europäische Norm: DIN EN 14891: Flüssig zu verarbeitende wasserundurchlässige Produkte im Verbund mit keramischen Fliesen und PlattenbelägenAnforderungen, Prüfverfahren, Bewertung und Überprüfung der Leis-tungsbeständigkeit, Klassifizierung und Kennzeichnung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Hinweis zur Norm: DIN 18195: Abdichtung von Bauwerken, DIN 18534-1: Abdichtung von Innenräumen, Anforderungen, Planungs- und Ausführungsgrundsätze, DIN 18534-3: Abdichtung von Innenräumen, Abdichtung mit flüssig zu verarbeitenden Abdichtungsstoffen im Verbund mit Fliesen und Platten (AIV-F)., Europäische Norm: DIN EN 14891: Flüssig zu verarbeitende wasserundurchlässige Produkte im Verbund mit keramischen Fliesen und PlattenbelägenAnforderungen, Prüfverfahren, Bewertung und Überprüfung der Leis-tungsbeständigkeit, Klassifizierung und Kennzeichnung"
+    },
+    "processing_notes": {
+      "value": "Rolle für Duschabdichtung (kurzflorige Rolle), Pinsel oder  Glätter., Dichtungsband, Innenecken, Außenecken",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Benötigtes Zubehör: Rolle für Duschabdichtung (kurzflorige Rolle), Pinsel oder  Glätter., Dichtungsband, Innenecken, Außenecken"
+    },
+    "hazard_signal_word": {
+      "value": "Achtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Signalwort: Achtung"
+    },
+    "hazard_statements": {
+      "value": "(H317) Kann allergische Hautreaktionen verursachen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H317) Kann allergische Hautreaktionen verursachen."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "euh_statements": {
+      "value": "(EUH208) Enthält 1,2-Benzisothiazol-3(2H)-on. Kann allergische Reaktionen hervorrufen., (EUH208) Enthält Reaktionsmasse aus: 5-Chlor-2-methyl-2H-isothiazol-3-on [EG nr. 247-500-7] und 2-Methyl-2H-isothiazol-3-on [EG nr. 220-239-6] (3:1). Kann allergische Reaktionen hervorrufen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH208) Enthält 1,2-Benzisothiazol-3(2H)-on. Kann allergische Reaktionen hervorrufen., (EUH208) Enthält Reaktionsmasse aus: 5-Chlor-2-methyl-2H-isothiazol-3-on [EG nr. 247-500-7] und 2-Methyl-2H-isothiazol-3-on [EG nr. 220-239-6] (3:1). Kann allergische Reaktionen hervorrufen."
+    },
+    "short_article_no": {
+      "value": "KCP5",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "AKN (Artikelkurznummer): KCP5"
+    },
+    "ean_codes": {
+      "value": "4009071016602",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+      "raw": "EAN: 4009071016602"
+    }
+  },
   "product": {
     "manufacturer": "company:lugato",
     "model": "Lugato Duschabdichtung 4 kg",

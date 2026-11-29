@@ -21,6 +21,200 @@
     "hornbach-1418742_pertura-landhaustuer-fengur-kiefer-86-0x",
     "hornbach-1420822_pertura-komplettzarge-kiefer-198-5x86-0x"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "base_colour": {
+      "value": "Braun",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Grundfarbe: Braun"
+    },
+    "colour": {
+      "value": "Kiefer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Farbton: Kiefer"
+    },
+    "surface": {
+      "value": "Unbehandelt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Unbehandelt"
+    },
+    "material_spec": {
+      "value": "Kiefer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Materialspezifizierung: Kiefer"
+    },
+    "material": {
+      "value": "Holz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Material: Holz"
+    },
+    "series": {
+      "value": "Fengur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Serie: Fengur"
+    },
+    "height": {
+      "value": 1.985,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Höhe: 198,5 cm"
+    },
+    "width": {
+      "value": 0.86,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Breite: 86 cm"
+    },
+    "thickness": {
+      "value": 0.039,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Stärke: 39 mm"
+    },
+    "weight": {
+      "value": 21.8,
+      "unit": "kg",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Gewicht: 21,8 kg"
+    },
+    "article_type": {
+      "value": "Tür",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Artikeltyp: Tür"
+    },
+    "design": {
+      "value": "Zimmertür",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Ausführung: Zimmertür"
+    },
+    "variant": {
+      "value": "Massive Tür",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Variante: Massive Tür"
+    },
+    "rooms": {
+      "value": "Arbeitszimmer, Badezimmer, Flur / Diele, Kinderzimmer, Küche, Schlafzimmer, Wohnzimmer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Räume: Arbeitszimmer, Badezimmer, Flur / Diele, Kinderzimmer, Küche, Schlafzimmer, Wohnzimmer"
+    },
+    "shape": {
+      "value": "Glattkante",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Profil: Glattkante"
+    },
+    "glazing_cutout": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Lichtausschnitt: Nein"
+    },
+    "glass": {
+      "value": "Kein",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Glas: Kein"
+    },
+    "core_material": {
+      "value": "Massivholz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Mittellage: Massivholz"
+    },
+    "lock": {
+      "value": "Buntbartschloss",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Schloß: Buntbartschloss"
+    },
+    "hinge_side": {
+      "value": "Links",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Anschlagrichtung: Links"
+    },
+    "notes": {
+      "value": "Alle Türen mit Schloß und Bänder, ohne Drückergarnitur und Zarge",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Hinweis: Alle Türen mit Schloß und Bänder, ohne Drückergarnitur und Zarge"
+    },
+    "max_shortening": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Max. Kürzbar: 2,5 cm"
+    },
+    "door_leaf_height": {
+      "value": 1.985,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Türblatt Höhe: 1.985 mm"
+    },
+    "door_leaf_width": {
+      "value": 0.86,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Türblatt Breite: 860 mm"
+    },
+    "rough_opening_height": {
+      "value": 2.005,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Rohbaumaß Höhe: 2.005 mm"
+    },
+    "rough_opening_width": {
+      "value": 0.885,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Rohbaumaß Breite: 885 mm"
+    },
+    "lock_dimensions": {
+      "value": "8/72 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Vierkant/Dornmaß Schloß: 8/72 mm"
+    },
+    "scope_of_delivery": {
+      "value": "Buntbartschloss inkl. 1 Schlüssel, Zimmertür",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Im Lieferumfang enthalten: Buntbartschloss inkl. 1 Schlüssel, Zimmertür"
+    },
+    "processing_notes": {
+      "value": "Nutzen Sie für die Montage unseren Montageservice durch einen Fachmann. Informieren Sie sich unverbindlich bei unseren Fachverkäufern im Markt.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "Hinweis zur Montage: Nutzen Sie für die Montage unseren Montageservice durch einen Fachmann. Informieren Sie sich unverbindlich bei unseren Fachverkäufern im Markt."
+    },
+    "short_article_no": {
+      "value": "YYM3",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "AKN (Artikelkurznummer): YYM3"
+    },
+    "ean_codes": {
+      "value": "2001418742009, 5700362000131, 5709046060027",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pertura-landhaustuer-fengur-kiefer-86-0x198-5-cm-links-02-03/1418742/",
+      "raw": "EAN: 2001418742009, 5700362000131, 5709046060027"
+    }
+  },
   "product": {
     "manufacturer": "company:pertura",
     "model": "Pertura Landhaustür Fengur Kiefer 86,0x198,5 cm Links 02/03 + Pertura Komplettzarge Kiefer 198,5x86,0x20,5 cm Links",

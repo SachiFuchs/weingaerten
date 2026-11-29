@@ -11,6 +11,158 @@
   "imported_from": [
     "hornbach-10119234_avital-duscharmatur-mit-thermostat-padol"
   ],
+  "properties": {
+    "colour": {
+      "value": "Nickel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Farbton: Nickel"
+    },
+    "surface": {
+      "value": "Gebürstet",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Gebürstet"
+    },
+    "mounting": {
+      "value": "Aufputz Wandmontage",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Montageart: Aufputz Wandmontage"
+    },
+    "connection": {
+      "value": "Hochdruck - druckfest",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Anschluss: Hochdruck - druckfest"
+    },
+    "series": {
+      "value": "Padola",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Serie: Padola"
+    },
+    "manufacturer_article_no": {
+      "value": "-",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Herstellerartikelnummer: -"
+    },
+    "height": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Höhe: 40 mm"
+    },
+    "width": {
+      "value": 0.317,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Breite: 317 mm"
+    },
+    "article_type": {
+      "value": "Armatur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Artikeltyp: Armatur"
+    },
+    "design": {
+      "value": "Badarmatur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Ausführung: Badarmatur"
+    },
+    "variant": {
+      "value": "Duscharmatur mit Thermostat",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Variante: Duscharmatur mit Thermostat"
+    },
+    "projection": {
+      "value": 0.093,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Ausladung: 93 mm"
+    },
+    "features": {
+      "value": "Keramikkartusche, Sicherheitssperre bei 38° C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Merkmale: Keramikkartusche, Sicherheitssperre bei 38° C"
+    },
+    "flow_rate_3bar": {
+      "value": "0 l",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Durchflussmenge bei 3 bar: 0 l"
+    },
+    "dvgw_certificate": {
+      "value": "DW-6509CQ0625",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "DVGW Zertifikat: DW-6509CQ0625"
+    },
+    "aerator": {
+      "value": "Ohne Perlator",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Perlator/Mischdüse: Ohne Perlator"
+    },
+    "drain_set": {
+      "value": "Ohne Ablaufgarnitur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "System der Ablaufgarnitur: Ohne Ablaufgarnitur"
+    },
+    "connection_type": {
+      "value": "Anschlussgewinde 1/2\", Verstellbare S-Anschlüsse, Anschlussmaß 150 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Anschlussart: Anschlussgewinde 1/2\", Verstellbare S-Anschlüsse, Anschlussmaß 150 mm"
+    },
+    "suitable_for": {
+      "value": "Durchlauferhitzer, Druckspeicher",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Geeignet für: Durchlauferhitzer, Druckspeicher"
+    },
+    "shape": {
+      "value": "Rund",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Form: Rund"
+    },
+    "scope_of_delivery": {
+      "value": "Montageanleitung, S-Anschlüsse, Rosette, Duscharmatur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Im Lieferumfang enthalten: Montageanleitung, S-Anschlüsse, Rosette, Duscharmatur"
+    },
+    "notes": {
+      "value": "Die Oberfläche ist anfälliger als eine Chromschicht. Ein ungeeigneter Reiniger kann das Material beschädigen. Das führt dazu, dass sich die Farbe/ Beschichtung ablösen kann, was wiederum weiteres Abblättern verursachen könnte. - Bitte beachten sie hierzu unsere Pflegeanleitung (keine Reiniger verwenden) - Bei der Montage wie vorgeschrieben: Werkzeug nur mit den Schutzbacken verwenden!",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Hinweis: Die Oberfläche ist anfälliger als eine Chromschicht. Ein ungeeigneter Reiniger kann das Material beschädigen. Das führt dazu, dass sich die Farbe/ Beschichtung ablösen kann, was wiederum weiteres Abblättern verursachen könnte. - Bitte beachten sie hierzu unsere Pflegeanleitung (keine Reiniger verwenden) - Bei der Montage wie vorgeschrieben: Werkzeug nur mit den Schutzbacken verwenden!"
+    },
+    "spare_parts": {
+      "value": "10018215, 10018214",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Passendes Ersatzteil: 10018215, 10018214"
+    },
+    "rooms": {
+      "value": "Badezimmer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "Räume: Badezimmer"
+    },
+    "ean_codes": {
+      "value": "4306517431990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-duscharmatur-mit-thermostat-padola-dvgw-geprueft-nickel-gebuerstet/10119234/",
+      "raw": "EAN: 4306517431990"
+    }
+  },
   "product": {
     "manufacturer": "company:avital",
     "model": "AVITAL Duscharmatur mit Thermostat PADOLA DVGW geprüft nickel gebürstet",

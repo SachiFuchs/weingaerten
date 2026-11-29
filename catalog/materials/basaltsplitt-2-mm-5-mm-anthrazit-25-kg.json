@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4260073471237_basaltsplitt-2-mm-5-mm-anthrazit-25-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 25.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1902436",
+      "raw": "Gewicht: 25,0 kg"
+    },
+    "height": {
+      "value": 0.17,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1902436",
+      "raw": "Höhe: 17,0 cm"
+    },
+    "width": {
+      "value": 0.42,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1902436",
+      "raw": "Breite: 42,0 cm"
+    },
+    "depth": {
+      "value": 0.65,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1902436",
+      "raw": "Tiefe: 65,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:weco",
     "model": "Basaltsplitt 2 mm - 5 mm Anthrazit 25 kg",
@@ -49,5 +75,10 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4260073471237_1.webp",
+    "4260073471237_2.webp",
+    "4260073471237_3.webp"
+  ]
 }

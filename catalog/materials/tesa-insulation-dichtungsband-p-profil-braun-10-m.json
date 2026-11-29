@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4042448102225_tesa-insulation-dichtungsband-p-profil-braun-10-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.161,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2502151",
+      "raw": "Gewicht: 161 g"
+    },
+    "height": {
+      "value": 0.23,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2502151",
+      "raw": "Höhe: 23,0 cm"
+    },
+    "width": {
+      "value": 0.195,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2502151",
+      "raw": "Breite: 19,5 cm"
+    },
+    "depth": {
+      "value": 0.031,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2502151",
+      "raw": "Tiefe: 3,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:tesa",
     "model": "tesa® Insulation Dichtungsband P-Profil Braun 10 m",
@@ -49,5 +75,10 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4042448102225_1.webp",
+    "4042448102225_2.webp",
+    "4042448102225_3.webp"
+  ]
 }

@@ -8,6 +8,146 @@
   "imported_from": [
     "hornbach-10718151_hornbach-silikat-fassadenfarbe-im-wunsch"
   ],
+  "properties": {
+    "binder_base": {
+      "value": "Dispersion, Wasserbasierend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Basis: Dispersion, Wasserbasierend"
+    },
+    "coverage": {
+      "value": 6.0,
+      "unit": "m²/l",
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Reichweite (ca.) bei einmaligem Anstrich: 6 m²/l"
+    },
+    "drying_time": {
+      "value": 8.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Trockendauer ca.: 8 h"
+    },
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "coats_recommended": {
+      "value": 2,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Empfohlene Anzahl Anstriche: 2"
+    },
+    "gloss": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Glanzgrad: Matt"
+    },
+    "colour": {
+      "value": "Farbmischservice",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Farbton: Farbmischservice"
+    },
+    "article_type": {
+      "value": "Fassadenfarbe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Artikeltyp: Fassadenfarbe"
+    },
+    "design": {
+      "value": "Silikatfarbe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Ausführung: Silikatfarbe"
+    },
+    "features": {
+      "value": "Schimmelschutz, Wasserabweisend, Witterungsbeständig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Eigenschaften: Schimmelschutz, Wasserabweisend, Witterungsbeständig"
+    },
+    "hiding_power": {
+      "value": "Farbtonabhängig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Deckkraft: Farbtonabhängig"
+    },
+    "wet_abrasion_class": {
+      "value": "2 - scheuerbeständig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Nassabriebbeständigkeit nach DIN EN 13300 Klasse: 2 - scheuerbeständig"
+    },
+    "notes": {
+      "value": "abhängig von Untergrund und verwendetem Werkzeug",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Hinweis zur Reichweite: abhängig von Untergrund und verwendetem Werkzeug"
+    },
+    "primer_recommended": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Grundierung empfohlen: Ja"
+    },
+    "processing_method": {
+      "value": "Rollen, Sprühen, Streichen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Verarbeitung: Rollen, Sprühen, Streichen"
+    },
+    "suitable_substrate": {
+      "value": "Putz, Beton",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Geeignet für Untergrund: Putz, Beton"
+    },
+    "vapour_permeability": {
+      "value": "Hoch",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Wasserdampfdurchlässigkeit: Hoch"
+    },
+    "euh_statements": {
+      "value": "(EUH210) Sicherheitsdatenblatt auf Anfrage erhältlich., (EUH211) Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH210) Sicherheitsdatenblatt auf Anfrage erhältlich., (EUH211) Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen."
+    },
+    "container_volume": {
+      "value": 10.0,
+      "unit": "l",
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Mögliche Gebindegrößen in ml/l: 10 l"
+    },
+    "order_notes": {
+      "value": "Der dargestellte Preis bezieht sich auf die kleinste mischbare Gebindegröße. Den Preis des fertig konfigurierten Artikels erhalten Sie nach Abschluss der Konfiguration. Der Preis ist abhängig von der gewählten Gebindegröße.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Bestellhinweis: Der dargestellte Preis bezieht sich auf die kleinste mischbare Gebindegröße. Den Preis des fertig konfigurierten Artikels erhalten Sie nach Abschluss der Konfiguration. Der Preis ist abhängig von der gewählten Gebindegröße."
+    },
+    "preservative_free": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "Ohne Zusatz von Konservierungsmitteln: Nein"
+    },
+    "short_article_no": {
+      "value": "X8HR",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "AKN (Artikelkurznummer): X8HR"
+    },
+    "ean_codes": {
+      "value": "4306516016464, 4306516304455, 4306516388653",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/conf/hornbach-silikat-fassadenfarbe-im-wunschfarbton-mischen-lassen-10-l/10718151/",
+      "raw": "EAN: 4306516016464, 4306516304455, 4306516388653"
+    }
+  },
   "product": {
     "model": "HORNBACH Silikat Fassadenfarbe im Wunschfarbton mischen lassen 10 l",
     "article_no": "10718151",

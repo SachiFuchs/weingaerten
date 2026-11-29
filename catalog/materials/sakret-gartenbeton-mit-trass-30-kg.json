@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005813804032_sakret-gartenbeton-mit-trass-30-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 30.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1781814",
+      "raw": "Gewicht: 30,0 kg"
+    },
+    "height": {
+      "value": 0.5,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1781814",
+      "raw": "Höhe: 50,0 cm"
+    },
+    "width": {
+      "value": 0.24,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1781814",
+      "raw": "Breite: 24,0 cm"
+    },
+    "depth": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1781814",
+      "raw": "Tiefe: 10,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:sakret-trockenbaustoffe",
     "model": "Sakret Gartenbeton mit Trass 30 kg",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4005813804032_1.webp"
+  ]
 }

@@ -33,5 +33,18 @@
         "flow": "out"
       }
     ]
+  },
+  "photos": [
+    "4250244300305_1.webp"
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
   }
 }

@@ -7,6 +7,7 @@ let editing=null,curRef=null;
 const btnBox=document.getElementById('katbtns'),headName=document.getElementById('katname'),NEWB=document.getElementById('katnew');
 const el=r=>D.elements[r]||{};const mats=()=>Object.keys(D.elements).filter(r=>r.startsWith('material:')).sort((a,b)=>(el(a).name||a).localeCompare(el(b).name||b));
 const col=r=>((el(r).appearance||{}).color)||'#cccccc';
+const matTexUrl=e=>{const t=e&&e.id&&e.appearance&&e.appearance.texture;return (t&&t.photo)?'/catalog-photo/'+encodeURIComponent(e.id)+'/'+encodeURIComponent(t.photo):null};
 const bgOf=ap=>{ap=ap||{};const hc=EN.hatch_css[ap.hatch];return (hc?hc+',':'')+(ap.color||'#ccc')};
 // standard colours of the material colour field [name, hex]
 const STD_COLORS=[['Weiß','#FFFFFF'],['Hellgrau','#D9D9D9'],['Beton','#A7A9AC'],['Anthrazit','#3C3F44'],['Schwarz','#1A1A1A'],['Ziegelrot','#B5523B'],
@@ -49,8 +50,10 @@ function summary(ref,e){const s=h('div',{class:'katrow','data-ref':ref,
  if(PAGE==='document')KatDocs.row(ref,e,s);
  else if(PAGE==='assembly'){const b=bar(e.layers||[],14);b.style.cssText+=';width:120px;flex:none;margin:0';s.append(b,h('b',{text:e.name||e.id}),
   h('span',{text:CAT[e.category]||e.category||''}),h('span',{text:cmf((e.layers||[]).reduce((a,l)=>a+(+l.thickness||0),0))}))}
- else if(PAGE==='material')s.append(swatch((e.appearance||{}).color||'#ccc'),h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),h('span',{text:'λ '+(e.conductivity==null?'–':num(e.conductivity))}),
-  bestPrice(e)?h('span',{text:'ab '+eur(bestPrice(e).price,bestPrice(e).currency)}):'');
+ else if(PAGE==='material'){const sw=swatch((e.appearance||{}).color||'#ccc'),tu=matTexUrl(e);
+  if(tu){sw.style.backgroundImage='url("'+tu+'")';sw.style.backgroundSize='cover'}
+  s.append(sw,h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),h('span',{text:'λ '+(e.conductivity==null?'–':num(e.conductivity))}),
+   bestPrice(e)?h('span',{text:'ab '+eur(bestPrice(e).price,bestPrice(e).currency)}):'');}
  else if(PAGE==='component'){const p=e.params||{};s.append(frontSVG(geoOf(e),p,colorFn(e),48,36),h('b',{text:e.name||e.id}),h('span',{text:clsOf(e).name||e.class}),
   h('span',{text:p.width?cmv(p.width)+' × '+cmv(p.height)+' cm':''}),e.opening_capable?h('span',{class:'pill',text:'für Öffnungen'}):'',
   bestPrice(e)?h('span',{text:'ab '+eur(bestPrice(e).price,bestPrice(e).currency)}):'')}
@@ -124,10 +127,14 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
   body.appendChild(h('p',{},(CAT[e.category]||e.category)+' · Schichtung '+(EN.layer_order_de[e.layer_order]||e.layer_order)+' · Gesamtdicke ',h('b',{text:cmf(tot)})));
   if(e.description)body.appendChild(h('p',{class:'note',text:e.description}));body.append(kv([KatIfc.row(e)]),bar(e.layers||[],28));
   body.appendChild(table(['Nr','Material','Kategorie','Dicke','Wärmeleitwert λ'],(e.layers||[]).map((l,i)=>[i+1,D.elements[l.material]?h('span',{},swatch(col(l.material)),' ',link(l.material)):matCell(l.material),el(l.material).category,cmf(l.thickness),el(l.material).conductivity==null?'–':num(el(l.material).conductivity)])))}
- else if(PAGE==='material'){const ap=e.appearance||{};body.append(h('div',{style:'width:60px;height:30px;border:1px solid #888;background:'+bgOf(ap)}),
-  kv([['Name',e.name],['Kategorie',e.category],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
-   ['Rohdichte',e.density==null?'–':num(e.density)+' kg/m³'],['Farbe',ap.color],['Rauheit',ap.roughness==null?'–':num(ap.roughness)],
-   ['Schraffur',(EN.hatch.find(x=>x[0]===ap.hatch)||[0,ap.hatch])[1]],['Kennwerte',e.values_source],['Import',(e.imported_from||[]).join(', ')||null],tgaRow(ref),['Datei',e.file]]),productView(e))}
+ else if(PAGE==='material'){const ap=e.appearance||{},tu=matTexUrl(e),tx=ap.texture;
+  const pvStyle=tu?'width:60px;height:60px;border:1px solid #888;background:url("'+tu+'") center/cover':'width:60px;height:30px;border:1px solid #888;background:'+bgOf(ap);
+  body.append(h('div',{style:pvStyle}),
+   kv([['Name',e.name],['Kategorie',e.category],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
+    ['Rohdichte',e.density==null?'–':num(e.density)+' kg/m³'],['Farbe',ap.color],['Rauheit',ap.roughness==null?'–':num(ap.roughness)],
+    ['Schraffur',(EN.hatch.find(x=>x[0]===ap.hatch)||[0,ap.hatch])[1]],
+    ...(tx?[['Textur',tx.photo+' ('+cmf(tx.width).replace(' cm','')+' × '+cmf(tx.height)+')']]:[]),
+    ['Kennwerte',e.values_source],['Import',(e.imported_from||[]).join(', ')||null],tgaRow(ref),['Datei',e.file]]),productView(e))}
  else if(PAGE==='component'){const cl=clsOf(e),p=e.params||{};
   body.appendChild(h('div',{style:'display:flex;gap:1.5rem;flex-wrap:wrap;align-items:flex-start'},frontSVG(cl.geometry,p,colorFn(e),240,200),
    h('div',{},kv([['Klasse',cl.name||e.class],['Beschreibung',e.description],['für Öffnungen geeignet',e.opening_capable?'ja':'nein'],KatIfc.row(e,cl.ifc),['Datei',e.file]]),
@@ -176,7 +183,7 @@ function edit(c,e,isNew){
    const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
    o.conductivity=lam.value===''?null:+lam.value;if(lam.value!==''&&!(+lam.value>0))ok=msg(lam,'Wert > 0')&&0;
    if(den.value==='')delete o.density;else{o.density=+den.value;if(!(o.density>0))ok=msg(den,'Wert > 0')&&0}
-   o.appearance={color:parseColor(hx.value),roughness:+ro.value,hatch:ha.value};if(!prod.collect(o))ok=0;return ok?o:null}}
+   o.appearance={color:parseColor(hx.value),roughness:+ro.value,hatch:ha.value};if(ap.texture)o.appearance.texture=ap.texture;if(!prod.collect(o))ok=0;return ok?o:null}}
  else if(PAGE==='assembly'){const cat=sel(EN.assembly_category,e.category||'exterior_wall');
   const lo=h('span',{});
   const vis=e.visualization||{},vw=sel(EN.view,vis.view||'outer_layers'),sc=sel(EN.view,vis.section||'all_layers');
@@ -302,11 +309,12 @@ if(NEWB)NEWB.onclick=()=>{const cls=Object.keys(D.elements).filter(r=>r.startsWi
   :PAGE==='component'?{id:'',name:'',class:cls[0]}:PAGE==='company'?{id:'',name:'',roles:['supplier']}:{id:'',name:'',geometry:'window',opening_capable:true,parameters:[],material_roles:[{key:'frame',name:'Rahmen'}]};
  if(PAGE==='component'&&!cls.length){alert('Zuerst eine Klasse anlegen (Katalog – Klassen).');return}
  if(PAGE==='class'&&tpl.geometry==='window')tpl.material_roles.push({key:'glazing',name:'Verglasung'});newCard(tpl)};
-// search text and (documents) the filter selects; the count shows "<n> von <m> Einträge" while filtered
+// search text and (documents / materials) the filter controls; the count shows "<n> von <m> Einträge" while filtered
 function applyFilter(){const q=document.getElementById('katsearch').value.trim().toLowerCase(),rows=[...list.querySelectorAll('.katrow')];let n=0;
- rows.forEach(c=>{const on=(!q||c.dataset.search.includes(q))&&KatDocs.pass(c);c.style.display=on?'':'none';if(on)n++});
+ rows.forEach(c=>{const on=(!q||c.dataset.search.includes(q))&&KatDocs.pass(c)&&KatMat.pass(c);c.style.display=on?'':'none';if(on)n++});
  document.getElementById('katcount').textContent=(n<rows.length?n+' von ':'')+rows.length+' Einträge'}
 if(PAGE==='document')KatDocs.filters(document.getElementById('kattool'),applyFilter);
+if(PAGE==='material')KatMat.filters(document.getElementById('kattool'),applyFilter);
 document.getElementById('katsearch').oninput=applyFilter;
 const tm=sessionStorage.getItem('weingaerten.toast');if(tm){sessionStorage.removeItem('weingaerten.toast');toast(tm)}
 {const hr=location.hash?decodeURIComponent(location.hash.slice(1)):'';select(D.elements[hr]?hr:localStorage.getItem(SELK),true)}

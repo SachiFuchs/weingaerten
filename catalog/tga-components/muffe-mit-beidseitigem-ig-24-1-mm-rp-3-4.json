@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873222153_muffe-mit-beidseitigem-ig-24-1-mm-rp-3-4"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.045,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8395519",
+      "raw": "Gewicht: 45 g"
+    },
+    "height": {
+      "value": 0.035,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8395519",
+      "raw": "Höhe: 3,5 cm"
+    },
+    "width": {
+      "value": 0.035,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8395519",
+      "raw": "Breite: 3,5 cm"
+    },
+    "depth": {
+      "value": 0.035,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8395519",
+      "raw": "Tiefe: 3,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Muffe mit beidseitigem IG 24,1 mm (Rp 3/4)",
@@ -47,5 +73,8 @@
         "source": "Kassenbon 2022-08-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873222153_1.webp"
+  ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "2024-10-24-amazon-302-2007976-6021131-youyouulu-runde-porzellanknaeufe",
+  "name": "Amazon 302-2007976-6021131 – YOUYOUULU Runde Porzellanknäufe – 10 Stück Keram",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2024-10-24",
+  "number": "302-2007976-6021131",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 302-2007976-6021131 vom 2024-10-24 (Gesamtbetrag 19.82 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "YOUYOUULU Runde Porzellanknäufe – 10 Stück Keramikgriffe – exquisite Keramikknöpfe – Bohemian-Stil Schrankknäufe für DIY Kommode Kleiderschrank Möbel Dekor (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.82,
+      "total_price": 19.82,
+      "ref": "material:youyouulu-runde-porzellanknaeufe-10-stueck-keramikgr-b0ct2vcfyz"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 16.66,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 16.66,
+  "vat_rate": 19.0,
+  "vat_amount": 3.16,
+  "total_gross": 19.82,
+  "currency": "EUR",
+  "pdf": null
+}

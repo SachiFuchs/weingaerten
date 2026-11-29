@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4011361162975_weber-haftgrundierung-putzgrund-5-l"
   ],
+  "properties": {
+    "weight": {
+      "value": 5.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7519895",
+      "raw": "Gewicht: 5,0 kg"
+    },
+    "height": {
+      "value": 0.218,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7519895",
+      "raw": "Höhe: 21,8 cm"
+    },
+    "width": {
+      "value": 0.265,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7519895",
+      "raw": "Breite: 26,5 cm"
+    },
+    "depth": {
+      "value": 0.345,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7519895",
+      "raw": "Tiefe: 34,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:saint-gobain-weber",
     "model": "Weber Haftgrundierung Putzgrund 5 l",
@@ -49,5 +75,8 @@
     "color": "#C8C2B8",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4011361162975_1.webp"
+  ]
 }

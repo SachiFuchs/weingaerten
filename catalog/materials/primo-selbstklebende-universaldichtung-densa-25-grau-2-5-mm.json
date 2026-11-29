@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4260027233423_primo-selbstklebende-universaldichtung-densa-25-grau-2-5-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.2,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3307113",
+      "raw": "Gewicht: 200 g"
+    },
+    "height": {
+      "value": 6.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3307113",
+      "raw": "Höhe: 6,00 m"
+    },
+    "width": {
+      "value": 0.01,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3307113",
+      "raw": "Breite: 10 mm"
+    },
+    "depth": {
+      "value": 0.002,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3307113",
+      "raw": "Tiefe: 2 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:primo-danmark-a-s",
     "model": "Primo selbstklebende Universaldichtung Densa 25 Grau 2-5 mm x 6 m",
@@ -49,5 +75,10 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4260027233423_1.webp",
+    "4260027233423_2.webp",
+    "4260027233423_3.webp"
+  ]
 }

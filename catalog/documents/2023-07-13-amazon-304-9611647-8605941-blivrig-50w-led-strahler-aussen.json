@@ -1,0 +1,43 @@
+{
+  "id": "2023-07-13-amazon-304-9611647-8605941-blivrig-50w-led-strahler-aussen",
+  "name": "Amazon 304-9611647-8605941 – Blivrig 50W LED Strahler Außen,5000LM Superhell",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-07-13",
+  "number": "304-9611647-8605941",
+  "customer_number": null,
+  "category": "anschluss-elektrik-strom",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-9611647-8605941 vom 2023-07-13 (Gesamtbetrag 139.95 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Blivrig 50W LED Strahler Außen,5000LM Superhell Außenstrahler, IP66 Wasserdicht LED Fluter, 3000K Warmes Weiß Aussenstrahler Flutlicht, Aussenlampe für Gärten, Innenhöfe, Hotel (Bruttopreis)",
+      "quantity": 3.0,
+      "unit": "Stk",
+      "unit_price": 19.99,
+      "total_price": 59.97,
+      "ref": "material:blivrig-50w-led-strahler-aussen-5000lm-superhell-aus-b0886hzmg9"
+    },
+    {
+      "position": "2",
+      "description": "Blivrig 100W LED Strahler Außen,10000LM Superhell Außenstrahler, IP66 Wasserdicht LED Fluter, 3000K Warmes Weiß Aussenstrahler Flutlicht für Gärten, Innenhöfe, Hotel (Bruttopreis)",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 39.99,
+      "total_price": 79.98,
+      "ref": "material:blivrig-100w-led-strahler-aussen-10000lm-superhell-a-b0886gprfn"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 117.61,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 117.61,
+  "vat_rate": 19.0,
+  "vat_amount": 22.34,
+  "total_gross": 139.95,
+  "currency": "EUR",
+  "pdf": null
+}

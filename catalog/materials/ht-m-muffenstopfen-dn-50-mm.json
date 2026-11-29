@@ -8,6 +8,98 @@
   "imported_from": [
     "hornbach-266397_ht-m-muffenstopfen-dn-50-mm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Hausentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Anwendung: Hausentwässerung"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "Polypropylen (PP)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Materialspezifizierung: Polypropylen (PP)"
+    },
+    "nominal_diameter": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Nennweite: 50 mm"
+    },
+    "thickness": {
+      "value": 0.0018,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Materialstärke (s): 1,8 mm"
+    },
+    "standard": {
+      "value": "DIN EN 1451-1",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Norm: DIN EN 1451-1"
+    },
+    "ring_stiffness": {
+      "value": "SN2",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Ringsteifigkeit: SN2"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Farbton: Grau"
+    },
+    "article_type": {
+      "value": "Formteil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Artikeltyp: Formteil"
+    },
+    "variant": {
+      "value": "HT",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Variante: HT"
+    },
+    "design": {
+      "value": "Muffenstopfen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Ausführung: Muffenstopfen"
+    },
+    "features": {
+      "value": "Heißwasserbeständig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "Eigenschaft: Heißwasserbeständig"
+    },
+    "short_article_no": {
+      "value": "1SZC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "AKN (Artikelkurznummer): 1SZC"
+    },
+    "ean_codes": {
+      "value": "2000266397003, 4002644092836, 4025075171208, 4052836126207, 5902650652668, 5907660711381, 8028025014941, 8586019761924, 8594169671581, 8595156223332, 8600198010618",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+      "raw": "EAN: 2000266397003, 4002644092836, 4025075171208, 4052836126207, 5902650652668, 5907660711381, 8028025014941, 8586019761924, 8594169671581, 8595156223332, 8600198010618"
+    }
+  },
   "product": {
     "manufacturer": "company:ostendorf-kunststoffe",
     "model": "HT-M Muffenstopfen DN 50 mm",

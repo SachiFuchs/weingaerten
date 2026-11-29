@@ -1,7 +1,7 @@
 {
   "id": "upper",
   "name": "Dachgeschoss",
-  "elevation": 2.95,
+  "elevation": 2.7,
   "height": 2.4,
   "roof": {
     "kind": "gable",
@@ -169,6 +169,31 @@
         4.4,
         3.19
       ]
+    }
+  ],
+  "railings": [
+    {
+      "id": "g-balkon",
+      "name": "Balkongeländer",
+      "material": "material:steel-painted-white",
+      "paint": "material:hammerite-metallschutzlack-ultima-ral-90",
+      "height": 0.9,
+      "bottom_clearance": 0.09,
+      "path": [
+        [3.56, 13.09],
+        [7.09, 13.09],
+        [7.09, 9.94]
+      ],
+      "post_spacing": 2.0,
+      "baluster_spacing": 0.13,
+      "wall_ends": ["start", "end"],
+      "ornament": "scrollwork",
+      "ifc": {
+        "entity": "IfcRailing",
+        "predefined_type": "BALUSTRADE"
+      },
+      "estimated": true,
+      "note": "Schmiedeeisernes Metallgeländer weiß lackiert (RAL 9016) nach Fotos; umschließt Süd- und Ostseite des Balkons; Höhe 0,90 m"
     }
   ],
   "walls": [
@@ -412,16 +437,19 @@
     {
       "id": "iw-dg-balkon-trenn",
       "name": "Trennwand Balkon vor Kammer 2",
-      "assembly": "assembly:interior-wall-iw1",
+      "assembly": "assembly:interior-wall-iw1-holz",
       "start": [
-        2.72,
-        13.07
+        3.56,
+        13.073
       ],
       "end": [
-        3.56,
-        13.07
+        2.72,
+        13.073
       ],
       "reference": "center",
+      "free_ends": [
+        "start"
+      ],
       "shape": {
         "kind": "roof"
       },

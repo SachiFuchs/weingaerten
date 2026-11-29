@@ -1,0 +1,34 @@
+{
+  "id": "2024-08-22-amazon-302-9814026-7366738-stone-reef-silikon-abzieher-fuge",
+  "name": "Amazon 302-9814026-7366738 – STONE REEF Silikon Abzieher Fugen 5in1 SET - Sil",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2024-08-22",
+  "number": "302-9814026-7366738",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 302-9814026-7366738 vom 2024-08-22 (Gesamtbetrag 3.49 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "STONE REEF Silikon Abzieher Fugen 5in1 SET - Silikonfugen Abzieher Silikonabzieher Fugenabzieher Silikon Profi Fugenglätter Silikon Fugenabzieher - Silikonspachtel Fugenspachtel Fliesen Silikonglätter (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.49,
+      "total_price": 3.49,
+      "ref": "material:stone-reef-silikon-abzieher-fugen-5in1-set-silikonfu-b09716npdg"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 2.93,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 2.93,
+  "vat_rate": 19.0,
+  "vat_amount": 0.56,
+  "total_gross": 3.49,
+  "currency": "EUR",
+  "pdf": null
+}

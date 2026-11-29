@@ -8,6 +8,110 @@
   "imported_from": [
     "hornbach-10587891_osb3-platte-mini-1250-x-625-x-15-mm-stum"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "application": {
+      "value": "Wand, Boden, Decke, Dachboden",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Anwendungsbereich: Wand, Boden, Decke, Dachboden"
+    },
+    "material": {
+      "value": "Holzwerkstoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Material: Holzwerkstoff"
+    },
+    "standard": {
+      "value": "EN 300",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Norm: EN 300"
+    },
+    "emission_class": {
+      "value": "E 1",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Emissionsklasse: E 1"
+    },
+    "base_colour": {
+      "value": "Braun",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Grundfarbe: Braun"
+    },
+    "surface": {
+      "value": "Ungeschliffen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Ungeschliffen"
+    },
+    "width": {
+      "value": 0.625,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Breite: 625 mm"
+    },
+    "thickness": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Stärke: 15 mm"
+    },
+    "weight": {
+      "value": 6.8,
+      "unit": "kg",
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Gewicht pro Stück: 6,8 kg"
+    },
+    "length": {
+      "value": 1.25,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Länge: 1.250 mm"
+    },
+    "article_type": {
+      "value": "Ausbauplatte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Artikeltyp: Ausbauplatte"
+    },
+    "design": {
+      "value": "Grobspanplatte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Ausführung: Grobspanplatte"
+    },
+    "rooms": {
+      "value": "Dachboden, Gartenhaus, Werkstatt, Keller",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Räume: Dachboden, Gartenhaus, Werkstatt, Keller"
+    },
+    "features": {
+      "value": "Formstabil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Eigenschaft: Formstabil"
+    },
+    "edge_shape": {
+      "value": "Stumpfe Kante",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "Kantenausprägung: Stumpfe Kante"
+    },
+    "ean_codes": {
+      "value": "8591000058884",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/osb3-platte-mini-1250-x-625-x-15-mm-stumpfe-kante-ungeschliffen/10587891/",
+      "raw": "EAN: 8591000058884"
+    }
+  },
   "product": {
     "model": "OSB3 Platte Mini 1250 x 625 x 15 mm stumpfe Kante ungeschliffen",
     "article_no": "10587891",

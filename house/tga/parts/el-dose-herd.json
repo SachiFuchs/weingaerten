@@ -1,0 +1,46 @@
+{
+  "id": "el-dose-herd",
+  "component": "tga-component:herd-anschlussdose-aufputz",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-kueche-kammer",
+    "face": "left"
+  },
+  "u": 1.985,
+  "z": 0.4,
+  "depth": 0.037,
+  "system": "electrical-kueche",
+  "circuit": "Herd",
+  "clamps": [
+    {
+      "role": "L1",
+      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
+    },
+    {
+      "role": "L2",
+      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
+    },
+    {
+      "role": "L3",
+      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
+    },
+    {
+      "role": "N",
+      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
+    },
+    {
+      "role": "PE",
+      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
+    }
+  ],
+  "open_ok": [
+    "front",
+    "bottom",
+    "right"
+  ],
+  "estimated": true,
+  "note": "Aufputz-Herdanschlussdose Küche",
+  "connections": {
+    "top": "el-herd-rohr-dose.a"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2023-11-17-amazon-304-3728460-9283542-hama-computermaus-mit-kabel-maus",
+  "name": "Amazon 304-3728460-9283542 – Hama Computermaus mit Kabel (Maus mit 3 Tasten f",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-11-17",
+  "number": "304-3728460-9283542",
+  "customer_number": null,
+  "category": "anschluss-elektrik-strom",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-3728460-9283542 vom 2023-11-17 (Gesamtbetrag 12.44 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Hama Computermaus mit Kabel (Maus mit 3 Tasten für PC, Laptop oder Notebook, geeignet für Rechts- und Linkshänder, 1000 dpi, Betriebssysteme: Windows 11/10/8/7/Vista/XP, MAC OS 10.1 oder höher) (Bruttopreis)",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 6.22,
+      "total_price": 12.44,
+      "ref": "material:hama-computermaus-mit-kabel-maus-mit-3-tasten-fuer-p-b078t54clx"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 10.45,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 10.45,
+  "vat_rate": 19.0,
+  "vat_amount": 1.99,
+  "total_gross": 12.44,
+  "currency": "EUR",
+  "pdf": null
+}

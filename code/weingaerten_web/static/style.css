@@ -13,6 +13,8 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}tr.sum td{font-weig
 code,pre{font-family:Consolas,monospace;background:#F2F2F2}code{padding:0 3px}pre{padding:10px;overflow:auto}
 .sw{display:inline-block;width:18px;height:14px;border:1px solid #888;vertical-align:middle}
 .tip{position:fixed;pointer-events:none;background:#fff;border:1px solid #1C69D4;box-shadow:0 2px 8px rgba(0,0,0,.2);padding:6px 9px;font-size:13px;display:none;z-index:10;max-width:320px}
+#tip.live{pointer-events:auto}.tiplinks a{display:inline-block;margin:4px 8px 0 0;color:#1C69D4;cursor:pointer}
+#tip.live{pointer-events:auto}.tiplinks a{display:inline-block;margin:4px 8px 0 0;color:#1C69D4;cursor:pointer}
 .tip b{display:block}.ok{background:#E8F5E9;border-left:4px solid #2E7D32;padding:8px 12px}.bad{background:#FFEBEE;border-left:4px solid #C62828;padding:8px 12px}
 .warn th{background:#FFF3E0}.card{border:1px solid #E0E0E0;padding:1rem 1.2rem;margin-bottom:1.2rem;max-width:900px}
 .bar{display:flex;height:28px;border:1px solid #555;margin:.6rem 0}.bar div{height:100%;border-right:1px solid #555}
@@ -62,3 +64,16 @@ main:has(#tdgrid){max-width:none;padding:0}#tdgrid{display:flex;height:calc(100v
 .tdcrumb{color:#666;font-size:.9em;margin-bottom:.4rem}.tdcrumb a,#tdmain a{color:#1C69D4}.tdsvg{overflow:auto;border:1px solid #E0E0E0;margin:.6rem 0 1.2rem}
 .tdsrc{width:90vw;max-width:90vw;height:85vh;padding:0;border:1px solid #1C69D4;box-shadow:0 4px 18px rgba(0,0,0,.3)}.tdsrc::backdrop{background:rgba(0,0,0,.35)}.tdsrc[open]{display:flex;flex-direction:column;overflow:hidden}.tdsrchead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid #E0E0E0;background:#F7F7F7}.tdsrchead b{flex:1 1 220px;min-width:0;overflow-wrap:anywhere;font-family:Consolas,monospace}.tdsrchead form{margin:0}.tdsrcbody{flex:1;overflow:auto;font:13px/1.45 Consolas,monospace;padding:6px 0}.tdsrcbody .sl{white-space:pre;min-height:1.45em;padding-right:12px}.tdsrcbody .ln{display:inline-block;width:4.6em;padding-right:.8em;text-align:right;color:#999;user-select:none}.tdsrcbody summary{cursor:pointer;list-style:none}.tdsrcbody summary::-webkit-details-marker{display:none}.tdsrcbody .ln::before{content:"";display:inline-block;width:1.1em;text-align:left}.tdsrcbody summary .ln::before{content:"\25BE";color:#1C69D4}.tdsrcbody details:not([open])>summary .ln::before{content:"\25B8"}.tdsrcbody details:not([open])>summary .sl::after{content:" \2026";color:#999}.tdsrcbody summary:hover{background:#EEF4FC}
 svg.tdgroup line.hl{stroke-opacity:1;stroke-width:2.2}.tdlist details.tdmod{border-bottom:1px solid #E0E0E0;padding:4px 0}.tdlist summary{cursor:pointer}.tdlist ul{margin:.3rem 0 .5rem}
+.katfilters{display:flex;flex-wrap:wrap;gap:4px;width:100%}.katcombo{position:relative;flex:1 1 130px;min-width:110px;display:flex;align-items:center}
+.katcombo input{width:100%;padding:4px 22px 4px 7px;border:1px solid #bbb;font:inherit;font-size:.92em;min-width:0}
+.katcombo input:focus{outline:none;border-color:#1C69D4}.katcombo.on input{border-color:#1C69D4;background:#F2F7FD;padding-right:40px}
+.katcombo-clear,.katcombo-btn{position:absolute;top:1px;bottom:1px;border:0;background:transparent;cursor:pointer;color:#666;padding:0 4px;line-height:1}
+.katcombo-btn{right:1px;width:20px;font-size:12px}.katcombo-clear{right:20px;width:18px;font-size:14px;display:none}
+.katcombo.on .katcombo-clear{display:block}.katcombo-clear:hover,.katcombo-btn:hover{color:#1C69D4}
+.katcombo-list{position:absolute;top:100%;left:0;min-width:100%;width:max-content;max-width:340px;max-height:260px;overflow-y:auto;background:#fff;border:1px solid #1C69D4;box-shadow:0 3px 10px rgba(0,0,0,.18);z-index:15;display:none;margin-top:2px;outline:none}
+.katcombo-list.open{display:block}
+.katcombo-opt{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:5px 8px;cursor:pointer;font-size:.92em;white-space:normal}
+.katcombo-opt:hover,.katcombo-opt.act{background:#EEF4FC}.katcombo-opt.sel{font-weight:600;color:#1C69D4}
+.katcombo-opt.all{border-bottom:1px solid #E0E0E0}.katcombo-opt.none{border-top:1px solid #E0E0E0;color:#666;font-style:italic}
+.katcombo-cnt{color:#888;font-size:.86em;flex:none;font-variant-numeric:tabular-nums}.katcombo-empty{padding:6px 8px;color:#888;font-size:.92em}
+

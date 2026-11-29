@@ -71,9 +71,9 @@ function drawNav(w){navTop.textContent='';navBot.textContent='';const [fa,fb]=fa
  (ST.walls||[]).forEach(x=>{if(x.id===w.id||!x.footprint)return;const b=box(x.footprint);if(b[3]<me[2]-E||b[2]>me[3]+E||b[1]<me[0]-E||b[0]>me[1]+E)return;
   if(b[0]<me[0]+w.thickness+E)(m?R:L).set(x.id,x.name||x.id);else if(b[1]>me[1]-w.thickness-E)(m?L:R).set(x.id,x.name||x.id)});
  const side=w.faces[view==='outside'?'outside':'inside']?view:'left',rooms=(ST.rooms||[]).filter(r=>(r.faces||[]).some(f=>f.wall===w.id&&f.side===side));
- navTop.append(h('span',{},[...L].map(([id,n])=>navBtn('◀ '+n,'zur angrenzenden Wand '+n,()=>pickWall(id)))),navBtn('▲ Decke','Decke – noch nicht implementiert',null),
-  h('span',{},[...R].map(([id,n])=>navBtn(n+' ▶','zur angrenzenden Wand '+n,()=>pickWall(id)))));
- rooms.forEach(r=>navBot.appendChild(navBtn('▼ '+((r.number?r.number+' ':'')+r.name),'Raum auf der Seite Räume öffnen',()=>{location.href='/raeume?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(r.id)})))}
+ navTop.append(h('span',{},[...L].map(([id,n])=>navBtn('◀ '+n,'zur angrenzenden Wand '+n,()=>jumpWall(id)))),navBtn('▲ Decke','Decke – noch nicht implementiert',null),
+  h('span',{},[...R].map(([id,n])=>navBtn(n+' ▶','zur angrenzenden Wand '+n,()=>jumpWall(id)))));
+ rooms.forEach(r=>navBot.appendChild(navBtn('▼ '+((r.number?r.number+' ':'')+r.name),'Raum auf der Seite Räume öffnen',()=>PlanNav.go('/raeume?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(r.id),'Wände: '+(w.name||w.id)))))}
 const zoomable=()=>editing||!!(window.InstallUI&&InstallUI.on());
 // keeps the point under (cx, cy) of the scroll box in place
 function setZoom(z,cx,cy){z=Math.max(1,Math.min(8,z));if(z===ZOOM)return;const r=zwrap.getBoundingClientRect();
@@ -104,7 +104,8 @@ function draw(){const w=wall();if(!w){svg.textContent='';return}
   const info=q.corner?['Ecke mit '+q.name,'Gehört zu: '+(w.name||w.id)+' (Wandende, Gehrung)','Nachbarwand '+q.name+' stößt auf der Gehrungslinie an']
    :['Anschluss '+q.name,'Gehört zu: '+(w.name||w.id)+' (Fläche hinter der Nachbarwand)',q.name+' stößt hier an die '+(view==='outside'?'Außen':'Innen')+'seite'];
   info.push('Bereich '+num(cmv(Math.abs(q.u1-q.u0)))+' cm breit, Höhe '+num(cmv(zt-q.zb))+' cm','Hier keine Fenster/Türen');
-  r.addEventListener('pointermove',ev=>showTip(ev,info));r.addEventListener('pointerleave',hideTip);svg.appendChild(r);pts.add(q.u0);pts.add(q.u1)});
+  r.addEventListener('pointermove',ev=>{if(drag)return;if(showTip(ev,info))tipLink('Wand „'+q.name+'“ öffnen',wallUrl(q.id,ST),e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();jumpWall(q.id)})});
+  r.addEventListener('pointerleave',hideTip);svg.appendChild(r);pts.add(q.u0);pts.add(q.u1)});
  if(window.LiningUI)LiningUI.drawAreas(w,pts);
  drawHeating(w);
  const ops=opsOf(w);
@@ -118,6 +119,7 @@ function draw(){const w=wall();if(!w){svg.textContent='';return}
   const t=sv('text',{x:(x0+x1)/2,y:y0-6,'text-anchor':'middle','font-size':12,fill:'#1C69D4'});t.textContent=o.id;g.appendChild(t);
   const t2=sv('text',{x:x1+4,y:(y0+y1)/2,'font-size':10,fill:'#555'});t2.textContent='BRH '+num(cmv(o.sill))+' / H '+num(cmv(r.zt-r.zb));g.appendChild(t2);
   g.addEventListener('pointerdown',ev=>startDrag(ev,o));svg.appendChild(g);pts.add(r.u0);pts.add(r.u1)});
+ if(window.TgaWall)TgaWall.draw(w);
  if(window.InstallUI)InstallUI.drawParts(w,pts);
  const P=[...pts].sort((a,b)=>sx(w,a)-sx(w,b));const yy=sz(w,0)+40;
  P.forEach(u=>svg.appendChild(sv('line',{x1:sx(w,u),y1:yy-6,x2:sx(w,u),y2:yy+6,stroke:'#1C69D4'})));
@@ -224,9 +226,12 @@ function drawList(){list.textContent='';const cw=wall();document.getElementById(
  document.getElementById('katcount').textContent=(n===tot?tot:n+' von '+tot)+' Wände';
  if(!n)list.appendChild(h('p',{class:'note',style:'padding:0 8px',text:'Keine Wand passt zum Filter.'}));
  const on=list.querySelector('.wcard.on');if(on)on.scrollIntoView({block:'nearest'})}
-function pickWall(id,s){s=s||storeyOf(id);if(!s||(id===wallId&&s===ST)||!confirmDiscard()||(window.InstallUI&&!InstallUI.reset()))return;ST=s;wallId=id;
+const wallUrl=(id,s=ST)=>'/waende?storey='+encodeURIComponent(s.id)+(new URLSearchParams(location.search).get('embed')?'&embed=1':'')+'#'+encodeURIComponent(id);
+function jumpWall(id){const cur=wall();if(!cur||id===wallId)return;const back=wallUrl(cur.id,ST),label='Wände: '+(cur.name||cur.id);if(pickWall(id,ST))PlanNav.push(label,back)}
+function pickWall(id,s){s=s||storeyOf(id);if(!s||(id===wallId&&s===ST)||!confirmDiscard()||(window.InstallUI&&!InstallUI.reset()))return false;hideTip();ST=s;wallId=id;
  history.replaceState(null,'','?storey='+encodeURIComponent(s.id)+(new URLSearchParams(location.search).get('embed')?'&embed=1':'')+'#'+encodeURIComponent(id));
- editing=false;edits=null;work=null;curSel=null;ZOOM=1;saveErr.textContent='';if(window.LiningUI)LiningUI.reset();buildPanel();draw()}
+ PlanNav.refresh();
+ editing=false;edits=null;work=null;curSel=null;ZOOM=1;saveErr.textContent='';if(window.LiningUI)LiningUI.reset();buildPanel();draw();return true}
 function drawTable(){const w=wall();otab.textContent='';otab.appendChild(h('tr',{},['Id','Bauteil','Abstand links','Breite','Brüstung','Höhe','Laibung',''].map(x=>h('th',{text:x}))));
  const [fa,fb]=faceRange(w,view);const m=mirrorOf(w,view);
  opsOf(w).forEach(o=>{const r=rough(o);const tr=h('tr',{style:'cursor:pointer'+(curSel===o.id?';background:#F2F7FD':'')},h('td',{text:o.id}),h('td',{text:el(o.component).name||o.component}),
@@ -238,6 +243,8 @@ function reload(done,msgText){fetch('/api/house',{method:'POST',headers:{'Conten
  if(done){editing=false;edits=null;work=null}select(curSel);if(msgText)toast(msgText)})}
 document.getElementById('opnew').onclick=newOpening;document.getElementById('wedmode').onclick=startEdit;
 document.getElementById('opsave').onclick=saveEdit;document.getElementById('wcancel').onclick=cancelEdit;
+document.getElementById('wedit').onclick=()=>PlanNav.push('Wände: '+((wall()||{}).name||wallId));
+PlanNav.bind(document.getElementById('planback'),()=>{if(!confirmDiscard()||(window.InstallUI&&!InstallUI.reset()))return false;editing=false;edits=null;work=null;if(window.LiningUI)LiningUI.reset();return true});
 fillFloors();floorSel.onchange=()=>{localStorage.setItem(FK,floorSel.value);drawList()};wsearch.oninput=drawList;
 document.querySelectorAll('input[name=wview]').forEach(r=>r.onchange=()=>{view=r.value;ZOOM=1;if(window.LiningUI)LiningUI.reset();fillPanel();draw()});
 window.addEventListener('resize',draw);window.addEventListener('beforeunload',ev=>{if(dirty()||(window.LiningUI&&LiningUI.dirty())||(window.InstallUI&&InstallUI.dirty())){ev.preventDefault();ev.returnValue=''}});

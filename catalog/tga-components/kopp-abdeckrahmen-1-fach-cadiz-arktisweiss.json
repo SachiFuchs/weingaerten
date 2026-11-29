@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4008224589017_kopp-abdeckrahmen-1-fach-cadiz-arktisweiss"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.018,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5939376",
+      "raw": "Gewicht: 18 g"
+    },
+    "height": {
+      "value": 0.009,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5939376",
+      "raw": "Höhe: 9 mm"
+    },
+    "width": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5939376",
+      "raw": "Breite: 8,0 cm"
+    },
+    "depth": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5939376",
+      "raw": "Tiefe: 8,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:heinrich-kopp",
     "model": "Kopp Abdeckrahmen 1-fach Cadiz Arktisweiß",
@@ -47,5 +73,8 @@
         "source": "Kassenbon 2023-09-26, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4008224589017_1.webp"
+  ]
 }

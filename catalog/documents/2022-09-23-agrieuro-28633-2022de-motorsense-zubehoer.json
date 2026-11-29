@@ -1,0 +1,71 @@
+{
+  "id": "2022-09-23-agrieuro-28633-2022de-motorsense-zubehoer",
+  "name": "AgriEuro 28633/2022DE – Motorsense Attila & Zubehör",
+  "doc_type": "invoice",
+  "supplier": "company:agrieuro",
+  "date": "2022-09-23",
+  "number": "28633/2022DE",
+  "customer_number": null,
+  "category": "garten-baustoffe",
+  "object": "weingaerten-8",
+  "project": "Versandadresse: Monika Bernas, Vorderer Berg 20, 73035 Göppingen (Rechnungsempfänger: Sachindra Suri, Bestellung Nr. 1958160 vom 21.09.2022)",
+  "description": "Rechnung von AgriEuro (Italien) über eine rückentragbare Multifunktions-Motorsense Attila ADG 35 HC-Z (Honda GX 35) sowie Schutzhelm, Mähfaden und Schutzgamaschen. Bestellnummer 1958160 vom 21.09.2022, Zahlung per Banküberweisung, versandkostenfrei. Preise inkl. 19 % deutscher MwSt.",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "K503940 Multifunktions Motorsense mit Hochentaster + Heckenschere Attila ADG 35 HC-Z - Honda GX 35",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 568.33,
+      "total_price": 568.33,
+      "ref": "material:attila-adg-35-hc-z-multifunktions-motorsense-k503940"
+    },
+    {
+      "position": "2",
+      "description": "6360 Professioneller Schutzhelm mit Mützenschirm und Schutzkopfhörer",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 36.1,
+      "total_price": 36.1,
+      "ref": "material:agrieuro-schutzhelm-mit-schutzkopfhoerer-6360"
+    },
+    {
+      "position": "3",
+      "description": "7694 Duraflex Faden für Motorsense Ø 3,3 mm - 46 Meter - Querschnitt: rund",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 12.05,
+      "total_price": 12.05,
+      "ref": "material:agrieuro-duraflex-maehfaden-3-3mm-46m-7694"
+    },
+    {
+      "position": "4",
+      "description": "3112 Schutzgamaschen für Motorsense, Freischneider",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 11.11,
+      "total_price": 11.11,
+      "ref": "material:agrieuro-schutzgamaschen-motorsense-3112"
+    },
+    {
+      "position": "5",
+      "description": "Versandkosten",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 0.0,
+      "total_price": 0.0
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 527.39,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 527.39,
+  "vat_rate": 19,
+  "vat_amount": 100.2,
+  "total_gross": 627.59,
+  "currency": "EUR",
+  "pdf": null,
+  "original_filename": "2022-09-23 Rechnung AgriEuro Motorsense #1958160.pdf"
+}

@@ -55,6 +55,7 @@ catalog/imported_purchases/
 !code/weingaerten_web/static/*
 !start.cmd
 !scripts/*.py
+!scripts/weingaerten_service.cs
 /catalog/imported_purchases
 /catalog/imported_documents
 /catalog/imported_material

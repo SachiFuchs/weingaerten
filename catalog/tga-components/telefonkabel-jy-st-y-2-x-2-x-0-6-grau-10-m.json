@@ -13,6 +13,14 @@
   "imported_from": [
     "ean-4008297714767_telefonkabel-jy-st-y-2-x-2-x-0-6-grau-10-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.37,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7625379",
+      "raw": "Gewicht: 370 g"
+    }
+  },
   "product": {
     "manufacturer": "company:rev-ritter",
     "model": "Telefonkabel JY(ST)Y 2 x 2 x 0,6 Grau 10 m",
@@ -54,5 +62,8 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "4008297714767_1.webp"
+  ]
 }

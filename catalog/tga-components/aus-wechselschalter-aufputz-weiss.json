@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-4007872286002_aus-wechselschalter-aufputz-weiss"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.08,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1698059",
+      "raw": "Gewicht: 80 g"
+    },
+    "height": {
+      "value": 0.063,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1698059",
+      "raw": "Höhe: 6,3 cm"
+    },
+    "width": {
+      "value": 0.063,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1698059",
+      "raw": "Breite: 6,3 cm"
+    },
+    "depth": {
+      "value": 0.031,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1698059",
+      "raw": "Tiefe: 3,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Aus-/Wechselschalter Aufputz Weiß",
@@ -54,5 +80,8 @@
     "accepts": [
       "L"
     ]
-  }
+  },
+  "photos": [
+    "4007872286002_1.webp"
+  ]
 }

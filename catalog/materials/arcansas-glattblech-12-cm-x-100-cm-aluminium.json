@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-8013237154035_arcansas-glattblech-12-cm-x-100-cm-aluminium"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.28,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4498218",
+      "raw": "Gewicht: 280 g"
+    },
+    "height": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4498218",
+      "raw": "Höhe: 12,0 cm"
+    },
+    "width": {
+      "value": 1.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4498218",
+      "raw": "Breite: 100,0 cm"
+    },
+    "depth": {
+      "value": 0.001,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4498218",
+      "raw": "Tiefe: 1 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:arcansas-profili",
     "model": "Arcansas Glattblech 12 cm x 100 cm Aluminium",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "8013237154035_1.webp"
+  ]
 }

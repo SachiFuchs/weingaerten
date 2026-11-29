@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4001244770373_alpinaweiss-wandfarbe-das-original-weiss-matt-11-l"
   ],
+  "properties": {
+    "weight": {
+      "value": 16.1,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7862253",
+      "raw": "Gewicht: 16,1 kg"
+    },
+    "height": {
+      "value": 0.239,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7862253",
+      "raw": "Höhe: 23,9 cm"
+    },
+    "width": {
+      "value": 0.344,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7862253",
+      "raw": "Breite: 34,4 cm"
+    },
+    "depth": {
+      "value": 0.264,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7862253",
+      "raw": "Tiefe: 26,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:alpina-farben",
     "model": "Alpinaweiß Wandfarbe Das Original Weiß Matt 11 l",
@@ -49,5 +75,9 @@
     "color": "#F2F2EE",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4001244770373_1.webp",
+    "4001244770373_2.webp"
+  ]
 }

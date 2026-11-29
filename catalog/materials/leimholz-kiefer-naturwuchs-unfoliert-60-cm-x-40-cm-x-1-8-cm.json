@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014620516_leimholz-kiefer-naturwuchs-unfoliert-60-cm-x-40-cm-x-1-8-cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 2.2,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7454473",
+      "raw": "Gewicht: 2,20 kg"
+    },
+    "height": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7454473",
+      "raw": "Höhe: 1,8 cm"
+    },
+    "width": {
+      "value": 0.4,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7454473",
+      "raw": "Breite: 40,0 cm"
+    },
+    "depth": {
+      "value": 0.6,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7454473",
+      "raw": "Tiefe: 60,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Leimholz Kiefer Naturwuchs unfoliert 60 cm x 40 cm x 1,8 cm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014620516_1.webp"
+  ]
 }

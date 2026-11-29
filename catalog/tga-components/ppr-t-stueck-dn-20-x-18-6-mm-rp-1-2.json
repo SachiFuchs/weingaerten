@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007874149268_ppr-t-stueck-dn-20-x-18-6-mm-rp-1-2"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.09,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4135620",
+      "raw": "Gewicht: 90 g"
+    },
+    "height": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4135620",
+      "raw": "Höhe: 6,0 cm"
+    },
+    "width": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4135620",
+      "raw": "Breite: 3,0 cm"
+    },
+    "depth": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4135620",
+      "raw": "Tiefe: 5,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "PPR-T-Stück DN 20 x 18,6 mm (Rp 1/2)",
@@ -68,5 +94,8 @@
         "gender": "socket"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874149268_1.webp"
+  ]
 }

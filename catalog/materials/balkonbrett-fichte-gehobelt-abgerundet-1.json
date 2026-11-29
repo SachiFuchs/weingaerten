@@ -8,6 +8,86 @@
   "imported_from": [
     "hornbach-6100361_balkonbrett-fichte-gehobelt-abgerundet-1"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Balkongeländer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Anwendungsbereich: Balkongeländer"
+    },
+    "material": {
+      "value": "Holz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Material: Holz"
+    },
+    "material_spec": {
+      "value": "Fichte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Materialspezifizierung: Fichte"
+    },
+    "surface": {
+      "value": "Gehobelt, -",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Gehobelt, -"
+    },
+    "width": {
+      "value": 0.13,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Breite: 130 mm"
+    },
+    "thickness": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Stärke: 18 mm"
+    },
+    "length": {
+      "value": 1.18,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Länge: 1.180 mm"
+    },
+    "article_type": {
+      "value": "Brett",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Artikeltyp: Brett"
+    },
+    "design": {
+      "value": "Balkonbrett, Balkonelement",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Ausführung: Balkonbrett, Balkonelement"
+    },
+    "rooms": {
+      "value": "Balkon, Garten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "Räume: Balkon, Garten"
+    },
+    "short_article_no": {
+      "value": "YPTJ",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "AKN (Artikelkurznummer): YPTJ"
+    },
+    "ean_codes": {
+      "value": "4005985823404, 4007622047419",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/balkonbrett-fichte-gehobelt-abgerundet-1180-x-130-x-18-mm/6100361/",
+      "raw": "EAN: 4005985823404, 4007622047419"
+    }
+  },
   "product": {
     "model": "Balkonbrett Fichte gehobelt abgerundet 1180 x 130 x 18 mm",
     "article_no": "6100361",

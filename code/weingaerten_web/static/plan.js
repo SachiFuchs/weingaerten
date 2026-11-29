@@ -202,7 +202,7 @@ function drawPanel(pr){panel.textContent='';
    box.append(field('Name',nm),field('Fläche',h('span',{text:num(parea(r.polygon).toFixed(2))+' m² · '+r.polygon.length+' Ecken'})),
     field('Umriss cm',h('span',{text:num(Math.round((Math.max(...xs)-Math.min(...xs))*100))+' × '+num(Math.round((Math.max(...ys)-Math.min(...ys))*100))})),
     h('p',{class:'note',text:'Ecken (Kreise) und Kanten (Quadrate) ziehen; sie rasten an den Wandinnenseiten ein. Doppelklick auf eine Kante teilt sie – die zweite Hälfte ziehen ergibt einen Versprung. Gerade gezogene Versprünge verschwinden wieder. Beläge, Nummer und Nutzung: Seite Räume.'}),
-    h('a',{href:'/raeume?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(r.id),text:'Raum auf der Seite Räume öffnen'}),h('div',{style:'height:.5rem'}),
+    h('a',{href:'/raeume?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(r.id),text:'Raum auf der Seite Räume öffnen',onclick:()=>PlanNav.push('Grundriss')}),h('div',{style:'height:.5rem'}),
     h('button',{class:'btn2',text:'Raum löschen',onclick:()=>{if(!confirm('Raum '+r.id+' löschen?'))return;rooms.splice(rooms.indexOf(r),1);if(saved.rooms.some(x=>x.id===r.id))roomDel.add(r.id);mark('room:'+r.id,'Raum '+r.id+' gelöscht');pick=null;render()}}));
    panel.appendChild(box)}}
  const pb=h('div',{class:'wpanel'});const hard=pr.filter(p=>!p.soft),soft=pr.filter(p=>p.soft);const oe=openEnds();const ends=oe.filter(e=>!e.c&&!e.free).length,frees=oe.filter(e=>e.free).length;
@@ -237,4 +237,5 @@ btn.onclick=()=>{location.hash='edit';startEdit()};
  cb.checked=localStorage.getItem(key)!=='0';cb.onchange=apply;apply()});
 if(location.hash&&location.hash!=='#')startEdit();
 const tm=sessionStorage.getItem('weingaerten.toast');if(tm){sessionStorage.removeItem('weingaerten.toast');toast(tm)}
+PlanNav.bind(document.getElementById('planback'),()=>!changes.size||confirm('Änderungen verwerfen?'));
 window.addEventListener('beforeunload',ev=>{if(changes.size&&area.style.display!=='none'){ev.preventDefault();ev.returnValue=''}});

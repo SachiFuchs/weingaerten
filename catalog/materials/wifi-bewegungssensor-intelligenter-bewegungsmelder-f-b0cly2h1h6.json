@@ -1,0 +1,32 @@
+{
+  "id": "wifi-bewegungssensor-intelligenter-bewegungsmelder-f-b0cly2h1h6",
+  "name": "WiFi Bewegungssensor, intelligenter Bewegungsmelder für die Heimsicherheit",
+  "category": "Elektro/Elektronik",
+  "description": "WiFi Bewegungssensor, intelligenter Bewegungsmelder für die Heimsicherheit, drahtloser Bewegungssensor mit Fernüberwachungs App, Sprachbefehl kompatibel mit Alexa. 1 Pack",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "WiFi Bewegungssensor, intelligenter Bewegungsmelder für die Heimsicherheit",
+    "article_no": "B0CLY2H1H6",
+    "url": "https://www.amazon.de/dp/B0CLY2H1H6?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 13.59,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-20",
+        "source": "Auftragsbestätigung 028-8708710-6125910, Pos. 1, je Stk",
+        "document": "document:2025-12-20-amazon-028-8708710-6125910-wifi-bewegungssensor-intelligent"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0CLY2H1H6_1.jpg"
+  ]
+}

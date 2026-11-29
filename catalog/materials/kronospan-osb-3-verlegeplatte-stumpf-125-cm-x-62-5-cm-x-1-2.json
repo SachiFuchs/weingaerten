@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-8591000133772_kronospan-osb-3-verlegeplatte-stumpf-125-cm-x-62-5-cm-x-1-2"
   ],
+  "properties": {
+    "weight": {
+      "value": 5.4,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2572014",
+      "raw": "Gewicht: 5,4 kg"
+    },
+    "height": {
+      "value": 0.012,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2572014",
+      "raw": "Höhe: 1,2 cm"
+    },
+    "width": {
+      "value": 1.25,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2572014",
+      "raw": "Breite: 125,0 cm"
+    },
+    "depth": {
+      "value": 0.625,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2572014",
+      "raw": "Tiefe: 62,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rudolf-laier",
     "model": "Kronospan OSB-3-Verlegeplatte Stumpf 125 cm x 62,5 cm x 1,2 cm",
@@ -49,5 +75,10 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "8591000133772_1.webp",
+    "8591000133772_2.webp",
+    "8591000133772_3.webp"
+  ]
 }

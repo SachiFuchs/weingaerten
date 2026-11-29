@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002908102882_terrassendiele-douglasie-2-8-x-14-5-x-200cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 4.1,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7239858",
+      "raw": "Gewicht: 4,10 kg"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7239858",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.145,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7239858",
+      "raw": "Breite: 14,5 cm"
+    },
+    "depth": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7239858",
+      "raw": "Tiefe: 2,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rettenmeier-holzindustrie-ramstein",
     "model": "Terrassendiele Douglasie 2,8 x 14,5 x 200cm",
@@ -57,5 +83,10 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4002908102882_1.webp",
+    "4002908102882_2.webp",
+    "4002908102882_3.webp"
+  ]
 }

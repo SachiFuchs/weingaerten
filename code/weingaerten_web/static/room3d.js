@@ -18,25 +18,29 @@ window.Room3d=(function(){
  // ceiling holes: shaft rects shrunk by 2 mm so they stay strictly inside the ceiling outline
  function ceilingHoles(H,ref,poly){return shaftRects(H,ref,'ceiling').map(([x,y,w,h])=>quad([x+0.002,y+0.002,w-0.004,h-0.004]))
   .filter(q=>q.every(p=>inside(p,poly)))}
- function mat(T,color,op){return new T.MeshStandardMaterial({color,roughness:0.8,transparent:op<1,opacity:op})}
- function floorCovering(T,group,pick,prism,s,room,c,col,op){const zones=room.coverings.filter(x=>x.surface==='floor'&&x.scope==='zone').flatMap(x=>x.rects);
+ function mat(T,color,op,roughness,tex){const r=roughness!=null?roughness:0.8;
+  return tex?new T.MeshStandardMaterial({color:'#ffffff',map:tex,roughness:r,transparent:op<1,opacity:op})
+   :new T.MeshStandardMaterial({color,roughness:r,transparent:op<1,opacity:op})}
+ function floorCovering(T,group,pick,prism,s,room,c,opt,op){const zones=room.coverings.filter(x=>x.surface==='floor'&&x.scope==='zone').flatMap(x=>x.rects);
   const rects=minus(c.scope==='room'?minus(room.rects,zones):c.rects,shaftRects(H0,s.ref,'floor'));
-  c.layers.forEach((l,i)=>rects.forEach(r=>{const m=new T.Mesh(prism(quad(r),c.z0+l.offset,l.thickness),mat(T,l.color||col(l.material),op));
-   m.receiveShadow=true;m.userData={kind:'cov_floor',s,room,c,l,i};group.add(m);pick.push(m)}))}
- function wallCovering(T,group,pick,prism,s,room,c,col,op){c.segments.forEach(g=>{const wall=s.walls.find(w=>w.id===g.wall);if(!wall)return;
+  c.layers.forEach((l,i)=>{const tex=opt.texOf?opt.texOf(l.material):null,ro=opt.rough?opt.rough(l.material):0.8;
+   rects.forEach(r=>{const m=new T.Mesh(prism(quad(r),c.z0+l.offset,l.thickness),mat(T,l.color||opt.col(l.material),op,ro,tex));
+    m.receiveShadow=true;m.userData={kind:'cov_floor',s,room,c,l,i};group.add(m);pick.push(m)})})}
+ function wallCovering(T,group,pick,prism,s,room,c,opt,op){c.segments.forEach(g=>{const wall=s.walls.find(w=>w.id===g.wall);if(!wall)return;
   const [a,b]=g.line,L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(L<1e-6)return;const d=[(b[0]-a[0])/L,(b[1]-a[1])/L];
   // the covering lies on the room side of the face line
   const mid=[(a[0]+b[0])/2,(a[1]+b[1])/2];let n=[-d[1],d[0]];if(!inside([mid[0]+n[0]*0.05,mid[1]+n[1]*0.05],room.polygon))n=[d[1],-d[0]];
   const holes=(wall.openings||[]).filter(o=>g.openings.includes(o.id)).map(o=>[o.rough.u0,o.rough.zb,o.rough.u1-o.rough.u0,o.rough.zt-o.rough.zb]);
   const pieces=minus([[g.u0,g.z0,g.u1-g.u0,g.z1-g.z0]],holes);const P=u=>[a[0]+d[0]*(u-g.u0),a[1]+d[1]*(u-g.u0)];
-  c.layers.forEach((l,i)=>pieces.forEach(([u,z,w,h])=>{const p0=P(u),p1=P(u+w),t0=l.offset,t1=l.offset+l.thickness;
-   const fp=[[p0[0]+n[0]*t0,p0[1]+n[1]*t0],[p1[0]+n[0]*t0,p1[1]+n[1]*t0],[p1[0]+n[0]*t1,p1[1]+n[1]*t1],[p0[0]+n[0]*t1,p0[1]+n[1]*t1]];
-   const m=new T.Mesh(prism(fp,s.elevation+z,h),mat(T,l.color||col(l.material),op));m.castShadow=op===1;m.receiveShadow=true;
-   m.userData={kind:'cov_wall',s,room,c,l,i};group.add(m);pick.push(m)}))})}
+  c.layers.forEach((l,i)=>{const tex=opt.texOf?opt.texOf(l.material):null,ro=opt.rough?opt.rough(l.material):0.8;
+   pieces.forEach(([u,z,w,h])=>{const p0=P(u),p1=P(u+w),t0=l.offset,t1=l.offset+l.thickness;
+    const fp=[[p0[0]+n[0]*t0,p0[1]+n[1]*t0],[p1[0]+n[0]*t0,p1[1]+n[1]*t0],[p1[0]+n[0]*t1,p1[1]+n[1]*t1],[p0[0]+n[0]*t1,p0[1]+n[1]*t1]];
+    const m=new T.Mesh(prism(fp,s.elevation+z,h),mat(T,l.color||opt.col(l.material),op,ro,tex));m.castShadow=op===1;m.receiveShadow=true;
+    m.userData={kind:'cov_wall',s,room,c,l,i};group.add(m);pick.push(m)})})})}
  let H0=null;
- function build(T,group,pick,H,prism,shown,opt){H0=H;const col=opt.col,op=opt.transparent?0.3:1;
+ function build(T,group,pick,H,prism,shown,opt){H0=H;const op=opt.transparent?0.3:1;
   if(opt.coverings)(H.storeys||[]).filter(s=>shown(s.id)).forEach(s=>s.rooms.forEach(room=>(room.coverings||[]).forEach(c=>{
-   if(c.surface==='floor')floorCovering(T,group,pick,prism,s,room,c,col,op);else wallCovering(T,group,pick,prism,s,room,c,col,op)})));
+   if(c.surface==='floor')floorCovering(T,group,pick,prism,s,room,c,opt,op);else wallCovering(T,group,pick,prism,s,room,c,opt,op)})));
   if(opt.shafts){const el={};(H.storeys||[]).forEach(s=>el['storey:'+s.id]=s);
    (H.shafts||[]).forEach(sh=>{const top=el[sh.from_storey],bottom=el[sh.to_storey];if(!top||!bottom||!(shown(top.id)||shown(bottom.id)))return;
     const z0=bottom.elevation,z1=top.elevation+0.3;sh.rects.forEach(r=>{const m=new T.Mesh(prism(quad(r),z0,z1-z0),new T.MeshStandardMaterial({color:SHAFT_COLOR,transparent:true,opacity:0.3,depthWrite:false}));

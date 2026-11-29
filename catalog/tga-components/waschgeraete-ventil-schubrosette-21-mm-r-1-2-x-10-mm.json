@@ -11,6 +11,14 @@
   "imported_from": [
     "ean-4006596195096_waschgeraete-ventil-schubrosette-21-mm-r-1-2-x-10-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.1,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/6752802",
+      "raw": "Gewicht: 100 g"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Waschgeräte-Ventil Schubrosette 21 mm (R 1/2) x 10 mm",
@@ -51,5 +59,9 @@
         "source": "Kassenbon 2026-05-30, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4006596195096_1.webp",
+    "4006596195096_2.webp"
+  ]
 }

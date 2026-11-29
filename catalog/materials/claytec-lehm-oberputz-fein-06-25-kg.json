@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4042356101136_claytec-lehm-oberputz-fein-06-25-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 25.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3554821",
+      "raw": "Gewicht: 25,0 kg"
+    },
+    "height": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3554821",
+      "raw": "Höhe: 12,0 cm"
+    },
+    "width": {
+      "value": 0.55,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3554821",
+      "raw": "Breite: 55,0 cm"
+    },
+    "depth": {
+      "value": 0.28,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3554821",
+      "raw": "Tiefe: 28,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rudolf-laier",
     "model": "Claytec Lehm Oberputz Fein 06 25 kg",
@@ -58,5 +84,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4042356101136_1.webp"
+  ]
 }

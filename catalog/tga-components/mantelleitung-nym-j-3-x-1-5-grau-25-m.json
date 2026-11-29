@@ -13,6 +13,32 @@
   "imported_from": [
     "ean-4008297717072_mantelleitung-nym-j-3-x-1-5-grau-25-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 2.75,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7619059",
+      "raw": "Gewicht: 2,75 kg"
+    },
+    "height": {
+      "value": 0.075,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7619059",
+      "raw": "Höhe: 7,5 cm"
+    },
+    "width": {
+      "value": 0.235,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7619059",
+      "raw": "Breite: 23,5 cm"
+    },
+    "depth": {
+      "value": 0.235,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7619059",
+      "raw": "Tiefe: 23,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:emskabel",
     "model": "Mantelleitung NYM-J 3 x 1,5 Grau 25 m",
@@ -69,5 +95,8 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "4008297717072_1.webp"
+  ]
 }

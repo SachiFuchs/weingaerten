@@ -33,6 +33,7 @@ class ElementCounter:
         counts["heating_circuits"] = sum(len(s["heating"]["circuits"]) for s in storeys if s.get("heating"))
         counts["wall_heating_circuits"] = sum(len(s["wall_heating"]["circuits"]) for s in storeys if s.get("wall_heating"))
         counts["light_wells"] = sum(len(s.get("light_wells") or []) for s in storeys)
+        counts["railings"] = sum(len(s.get("railings") or []) for s in storeys)
         counts["facade_parts"] = sum(len(s["facade"]["parts"]) for s in storeys if s.get("facade"))
         counts["linings"] = sum(len(s.get("linings") or []) for s in storeys)
         counts["coverings"] = sum(len(r.get("coverings") or []) for s in storeys for r in s["rooms"])

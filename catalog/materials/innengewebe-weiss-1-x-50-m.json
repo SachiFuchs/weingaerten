@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005756004728_innengewebe-weiss-1-x-50-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 3.65,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8369621",
+      "raw": "Gewicht: 3,65 kg"
+    },
+    "height": {
+      "value": 0.18,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8369621",
+      "raw": "Höhe: 18,0 cm"
+    },
+    "width": {
+      "value": 0.18,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8369621",
+      "raw": "Breite: 18,0 cm"
+    },
+    "depth": {
+      "value": 1.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8369621",
+      "raw": "Tiefe: 100,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:baufas",
     "model": "Innengewebe Weiß 1 x 50 m",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4005756004728_1.webp"
+  ]
 }

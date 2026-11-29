@@ -1,0 +1,44 @@
+{
+  "id": "2025-02-04-agrieuro-2535-2025de-akku-astkettensaege-worx",
+  "name": "AgriEuro 2535/2025DE – Akku-Astkettensäge WORX WG385E NITRO",
+  "doc_type": "invoice",
+  "supplier": "company:agrieuro",
+  "date": "2025-02-04",
+  "number": "2535/2025DE",
+  "customer_number": null,
+  "category": "garten-baustoffe",
+  "object": "weingaerten-8",
+  "project": "Versandadresse: Monika Bernas, Vorderer Berg 20, 73035 Göppingen (Rechnungsempfänger: Sachindra Suri, Bestellung Nr. 3089093 vom 02.02.2025)",
+  "description": "Rechnung von AgriEuro (Italien) über eine elektrische Akku-Astkettensäge WORX WG385E NITRO 2x20V/4Ah. Bestellnummer 3089093 vom 02.02.2025, versandkostenfrei. Preise inkl. 19 % deutscher MwSt.",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "K603591 Elektrische Akku-Astkettensäge WORX WG385E NITRO - 2x20V/4Ah",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 313.99,
+      "total_price": 313.99,
+      "ref": "material:worx-wg385e-nitro-akku-astkettensaege-k603591"
+    },
+    {
+      "position": "2",
+      "description": "Versandkosten",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 0.0,
+      "total_price": 0.0
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 263.86,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 263.86,
+  "vat_rate": 19,
+  "vat_amount": 50.13,
+  "total_gross": 313.99,
+  "currency": "EUR",
+  "pdf": null,
+  "original_filename": "2025-02-07 Rechnung agriEuro Motorsaege.pdf"
+}

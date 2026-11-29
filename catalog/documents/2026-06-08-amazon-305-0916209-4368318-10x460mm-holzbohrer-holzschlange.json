@@ -1,0 +1,34 @@
+{
+  "id": "2026-06-08-amazon-305-0916209-4368318-10x460mm-holzbohrer-holzschlange",
+  "name": "Amazon 305-0916209-4368318 – 10x460mm Holzbohrer Holzschlangenbohrer für Weic",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2026-06-08",
+  "number": "305-0916209-4368318",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 305-0916209-4368318 vom 2026-06-08 (Gesamtbetrag 13.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "10x460mm Holzbohrer Holzschlangenbohrer für Weichholz, Hartholz mit Zentrierspitze und E 6.35 Schaft (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 13.99,
+      "total_price": 13.99,
+      "ref": "material:10x460mm-holzbohrer-holzschlangenbohrer-fuer-weichho-b0dwx93swd"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 11.76,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 11.76,
+  "vat_rate": 19.0,
+  "vat_amount": 2.23,
+  "total_gross": 13.99,
+  "currency": "EUR",
+  "pdf": null
+}

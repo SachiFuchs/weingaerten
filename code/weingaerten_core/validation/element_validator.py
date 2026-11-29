@@ -8,7 +8,9 @@ from .class_validator import ClassValidator
 from .component_validator import ComponentValidator
 from .connection_validator import ConnectionValidator
 from .document_validator import DocumentValidator
+from .install_port_validator import InstallPortValidator
 from .product_validator import ProductValidator
+from .property_validator import PropertyValidator
 from .schema_validator import SchemaValidator
 from .tga_tree_validator import TgaTreeValidator
 
@@ -36,6 +38,8 @@ class ElementValidator:
         schema = self._model["schemas"].get(element_type)
         if schema:
             errors += ["%s: %s" % (where, text) for where, text in SchemaValidator(schema).check(element, ref)]
+        if element_type in ("material", "component", "tga-component"):
+            errors += PropertyValidator(self._model).errors(element)
         if element_type == "assembly":
             errors += self._assembly_errors(element)
         elif element_type == "class":
@@ -44,6 +48,7 @@ class ElementValidator:
             errors += ComponentValidator(self._model).errors(element)
         elif element_type == "material":
             errors += ProductValidator(self._model).errors(element)
+            errors += self._material_errors(element)
         elif element_type == "company":
             errors += self._company_errors(element)
         elif element_type == "document":
@@ -60,6 +65,7 @@ class ElementValidator:
                 return errors + TgaAssembly(tga).errors(element) + ProductValidator(self._model).errors(element)
             errors += TgaTreeValidator.install_errors(element)
             errors += ConnectionValidator(self._model).errors(ref, element)
+            errors += InstallPortValidator(self._model).errors(ref, element)
             material = element.get("catalog_material")
             if material is not None and not (isinstance(material, str) and material.startswith("material:")
                                              and material in self._model["elements"]):
@@ -82,6 +88,16 @@ class ElementValidator:
             if isinstance(layer, dict) and not ClassValidator.is_material(self._model, layer.get("material")):
                 errors.append("layers[%d]: unbekannt: %s" % (i, layer.get("material")))
         return errors
+
+    @staticmethod
+    def _material_errors(element: Dict[str, Any]) -> List[str]:
+        """Validate material-specific references such as `appearance.texture.photo`."""
+        texture = (element.get("appearance") or {}).get("texture")
+        if isinstance(texture, dict) and texture.get("photo"):
+            photos = element.get("photos") or []
+            if texture["photo"] not in photos:
+                return ["appearance.texture.photo: Foto nicht in photos des Materials"]
+        return []
 
     @staticmethod
     def _company_errors(element: Dict[str, Any]) -> List[str]:

@@ -11,6 +11,14 @@
   "imported_from": [
     "ean-4006596151160_hahnverlaengerung-24-1-mm-rp-3-4-x-26-4-mm-r-3-4-messing-30"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.108,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7403959",
+      "raw": "Gewicht: 108 g"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Hahnverlängerung 24,1 mm (Rp 3/4) x 26,4 mm (R 3/4) Messing 30 mm",
@@ -35,5 +43,10 @@
         "source": "Kassenbon 2026-07-25, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4006596151160_1.webp",
+    "4006596151160_2.webp",
+    "4006596151160_3.webp"
+  ]
 }

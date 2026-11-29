@@ -1,0 +1,25 @@
+{
+  "id": "el-dose-rohr-v",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 4.55,
+  "z": 1.03,
+  "depth": 0.02,
+  "rot": {
+    "plane": 270,
+    "turn": 90
+  },
+  "length": 0.39,
+  "connections": {
+    "a": "el-dose-kueche.bottom",
+    "b": "el-dose-bogen-1.b"
+  },
+  "system": "electrical-kueche",
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "circuit": "Küche",
+  "estimated": true
+}

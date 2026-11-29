@@ -20,6 +20,8 @@ WIDE_MAIN = ('<style>main{max-width:none;padding:0}'
              '#view3d{flex:1;min-width:320px;padding:2rem}'
              '.opt3d{display:inline-block;vertical-align:top;border:1px solid #ccc;margin:0 .6rem .6rem 0;padding:.2rem .7rem .4rem}'
              '.opt3d legend{font-size:.85em;color:#666;padding:0 .3rem}.opt3d label{margin-right:.6rem;white-space:nowrap}'
+             '.opt3d button{margin-left:.4rem;padding:.15rem .5rem;cursor:pointer}'
+             '.opt3d button.saved{background:#E8F5E9;border:1px solid #2E7D32;color:#2E7D32}'
              '#split3d{flex:none;width:16px;align-self:stretch;cursor:col-resize;background:#E0E0E0;display:none}'
              '#detailtoggle{position:sticky;top:45vh;width:16px;padding:8px 0;border:0;background:#1C69D4;color:#fff;'
              'font-size:11px;line-height:1.1;cursor:pointer;white-space:normal;word-break:break-all}'
@@ -29,12 +31,25 @@ WIDE_MAIN = ('<style>main{max-width:none;padding:0}'
              '.box3d{flex:1;min-width:0;border:1px solid #ccc;padding:.3rem .8rem}'
              '.box3d summary{cursor:pointer;font-weight:bold;padding:.2rem 0}'
              '.box3d table{border-collapse:collapse}.box3d td{padding:.15rem .8rem .15rem 0;vertical-align:top}'
+             '#hud3d{position:absolute;right:18px;bottom:20px;pointer-events:none;z-index:5;background:rgba(255,255,255,.9);'
+             'border:1px solid #cbd5e1;border-radius:8px;padding:6px 8px 4px;box-shadow:0 2px 8px rgba(0,0,0,.14);'
+             'opacity:0;transition:opacity .12s ease;text-align:center}'
+             '#hud3d.on{opacity:1}#hud3d svg{display:block;width:96px;height:112px}'
+             '#hud3d .hudlbl{font-size:11px;color:#334155;margin-top:2px;font-weight:600}'
+             '#hud3d .arr{opacity:.38;transition:opacity .08s,filter .08s}'
+             '#hud3d .arr.hi{opacity:1;filter:drop-shadow(0 0 2.5px rgba(229,57,0,.75))}'
+             '#hud3d .arr.hi .shaft{stroke:#D84315;fill:none}#hud3d .arr.hi .head{stroke:#D84315;fill:#FF5722}'
+             '#hud3d .arr.hi text{fill:#B71C1C;font-weight:700}'
+             '#hud3d .wheel.hi{fill:#1C69D4;stroke:#0B3D91;stroke-width:1.8;filter:drop-shadow(0 0 2.5px rgba(28,105,212,.8))}'
              '#tip.live{pointer-events:auto}.tiplinks a{display:inline-block;margin:4px 8px 0 0;color:#1C69D4;cursor:pointer}</style>')
 # user guide of the 3D view (expandable box right of the legend)
-GUIDE_ROWS = (("Linke Maustaste ziehen", "drehen"), ("Rechte Maustaste ziehen", "verschieben (seitlich / hoch / runter)"),
-              ("Mausrad", "zoomen, jede Raste ±10 %"),
-              ("Strg + Mausrad", "vorwärts / rückwärts in Blickrichtung, 0,5 m je Raste, ohne Zoom"),
-              ("Alt + linke Maustaste ziehen", "umschauen: um die eigene Position drehen"),
+GUIDE_ROWS = (("Linke Maustaste ziehen", "bewegen (rechts / links / hoch / runter)"),
+              ("Mausrad (oder links + Rad)", "vorwärts / rückwärts in Blickrichtung (0,5 m je Raste)"),
+              ("Rechte Maustaste ziehen", "umschauen: Kopf drehen (rechts / links / hoch / runter)"),
+              ("Rechte Maustaste + Mausrad", "Ansicht zoomen (+ / −, optischer Zoom)"),
+              ("Beide Maustasten ziehen", "um das Haus / den Fokuspunkt drehen (rechts / links / hoch / runter)"),
+              ("Ansicht zurücksetzen / Pos1 / R", "Kamera, Zoom und Stockwerke auf Standardansicht zurücksetzen"),
+              ("Als Standard speichern / Werksstandard", "Aktuelle Sicht inkl. Stockwerke-Einstellungen als Standardansicht speichern bzw. Werksstandard wiederherstellen"),
               ("Maus über Objekt", "Hinweisfeld; kurz stehen lassen = Feld friert ein, Links klickbar"),
               ("Link im Hinweisfeld", "öffnet das Objekt im Detailfenster rechts"),
               ("Doppelklick auf Fenster / Tür", "öffnet das Bauteil im Katalog"),
@@ -64,7 +79,7 @@ class Haus3dPage:
         house = context.house_or_none()
         if house is None:
             return context.core_missing_page(TITLE, URL, TITLE)
-        body = ['<div id="row3d"><div id="view3d"><h1>Haus 3D</h1><p class="sub">Maus: drehen (links ziehen), verschieben (rechts), zoomen (Rad), vorwärts/rückwärts (Strg + Rad), umschauen (Alt + links ziehen) – '
+        body = ['<div id="row3d"><div id="view3d"><h1>Haus 3D</h1><p class="sub">Maus: bewegen (links ziehen / Rad), umschauen &amp; zoomen (rechts ziehen / rechts + Rad), ums Haus drehen (beide Tasten ziehen) – '
                 'Höhe der Ansicht: Ecke unten rechts ziehen</p>',
                 '<div>%s%s%s</div>' % (self._storey_fieldset(house), self._technik_fieldset(house), self._details_fieldset())]
         if not self._libraries_present():
@@ -88,6 +103,7 @@ class Haus3dPage:
         body.append('<script>%s</script>' % context.assets.text("parts3d.js"))
         body.append('<script>%s</script>' % context.assets.text("room3d.js"))
         body.append('<script>%s</script>' % context.assets.text("wallheat3d.js"))
+        body.append('<script>%s</script>' % context.assets.text("railing3d.js"))
         body.append('<script type="module">%s</script>' % context.assets.text("haus3d.js"))
         return context.model_page(TITLE, URL, "".join(body), house, IMPORT_MAP + WIDE_MAIN)
 
@@ -139,7 +155,10 @@ class Haus3dPage:
         return ('<fieldset class="opt3d"><legend>Details</legend>'
                 '<label><input type="checkbox" id="transp3d"> transparent</label>'
                 '<label><input type="checkbox" id="beschr3d"> Beschriftungen</label>'
-                '<label><input type="checkbox" id="details3d"> Details</label></fieldset>')
+                '<label><input type="checkbox" id="details3d"> Details</label>'
+                '<button type="button" id="reset3d" title="Kamera, Zoom und Stockwerke auf Standardansicht zurücksetzen (Pos1 / R)">Ansicht zurücksetzen</button>'
+                '<button type="button" id="savedef3d" title="Aktuelle Kamera-Ansicht inkl. Stockwerke-Einstellungen als neue Standardansicht speichern">Als Standard speichern</button>'
+                '<button type="button" id="cleardef3d" title="Gespeicherte Standardansicht löschen und auf ursprüngliche Werksansicht zurücksetzen" hidden>Werksstandard</button></fieldset>')
 
     @staticmethod
     def _storey_boxes(house: Dict[str, Any]) -> str:

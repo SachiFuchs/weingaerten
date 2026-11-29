@@ -12,6 +12,98 @@
   "imported_from": [
     "hornbach-5628540_jung-ls-1520-ww-steckdose-alpinweiss-ls9"
   ],
+  "properties": {
+    "series": {
+      "value": "LS990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Serie: LS990"
+    },
+    "manufacturer_article_no": {
+      "value": "LS1520WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Herstellerartikelnummer: LS1520WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Schutzart: IP 20"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "width": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Breite: 70 mm"
+    },
+    "height": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Höhe: 70 mm"
+    },
+    "depth": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Tiefe: 40 mm"
+    },
+    "article_type": {
+      "value": "Steckdose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Artikeltyp: Steckdose"
+    },
+    "equipment": {
+      "value": "Steckanschluß, 1-polig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Ausstattung: Steckanschluß, 1-polig"
+    },
+    "ral_colour": {
+      "value": "9010 Reinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Entspricht RAL-Farbton: 9010 Reinweiß"
+    },
+    "disposal_notes": {
+      "value": "Bitte beachte die Hinweise zur Entsorgung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Hinweis zur Entsorgung: Bitte beachte die Hinweise zur Entsorgung"
+    },
+    "short_article_no": {
+      "value": "NTX8",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "AKN (Artikelkurznummer): NTX8"
+    },
+    "ean_codes": {
+      "value": "4011377062917",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "EAN: 4011377062917"
+    }
+  },
   "product": {
     "manufacturer": "company:jung",
     "model": "Jung LS 1520 WW Steckdose alpinweiß LS990/LS-Design",

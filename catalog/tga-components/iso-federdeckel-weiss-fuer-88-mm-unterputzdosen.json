@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4008297186205_iso-federdeckel-weiss-fuer-88-mm-unterputzdosen"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.008,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7501273",
+      "raw": "Gewicht: 8 g"
+    },
+    "height": {
+      "value": 0.088,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7501273",
+      "raw": "Höhe: 8,8 cm"
+    },
+    "width": {
+      "value": 0.088,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7501273",
+      "raw": "Breite: 8,8 cm"
+    },
+    "depth": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7501273",
+      "raw": "Tiefe: 2,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rev-ritter",
     "model": "ISO Federdeckel Weiß für Ø 88 mm Unterputzdosen",
@@ -71,5 +97,9 @@
         "source": "Kassenbon 2026-01-29, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 6×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4008297186205_1.webp",
+    "4008297186205_2.webp"
+  ]
 }

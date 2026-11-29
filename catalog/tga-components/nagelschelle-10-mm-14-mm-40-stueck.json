@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007872908157_nagelschelle-10-mm-14-mm-40-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.002,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5462031",
+      "raw": "Gewicht: 2 g"
+    },
+    "height": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5462031",
+      "raw": "Höhe: 2,3 cm"
+    },
+    "width": {
+      "value": 0.01,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5462031",
+      "raw": "Breite: 10 mm"
+    },
+    "depth": {
+      "value": 0.022,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5462031",
+      "raw": "Tiefe: 2,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Nagelschelle Ø 10 mm - Ø 14 mm 40 Stück",
@@ -47,5 +73,9 @@
         "source": "Kassenbon 2023-03-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007872908157_1.webp",
+    "4007872908157_2.webp"
+  ]
 }

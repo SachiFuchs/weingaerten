@@ -35,6 +35,10 @@ if(box){
   (w.layers||[]).forEach(l=>{const m=(materials||{})[l.material]||{},c=((m.appearance||{}).color)||'#cccccc';
    pieces(w,l.footprint).forEach(p=>{const pr=prism(p.fp,p.z0,p.z1,c);content.add(pr);content.add(new THREE.LineSegments(new THREE.EdgesGeometry(pr.geometry),new THREE.LineBasicMaterial({color:'#999',transparent:true,opacity:0.5})))})});
   const pick=[];Parts3d.build(THREE,content,pick,{parts});
+  if(window.TgaWall){const tga=TgaWall.near3d(w);
+   if(window.Waste3d&&tga.waste_water)Waste3d.build(THREE,content,pick,tga.waste_water);
+   if(window.Water3d&&tga.water_supply)Water3d.build(THREE,content,pick,tga.water_supply);
+   if(window.Electric3d&&tga.electrical)Electric3d.build(THREE,content,pick,tga.electrical)}
   pick.forEach(m=>{if(m.userData.p&&m.userData.p.id===cur&&m.userData.kind==='ip_part'){m.material=m.material.clone();m.material.emissive=new THREE.Color('#1C69D4');m.material.emissiveIntensity=0.6}});
   const chosen=parts.find(p=>p.id===cur);if(chosen){const s=['outside','left'].includes(face)?-1:1,d=[w.end[0]-w.start[0],w.end[1]-w.start[1]],l=Math.hypot(...d);
    [[[d[0]/l,d[1]/l,0],'#E53935'],[[0,0,1],'#2E7D32'],[[s*w.normal_in[0],s*w.normal_in[1],0],'#1C69D4']].forEach(([a,c])=>content.add(new THREE.ArrowHelper(v3(a).normalize(),v3(chosen.origin),0.18,c,0.04,0.025)))}

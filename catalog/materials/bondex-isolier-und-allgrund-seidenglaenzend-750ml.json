@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-5702167506658_bondex-isolier-und-allgrund-seidenglaenzend-750ml"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.618,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/6786180",
+      "raw": "Gewicht: 618 g"
+    },
+    "height": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6786180",
+      "raw": "Höhe: 12,0 cm"
+    },
+    "width": {
+      "value": 0.102,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6786180",
+      "raw": "Breite: 10,2 cm"
+    },
+    "depth": {
+      "value": 0.102,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6786180",
+      "raw": "Tiefe: 10,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:ppg-coatings",
     "model": "Bondex Isolier- und Allgrund seidenglänzend 750ml",
@@ -49,5 +75,8 @@
     "color": "#C8C2B8",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "5702167506658_1.webp"
+  ]
 }

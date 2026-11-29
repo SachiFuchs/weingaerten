@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014018276_rahmenholz-fichte-tanne-gehobelt-getrocknet-24-mm-x-94-mm-x"
   ],
+  "properties": {
+    "weight": {
+      "value": 2.03,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2795318",
+      "raw": "Gewicht: 2,03 kg"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2795318",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.094,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2795318",
+      "raw": "Breite: 9,4 cm"
+    },
+    "depth": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2795318",
+      "raw": "Tiefe: 2,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Rahmenholz Fichte/Tanne gehobelt/getrocknet 24 mm x 94 mm x 2000 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014018276_1.webp"
+  ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "songella-kraftstoffleitung-schlauchschellen-befestig-b0fnm7r37m",
+  "name": "Songella Kraftstoffleitung Schlauchschellen Befestigung Schlauch Federklemme",
+  "category": "Metall",
+  "description": "Songella Kraftstoffleitung Schlauchschellen Befestigung Schlauch Federklemme 5mm Mangan Schlauchklemme für Automobilölrohr 16 Stück Silber",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Songella Kraftstoffleitung Schlauchschellen Befestigung Schlauch Federklemme",
+    "article_no": "B0FNM7R37M",
+    "url": "https://www.amazon.de/dp/B0FNM7R37M?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 4.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-23",
+        "source": "Auftragsbestätigung 028-9631497-3221945, Pos. 1, je Stk",
+        "document": "document:2026-07-23-amazon-028-9631497-3221945-songella-kraftstoffleitung-schla"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0FNM7R37M_1.jpg"
+  ]
+}

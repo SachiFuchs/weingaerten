@@ -1,0 +1,32 @@
+{
+  "id": "wc-bogen-anschlussbogen-toilette-ablaufbogen-abfluss-b0cvnbbxnp",
+  "name": "WC Bogen Anschlussbogen Toilette Ablaufbogen Abfluss Verbindung",
+  "category": "Baustoffe",
+  "description": "WC Bogen Anschlussbogen Toilette Ablaufbogen Abfluss Verbindung Belüftungsventil normal Ø 90 mm",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "WC Bogen Anschlussbogen Toilette Ablaufbogen Abfluss Verbindung",
+    "article_no": "B0CVNBBXNP",
+    "url": "https://www.amazon.de/dp/B0CVNBBXNP?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 14.4,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-03-24",
+        "source": "Auftragsbestätigung 302-7932050-2235504, Pos. 1, je Stk",
+        "document": "document:2025-03-24-amazon-302-7932050-2235504-wc-bogen-anschlussbogen-toilette"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B0CVNBBXNP_1.jpg"
+  ]
+}

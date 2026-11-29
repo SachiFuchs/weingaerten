@@ -56,6 +56,7 @@
               "overlap":      { "type": "number", "minimum": 0, "description": "Überlappung der Reihen; Meter" },
               "bottom":       { "type": "number", "description": "Unterkante der ersten Reihe, geschosslokal; Meter" },
               "paint":        { "type": "string", "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$" },
+              "component":    { "type": "string", "pattern": "^component:[a-z0-9]+(-[a-z0-9]+)*$", "description": "Bauteil der Fassade im Katalog (Klasse z. B. class:facade-part)" },
               "estimated":    { "type": "boolean" }
             }
           }

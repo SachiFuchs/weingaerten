@@ -11,6 +11,14 @@
   "imported_from": [
     "ean-4007871303083_gewinde-kappe-14-9-mm-rp-3-8-messing-verchromt"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.016,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7404189",
+      "raw": "Gewicht: 16 g"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Gewinde-Kappe 14,9 mm (Rp 3/8) Messing Verchromt",
@@ -35,5 +43,9 @@
         "source": "Kassenbon 2025-10-11, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007871303083_1.webp",
+    "4007871303083_2.webp"
+  ]
 }

@@ -11,6 +11,140 @@
   "imported_from": [
     "hornbach-12038036_avital-brausegarnitur-nera-graphit-matt"
   ],
+  "properties": {
+    "base_colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Grundfarbe: Grau"
+    },
+    "colour": {
+      "value": "Graphit",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Farbton: Graphit"
+    },
+    "surface": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Matt"
+    },
+    "mounting": {
+      "value": "Schrauben",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Montageart: Schrauben"
+    },
+    "application": {
+      "value": "Duschwanne, Badewanne",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Anwendungsbereich: Duschwanne, Badewanne"
+    },
+    "material": {
+      "value": "Kunststoff, Metall",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Material: Kunststoff, Metall"
+    },
+    "series": {
+      "value": "NERA",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Serie: NERA"
+    },
+    "article_type": {
+      "value": "Brausegarnitur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Artikeltyp: Brausegarnitur"
+    },
+    "design": {
+      "value": "Duschstangenset",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Ausführung: Duschstangenset"
+    },
+    "shape": {
+      "value": "Rund",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Form: Rund"
+    },
+    "equipment": {
+      "value": "Brausestange, Handbrause, Brauseschlauch",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Ausstattung: Brausestange, Handbrause, Brauseschlauch"
+    },
+    "shower_rail_length": {
+      "value": 0.8,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Brausestange - Länge: 800 mm"
+    },
+    "shower_rail_depth": {
+      "value": 0.104,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Brausestange - Tiefe: 104 mm"
+    },
+    "hole_spacing": {
+      "value": 0.76,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Bohrlochabstand: 760 mm"
+    },
+    "spray_modes": {
+      "value": "Rain, Massage, Mix",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Strahlarten: Rain, Massage, Mix"
+    },
+    "features": {
+      "value": "Brauseschlauch mit Verdrehsicherung, Einfache Entkalkung, Innenliegende Wasserführung, Variable Befestigung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Eigenschaft: Brauseschlauch mit Verdrehsicherung, Einfache Entkalkung, Innenliegende Wasserführung, Variable Befestigung"
+    },
+    "flow_rate_3bar": {
+      "value": "7,8 l",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Durchflussmenge bei 3 bar: 7,8 l"
+    },
+    "hose_length": {
+      "value": 1.5,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Brauseschlauchlänge: 1.500 mm"
+    },
+    "rooms": {
+      "value": "Badezimmer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Räume: Badezimmer"
+    },
+    "hand_shower_width": {
+      "value": 0.13,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "Handbrause - Breite: 130 mm"
+    },
+    "short_article_no": {
+      "value": "PUTV",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "AKN (Artikelkurznummer): PUTV"
+    },
+    "ean_codes": {
+      "value": "4306516303229",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+      "raw": "EAN: 4306516303229"
+    }
+  },
   "product": {
     "manufacturer": "company:avital",
     "model": "AVITAL Brausegarnitur NERA graphit matt Brausestangenlänge 800 mm",

@@ -11,6 +11,26 @@
   "imported_from": [
     "ean-4007873916489_isolierrohr-leicht-en-16-laenge-10-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.56,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7539414",
+      "raw": "Gewicht: 560 g"
+    },
+    "height": {
+      "value": 0.016,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7539414",
+      "raw": "Höhe: 1,6 cm"
+    },
+    "width": {
+      "value": 0.016,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7539414",
+      "raw": "Breite: 1,6 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rev-ritter",
     "model": "Isolierrohr leicht EN 16 Länge 10 m",
@@ -43,5 +63,10 @@
         "source": "Kassenbon 2023-03-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873916489_1.webp",
+    "4007873916489_2.webp",
+    "4007873916489_3.webp"
+  ]
 }

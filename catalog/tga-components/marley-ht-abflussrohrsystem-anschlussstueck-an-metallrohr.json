@@ -36,5 +36,18 @@
       }
     ],
     "note": "Fremdanschluss (Metallrohr / Gummimanschette), Richtung angenommen"
+  },
+  "photos": [
+    "4006395643712_1.webp"
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
   }
 }

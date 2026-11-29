@@ -18,6 +18,22 @@
   "additionalProperties": false,
   "properties": {
     "id":           { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "properties": {
+      "type": "object",
+      "description": "Freie Eigenschaften (Wissensschicht): Schlüssel aus catalog/reference/property-keys.json, je Eintrag Wert, SI-Einheit und Quelle",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["value", "source"],
+        "additionalProperties": false,
+        "properties": {
+          "value":  { "type": ["number", "string", "boolean"] },
+          "unit":   { "type": ["string", "null"] },
+          "source": { "type": "string", "pattern": "^(document|shop|datasheet|manual|estimate|photo):.+$", "description": "Herkunft, z. B. document:<id>, shop:<url>, datasheet:<text>" },
+          "raw":    { "type": "string", "description": "Originaltext (Beschriftung: Wert)" }
+        }
+      }
+    },
     "photos": { "type": "array", "items": { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]*\\.(jpg|jpeg|png|webp)$" } },
     "name":         { "type": "string", "minLength": 1 },
     "category":     { "type": "string", "minLength": 1 },
@@ -78,7 +94,18 @@
       "properties": {
         "color":     { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
         "roughness": { "type": "number", "minimum": 0, "maximum": 1 },
-        "hatch":     { "enum": ["none", "plaster", "masonry", "concrete", "insulation", "wood"] }
+        "hatch":     { "enum": ["none", "plaster", "masonry", "concrete", "insulation", "wood"] },
+        "texture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["photo", "width", "height"],
+          "description": "Kachelbare Oberflächentextur aus einem Foto des Materials (Breite × Höhe einer Kachel in Metern)",
+          "properties": {
+            "photo":  { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]*\\.(jpg|jpeg|png|webp)$" },
+            "width":  { "type": "number", "exclusiveMinimum": 0, "description": "Kachelbreite in m (z. B. 0.33)" },
+            "height": { "type": "number", "exclusiveMinimum": 0, "description": "Kachelhöhe in m (z. B. 0.33)" }
+          }
+        }
       }
     }
   }

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005813600108_sakret-porenbetonkleber-10-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 10.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3249455",
+      "raw": "Gewicht: 10,0 kg"
+    },
+    "height": {
+      "value": 0.345,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3249455",
+      "raw": "Höhe: 34,5 cm"
+    },
+    "width": {
+      "value": 0.2,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3249455",
+      "raw": "Breite: 20,0 cm"
+    },
+    "depth": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3249455",
+      "raw": "Tiefe: 8,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:sakret-trockenbaustoffe",
     "model": "Sakret Porenbetonkleber 10 kg",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4005813600108_1.webp"
+  ]
 }

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002364114016_albrecht-yacht-und-bootslack-transparent-hochglaenzend-750"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.735,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2930865",
+      "raw": "Gewicht: 735 g"
+    },
+    "height": {
+      "value": 0.119,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2930865",
+      "raw": "Höhe: 11,9 cm"
+    },
+    "width": {
+      "value": 0.099,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2930865",
+      "raw": "Breite: 9,9 cm"
+    },
+    "depth": {
+      "value": 0.099,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2930865",
+      "raw": "Tiefe: 9,9 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:flamingo-produktions-handelsgesell-mbh",
     "model": "Albrecht Yacht- und Bootslack Transparent hochglänzend 750 ml",
@@ -49,5 +75,9 @@
     "color": "#C8C2B8",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002364114016_1.webp",
+    "4002364114016_2.webp"
+  ]
 }

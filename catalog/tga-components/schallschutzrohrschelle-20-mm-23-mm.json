@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4006596105569_schallschutzrohrschelle-20-mm-23-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.048,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7217417",
+      "raw": "Gewicht: 48 g"
+    },
+    "height": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7217417",
+      "raw": "Höhe: 2,5 cm"
+    },
+    "width": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7217417",
+      "raw": "Breite: 8,0 cm"
+    },
+    "depth": {
+      "value": 0.121,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7217417",
+      "raw": "Tiefe: 12,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Schallschutzrohrschelle Ø 20 mm - Ø 23 mm",
@@ -55,5 +81,10 @@
         "source": "Kassenbon 2026-04-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 6×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4006596105569_1.webp",
+    "4006596105569_2.webp",
+    "4006596105569_3.webp"
+  ]
 }

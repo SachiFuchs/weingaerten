@@ -12,6 +12,68 @@
   "imported_from": [
     "hornbach-3810664_jung-506-u-wippschalter-universal-aus-we"
   ],
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "506U",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Herstellerartikelnummer: 506U"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Schutzart: IP 20"
+    },
+    "nominal_voltage": {
+      "value": 250.0,
+      "unit": "V",
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Nennspannung: 250 V"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "article_type": {
+      "value": "Schalter",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Artikeltyp: Schalter"
+    },
+    "design": {
+      "value": "Aus/Wechselschalter",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Ausführung: Aus/Wechselschalter"
+    },
+    "notes": {
+      "value": "Universal Aus-Wechsel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "Hinweis: Universal Aus-Wechsel"
+    },
+    "short_article_no": {
+      "value": "M3E1",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "AKN (Artikelkurznummer): M3E1"
+    },
+    "ean_codes": {
+      "value": "2003810664002, 4001794073382, 4008153468407, 4011377262706",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+      "raw": "EAN: 2003810664002, 4001794073382, 4008153468407, 4011377262706"
+    }
+  },
   "product": {
     "manufacturer": "company:jung",
     "model": "Jung 506 U Wippschalter Universal Aus-Wechselschalter",

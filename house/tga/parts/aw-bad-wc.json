@@ -1,0 +1,26 @@
+{
+  "id": "aw-bad-wc",
+  "component": "tga-component:ht-pipe-90",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 0.65,
+  "z": 0.2,
+  "depth": 0.342,
+  "rot": {
+    "turn": 90.0
+  },
+  "length": 0.8,
+  "open_ok": [
+    "a"
+  ],
+  "note": "WC Bad EG",
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "b": "aw-bad-wc-bogen-1.a"
+  }
+}

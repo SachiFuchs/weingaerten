@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006596221566_roehrensiphon-44-8-mm-g-1-1-2-weiss"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.27,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7403413",
+      "raw": "Gewicht: 270 g"
+    },
+    "height": {
+      "value": 0.36,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7403413",
+      "raw": "Höhe: 36,0 cm"
+    },
+    "width": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7403413",
+      "raw": "Breite: 5,0 cm"
+    },
+    "depth": {
+      "value": 0.45,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7403413",
+      "raw": "Tiefe: 45,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Röhrensiphon 44,8 mm (G 1 1/2) Weiß",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4006596221566_1.webp"
+  ]
 }

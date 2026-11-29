@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4006596161480_gewinde-stopfen-16-7-mm-r-3-8-messing"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.022,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7404072",
+      "raw": "Gewicht: 22 g"
+    },
+    "height": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7404072",
+      "raw": "Höhe: 9,0 cm"
+    },
+    "width": {
+      "value": 0.82,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7404072",
+      "raw": "Breite: 82,0 cm"
+    },
+    "depth": {
+      "value": 0.022,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7404072",
+      "raw": "Tiefe: 2,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Gewinde-Stopfen 16,7 mm (R 3/8) Messing",
@@ -47,5 +73,9 @@
         "source": "Kassenbon 2025-10-11, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4006596161480_1.webp",
+    "4006596161480_2.webp"
+  ]
 }

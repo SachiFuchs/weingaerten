@@ -11,6 +11,74 @@
   "imported_from": [
     "hornbach-1391282_winkelverschraubung-34"
   ],
+  "properties": {
+    "application": {
+      "value": "Schlauch, Absperrhahn",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Anwendungsbereich: Schlauch, Absperrhahn"
+    },
+    "manufacturer_article_no": {
+      "value": "987388113",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Herstellerartikelnummer: 987388113"
+    },
+    "material": {
+      "value": "Messing",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Material: Messing"
+    },
+    "base_colour": {
+      "value": "Gold",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Grundfarbe: Gold"
+    },
+    "connection": {
+      "value": "1/2 Zoll",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Anschluss: 1/2 Zoll"
+    },
+    "variant": {
+      "value": "Schlauchanschluss",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Variante: Schlauchanschluss"
+    },
+    "description_text": {
+      "value": "für 1/2\" Schlauch",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Beschreibung: für 1/2\" Schlauch"
+    },
+    "scope_of_delivery": {
+      "value": "Schlauchschelle",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Im Lieferumfang enthalten: Schlauchschelle"
+    },
+    "short_article_no": {
+      "value": "X9TN",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "AKN (Artikelkurznummer): X9TN"
+    },
+    "ean_codes": {
+      "value": "2001391282004, 4002071807706, 4007111026802, 4007111118576, 4007111129299, 4007111129329, 4007111738811",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "EAN: 2001391282004, 4002071807706, 4007111026802, 4007111118576, 4007111129299, 4007111129329, 4007111738811"
+    },
+    "connection_type": {
+      "value": "3/4 Zoll",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/winkelverschraubung-34/1391282/",
+      "raw": "Durchmesser Innengewinde: 3/4 Zoll"
+    }
+  },
   "product": {
     "model": "Winkelverschraubung ¾\"",
     "article_no": "1391282",

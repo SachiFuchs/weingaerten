@@ -1,0 +1,41 @@
+{
+  "id": "youyouulu-runde-porzellanknaeufe-10-stueck-keramikgr-b0ct2vcfyz",
+  "name": "YOUYOUULU Runde Porzellanknäufe – 10 Stück Keramikgriffe – exquisite",
+  "category": "Fliesen",
+  "description": "YOUYOUULU Runde Porzellanknäufe – 10 Stück Keramikgriffe – exquisite Keramikknöpfe – Bohemian-Stil Schrankknäufe für DIY Kommode Kleiderschrank Möbel Dekor",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "YOUYOUULU Runde Porzellanknäufe – 10 Stück Keramikgriffe – exquisite",
+    "article_no": "B0CT2VCFYZ",
+    "url": "https://www.amazon.de/dp/B0CT2VCFYZ?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 19.82,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-10-24",
+        "source": "Auftragsbestätigung 302-2007976-6021131, Pos. 1, je Stk",
+        "document": "document:2024-10-24-amazon-302-2007976-6021131-youyouulu-runde-porzellanknaeufe"
+      },
+      {
+        "supplier": "company:amazon",
+        "price": 18.83,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-09-20",
+        "source": "Auftragsbestätigung 302-3109546-1358759, Pos. 1, je Stk",
+        "document": "document:2024-09-20-amazon-302-3109546-1358759-youyouulu-runde-porzellanknaeufe"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B5654A",
+    "roughness": 0.3,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0CT2VCFYZ_1.jpg"
+  ]
+}

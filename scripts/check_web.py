@@ -27,7 +27,7 @@ def chk(c, m):
     if not c: fails.append(m)
 class NoRedir(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k): return None
-for src, dst in (("/", "/haus3d"), ("/katalog", "/katalog/materialien"), ("/doku", "/handbuch")):
+for src, dst in (("/", "/haus3d"), ("/planung", "/grundriss"), ("/katalog", "/katalog/materialien"), ("/doku", "/handbuch")):
     try:
         urllib.request.build_opener(NoRedir).open(B + src, timeout=5); chk(False, src + " no redirect")
     except urllib.error.HTTPError as e:
@@ -43,10 +43,10 @@ chk("weingaerten.scene3d.width" not in h, "haus3d width no longer stored")
 for p, key in (("/waende?embed=1", "wanddata"), ("/katalog/bauteile?embed=1", "katdata"), ("/katalog/materialien?embed=1", "katdata")):
     s, ct, t = get(p); chk(s == 200 and key in t and "html.embed" in t, p + " embed")
 s, hj = post("/api/house", {}); nops = sum(len(x["openings"]) for x in hj["storeys"][0]["walls"])
-g = pg["/grundriss"]; chk('class="layer"' in g and g.count('class="opening"') == nops and all(x in g for x in ("planedit", "plandata", "planpanel")),
+g = pg["/grundriss"]; chk('class="layer"' in g and g.count('class="opening"') == nops and all(x in g for x in ("planedit", "plandata", "planpanel", 'id="planback"', 'href="/planung" class="grp"')),
                          "grundriss openings %d/%d" % (g.count('class="opening"'), nops))
-w = pg["/waende"]; chk(all(x in w for x in ("wanddata", "wallist", "wallsvg")), "waende")
-s, ct, ra = get("/raeume"); chk(s == 200 and all(x in ra for x in ("raumdata", "roomlist", "roomsvg", "rtabs", "navtoggle")), "raeume")
+w = pg["/waende"]; chk(all(x in w for x in ("wanddata", "wallist", "wallsvg", 'id="planback"', 'href="/planung" class="grp"')), "waende")
+s, ct, ra = get("/raeume"); chk(s == 200 and all(x in ra for x in ("raumdata", "roomlist", "roomsvg", "rtabs", "navtoggle", 'id="planback"', 'href="/planung" class="grp"')), "raeume")
 s, _ = post("/api/room/save", {"storey": "../x", "room": {"id": "r"}, "create": False}); chk(s == 400, "room save bad storey 400")
 s, _ = post("/api/shaft/delete", {"id": "../x"}); chk(s == 400, "shaft delete bad id 400")
 for p in pages[3:7]:
@@ -82,7 +82,7 @@ _, _, im = get("/techdoku?node=code-importierte-module"); chk("Standardbibliothe
 _, _, ki = get("/techdoku?node=schnittstellen-ki-module-und-modelle"); chk("keine KI" in ki, "techdoku ki")
 _, _, gi = get("/techdoku?node=versionsverwaltung-git"); chk("bmw.ghe.com/Sachindra-Suri/weingaerten" in gi, "techdoku git")
 a = pg["/about"]
-chk(re.search(r">Haus 3D<.*>Grundriss<.*>Wände<.*>Katalog<.*>Materialien<.*>Aufbauten<.*>Bauteile<.*>Klassen<.*>Mengen<.*>Benutzerhandbuch<.*>Tech.Doku<.*>About<", a, re.S) is not None, "menu order")
+chk(re.search(r">Haus 3D<.*>Planung<.*>Grundriss<.*>Wände<.*>Räume<.*>Katalog<.*>Materialien<.*>Aufbauten<.*>Bauteile<.*>Klassen<.*>Mengen<.*>Benutzerhandbuch<.*>Tech.Doku<.*>About<", a, re.S) is not None, "menu order")
 chk(all("navtoggle" in pg[p] for p in pages[:-1]), "navtoggle")
 for f in ["three.module.js", "OrbitControls.js"]:
     s, ct, _ = get("/lib/" + f); chk(s == 200 and "text/javascript" in ct, f)

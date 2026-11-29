@@ -38,7 +38,7 @@ function geo(w,p){const c=cat(p.component);if(!c)return null;const f=frame(w,p);
    else if(q.at_length)pos[0]+=len;if(path&&q.id==='a')dir=unit3(path[0]).map(v=>-v);
    const cores=c.shape==='pipe'&&p.cable&&q.line==='conduit'&&cableCores(p.cable)?[cableCores(p.cable)]:q.cores||null;
    const cb=c.shape==='pipe'&&p.cable?cableOf(p.cable):null;
-   return {id:q.id,position:f.pt(pos),direction:f.vec(dir),line:q.line,dn:q.dn,gender:q.gender,cores,
+   return {id:q.id,position:f.pt(pos),direction:f.vec(dir),line:q.line,dn:q.dn,gender:q.gender,flow:q.flow,cores,
     cable_type:cb?cb.cable_type:q.cable_type,section:cb?cb.section:q.section,cable_types:q.cable_types,cross_section:q.cross_section,label:q.label,angle:q.angle,
     status:'open',connected_to:null,transfer:null}});
   const legs=path?pts.slice(1).map((q,i)=>[f.pt(pts[i]),f.pt(q)]):['pipe','cable'].includes(c.shape)?[[ports[0].position,ports[1].position]]:['fitting','valve','cap'].includes(c.shape)?ports.map(q=>[f.o,q.position]):[];
@@ -69,6 +69,7 @@ const portText=q=>(q.label?q.label+': ':'')+(q.line==='power'?'Kabel '+q.dn+'-ad
  // angle rule of a port (same as core PartPorts.angle_of): own angle, else cable ends / cable entries any, else right
  const angleOf=q=>q.angle==='right'||q.angle==='any'?q.angle:(q.line==='power'||(q.cores&&q.cores.length)?'any':'right');
  const anyAngle=(a,b)=>angleOf(a)==='any'||angleOf(b)==='any';
+ const againstFlow=(a,b)=>Boolean(a.flow&&b.flow&&a.flow!=='none'&&b.flow!=='none'&&a.flow===b.flow);
  const seated=(a,b)=>dist(a.position,b.position)<=SEAT&&(anyAngle(a,b)||dot(a.direction,b.direction)<=OPP);
  // --- parts of the shown wall: server parts, replaced by the edit buffer ---------------------------------
  const SRC=['id','component','storey','host','u','z','depth','rot','length','path','connections','open_ok','system','medium','cable','circuit','clamps','estimated','note'];
@@ -94,7 +95,7 @@ const portText=q=>(q.label?q.label+': ':'')+(q.line==='power'?'Kabel '+q.dn+'-ad
  function rotations(){const out=[];for(let p=0;p<360;p+=15)for(const t of [0,90,-90,180])for(const q of [0,90,-90])for(const fl of [false,true])out.push({plane:p,tilt:t,turn:q,flip:fl});return out}
  const ROTS=rotations();
  function snap(w,p,pool){const c=cat(p.component);if(!c)return null;let best=null;
-  const try1=rot=>{const g=geo(w,Object.assign({},p,{rot}));g.ports.forEach(a=>pool.forEach(([op,b])=>{if(!compatible(a,b)||(!anyAngle(a,b)&&dot(a.direction,b.direction)>OPP))return;
+  const try1=rot=>{const g=geo(w,Object.assign({},p,{rot}));g.ports.forEach(a=>pool.forEach(([op,b])=>{if(!compatible(a,b)||againstFlow(a,b)||(!anyAngle(a,b)&&dot(a.direction,b.direction)>OPP))return;
    const dd=dist(a.position,b.position);if(SNAP>0&&dd<=SNAP&&(!best||dd<best.dd))best={dd,rot,a,b,op}}))};
   try1(p.rot||{});if(!best)ROTS.forEach(r=>try1(r));if(!best)return null;
   const f=frame(w,Object.assign({},p,{rot:best.rot}));const dl=[0,1,2].map(i=>best.b.position[i]-best.a.position[i]);
@@ -124,14 +125,14 @@ const portText=q=>(q.label?q.label+': ':'')+(q.line==='power'?'Kabel '+q.dn+'-ad
     g.appendChild(sv('line',{x1:A[0],y1:A[1],x2:B[0],y2:B[1],stroke:p.color,'stroke-width':r,'stroke-linecap':'round','stroke-opacity':inside?.55:1}))}});
   sockets(g,w,f,p,r);if(p.shape==='cable'&&!ghost)bends(g,w,f,p,isCur);
   const shapes=(p.layout||{}).shapes;
-  if(shapes&&shapes.length)drawShapes(g,w,f,p,shapes,isCur);
+  if(shapes&&shapes.length&&!(p.shape==='pipe'&&p.legs.length))drawShapes(g,w,f,p,shapes,isCur);
   else if(p.shape==='box'||p.shape==='insert'){const [bw,bh]=p.size||[0.07,0.07];const cs=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([a,b])=>P2(w,f,[0,1,2].map(i=>p.origin[i]+a*bw/2*p.axes.x[i]+b*bh/2*p.axes.y[i])));
    g.appendChild(sv('polygon',{points:cs.map(c=>c[0].toFixed(1)+','+c[1].toFixed(1)).join(' '),fill:p.color,stroke:isCur?'#1C69D4':'#555','stroke-width':isCur?2.5:1,'stroke-dasharray':P2(w,f,p.origin)[2]<0?'4 2':'none'}));
    if(p.shape==='insert'){const c=P2(w,f,p.origin);g.appendChild(sv('circle',{cx:c[0],cy:c[1],r:bw*S*0.3,fill:'none',stroke:'#555'}))}}
   if(p.shape==='valve'){const c=P2(w,f,p.origin);g.appendChild(sv('rect',{x:c[0]-r,y:c[1]-r*1.6,width:2*r,height:3.2*r,fill:'#C62828'}))}
   if(!ghost)p.ports.forEach(q=>{const c=P2(w,f,q.position);const endDrag=on&&['pipe','cable'].includes(p.shape);const dotc=sv('circle',{cx:c[0],cy:c[1],r:isCur?5:4,fill:PORT[q.status],stroke:'#fff','stroke-width':1.2,style:endDrag?'cursor:ew-resize':'cursor:context-menu'});
    if(endDrag)dotc.addEventListener('pointerdown',ev=>{if(ev.button===0)startEnd(ev,w,p,q)});
-   dotc.addEventListener('pointermove',ev=>showTip(ev,['Anschluss '+q.id+' – '+STATUS_DE[q.status]+(q.transfer?' '+TRANSFER_DE[q.transfer]:''),portText(q)+' ('+({spigot:'Spitzende',socket:'Muffe',any:'beliebig'})[q.gender]+')',q.connected_to?'an '+q.connected_to:'Rechtsklick: bewusst offen / weiterbauen',['pipe','cable'].includes(p.shape)?'Länge '+num(cmv(p.length))+' cm – Ende ziehen zum Kürzen':'']));
+   dotc.addEventListener('pointermove',ev=>showTip(ev,['Anschluss '+q.id+' – '+STATUS_DE[q.status]+(q.transfer?' '+TRANSFER_DE[q.transfer]:''),portText(q)+' ('+({spigot:'Spitzende',socket:'Muffe',any:'beliebig'})[q.gender]+(q.flow==='in'||q.flow==='out'?', Fluss: '+(q.flow==='in'?'rein':'raus'):'')+')',q.connected_to?'an '+q.connected_to:'Rechtsklick: bewusst offen / weiterbauen',['pipe','cable'].includes(p.shape)?'Länge '+num(cmv(p.length))+' cm – Ende ziehen zum Kürzen':'']));
    dotc.addEventListener('pointerleave',hideTip);dotc.addEventListener('contextmenu',ev=>{ev.preventDefault();portMenu(ev,w,p,q)});g.appendChild(dotc)});
   g.addEventListener('pointermove',ev=>{if(!drag)showTip(ev,[(p.component_name||p.component)+(ghost?' (andere Wandseite)':''),'Teil '+p.id+(p.length?' – Länge '+num(cmv(p.length))+' cm':''),layerText(w,f,p)])});
   g.addEventListener('pointerleave',hideTip);if(!ghost)g.addEventListener('pointerdown',ev=>startDrag(ev,w,p));svg.appendChild(g)}
@@ -370,10 +371,10 @@ function cableEndMove(ev,w){const s=buf.get(drag.id),v=ptView(ev,w),st=ev.shiftK
   const mg=h('input',{type:'range',min:'0',max:'30',step:'1',style:'vertical-align:middle;width:110px'});mg.value=Math.round(SNAP*100);
   const mgv=h('span',{class:'note',text:SNAP?Math.round(SNAP*100)+' cm':'aus'});
   mg.oninput=()=>{SNAP=+mg.value/100;localStorage.setItem(MKEY,SNAP);mgv.textContent=SNAP?mg.value+' cm':'aus'};
-  bar.append(h('button',{class:'btn',text:'Speichern',onclick:save,disabled:dirty()&&!cl.length?null:'disabled',title:cl.length?'erst die rot markierten Anschlüsse lösen':null}),h('button',{class:'btn2',text:'Verwerfen',onclick:discard}),h('label',{style:'margin-left:.6rem'},'Einbau ',ps),
+  bar.append(...[h('button',{class:'btn',text:'Speichern',onclick:save,disabled:dirty()&&!cl.length?null:'disabled',title:cl.length?'erst die rot markierten Anschlüsse lösen':null}),h('button',{class:'btn2',text:'Verwerfen',onclick:discard}),h('label',{style:'margin-left:.6rem'},'Einbau ',ps),
    h('label',{style:'margin-left:.6rem',title:'Fangradius: so nah muss ein passender freier Anschluss sein, damit das Teil einrastet'},'Magnet ',mg,' ',mgv),
    h('span',{class:'note',style:'margin-left:.6rem',text:'Klick auf ein Teil der Palette, dann in die Wand klicken. R drehen, Q/E schwenken, A/D kippen, T spiegeln, W/Shift+W in sich drehen (um den Anschluss), Rohrende ziehen oder +/− = Länge, Pfeile 1 cm (Shift 1 mm), Bild↑/↓ Tiefe, Entf löschen, Strg+D duplizieren, Alt+Ziehen = einzeln. Leitung: Klick auf die gewählte Leitung = Knickpunkt (ziehen, Doppelklick entfernt).'}),h('div',{id:'insterr',style:'color:#C62828'}),
-   cl.length?h('div',{style:'color:#C62828'},cl.map(c=>h('div',{text:'Nicht verbunden: '+c.part+'.'+c.port+' ↔ '+c.other+' – '+c.why}))):null);
+   cl.length?h('div',{style:'color:#C62828'},cl.map(c=>h('div',{text:'Nicht verbunden: '+c.part+'.'+c.port+' ↔ '+c.other+' – '+c.why}))):null].filter(Boolean));
   // with a placed part selected only catalog parts that fit one of its free ports are offered (the rest grey)
   const chosen=!carry&&last?last.own.find(p=>p.id===cur):null,openPorts=chosen?chosen.ports.filter(q=>!q.connected_to):[];
   const fits=c=>!chosen||(c.ports||[]).some(a=>openPorts.some(b=>compatible(a,b)));
@@ -454,9 +455,9 @@ function tree(btn,fits,chosen){const root={kids:new Map(),items:[]};const node=p
   const ports=h('table',{class:'insttab'},h('tr',{},['Anschluss','Status','an'].map(x=>h('th',{text:x}))),g.ports.map(q=>h('tr',{},h('td',{},h('span',{style:'color:'+PORT[q.status]},'● '),q.id+' '+portText(q)),
    h('td',{text:STATUS_DE[q.status]+(q.transfer&&q.status!=='connected'?' '+TRANSFER_DE[q.transfer]:'')}),h('td',{text:q.connected_to||'–'}))));
   const btns=on&&!s?h('div',{style:'display:flex;gap:.5rem;margin-top:.4rem'},h('button',{class:'btn2',text:'Löschen',onclick:()=>remove(g.id)}),h('button',{class:'btn2',text:'Duplizieren',onclick:()=>duplicate(edit(g))})):null;
-  panel.append(h('h3',{style:'margin-top:0',text:(s?'Neues Teil: ':'Teil '+g.id+': ')+(c.name||g.component)}),h('div',{class:'note',text:layerText(w,faceOf(w),g)+(c.estimated?' · Platzhalter, Werte geschätzt':'')}),
+  panel.append(...[h('h3',{style:'margin-top:0',text:(s?'Neues Teil: ':'Teil '+g.id+': ')+(c.name||g.component)}),h('div',{class:'note',text:layerText(w,faceOf(w),g)+(c.estimated?' · Platzhalter, Werte geschätzt':'')}),
    ro?h('div',{class:'note',style:'color:#1C69D4',text:'Nur Ansicht – zum Ändern oben „Installation bearbeiten“ klicken.'}):null,...fields,ports,btns,
-   h('p',{class:'note',text:s?'In die Wand klicken zum Ablegen; in der Nähe eines passenden Anschlusses (5 cm) rastet das Teil ein. Esc = abbrechen.':'Rechtsklick auf einen Anschluss: bewusst offen, trennen, im Nachbarraum weiterbauen.'}));
+   h('p',{class:'note',text:s?'In die Wand klicken zum Ablegen; in der Nähe eines passenden Anschlusses (5 cm) rastet das Teil ein. Esc = abbrechen.':'Rechtsklick auf einen Anschluss: bewusst offen, trennen, im Nachbarraum weiterbauen.'})].filter(Boolean));
   fill()}
  function fill(){const g=curGeo();if(!g||!pf.L)return;const w=wall();const [fa,fb]=faceRange(w,view),m=mirrorOf(w,view);const a=document.activeElement;
   const set=(k,v)=>{if(a!==pf[k])pf[k].value=v};set('L',cmv(m?fb-g.u:g.u-fa));set('Z',cmv(g.z));set('T',cmv(g.depth));if(g.length!=null)set('N',cmv(g.length));

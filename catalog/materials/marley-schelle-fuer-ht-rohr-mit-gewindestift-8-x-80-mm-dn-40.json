@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006395643262_marley-schelle-fuer-ht-rohr-mit-gewindestift-8-x-80-mm-dn-40"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.079,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3710357",
+      "raw": "Gewicht: 79 g"
+    },
+    "height": {
+      "value": 0.092,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3710357",
+      "raw": "Höhe: 9,2 cm"
+    },
+    "width": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3710357",
+      "raw": "Breite: 6,0 cm"
+    },
+    "depth": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3710357",
+      "raw": "Tiefe: 2,3 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley Schelle für HT-Rohr mit Gewindestift 8 X 80 mm DN 40",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4006395643262_1.webp"
+  ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "kotarbau-tuerknauf-drehbar-5-farbe-tuerbeschlag-tuer-b07pk46djg",
+  "name": "KOTARBAU® Türknauf Drehbar 5 Farbe Türbeschlag Türkugel Türgriff Stahl Lackiert",
+  "category": "Farbe",
+  "description": "KOTARBAU® Türknauf Drehbar 5 Farbe Türbeschlag Türkugel Türgriff Stahl Lackiert Kugelknauf Türknopf Drehknauf Tür Tor Griff 1 St. Robust Top (Schwarz)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "KOTARBAU® Türknauf Drehbar 5 Farbe Türbeschlag Türkugel Türgriff Stahl Lackiert",
+    "article_no": "B07PK46DJG",
+    "url": "https://www.amazon.de/dp/B07PK46DJG?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 7.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-07-17",
+        "source": "Auftragsbestätigung 304-0661422-7693149, Pos. 1, je Stk",
+        "document": "document:2023-07-17-amazon-304-0661422-7693149-kotarbau-tuerknauf-drehbar-5-far"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#F2F2EE",
+    "roughness": 0.7,
+    "hatch": "none"
+  },
+  "photos": [
+    "B07PK46DJG_1.jpg"
+  ]
+}

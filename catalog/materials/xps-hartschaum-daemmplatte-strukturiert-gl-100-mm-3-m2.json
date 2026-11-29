@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4032443390178_xps-hartschaum-daemmplatte-strukturiert-gl-100-mm-3-m2"
   ],
+  "properties": {
+    "weight": {
+      "value": 2.25,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5042932",
+      "raw": "Gewicht: 2,25 kg"
+    },
+    "height": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5042932",
+      "raw": "Höhe: 10,0 cm"
+    },
+    "width": {
+      "value": 0.6,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5042932",
+      "raw": "Breite: 60,0 cm"
+    },
+    "depth": {
+      "value": 1.25,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5042932",
+      "raw": "Tiefe: 125,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:karl-bachl-kunststoff",
     "model": "XPS Hartschaum Dämmplatte strukturiert GL 100 mm 3 m²",
@@ -49,5 +75,10 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4032443390178_1.webp",
+    "4032443390178_2.webp",
+    "4032443390178_3.webp"
+  ]
 }

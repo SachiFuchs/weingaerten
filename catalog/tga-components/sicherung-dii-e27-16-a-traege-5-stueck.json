@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-3838895000068_sicherung-dii-e27-16-a-traege-5-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.067,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5371760",
+      "raw": "Gewicht: 67 g"
+    },
+    "height": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5371760",
+      "raw": "Höhe: 5,0 cm"
+    },
+    "width": {
+      "value": 0.022,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5371760",
+      "raw": "Breite: 2,2 cm"
+    },
+    "depth": {
+      "value": 0.022,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5371760",
+      "raw": "Tiefe: 2,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:eti",
     "model": "Sicherung DII/E27 16 A Träge 5 Stück",
@@ -47,5 +73,8 @@
         "source": "Kassenbon 2022-08-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "3838895000068_1.webp"
+  ]
 }

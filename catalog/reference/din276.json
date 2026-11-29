@@ -7,6 +7,7 @@
     { "code": "320", "name": "Gründung, Unterbau",          "parent": "300" },
     { "code": "330", "name": "Außenwände/Vertikale Baukonstruktionen, außen", "parent": "300" },
     { "code": "334", "name": "Außenwandöffnungen",          "parent": "330" },
+    { "code": "335", "name": "Außenwandbekleidungen, außen", "parent": "330" },
     { "code": "340", "name": "Innenwände/Vertikale Baukonstruktionen, innen", "parent": "300" },
     { "code": "336", "name": "Außenwandbekleidungen, innen", "parent": "330" },
     { "code": "344", "name": "Innenwandöffnungen",          "parent": "340" },

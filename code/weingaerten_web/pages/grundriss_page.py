@@ -68,7 +68,7 @@ class GrundrissPage:
 
     @staticmethod
     def _toolbar(house: Dict[str, Any], cut: float) -> str:
-        return ('<div id="plantools"><label>Geschoss %s</label>'
+        return ('<div id="plantools"><button class="btn2" id="planback" type="button" style="display:none">← Zurück</button><label>Geschoss %s</label>'
                 '<label>Schnitthöhe cm <input id="plancut" type="number" step="1" min="0" value="%d"></label>'
                 '<label><input type="checkbox" id="planroomnames" checked> Raumnamen</label>'
                 '<label><input type="checkbox" id="planwallnames" checked> Wandnamen</label>'

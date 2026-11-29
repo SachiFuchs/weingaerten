@@ -3,11 +3,133 @@
   "name": "PRECIT 300-SF XPS-Hartschaumplatte Stufenfalz WLS 034 Deckfläche 1250 mm x 600 mm x 60 mm (Plattenmaß 1265 mm x 615 mm) Pack = 5,25 m²",
   "category": "Baustoffe",
   "description": "Du willst Kellerwand oder Boden zuverlässig dämmen, ohne dass Feuchtigkeit die Leistung ausbremst?\n\nProduktmerkmale des/der PRECIT 300-SF XPS-Hartschaumplatte Stufenfalz WLS 034 Deckfläche 1250 mm x 600 mm x 60 mm (Plattenmaß 1265 mm x 615 mm) Pack = 5,25 m²\n\nDarum solltest Du zugreifen: Als XPS-Dämmplatte für die Perimeterdämmung ist das Material wasserresistent und frostsicher, sodass die Dämmwirkung auch in erdberührten Bereichen stabil bleibt. Die sehr hohe Druckfestigkeit macht sie zur passenden Wahl unter Bodenaufbauten, weil die Platte Lasten aufnehmen kann und die Dämmschicht dadurch dauerhaft funktionsfähig bleibt. Der Stufenfalz unterstützt eine passgenaue Verlegung, wodurch Fugen reduziert werden und die Fläche gleichmäßiger dämmt.\n\nDie glatte Oberfläche erleichtert das saubere Ansetzen und Ausrichten an Wand und Boden. Alterungsbeständigkeit, Formbeständigkeit und schwundfreie Eigenschaften sorgen dafür, dass die Platte ihre Maße behält und die Dämmung langfristig plan anliegt. Die orange Grundfarbe unterstützt die schnelle Erkennung auf der Baustelle und hilft beim zügigen Sortieren und Verlegen.\n\nFestgezurrt: Diese XPS-Dämmplatte ist eine robuste Lösung für die Perimeterdämmung an Boden und Wand, wenn Druckfestigkeit, Feuchtebeständigkeit und eine fugenarme Verlegung im Vordergrund stehen.",
-  "conductivity": null,
-  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "conductivity": 0.035,
+  "values_source": "Händler-Produktdaten (Wärmeleitgruppe: WLG 035)",
   "imported_from": [
     "hornbach-8453606_precit-300-sf-xps-hartschaumplatte-stufe"
   ],
+  "properties": {
+    "application": {
+      "value": "Boden, Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Anwendungsbereich: Boden, Wand"
+    },
+    "usage_area": {
+      "value": "Innen, Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Einsatzbereich: Innen, Außen"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "XPS (extrudiertes Polystyrol)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Materialspezifizierung: XPS (extrudiertes Polystyrol)"
+    },
+    "surface": {
+      "value": "Glatt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Glatt"
+    },
+    "base_colour": {
+      "value": "Orange",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Grundfarbe: Orange"
+    },
+    "thermal_conductivity": {
+      "value": 0.034,
+      "unit": "W/(m·K)",
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Nennwert der Wärmeleitfähigkeit λD: 0,034 W/(mK)"
+    },
+    "width": {
+      "value": 0.615,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Breite: 615 mm"
+    },
+    "thickness": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Stärke: 60 mm"
+    },
+    "length": {
+      "value": 1.265,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Länge: 1.265 mm"
+    },
+    "article_type": {
+      "value": "Dämmplatte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Artikeltyp: Dämmplatte"
+    },
+    "edge_shape": {
+      "value": "Stufenfalz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Kantenausprägung: Stufenfalz"
+    },
+    "compressive_load": {
+      "value": 300.0,
+      "unit": "kPa",
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Druckbelastung: 300 kPA"
+    },
+    "features": {
+      "value": "Alterungsbeständig, Formbeständig, Schwundfrei",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Eigenschaften: Alterungsbeständig, Formbeständig, Schwundfrei"
+    },
+    "thermal_conductivity_note": {
+      "value": "34 Wärmeleitfähigkeit (λ)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Wärmeleitzahl: 34 Wärmeleitfähigkeit (λ)"
+    },
+    "pack_quantity": {
+      "value": 7,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Packinhalt: 7 Stück"
+    },
+    "fire_class_text": {
+      "value": "Euroklasse E",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Brandschutzklasse: Euroklasse E"
+    },
+    "notes": {
+      "value": "Oberfläche glatt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "Hinweis: Oberfläche glatt"
+    },
+    "short_article_no": {
+      "value": "Z7U1",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "AKN (Artikelkurznummer): Z7U1"
+    },
+    "ean_codes": {
+      "value": "4032443175690, 4055243026900, 4306516389711",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/precit-300-sf-xps-hartschaumplatte-stufenfalz-wls-034-deckflaeche-1250-mm-x-600-mm-x-60-mm-plattenmass-1265-mm-x-615-mm-pack-5-25-m/8453606/",
+      "raw": "EAN: 4032443175690, 4055243026900, 4306516389711"
+    }
+  },
   "product": {
     "manufacturer": "company:precit-therm",
     "model": "PRECIT 300-SF XPS-Hartschaumplatte Stufenfalz WLS 034 Deckfläche 1250 mm x 600 mm x 60 mm (Plattenmaß 1265 mm x 615 mm) Pack = 5,25 m²",

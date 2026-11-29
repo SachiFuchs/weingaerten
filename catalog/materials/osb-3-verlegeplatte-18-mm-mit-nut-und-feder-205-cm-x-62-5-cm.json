@@ -8,6 +8,26 @@
   "imported_from": [
     "ean-8591000041602_osb-3-verlegeplatte-18-mm-mit-nut-und-feder-205-cm-x-62-5-cm"
   ],
+  "properties": {
+    "height": {
+      "value": 2.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5799754",
+      "raw": "Höhe: 2,05 m"
+    },
+    "width": {
+      "value": 0.625,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5799754",
+      "raw": "Breite: 62,5 cm"
+    },
+    "depth": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5799754",
+      "raw": "Tiefe: 1,8 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:kronospan-cr",
     "model": "OSB-3-Verlegeplatte 18 mm mit Nut und Feder 205 cm x 62,5 cm",
@@ -45,5 +65,10 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "8591000041602_1.webp",
+    "8591000041602_2.webp",
+    "8591000041602_3.webp"
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "aw-bad-sammel-2",
+  "component": "tga-component:ht-pipe-90",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "outside"
+  },
+  "u": 1.71,
+  "z": 0.1,
+  "depth": 0.18,
+  "length": 0.14,
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "a": "aw-bad-sammel-abzweig.b",
+    "b": "aw-bad-sammel-bogen-1.a"
+  }
+}

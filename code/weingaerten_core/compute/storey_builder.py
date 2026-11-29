@@ -19,6 +19,7 @@ from .opening_output_builder import OpeningOutputBuilder
 from .opening_parser import OpeningParser
 from .outdoor_area_builder import OutdoorAreaBuilder
 from .outline_builder import OutlineBuilder
+from .railing_builder import RailingBuilder
 from .room_builder import RoomBuilder
 from .room_parser import RoomParser
 from .roof_covering_builder import RoofCoveringBuilder
@@ -104,6 +105,7 @@ class StoreyBuilder:
                 "outdoor_areas": OutdoorAreaBuilder(self._issues).build(storey_ref, storey),
                 "stairs": StairBuilder(self._model, self._issues).build(storey_ref, storey, z0),
                 "light_wells": LightWellBuilder(self._model, self._issues).build(storey_ref, storey, walls_out),
+                "railings": RailingBuilder(self._model, self._issues).build(storey_ref, storey, z0),
                 "roof_structure": roof_structure,
                 "roof_covering": RoofCoveringBuilder(self._model, self._issues).build(storey_ref, storey, z0, roof,
                                                                                         roof_structure),

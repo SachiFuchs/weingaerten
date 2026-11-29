@@ -1,0 +1,32 @@
+{
+  "id": "knober-indigo-keramikhaken-wandhaken-garderobenhaken-b07vddyypf",
+  "name": "Knober Indigo Keramikhaken Wandhaken Garderobenhaken Kleiderhaken (02. Mix-Set",
+  "category": "Baustoffe",
+  "description": "Knober Indigo Keramikhaken Wandhaken Garderobenhaken Kleiderhaken (02. Mix-Set Beige 5 Stück)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Knober Indigo Keramikhaken Wandhaken Garderobenhaken Kleiderhaken (02. Mix-Set",
+    "article_no": "B07VDDYYPF",
+    "url": "https://www.amazon.de/dp/B07VDDYYPF?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 16.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-10-21",
+        "source": "Auftragsbestätigung 306-6677895-2576317, Pos. 1, je Stk",
+        "document": "document:2026-10-21-amazon-306-6677895-2576317-knober-indigo-keramikhaken-wandh"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B07VDDYYPF_1.jpg"
+  ]
+}

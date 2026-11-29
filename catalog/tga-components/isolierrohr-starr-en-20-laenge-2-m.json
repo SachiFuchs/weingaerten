@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873916588_isolierrohr-starr-en-20-laenge-2-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.159,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7550171",
+      "raw": "Gewicht: 159 g"
+    },
+    "height": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7550171",
+      "raw": "Höhe: 2,0 cm"
+    },
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7550171",
+      "raw": "Breite: 2,0 cm"
+    },
+    "depth": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7550171",
+      "raw": "Tiefe: 2,00 m"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Isolierrohr starr EN 20 Länge 2 m",
@@ -127,5 +153,10 @@
         "source": "Kassenbon 2026-09-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873916588_1.webp",
+    "4007873916588_2.webp",
+    "4007873916588_3.webp"
+  ]
 }

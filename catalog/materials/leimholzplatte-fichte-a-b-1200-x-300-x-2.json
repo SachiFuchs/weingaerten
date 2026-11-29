@@ -8,6 +8,122 @@
   "imported_from": [
     "hornbach-1061332_leimholzplatte-fichte-a-b-1200-x-300-x-2"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Einsatzbereich: Außen, Innen"
+    },
+    "application": {
+      "value": "Bauholz, Modellbau, Möbel, Zaunbau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Anwendungsbereich: Bauholz, Modellbau, Möbel, Zaunbau"
+    },
+    "material": {
+      "value": "Holz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Material: Holz"
+    },
+    "material_spec": {
+      "value": "Fichte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Materialspezifizierung: Fichte"
+    },
+    "surface": {
+      "value": "Unbehandelt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Unbehandelt"
+    },
+    "base_colour": {
+      "value": "Braun",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Grundfarbe: Braun"
+    },
+    "glue_class": {
+      "value": "D 3 (Innenbereich mit häufig kurzzeitiger Wassereinwirkung oder höherer Luftfeuchte)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Art der Verleimung: D 3 (Innenbereich mit häufig kurzzeitiger Wassereinwirkung oder höherer Luftfeuchte)"
+    },
+    "width": {
+      "value": 0.3,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Breite: 300 mm"
+    },
+    "thickness": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Stärke: 28 mm"
+    },
+    "weight": {
+      "value": 4.54,
+      "unit": "kg",
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Gewicht pro Stück: 4,54 kg"
+    },
+    "length": {
+      "value": 1.2,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Länge: 1.200 mm"
+    },
+    "notes": {
+      "value": "formaldehydfrei verleimt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Hinweis: formaldehydfrei verleimt"
+    },
+    "article_type": {
+      "value": "Platte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Artikeltyp: Platte"
+    },
+    "design": {
+      "value": "Massivholzplatte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Ausführung: Massivholzplatte"
+    },
+    "quality": {
+      "value": "A/B",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Qualität: A/B"
+    },
+    "features": {
+      "value": "Durchgehende Lamellen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Eigenschaft: Durchgehende Lamellen"
+    },
+    "edge_shape": {
+      "value": "Längskanten gefast",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "Kantenausprägung: Längskanten gefast"
+    },
+    "short_article_no": {
+      "value": "FWVP",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "AKN (Artikelkurznummer): FWVP"
+    },
+    "ean_codes": {
+      "value": "2001061332008, 2007002021185, 4002908137754, 4005014001636, 4306517864637, 5945844001309, 5945844003280, 5949161701133",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-28-mm/1061332/",
+      "raw": "EAN: 2001061332008, 2007002021185, 4002908137754, 4005014001636, 4306517864637, 5945844001309, 5945844003280, 5949161701133"
+    }
+  },
   "product": {
     "model": "Leimholzplatte Fichte A/B 1200 x 300 x 28 mm",
     "article_no": "1061332",

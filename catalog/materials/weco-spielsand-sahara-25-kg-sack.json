@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4018747010004_weco-spielsand-sahara-25-kg-sack"
   ],
+  "properties": {
+    "weight": {
+      "value": 25.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3557618",
+      "raw": "Gewicht: 25,0 kg"
+    },
+    "height": {
+      "value": 0.13,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3557618",
+      "raw": "Höhe: 13,0 cm"
+    },
+    "width": {
+      "value": 0.27,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3557618",
+      "raw": "Breite: 27,0 cm"
+    },
+    "depth": {
+      "value": 0.63,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3557618",
+      "raw": "Tiefe: 63,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:weco",
     "model": "Weco Spielsand Sahara 25 kg/Sack",
@@ -49,5 +75,10 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4018747010004_1.webp",
+    "4018747010004_2.webp",
+    "4018747010004_3.webp"
+  ]
 }

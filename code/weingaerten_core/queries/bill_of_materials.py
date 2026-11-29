@@ -12,6 +12,7 @@ from .waste_water_tally import WasteWaterTally
 from .water_supply_tally import WaterSupplyTally
 from .electrical_tally import ElectricalTally
 from .part_tally import PartTally
+from .railing_tally import ZERO_TOTALS as RAILING_TOTALS, RailingTally
 from .wall_heating_tally import ZERO_TOTALS as WALL_HEATING_TOTALS, WallHeatingTally
 
 logger = logging.getLogger(__name__)
@@ -39,16 +40,17 @@ class BillOfMaterials:
                         "covering_floor_area": 0.0, "covering_wall_area": 0.0, "covering_wall_length": 0.0,
                         "covering_volume": 0.0, "shaft_cut_area": 0.0, "room_area": 0.0, "room_volume": 0.0,
                         "electrical_conduit_length": 0.0, "electrical_cable_length": 0.0, "electrical_price": 0.0,
-                        **PartTally.ZERO_TOTALS, **WALL_HEATING_TOTALS}
+                        **PartTally.ZERO_TOTALS, **WALL_HEATING_TOTALS, **RAILING_TOTALS}
         self._floor_heating = FloorHeatingTally(self._materials, self._totals)
         self._wall_heating = WallHeatingTally(model, self._materials, self._totals)
         self._linings = LiningTally(self._materials, self._totals)
         self._coverings = CoveringTally(self._materials, self._totals)
+        self._railings = RailingTally(self._materials, self._totals)
 
     def build(self) -> Dict[str, Any]:
-        """Return `{materials, walls, components, rooms, ceilings, structure, outdoor_areas, totals}` (3 decimals)."""
+        """Return `{materials, walls, components, rooms, ceilings, structure, outdoor_areas, railings, totals}` (3 decimals)."""
         walls, rooms, ceilings, structure, outdoor_areas, roof_structure, roof_covering = [], [], [], [], [], [], []
-        stairs, floors, heating, wall_heating, light_wells = [], [], [], [], []  # type: ignore[var-annotated]
+        stairs, floors, heating, wall_heating, light_wells, railings = [], [], [], [], [], []  # type: ignore[var-annotated]
         facades, linings, coverings = [], [], []  # type: List[Dict[str, Any]], List[Dict[str, Any]], List[Dict[str, Any]]
         for storey in self._model["storeys_out"]:
             floors += self._floor_heating.floors(storey)
@@ -64,26 +66,25 @@ class BillOfMaterials:
             roof_covering += self._roof_covering(storey)
             stairs += [self._stair(storey, stair) for stair in storey["stairs"]]
             light_wells += [self._light_well(storey, well) for well in storey.get("light_wells") or []]
+            railings += self._railings.rows(storey)
             facades += self._facade(storey)
             linings += self._linings.rows(storey)
             coverings += self._coverings.rows(storey)
         self._add_foundation()
         materials = self._materials.sorted_entries()
         self._add_prices()
-        totals = self._totals
-        totals["component_count"] = sum(c["count"] for c in self._components.values())
+        self._totals["component_count"] = sum(c["count"] for c in self._components.values())
         return JsonValues.rounded({
-            "materials": materials, "walls": walls,
-            "components": [self._components[ref] for ref in sorted(self._components)], "rooms": rooms,
-            "ceilings": ceilings, "structure": structure, "outdoor_areas": outdoor_areas, "roof_structure": roof_structure,
-            "roof_covering": roof_covering, "stairs": stairs, "floors": floors, "heating": heating,
-            "wall_heating": wall_heating, "light_wells": light_wells, "facade": facades, "linings": linings,
-            "waste_water": WasteWaterTally(totals).block(self._model.get("waste_water")),
-            "water_supply": WaterSupplyTally(totals).block(self._model.get("water_supply")),
-            "electrical": ElectricalTally(totals).block(self._model.get("electrical")),
-            "installation": PartTally(totals, self._model).block(self._model.get("installation")),
+            "materials": materials, "walls": walls, "components": [self._components[ref] for ref in sorted(self._components)],
+            "rooms": rooms, "ceilings": ceilings, "structure": structure, "outdoor_areas": outdoor_areas,
+            "roof_structure": roof_structure, "roof_covering": roof_covering, "stairs": stairs, "floors": floors,
+            "heating": heating, "wall_heating": wall_heating, "light_wells": light_wells, "railings": railings,
+            "facade": facades, "linings": linings, "waste_water": WasteWaterTally(self._totals).block(self._model.get("waste_water")),
+            "water_supply": WaterSupplyTally(self._totals).block(self._model.get("water_supply")),
+            "electrical": ElectricalTally(self._totals).block(self._model.get("electrical")),
+            "installation": PartTally(self._totals, self._model).block(self._model.get("installation")),
             "coverings": coverings, "shafts": self._coverings.shafts(self._model.get("shafts") or []),
-            "totals": dict(totals)}, 3)
+            "totals": dict(self._totals)}, 3)
 
     def _facade(self, storey: Dict[str, Any]) -> List[Dict[str, Any]]:
         # one row per storey; boards and paint are wall layers (volume and outside area come with the walls),

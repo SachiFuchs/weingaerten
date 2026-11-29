@@ -8,6 +8,104 @@
   "imported_from": [
     "hornbach-6348552_protektor-anputzleiste-hart-pvc-inkl-sch"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Einsatzbereich: Außen, Innen"
+    },
+    "application": {
+      "value": "Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Anwendungsbereich: Wand"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Material: Kunststoff"
+    },
+    "material_spec": {
+      "value": "Hart-PVC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Materialspezifizierung: Hart-PVC"
+    },
+    "base_colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Grundfarbe: Weiß"
+    },
+    "surface": {
+      "value": "-",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Oberfläche/Oberflächenbehandlung: -"
+    },
+    "width": {
+      "value": 0.026,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Breite: 26 mm"
+    },
+    "height": {
+      "value": 0.103,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Höhe: 103 mm"
+    },
+    "length": {
+      "value": 2.6,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Länge: 2.600 mm"
+    },
+    "article_type": {
+      "value": "Profil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Artikeltyp: Profil"
+    },
+    "design": {
+      "value": "Anputzleiste, Laibungsprofil",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Ausführung: Anputzleiste, Laibungsprofil"
+    },
+    "layer_thickness": {
+      "value": 0.009,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Putzstärke: 9 mm"
+    },
+    "features": {
+      "value": "Mit Schutzlippe inkl. Gewebe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Artikelvorteil: Mit Schutzlippe inkl. Gewebe"
+    },
+    "leg_length": {
+      "value": 0.016,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "Schenkellänge: 16 mm"
+    },
+    "short_article_no": {
+      "value": "VCVD",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "AKN (Artikelkurznummer): VCVD"
+    },
+    "ean_codes": {
+      "value": "4009230866178",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+      "raw": "EAN: 4009230866178"
+    }
+  },
   "product": {
     "manufacturer": "company:protektor",
     "model": "PROTEKTOR Anputzleiste Hart-PVC inkl. Schutzlippe und Gewebe für Putzstärke 9 mm 2600 mm x 26 mm x 103 mm",

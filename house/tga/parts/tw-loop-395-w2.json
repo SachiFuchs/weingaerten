@@ -1,0 +1,23 @@
+{
+  "id": "tw-loop-395-w2",
+  "component": "tga-component:ppr-winkel-45deg-dn-20",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 3.965,
+  "z": 0.25,
+  "depth": 0.08,
+  "rot": {
+    "plane": 135.0,
+    "tilt": 90.0
+  },
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-loop-395-s1.b",
+    "b": "tw-loop-395-s2.a"
+  }
+}

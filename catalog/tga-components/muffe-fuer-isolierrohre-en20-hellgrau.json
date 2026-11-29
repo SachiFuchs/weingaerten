@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873967542_muffe-fuer-isolierrohre-en20-hellgrau"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.005,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5590617",
+      "raw": "Gewicht: 5 g"
+    },
+    "height": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5590617",
+      "raw": "Höhe: 5,5 cm"
+    },
+    "width": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5590617",
+      "raw": "Breite: 2,3 cm"
+    },
+    "depth": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5590617",
+      "raw": "Tiefe: 2,3 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Muffe für Isolierrohre EN20 Hellgrau",
@@ -47,5 +73,9 @@
         "source": "Kassenbon 2024-04-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873967542_1.webp",
+    "4007873967542_2.webp"
+  ]
 }

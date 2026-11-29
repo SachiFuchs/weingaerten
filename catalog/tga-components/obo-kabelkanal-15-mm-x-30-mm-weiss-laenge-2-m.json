@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-4007873116445_obo-kabelkanal-15-mm-x-30-mm-weiss-laenge-2-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.39,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3621224",
+      "raw": "Gewicht: 390 g"
+    },
+    "height": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3621224",
+      "raw": "Höhe: 3,0 cm"
+    },
+    "width": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3621224",
+      "raw": "Breite: 1,5 cm"
+    },
+    "depth": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3621224",
+      "raw": "Tiefe: 2,00 m"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Obo Kabelkanal 15 mm x 30 mm Weiß Länge 2 m",
@@ -56,5 +82,10 @@
         "source": "Kassenbon 2025-12-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873116445_1.webp",
+    "4007873116445_2.webp",
+    "4007873116445_3.webp"
+  ]
 }

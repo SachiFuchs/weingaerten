@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006850467990_dreikantleiste-kiefer-14-mm-x-14-mm-laenge-900-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.079,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1041920",
+      "raw": "Gewicht: 79 g"
+    },
+    "height": {
+      "value": 0.014,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1041920",
+      "raw": "Höhe: 1,4 cm"
+    },
+    "width": {
+      "value": 0.9,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1041920",
+      "raw": "Breite: 90,0 cm"
+    },
+    "depth": {
+      "value": 0.014,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1041920",
+      "raw": "Tiefe: 1,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:doellken-profiles",
     "model": "Dreikantleiste Kiefer 14 mm x 14 mm Länge 900 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4006850467990_1.webp"
+  ]
 }

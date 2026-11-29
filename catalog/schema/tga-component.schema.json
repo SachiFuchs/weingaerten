@@ -7,6 +7,22 @@
   "additionalProperties": false,
   "properties": {
     "id":          { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "properties": {
+      "type": "object",
+      "description": "Freie Eigenschaften (Wissensschicht): Schlüssel aus catalog/reference/property-keys.json, je Eintrag Wert, SI-Einheit und Quelle",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["value", "source"],
+        "additionalProperties": false,
+        "properties": {
+          "value":  { "type": ["number", "string", "boolean"] },
+          "unit":   { "type": ["string", "null"] },
+          "source": { "type": "string", "pattern": "^(document|shop|datasheet|manual|estimate|photo):.+$", "description": "Herkunft, z. B. document:<id>, shop:<url>, datasheet:<text>" },
+          "raw":    { "type": "string", "description": "Originaltext (Beschriftung: Wert)" }
+        }
+      }
+    },
     "name":        { "type": "string", "minLength": 1 },
     "description": { "type": "string" },
     "class":       { "type": "string", "pattern": "^tga-class:[a-z0-9]+(-[a-z0-9]+)*$" },

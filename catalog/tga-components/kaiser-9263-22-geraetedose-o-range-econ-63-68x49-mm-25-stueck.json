@@ -11,6 +11,80 @@
     "size": "68 × 68 × 49 mm"
   },
   "note": "Gerätedose für Hohlwand und Unterputz, orange, vollisolierte luftdichte Durchverdrahtung über Verbindungsstutzen. Packung 25 Stück.; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "mounting": {
+      "value": "Hohlwand, Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Montageart: Hohlwand, Unterputz"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "colour": {
+      "value": "Orange",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Farbton: Orange"
+    },
+    "diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Durchmesser: 68 mm"
+    },
+    "depth": {
+      "value": 0.049,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Tiefe: 49 mm"
+    },
+    "article_type": {
+      "value": "Schalterdose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Artikeltyp: Schalterdose"
+    },
+    "design": {
+      "value": "Gerätedose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Ausführung: Gerätedose"
+    },
+    "drill_diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Bohrdurchmesser: 68 mm"
+    },
+    "cable_entries": {
+      "value": 2,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Kabeleinführungen: 2"
+    },
+    "content": {
+      "value": "25 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "Inhalt: 25 Stück"
+    },
+    "ean_codes": {
+      "value": "2007007877558, 4013456575776, 4260484710369",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
+      "raw": "EAN: 2007007877558, 4013456575776, 4260484710369"
+    }
+  },
   "product": {
     "manufacturer": "company:kaiser",
     "model": "Kaiser 9263-22 Gerätedose O-range Econ 63 ØxT 68x49 mm 25 Stück",

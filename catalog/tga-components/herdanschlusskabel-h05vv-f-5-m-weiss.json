@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007874127020_herdanschlusskabel-h05vv-f-5-m-weiss"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.3,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8673881",
+      "raw": "Gewicht: 1,30 kg"
+    },
+    "height": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8673881",
+      "raw": "Höhe: 4,5 cm"
+    },
+    "width": {
+      "value": 0.25,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8673881",
+      "raw": "Breite: 25,0 cm"
+    },
+    "depth": {
+      "value": 0.25,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8673881",
+      "raw": "Tiefe: 25,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Herdanschlusskabel H05VV-F 5 m Weiß",
@@ -55,5 +81,9 @@
         "source": "Kassenbon 2024-12-12, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874127020_1.webp",
+    "4007874127020_2.webp"
+  ]
 }

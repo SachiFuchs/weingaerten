@@ -14,6 +14,116 @@
   "imported_from": [
     "hornbach-5008789_klemmschelle-m20-fuer-installationsrohr"
   ],
+  "properties": {
+    "protection_rating": {
+      "value": "IP 40",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Schutzart: IP 40"
+    },
+    "application": {
+      "value": "Befestigung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Anwendung: Befestigung"
+    },
+    "mounting": {
+      "value": "Aufputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Montageart: Aufputz"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Farbton: Grau"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "diameter": {
+      "value": 0.019,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Durchmesser: 19 mm"
+    },
+    "width": {
+      "value": 0.019,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Breite: 19 mm"
+    },
+    "length": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Länge: 0,03 m"
+    },
+    "article_type": {
+      "value": "Schelle",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Artikeltyp: Schelle"
+    },
+    "design": {
+      "value": "Endstück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Ausführung: Endstück"
+    },
+    "features": {
+      "value": "Zubehör",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Eigenschaft: Zubehör"
+    },
+    "suitable_for": {
+      "value": "Installationsrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Geeignet für: Installationsrohr"
+    },
+    "size": {
+      "value": "M20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Größe: M20"
+    },
+    "quantity": {
+      "value": 1,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Anzahl: 1 Stück"
+    },
+    "notes": {
+      "value": "Material: Nylon, Maximale Tragkraft pro Meter 2,0 kg",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "Hinweis: Material: Nylon, Maximale Tragkraft pro Meter 2,0 kg"
+    },
+    "short_article_no": {
+      "value": "FGWJ",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "AKN (Artikelkurznummer): FGWJ"
+    },
+    "ean_codes": {
+      "value": "2005008789009, 4012092770101, 8027788360531",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+      "raw": "EAN: 2005008789009, 4012092770101, 8027788360531"
+    }
+  },
   "product": {
     "manufacturer": "company:pm-flex",
     "model": "Klemmschelle M20 für Installationsrohr grau 10 Stück",

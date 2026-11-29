@@ -11,6 +11,68 @@
   "imported_from": [
     "hornbach-6060666_kaiser-1174-25-federdeckel-85-mm"
   ],
+  "properties": {
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Montageart: Unterputz"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Farbton: Weiß"
+    },
+    "article_type": {
+      "value": "Deckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Artikeltyp: Deckel"
+    },
+    "design": {
+      "value": "Federdeckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Ausführung: Federdeckel"
+    },
+    "suitable_for": {
+      "value": "mit bruchsicherer Feder",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Geeignet für: mit bruchsicherer Feder"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "ZHFC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "AKN (Artikelkurznummer): ZHFC"
+    },
+    "ean_codes": {
+      "value": "2007005763051, 4260484710109, 9008243007238",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1174-25-federdeckel-85-mm/6060666/",
+      "raw": "EAN: 2007005763051, 4260484710109, 9008243007238"
+    }
+  },
   "product": {
     "manufacturer": "company:kaiser",
     "model": "Kaiser 1174-25 Federdeckel 85 mm",

@@ -1,0 +1,21 @@
+{
+  "id": "tw-ws-dusche-hot",
+  "component": "tga-component:ppr-wall-plate-20",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 1.63,
+  "z": 1.1,
+  "depth": 0.05,
+  "open_ok": [
+    "out"
+  ],
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-dusche-hot-r.b"
+  }
+}

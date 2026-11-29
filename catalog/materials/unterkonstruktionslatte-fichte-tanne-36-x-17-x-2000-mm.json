@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014010751_unterkonstruktionslatte-fichte-tanne-36-x-17-x-2000-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.55,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1772946",
+      "raw": "Gewicht: 550 g"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1772946",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.036,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1772946",
+      "raw": "Breite: 3,6 cm"
+    },
+    "depth": {
+      "value": 0.017,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1772946",
+      "raw": "Tiefe: 1,7 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Unterkonstruktionslatte Fichte/Tanne 36 x 17 x 2000 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014010751_1.webp"
+  ]
 }

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4011361143509_weber-boden-ausgleichsmasse-bis-60-mm-20-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 20.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/9800848",
+      "raw": "Gewicht: 20,0 kg"
+    },
+    "height": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9800848",
+      "raw": "Höhe: 12,5 cm"
+    },
+    "width": {
+      "value": 0.275,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9800848",
+      "raw": "Breite: 27,5 cm"
+    },
+    "depth": {
+      "value": 0.565,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/9800848",
+      "raw": "Tiefe: 56,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:saint-gobain-weber",
     "model": "Weber Boden-Ausgleichsmasse bis 60 mm 20 kg",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4011361143509_1.webp"
+  ]
 }

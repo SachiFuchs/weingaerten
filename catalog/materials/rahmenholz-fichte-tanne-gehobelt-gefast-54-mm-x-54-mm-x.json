@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014015381_rahmenholz-fichte-tanne-gehobelt-gefast-54-mm-x-54-mm-x"
   ],
+  "properties": {
+    "weight": {
+      "value": 2.62,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/6218036",
+      "raw": "Gewicht: 2,62 kg"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6218036",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.054,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6218036",
+      "raw": "Breite: 5,4 cm"
+    },
+    "depth": {
+      "value": 0.054,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6218036",
+      "raw": "Tiefe: 5,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Rahmenholz Fichte/Tanne gehobelt gefast 54 mm x 54 mm x 2000 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014015381_1.webp"
+  ]
 }

@@ -11,6 +11,176 @@
   "imported_from": [
     "hornbach-10695089_form-style-waschtischarmatur-malden-schw"
   ],
+  "properties": {
+    "colour": {
+      "value": "Schwarz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Farbton: Schwarz"
+    },
+    "surface": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Matt"
+    },
+    "mounting": {
+      "value": "Standmontage",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Montageart: Standmontage"
+    },
+    "connection": {
+      "value": "Hochdruck - druckfest",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Anschluss: Hochdruck - druckfest"
+    },
+    "series": {
+      "value": "MALDEN",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Serie: MALDEN"
+    },
+    "manufacturer_article_no": {
+      "value": "154953",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Herstellerartikelnummer: 154953"
+    },
+    "height": {
+      "value": 0.178,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Höhe: 178 mm"
+    },
+    "width": {
+      "value": 0.046,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Breite: 46 mm"
+    },
+    "article_type": {
+      "value": "Armatur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Artikeltyp: Armatur"
+    },
+    "design": {
+      "value": "Badarmatur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Ausführung: Badarmatur"
+    },
+    "variant": {
+      "value": "Einhebel Waschtischarmatur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Variante: Einhebel Waschtischarmatur"
+    },
+    "fitting_size": {
+      "value": "M",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Armaturengröße: M"
+    },
+    "shape": {
+      "value": "Rund, Oval",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Form: Rund, Oval"
+    },
+    "spout_height": {
+      "value": 0.103,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Auslaufhöhe: 103 mm"
+    },
+    "projection": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Ausladung: 120 mm"
+    },
+    "features": {
+      "value": "Einhebelmischer, Bedienhebel aus Metall, AntiFingerprint",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Merkmale: Einhebelmischer, Bedienhebel aus Metall, AntiFingerprint"
+    },
+    "flow_rate_3bar": {
+      "value": "5,1 l",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Durchflussmenge bei 3 bar: 5,1 l"
+    },
+    "aerator": {
+      "value": "M20x1 AG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Perlator/Mischdüse: M20x1 AG"
+    },
+    "drain_set": {
+      "value": "Ohne Ablaufgarnitur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "System der Ablaufgarnitur: Ohne Ablaufgarnitur"
+    },
+    "connection_type": {
+      "value": "Flexible Anschlussschläuche 3/8\"",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Anschlussart: Flexible Anschlussschläuche 3/8\""
+    },
+    "suitable_for": {
+      "value": "Druckspeicher, Durchlauferhitzer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Geeignet für: Druckspeicher, Durchlauferhitzer"
+    },
+    "scope_of_delivery": {
+      "value": "2 flexible Anschlussschläuche 3/8\", Befestigungsmaterial, Montageanleitung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Im Lieferumfang enthalten: 2 flexible Anschlussschläuche 3/8\", Befestigungsmaterial, Montageanleitung"
+    },
+    "notes": {
+      "value": "Achten Sie darauf, dass keine ätzenden oder korrosiven Mittel, wie z. B. Putzmittel oderHaushaltsreiniger an die Anschluss-Schläuchegelangen, dies kann zu Wasserschädenführen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Hinweis: Achten Sie darauf, dass keine ätzenden oder korrosiven Mittel, wie z. B. Putzmittel oderHaushaltsreiniger an die Anschluss-Schläuchegelangen, dies kann zu Wasserschädenführen"
+    },
+    "spare_parts": {
+      "value": "12729396",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Passendes Ersatzteil: 12729396"
+    },
+    "rooms": {
+      "value": "Badezimmer, Gäste-WC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Räume: Badezimmer, Gäste-WC"
+    },
+    "short_article_no": {
+      "value": "TATV",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "AKN (Artikelkurznummer): TATV"
+    },
+    "ean_codes": {
+      "value": "4046786154953, 4306516448944",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "EAN: 4046786154953, 4306516448944"
+    },
+    "hose_length": {
+      "value": 0.45,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/formstyle-waschtischarmatur-malden-schwarz-matt/10695089/",
+      "raw": "Länge Anschlussschlauch: 450 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:form-style",
     "model": "form&style Waschtischarmatur MALDEN schwarz matt",

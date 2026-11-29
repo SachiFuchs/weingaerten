@@ -14,6 +14,7 @@ from .waste_water_tables import WasteWaterTables
 from .water_supply_tables import WaterSupplyTables
 from .electrical_tables import ElectricalTables
 from .installation_tables import InstallationTables
+from .railing_table import RailingTable
 
 logger = logging.getLogger(__name__)
 
@@ -52,42 +53,24 @@ class MengenPage:
             body.append("<p>%s</p>" % escape(bom["error"]))
             return context.layout.render(TITLE, URL, "".join(body), valid, error_count)
         body += [self._materials(bom), self._walls(bom), self._components(bom), RoomTables.rooms(bom["rooms"])]
-        if bom.get("coverings"):
-            body.append(RoomTables.coverings(bom["coverings"]))
-        if bom.get("shafts"):
-            body.append(RoomTables.shafts(bom["shafts"]))
-        if bom.get("ceilings", []):
-            body.append(self._ceilings(bom["ceilings"]))
-        if bom.get("structure", []):
-            body.append(self._structure(bom["structure"]))
-        if bom.get("outdoor_areas", []):
-            body.append(self._outdoor_areas(bom["outdoor_areas"]))
-        if bom.get("roof_structure", []):
-            body.append(self._roof_structure(bom["roof_structure"]))
+        for key, fn in (("coverings", RoomTables.coverings), ("shafts", RoomTables.shafts),
+                        ("ceilings", self._ceilings), ("structure", self._structure),
+                        ("outdoor_areas", self._outdoor_areas), ("roof_structure", self._roof_structure)):
+            if bom.get(key):
+                body.append(fn(bom[key]))
         for covering in bom.get("roof_covering", []):
             body.append(self._roof_covering(covering))
         for facade in bom.get("facade", []):
             body.append(FacadeTable.render(facade))
-        if bom.get("linings", []):
-            body.append(LiningTable.render(bom["linings"]))
-        if bom.get("stairs", []):
-            body.append(self._stairs(bom["stairs"]))
-        if bom.get("light_wells", []):
-            body.append(self._light_wells(bom["light_wells"]))
-        if bom.get("floors", []):
-            body.append(FloorHeatingTables.floors(bom["floors"]))
-        if bom.get("heating", []):
-            body.append(FloorHeatingTables.heating(bom["heating"]))
-        if bom.get("wall_heating", []):
-            body.append(WallHeatingTables.render(bom["wall_heating"]))
-        if bom.get("waste_water"):
-            body.append(WasteWaterTables.render(bom["waste_water"], bom["totals"]))
-        if bom.get("water_supply"):
-            body.append(WaterSupplyTables.render(bom["water_supply"], bom["totals"]))
-        if bom.get("electrical"):
-            body.append(ElectricalTables.render(bom["electrical"], bom["totals"]))
-        if bom.get("installation"):
-            body.append(InstallationTables.render(bom["installation"], bom["totals"]))
+        for key, fn in (("linings", LiningTable.render), ("stairs", self._stairs), ("light_wells", self._light_wells),
+                        ("railings", RailingTable.render), ("floors", FloorHeatingTables.floors),
+                        ("heating", FloorHeatingTables.heating), ("wall_heating", WallHeatingTables.render)):
+            if bom.get(key):
+                body.append(fn(bom[key]))
+        for key, fn in (("waste_water", WasteWaterTables.render), ("water_supply", WaterSupplyTables.render),
+                        ("electrical", ElectricalTables.render), ("installation", InstallationTables.render)):
+            if bom.get(key):
+                body.append(fn(bom[key], bom["totals"]))
         body.append(self._totals(bom["totals"]))
         return context.layout.render(TITLE, URL, "".join(body), valid, error_count)
 
@@ -226,31 +209,33 @@ class MengenPage:
 
     @staticmethod
     def _outdoor_areas(areas: List[Dict[str, Any]]) -> str:
-        rows = "".join('<tr><td>%s</td><td class=n>%s</td></tr>' % (escape(a.get("name") or a["outdoor_area"]),
-                                                                   decimal(a["area"])) for a in areas)
+        rows = "".join('<tr><td>%s</td><td class=n>%s</td></tr>' % (escape(a.get("name") or a["outdoor_area"]), decimal(a["area"])) for a in areas)
         return '<h2>Außenflächen</h2><table><tr><th>Fläche</th><th class=n>m²</th></tr>%s</table>' % rows
 
     @staticmethod
     def _totals(totals: Dict[str, Any]) -> str:
-        return ('<h2>Summen</h2><table><tr><td>Wandvolumen</td><td class=n>%s m³</td></tr><tr><td>Bodenplatte</td><td class=n>%s m³</td></tr>'
+        rows = ('<tr><td>Wandvolumen</td><td class=n>%s m³</td></tr><tr><td>Bodenplatte</td><td class=n>%s m³</td></tr>'
                 '<tr><td>Deckenbekleidung</td><td class=n>%s m³</td></tr><tr><td>Deckenbalken</td><td class=n>%s m³</td></tr>'
                 '<tr><td>Tragwerk</td><td class=n>%s m³</td></tr><tr><td>Dachstuhl</td><td class=n>%s m³</td></tr>'
                 '<tr><td>Dachfläche netto</td><td class=n>%s m²</td></tr><tr><td>Dachdeckung</td><td class=n>%s m³</td></tr>'
                 '<tr><td>Treppe</td><td class=n>%s m³</td></tr><tr><td>Lichtschächte (Beton)</td><td class=n>%s m³</td></tr>'
+                '<tr><td>Geländer</td><td class=n>%s m / %s m³</td></tr>'
                 '<tr><td>Fassade</td><td class=n>%s m² / %d Bretter</td></tr><tr><td>Innendämmung</td><td class=n>%s m² / %s m³</td></tr>'
-                '<tr><td>Fußboden</td><td class=n>%s m² / %s m³</td></tr><tr><td>Heizungsrohr</td><td class=n>%s m</td></tr><tr><td>Wandheizung</td><td class=n>%s m² / %d Platten / %s</td></tr>'
+                '<tr><td>Fußboden</td><td class=n>%s m² / %s m³</td></tr><tr><td>Heizungsrohr</td><td class=n>%s m</td></tr>'
+                '<tr><td>Wandheizung</td><td class=n>%s m² / %d Platten / %s</td></tr>'
                 '<tr><td>Öffnungsfläche (Rohbau)</td><td class=n>%s m²</td></tr><tr><td>Bauteile gesamt</td><td class=n>%d</td></tr>'
-                '<tr><td>Bauteile Preis</td><td class=n>%s</td></tr></table>' % (
+                '<tr><td>Bauteile Preis</td><td class=n>%s</td></tr>') % (
                     decimal(totals["wall_volume"]), decimal(totals["foundation_volume"]),
                     decimal(totals.get("ceiling_volume", 0)), decimal(totals.get("joist_volume", 0)),
                     decimal(totals.get("structure_volume", 0)), decimal(totals.get("roof_structure_volume", 0)),
                     decimal(totals.get("roof_area", 0)), decimal(totals.get("roof_covering_volume", 0)),
                     decimal(totals.get("stair_volume", 0)), decimal(totals.get("light_well_volume", 0)),
+                    decimal(totals.get("railing_length", 0), 2), decimal(totals.get("railing_volume", 0)),
                     decimal(totals.get("facade_area", 0)), totals.get("facade_boards", 0),
                     decimal(totals.get("lining_area", 0)), decimal(totals.get("lining_volume", 0)),
                     decimal(totals.get("floor_area", 0)), decimal(totals.get("floor_volume", 0)),
-                    decimal(totals.get("pipe_length", 0), 1),
-                    decimal(totals.get("wall_heating_area", 0), 2), totals.get("wall_heating_panels", 0),
-                    money(totals.get("wall_heating_price", 0), "EUR"),
+                    decimal(totals.get("pipe_length", 0), 1), decimal(totals.get("wall_heating_area", 0), 2),
+                    totals.get("wall_heating_panels", 0), money(totals.get("wall_heating_price", 0), "EUR"),
                     decimal(totals.get("opening_area", 0)), totals.get("component_count", 0),
-                    money(totals.get("component_price", 0), "EUR")))
+                    money(totals.get("component_price", 0), "EUR"))
+        return '<h2>Summen</h2><table>%s</table>' % rows

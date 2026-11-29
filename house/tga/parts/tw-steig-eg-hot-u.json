@@ -1,0 +1,23 @@
+{
+  "id": "tw-steig-eg-hot-u",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 5.03,
+  "z": 0.239,
+  "depth": 0.05,
+  "rot": {
+    "plane": 270.0,
+    "turn": 90.0
+  },
+  "length": 0.239,
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-tee-steig-hot.b"
+  }
+}

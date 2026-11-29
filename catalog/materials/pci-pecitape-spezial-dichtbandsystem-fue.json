@@ -8,6 +8,74 @@
   "imported_from": [
     "hornbach-10398901_pci-pecitape-spezial-dichtbandsystem-fue"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Feuchtraum, Innen, Nassbereich",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Einsatzbereich: Feuchtraum, Innen, Nassbereich"
+    },
+    "colour": {
+      "value": "Blau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Farbton: Blau"
+    },
+    "material": {
+      "value": "Gummi, Vlies",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Material: Gummi, Vlies"
+    },
+    "application": {
+      "value": "Badewanne, Duschelement, Duschwanne",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Anwendungsbereich: Badewanne, Duschelement, Duschwanne"
+    },
+    "width": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Breite: 120 mm"
+    },
+    "length": {
+      "value": 50.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Länge: 50 m"
+    },
+    "article_type": {
+      "value": "Dichtungsband",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Artikeltyp: Dichtungsband"
+    },
+    "design": {
+      "value": "Dichtband",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Ausführung: Dichtband"
+    },
+    "suitable_substrate": {
+      "value": "Beton, Gipskarton, Holz, Mauerwerk, Putz, Zement",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Geeignet für Untergrund: Beton, Gipskarton, Holz, Mauerwerk, Putz, Zement"
+    },
+    "features": {
+      "value": "Feuchtigkeitsbeständig, Gebrauchsfertig, Wasserfest",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "Eigenschaften: Feuchtigkeitsbeständig, Gebrauchsfertig, Wasserfest"
+    },
+    "ean_codes": {
+      "value": "2007007995627, 4083200010136, 4083200021484, 4083200081488",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+      "raw": "EAN: 2007007995627, 4083200010136, 4083200021484, 4083200081488"
+    }
+  },
   "product": {
     "manufacturer": "company:pci",
     "model": "PCI Pecitape® Spezial Dichtbandsystem für wasserdichte Eck-und Anschlussfugen Rolle = 50 m",

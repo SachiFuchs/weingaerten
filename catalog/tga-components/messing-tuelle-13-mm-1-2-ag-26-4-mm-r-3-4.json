@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4003991123068_messing-tuelle-13-mm-1-2-ag-26-4-mm-r-3-4"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.023,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8394827",
+      "raw": "Gewicht: 23 g"
+    },
+    "height": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394827",
+      "raw": "Höhe: 2,4 cm"
+    },
+    "width": {
+      "value": 0.032,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394827",
+      "raw": "Breite: 3,2 cm"
+    },
+    "depth": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394827",
+      "raw": "Tiefe: 2,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:gardena-germany-ab",
     "model": "Messing Tülle 13 mm (1/2\") AG 26,4 mm (R 3/4)",
@@ -55,5 +81,8 @@
         "source": "Kassenbon 2026-07-25, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4003991123068_1.webp"
+  ]
 }

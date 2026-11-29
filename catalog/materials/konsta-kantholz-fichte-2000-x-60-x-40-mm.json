@@ -8,6 +8,80 @@
   "imported_from": [
     "hornbach-1000357_konsta-kantholz-fichte-2000-x-60-x-40-mm"
   ],
+  "properties": {
+    "application": {
+      "value": "Wand, Boden, Decke, Fussboden",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Anwendungsbereich: Wand, Boden, Decke, Fussboden"
+    },
+    "wood_species": {
+      "value": "Fichte",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Holzart: Fichte"
+    },
+    "surface": {
+      "value": "Unbehandelt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Behandlung: Unbehandelt"
+    },
+    "thickness": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Stärke: 40 mm"
+    },
+    "width": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Breite: 60 mm"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Länge: 2.000 mm"
+    },
+    "article_type": {
+      "value": "Kreuzrahmen, Balken",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Artikeltyp: Kreuzrahmen, Balken"
+    },
+    "design": {
+      "value": "Kantholz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Ausführung: Kantholz"
+    },
+    "dimensions_text": {
+      "value": "40x60 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Dimension: 40x60 mm"
+    },
+    "country_of_origin": {
+      "value": "Europa",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "Herkunftsland: Europa"
+    },
+    "short_article_no": {
+      "value": "Y1ZT",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "AKN (Artikelkurznummer): Y1ZT"
+    },
+    "ean_codes": {
+      "value": "2001000357000, 4005014000288, 4007622012028, 4049868000216, 4049868001725, 4250821000055, 4260031140120, 4260162490026",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
+      "raw": "EAN: 2001000357000, 4005014000288, 4007622012028, 4049868000216, 4049868001725, 4250821000055, 4260031140120, 4260162490026"
+    }
+  },
   "product": {
     "manufacturer": "company:konsta",
     "model": "Konsta Kantholz Fichte 2000 x 60 x 40 mm",

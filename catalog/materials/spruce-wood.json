@@ -17,6 +17,32 @@
     "ean-4005014000288_kantholz-fichte-tanne-saegerau-58-mm-x-38-mm-x-2000-mm",
     "ean-4005014000394_kantholz-fichte-tanne-saegerau-58-mm-x-78-mm-x-3000-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.98,
+      "unit": "kg",
+      "source": "shop:ean-4005014000288_kantholz-fichte-tanne-saegerau-58-mm-x-38-mm-x-2000-mm",
+      "raw": "Gewicht: 1,98 kg"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:ean-4005014000288_kantholz-fichte-tanne-saegerau-58-mm-x-38-mm-x-2000-mm",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "shop:ean-4005014000288_kantholz-fichte-tanne-saegerau-58-mm-x-38-mm-x-2000-mm",
+      "raw": "Breite: 5,8 cm"
+    },
+    "depth": {
+      "value": 0.038,
+      "unit": "m",
+      "source": "shop:ean-4005014000288_kantholz-fichte-tanne-saegerau-58-mm-x-38-mm-x-2000-mm",
+      "raw": "Tiefe: 3,8 cm"
+    }
+  },
   "product": {
     "offers": [
       {
@@ -65,5 +91,9 @@
         }
       ]
     }
-  }
+  },
+  "photos": [
+    "4005014000288_1.webp",
+    "4005014000394_1.webp"
+  ]
 }

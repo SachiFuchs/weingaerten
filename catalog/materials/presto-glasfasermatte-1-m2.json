@@ -8,6 +8,26 @@
   "imported_from": [
     "ean-4052800600795_presto-glasfasermatte-1-m2"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.363,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8429649",
+      "raw": "Gewicht: 363 g"
+    },
+    "height": {
+      "value": 0.26,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8429649",
+      "raw": "Höhe: 26,0 cm"
+    },
+    "depth": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8429649",
+      "raw": "Tiefe: 2,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:european-aerosols",
     "model": "Presto Glasfasermatte 1 m²",
@@ -45,5 +65,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4052800600795_1.webp"
+  ]
 }

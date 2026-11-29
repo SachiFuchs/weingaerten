@@ -8,6 +8,86 @@
   "imported_from": [
     "hornbach-4010453_moltofill-spachtelpulver-innen-1-kg"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "binder_base": {
+      "value": "Gips, Dispersion",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Basis: Gips, Dispersion"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Farbton: Weiß"
+    },
+    "application": {
+      "value": "Füllen, Reparieren, Modellieren, Glätten, Fixieren, Montieren",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Anwendung: Füllen, Reparieren, Modellieren, Glätten, Fixieren, Montieren"
+    },
+    "article_type": {
+      "value": "Spachtelmasse",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Artikeltyp: Spachtelmasse"
+    },
+    "design": {
+      "value": "Spachtelpulver",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Ausführung: Spachtelpulver"
+    },
+    "content": {
+      "value": "1 kg",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Inhalt: 1 kg"
+    },
+    "suitable_substrate": {
+      "value": "Putz, Gipskarton, Mauerwerk",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Geeignet für Untergrund: Putz, Gipskarton, Mauerwerk"
+    },
+    "pot_life": {
+      "value": 1.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Verarbeitungszeit ca.: 60 min"
+    },
+    "features": {
+      "value": "Aushärtend, Riss- und schwundfrei, Überstreichbar, Spachtelbar, Schleifbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Eigenschaft: Aushärtend, Riss- und schwundfrei, Überstreichbar, Spachtelbar, Schleifbar"
+    },
+    "max_layer_thickness_per_pass": {
+      "value": 0.005,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Schichtdicke max. je Arbeitsgang in mm: 5 mm"
+    },
+    "notes": {
+      "value": "Zum universellen Ausbessern, Füllen, Spachteln, Glätten, Formen und Modellieren, Für jede Schichtstärke im Innenbereich. Auch zum Verlegen und Kleben von Gipskarton- und Hartschaumplatten, Untergründe: Putz, Beton, Gipskarton, Zement, Mauerstein, Styropor, Hartschaum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "Hinweis: Zum universellen Ausbessern, Füllen, Spachteln, Glätten, Formen und Modellieren, Für jede Schichtstärke im Innenbereich. Auch zum Verlegen und Kleben von Gipskarton- und Hartschaumplatten, Untergründe: Putz, Beton, Gipskarton, Zement, Mauerstein, Styropor, Hartschaum"
+    },
+    "ean_codes": {
+      "value": "2004010453007, 4007591110060",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+      "raw": "EAN: 2004010453007, 4007591110060"
+    }
+  },
   "product": {
     "manufacturer": "company:molto",
     "model": "Moltofill Spachtelpulver innen 1 kg",

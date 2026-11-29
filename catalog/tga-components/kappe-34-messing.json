@@ -11,6 +11,74 @@
   "imported_from": [
     "hornbach-1395933_kappe-34-messing"
   ],
+  "properties": {
+    "application": {
+      "value": "Trinkwasser, Heizung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Anwendungsbereich: Trinkwasser, Heizung"
+    },
+    "thread_type": {
+      "value": "Innengewinde",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Gewinde-Typ: Innengewinde"
+    },
+    "material": {
+      "value": "Messing",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Material: Messing"
+    },
+    "article_type": {
+      "value": "Fitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Artikeltyp: Fitting"
+    },
+    "design": {
+      "value": "Kappe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Ausführung: Kappe"
+    },
+    "size": {
+      "value": "3/4 \"",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Größe: 3/4 \""
+    },
+    "variant": {
+      "value": "Schraubfitting",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Variante: Schraubfitting"
+    },
+    "suitable_for": {
+      "value": "Verzinktes Stahlrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Geeignet für: Verzinktes Stahlrohr"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "E1Y7",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "AKN (Artikelkurznummer): E1Y7"
+    },
+    "ean_codes": {
+      "value": "2001395933001, 4002071812236, 4007111021630, 4007111074407, 4007111943338, 4023199940366, 4029719030197, 4035300478774",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kappe-34-messing/1395933/",
+      "raw": "EAN: 2001395933001, 4002071812236, 4007111021630, 4007111074407, 4007111943338, 4023199940366, 4029719030197, 4035300478774"
+    }
+  },
   "product": {
     "model": "Kappe ¾\" messing",
     "article_no": "1395933",

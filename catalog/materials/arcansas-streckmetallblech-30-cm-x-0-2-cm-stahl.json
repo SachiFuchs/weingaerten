@@ -8,6 +8,20 @@
   "imported_from": [
     "ean-8013237039752_arcansas-streckmetallblech-30-cm-x-0-2-cm-stahl"
   ],
+  "properties": {
+    "height": {
+      "value": 0.3,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4923793",
+      "raw": "Höhe: 30,0 cm"
+    },
+    "width": {
+      "value": 1.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4923793",
+      "raw": "Breite: 100,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:arcansas-profili",
     "model": "Arcansas Streckmetallblech 30 cm x 0,2 cm Stahl",
@@ -41,5 +55,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "8013237039752_1.webp"
+  ]
 }

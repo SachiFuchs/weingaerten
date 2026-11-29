@@ -1,7 +1,7 @@
 """The BMW-style page frame: header with roundel, collapsible menu, banner, content."""
 import logging
 
-from ..constants import MENU
+from ..constants import MENU, PLANUNG_URLS
 from ..static_assets import StaticAssets
 from .html_tools import HtmlTools
 
@@ -44,6 +44,9 @@ class PageLayout:
         classes = []
         if url == active:
             classes.append("on")
+        elif url == "/planung" and active in PLANUNG_URLS:
+            # the group heading is highlighted while one of its sub pages is open
+            classes.append("grp")
         elif url == "/katalog" and active.startswith("/katalog/"):
             # the group heading is highlighted while one of its sub pages is open
             classes.append("grp")

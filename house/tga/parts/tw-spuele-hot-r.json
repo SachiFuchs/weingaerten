@@ -1,0 +1,25 @@
+{
+  "id": "tw-spuele-hot-r",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 3.85,
+  "z": 0.261,
+  "depth": 0.05,
+  "rot": {
+    "plane": 270.0,
+    "tilt": 180.0,
+    "turn": 90.0
+  },
+  "length": 0.209,
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-tee-spuele-hot.c",
+    "b": "tw-ws-spuele-hot.a"
+  }
+}

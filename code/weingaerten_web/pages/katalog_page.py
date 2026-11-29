@@ -48,5 +48,6 @@ class KatalogPage:
                 '<script type="application/json" id="katdata">%s</script>' % HtmlTools.embed_json(data),
                 '<script>%s</script>' % (assets.text("tip.js") + assets.text("common.js") + assets.text("front.js")
                                          + assets.text("katalog_layout.js") + assets.text("katalog_ifc.js")
-                                         + assets.text("katalog_docs.js") + assets.text("katalog.js"))]
+                                         + assets.text("katalog_docs.js") + assets.text("katalog_mat.js")
+                                         + assets.text("katalog.js"))]
         return context.model_page(page_title, url, "".join(body), house)

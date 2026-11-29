@@ -8,6 +8,20 @@
   "imported_from": [
     "ean-4005756006586_innengewebe-weiss-1-x-10-m"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/8369647",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "size": {
+      "value": "10.0 m²",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/8369647",
+      "raw": "Größe: 10.0 m²"
+    }
+  },
   "product": {
     "manufacturer": "company:baufas",
     "model": "Innengewebe Weiß 1 x 10 m",
@@ -41,5 +55,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4005756006586_1.webp"
+  ]
 }

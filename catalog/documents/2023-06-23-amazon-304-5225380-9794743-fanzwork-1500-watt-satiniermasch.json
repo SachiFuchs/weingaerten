@@ -1,0 +1,34 @@
+{
+  "id": "2023-06-23-amazon-304-5225380-9794743-fanzwork-1500-watt-satiniermasch",
+  "name": "Amazon 304-5225380-9794743 – FANZWORK 1500 Watt Satiniermaschine Schleifmasch",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-06-23",
+  "number": "304-5225380-9794743",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-5225380-9794743 vom 2023-06-23 (Gesamtbetrag 139.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "FANZWORK 1500 Watt Satiniermaschine Schleifmaschine Bürstenschleifgerät zur Renovierung von Oberflächen aller Art, mit Staubsaugung-Anschluss, Drehzahlregelung, Messing & Nylon Bürste (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 139.99,
+      "total_price": 139.99,
+      "ref": "material:fanzwork-1500-watt-satiniermaschine-schleifmaschine-b07yf5k2nf"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 117.64,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 117.64,
+  "vat_rate": 19.0,
+  "vat_amount": 22.35,
+  "total_gross": 139.99,
+  "currency": "EUR",
+  "pdf": null
+}

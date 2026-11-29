@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4010327007701_mem-super-haftgrund-1-l"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2373447",
+      "raw": "Gewicht: 1,00 kg"
+    },
+    "height": {
+      "value": 0.185,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2373447",
+      "raw": "Höhe: 18,5 cm"
+    },
+    "width": {
+      "value": 0.095,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2373447",
+      "raw": "Breite: 9,5 cm"
+    },
+    "depth": {
+      "value": 0.075,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2373447",
+      "raw": "Tiefe: 7,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:bostik",
     "model": "MEM Super-Haftgrund 1 l",
@@ -49,5 +75,9 @@
     "color": "#C8C2B8",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4010327007701_1.webp",
+    "4010327007701_2.webp"
+  ]
 }

@@ -7,6 +7,98 @@
   "imported_from": [
     "hornbach-10599752_sockel-urbex-navy-9x60cm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Anwendungsbereich: Wand"
+    },
+    "base_colour": {
+      "value": "Blau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Grundfarbe: Blau"
+    },
+    "colour": {
+      "value": "Blau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Farbton: Blau"
+    },
+    "material": {
+      "value": "Feinsteinzeug",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Material: Feinsteinzeug"
+    },
+    "series": {
+      "value": "Urbex",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Serie: Urbex"
+    },
+    "article_type": {
+      "value": "Sockel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Artikeltyp: Sockel"
+    },
+    "design": {
+      "value": "Sockelfliese",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Ausführung: Sockelfliese"
+    },
+    "rooms": {
+      "value": "Badezimmer, Flur / Diele, Gäste-WC, Hauswirtschaftsraum, Küche, Wohnzimmer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Räume: Badezimmer, Flur / Diele, Gäste-WC, Hauswirtschaftsraum, Küche, Wohnzimmer"
+    },
+    "features": {
+      "value": "Frostsicher",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Eigenschaft: Frostsicher"
+    },
+    "look": {
+      "value": "Betonoptik",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Optik: Betonoptik"
+    },
+    "dimensions_text": {
+      "value": "60 cm x 9 cm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Maße (LxB): 60 cm x 9 cm"
+    },
+    "tile_surface": {
+      "value": "Matt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "Fliesenoberfläche: Matt"
+    },
+    "short_article_no": {
+      "value": "W5RG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "AKN (Artikelkurznummer): W5RG"
+    },
+    "ean_codes": {
+      "value": "2007009161921",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/sockel-urbex-navy-9x60cm/10599752/",
+      "raw": "EAN: 2007009161921"
+    }
+  },
   "product": {
     "manufacturer": "company:pamesa",
     "model": "Sockel Urbex navy 9x60cm",

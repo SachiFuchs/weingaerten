@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4006596132107_stopfen-21-mm-r-1-2-temperguss"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.038,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7405160",
+      "raw": "Gewicht: 38 g"
+    },
+    "height": {
+      "value": 0.027,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7405160",
+      "raw": "Höhe: 2,7 cm"
+    },
+    "width": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7405160",
+      "raw": "Breite: 11,0 cm"
+    },
+    "depth": {
+      "value": 0.026,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7405160",
+      "raw": "Tiefe: 2,6 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Stopfen 21 mm (R 1/2) Temperguss",
@@ -47,5 +73,8 @@
         "source": "Kassenbon 2025-03-01, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4006596132107_1.webp"
+  ]
 }

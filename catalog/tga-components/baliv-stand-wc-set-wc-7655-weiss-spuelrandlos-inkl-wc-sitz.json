@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-5901771137740_baliv-stand-wc-set-wc-7655-weiss-spuelrandlos-inkl-wc-sitz"
   ],
+  "properties": {
+    "weight": {
+      "value": 36.7,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8936932",
+      "raw": "Gewicht: 36,7 kg"
+    },
+    "height": {
+      "value": 0.83,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8936932",
+      "raw": "Höhe: 83,0 cm"
+    },
+    "width": {
+      "value": 0.36,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8936932",
+      "raw": "Breite: 36,0 cm"
+    },
+    "depth": {
+      "value": 0.645,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8936932",
+      "raw": "Tiefe: 64,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:cersanit-s-a",
     "model": "baliv Stand-WC-Set WC-7655 Weiß Spülrandlos Inkl. WC-Sitz mit Absenkautomatik",
@@ -48,5 +74,10 @@
         "source": "Kassenbon 2026-04-04, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "5901771137740_1.webp",
+    "5901771137740_2.webp",
+    "5901771137740_3.webp"
+  ]
 }

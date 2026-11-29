@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4006395660498_marley-kanalgrundrohr-einfachabzweig-45-grad-dn-110-110"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.66,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7456718",
+      "raw": "Gewicht: 660 g"
+    },
+    "height": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456718",
+      "raw": "Höhe: 12,5 cm"
+    },
+    "width": {
+      "value": 0.24,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456718",
+      "raw": "Breite: 24,0 cm"
+    },
+    "depth": {
+      "value": 0.28,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7456718",
+      "raw": "Tiefe: 28,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:peter-van-eyk",
     "model": "Marley Kanalgrundrohr-Einfachabzweig 45 Grad DN 110/110",
@@ -65,5 +91,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4006395660498_1.webp"
+  ]
 }

@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-4007873910395_steckdose-aufputz-2-fach-weiss"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.15,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1698158",
+      "raw": "Gewicht: 150 g"
+    },
+    "height": {
+      "value": 0.122,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1698158",
+      "raw": "Höhe: 12,2 cm"
+    },
+    "width": {
+      "value": 0.063,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1698158",
+      "raw": "Breite: 6,3 cm"
+    },
+    "depth": {
+      "value": 0.047,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1698158",
+      "raw": "Tiefe: 4,7 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Steckdose Aufputz 2-Fach Weiß",
@@ -64,5 +90,8 @@
       "N",
       "PE"
     ]
-  }
+  },
+  "photos": [
+    "4007873910395_1.webp"
+  ]
 }

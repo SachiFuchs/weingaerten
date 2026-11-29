@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644090269_marley-ht-rohr-mit-steckmuffe-dn-90-500-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.397,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2838795",
+      "raw": "Gewicht: 397 g"
+    },
+    "height": {
+      "value": 0.105,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838795",
+      "raw": "Höhe: 10,5 cm"
+    },
+    "width": {
+      "value": 0.105,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838795",
+      "raw": "Breite: 10,5 cm"
+    },
+    "depth": {
+      "value": 0.575,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2838795",
+      "raw": "Tiefe: 57,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Rohr mit Steckmuffe DN 90 500 mm",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644090269_1.webp"
+  ]
 }

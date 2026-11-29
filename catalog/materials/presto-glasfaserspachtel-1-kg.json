@@ -8,6 +8,26 @@
   "imported_from": [
     "ean-4052800601112_presto-glasfaserspachtel-1-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.13,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8428070",
+      "raw": "Gewicht: 1,13 kg"
+    },
+    "height": {
+      "value": 0.115,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8428070",
+      "raw": "Höhe: 11,5 cm"
+    },
+    "depth": {
+      "value": 0.115,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8428070",
+      "raw": "Tiefe: 11,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:european-aerosols",
     "model": "Presto Glasfaserspachtel 1 kg",
@@ -45,5 +65,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4052800601112_1.webp"
+  ]
 }

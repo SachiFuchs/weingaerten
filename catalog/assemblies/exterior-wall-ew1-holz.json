@@ -16,6 +16,7 @@
       "thickness": 0.025,
       "cladding": {
         "kind": "lap_siding",
+        "component": "component:facade-lap-siding-spruce",
         "board_length": 5.0,
         "board_width": 0.20,
         "overlap": 0.03,

@@ -11,6 +11,68 @@
   "imported_from": [
     "hornbach-6060661_kaiser-1159-25-federdeckel-72-mm"
   ],
+  "properties": {
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Montageart: Unterputz"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Außen, Feuchtraum, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Einsatzbereich: Außen, Feuchtraum, Innen"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Farbton: Weiß"
+    },
+    "article_type": {
+      "value": "Deckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Artikeltyp: Deckel"
+    },
+    "design": {
+      "value": "Federdeckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Ausführung: Federdeckel"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "notes": {
+      "value": "mit bruchsicherer Feder",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Hinweis: mit bruchsicherer Feder"
+    },
+    "short_article_no": {
+      "value": "S2H5",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "AKN (Artikelkurznummer): S2H5"
+    },
+    "ean_codes": {
+      "value": "2007005763037, 4260484710086, 9008243007221",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "EAN: 2007005763037, 4260484710086, 9008243007221"
+    }
+  },
   "product": {
     "manufacturer": "company:kaiser",
     "model": "Kaiser 1159-25 Federdeckel 72 mm",

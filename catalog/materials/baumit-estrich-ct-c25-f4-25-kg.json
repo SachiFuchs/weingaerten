@@ -8,6 +8,128 @@
   "imported_from": [
     "hornbach-7798655_baumit-estrich-ct-c25-f4-25-kg"
   ],
+  "properties": {
+    "standard": {
+      "value": "DIN EN 13813, DIN 18560",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Norm: DIN EN 13813, DIN 18560"
+    },
+    "usage_area": {
+      "value": "Außen, Innen, Boden",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Einsatzbereich: Außen, Innen, Boden"
+    },
+    "notes": {
+      "value": "Die Belegreife wird i. d. R. nach ca. 28 Tagen erreicht. Diese Zeit sollte auch nicht unterschritten werden. Vor dem Belegen muss grundsätzlich eine Restfeuchtemessung mit dem CM-Gerät durchgeführt werden, Der Verbrauch von ca. 2 kg/m² bezieht sich auf die mm Sichtstärke",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Hinweis: Die Belegreife wird i. d. R. nach ca. 28 Tagen erreicht. Diese Zeit sollte auch nicht unterschritten werden. Vor dem Belegen muss grundsätzlich eine Restfeuchtemessung mit dem CM-Gerät durchgeführt werden, Der Verbrauch von ca. 2 kg/m² bezieht sich auf die mm Sichtstärke"
+    },
+    "article_type": {
+      "value": "Estrich",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Artikeltyp: Estrich"
+    },
+    "variant": {
+      "value": "Estrichmörtel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Variante: Estrichmörtel"
+    },
+    "processing_notes": {
+      "value": "Der Untergrund muss je nach Anwendungsfall fest, tragfähig und frei von Schmutz, Staub und Trennmitteln (Fette, Öle) sein, Frostfrei",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Untergrundbeschaffenheit: Der Untergrund muss je nach Anwendungsfall fest, tragfähig und frei von Schmutz, Staub und Trennmitteln (Fette, Öle) sein, Frostfrei"
+    },
+    "pot_life": {
+      "value": 0.75,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Verarbeitungszeit ca.: 45 min"
+    },
+    "strength_class": {
+      "value": "CT C25 F4 nach DIN EN 13813",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Festigkeit: CT C25 F4 nach DIN EN 13813"
+    },
+    "ingredients": {
+      "value": "Zement, Gesteinskörnungen, Zusätze zur besseren Verarbeitung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Zusammensetzung: Zement, Gesteinskörnungen, Zusätze zur besseren Verarbeitung"
+    },
+    "features": {
+      "value": "Gutes Wasserrückhaltevermögen, Stoß- und kratzfest, Gute Untergrundhaftung, Diffusionsoffen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Eigenschaft: Gutes Wasserrückhaltevermögen, Stoß- und kratzfest, Gute Untergrundhaftung, Diffusionsoffen"
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H315) Verursacht Hautreizungen., (H318) Verursacht schwere Augenschäden.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H315) Verursacht Hautreizungen., (H318) Verursacht schwere Augenschäden."
+    },
+    "water_addition": {
+      "value": 0.13,
+      "unit": "l/kg",
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Wasserzugabe: 0,13 l/kg"
+    },
+    "yield_volume": {
+      "value": 0.52,
+      "unit": "l/kg",
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Ergiebigkeit: 0,52 l/kg"
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "content": {
+      "value": "25 kg",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Inhalt: 25 kg"
+    },
+    "consumption": {
+      "value": 2.0,
+      "unit": "kg/m²",
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Verbrauch: 2 kg/m²"
+    },
+    "suitable_for": {
+      "value": "Als Estrich auf Trennlage, Als schwimmender Estrich, Als Verbundestrich, Gefälleestriche",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "Geeignet für: Als Estrich auf Trennlage, Als schwimmender Estrich, Als Verbundestrich, Gefälleestriche"
+    },
+    "short_article_no": {
+      "value": "KGKM",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "AKN (Artikelkurznummer): KGKM"
+    },
+    "ean_codes": {
+      "value": "4005893023637",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+      "raw": "EAN: 4005893023637"
+    }
+  },
   "product": {
     "manufacturer": "company:baumit",
     "model": "Baumit Estrich CT-C25-F4 25 kg",

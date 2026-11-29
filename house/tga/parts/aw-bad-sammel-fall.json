@@ -1,0 +1,24 @@
+{
+  "id": "aw-bad-sammel-fall",
+  "component": "tga-component:ht-pipe-90",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "outside"
+  },
+  "u": 1.9224,
+  "z": 0.0276,
+  "depth": 0.18,
+  "rot": {
+    "plane": 90.0,
+    "tilt": 180.0,
+    "turn": 90.0
+  },
+  "length": 0.0276,
+  "system": "waste-water-eg",
+  "medium": "waste_water",
+  "estimated": true,
+  "connections": {
+    "a": "aw-bad-sammel-bogen-2.b"
+  }
+}

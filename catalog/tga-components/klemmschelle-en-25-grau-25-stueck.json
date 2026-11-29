@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873916755_klemmschelle-en-25-grau-25-stueck"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.004,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5372164",
+      "raw": "Gewicht: 4 g"
+    },
+    "height": {
+      "value": 0.01,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372164",
+      "raw": "Höhe: 10 mm"
+    },
+    "width": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372164",
+      "raw": "Breite: 3,0 cm"
+    },
+    "depth": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372164",
+      "raw": "Tiefe: 3,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Klemmschelle EN 25 Grau 25 Stück",
@@ -47,5 +73,10 @@
         "source": "Kassenbon 2023-08-26, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873916755_1.webp",
+    "4007873916755_2.webp",
+    "4007873916755_3.webp"
+  ]
 }

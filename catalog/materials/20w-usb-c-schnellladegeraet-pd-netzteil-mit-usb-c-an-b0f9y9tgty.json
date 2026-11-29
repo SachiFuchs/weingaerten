@@ -1,0 +1,32 @@
+{
+  "id": "20w-usb-c-schnellladegeraet-pd-netzteil-mit-usb-c-an-b0f9y9tgty",
+  "name": "20W USB C Schnellladegerät, PD Netzteil mit USB-C Anschluss für iPhone 17/16/15",
+  "category": "Elektro/Elektronik",
+  "description": "20W USB C Schnellladegerät, PD Netzteil mit USB-C Anschluss für iPhone 17/16/15 Pro Max, Samsung Galaxy, iPad, Android Geräte – Kompakter Wandladeadapter",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "20W USB C Schnellladegerät, PD Netzteil mit USB-C Anschluss für iPhone 17/16/15",
+    "article_no": "B0F9Y9TGTY",
+    "url": "https://www.amazon.de/dp/B0F9Y9TGTY?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 5.94,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-09",
+        "source": "Auftragsbestätigung 306-0239867-5985159, Pos. 1, je Stk",
+        "document": "document:2026-05-09-amazon-306-0239867-5985159-20w-usb-c-schnellladegeraet-pd-n"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0F9Y9TGTY_1.jpg"
+  ]
+}

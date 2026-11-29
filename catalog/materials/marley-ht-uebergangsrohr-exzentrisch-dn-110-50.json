@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644092355_marley-ht-uebergangsrohr-exzentrisch-dn-110-50"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.11,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7435027",
+      "raw": "Gewicht: 110 g"
+    },
+    "height": {
+      "value": 0.115,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7435027",
+      "raw": "Höhe: 11,5 cm"
+    },
+    "width": {
+      "value": 0.115,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7435027",
+      "raw": "Breite: 11,5 cm"
+    },
+    "depth": {
+      "value": 0.145,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7435027",
+      "raw": "Tiefe: 14,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Übergangsrohr Exzentrisch DN 110 / 50",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644092355_1.webp"
+  ]
 }

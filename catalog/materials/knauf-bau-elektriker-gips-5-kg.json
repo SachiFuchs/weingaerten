@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4003982290724_knauf-bau-elektriker-gips-5-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 5.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2591873",
+      "raw": "Gewicht: 5,0 kg"
+    },
+    "height": {
+      "value": 0.29,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2591873",
+      "raw": "Höhe: 29,0 cm"
+    },
+    "width": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2591873",
+      "raw": "Breite: 10,0 cm"
+    },
+    "depth": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2591873",
+      "raw": "Tiefe: 9,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rudolf-laier",
     "model": "Knauf Bau- & Elektriker -Gips 5 kg",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4003982290724_1.webp"
+  ]
 }

@@ -8,6 +8,80 @@
   "imported_from": [
     "hornbach-10715654_bostik-block-b766-top-tape-bitumenband-k"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "colour": {
+      "value": "Beige",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Farbton: Beige"
+    },
+    "material": {
+      "value": "Bitumen, Butylkautschuk",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Material: Bitumen, Butylkautschuk"
+    },
+    "application": {
+      "value": "Dach",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Anwendungsbereich: Dach"
+    },
+    "width": {
+      "value": 0.075,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Breite: 75 mm"
+    },
+    "length": {
+      "value": 10.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Länge: 10 m"
+    },
+    "article_type": {
+      "value": "Dichtungsband, Klebeband",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Artikeltyp: Dichtungsband, Klebeband"
+    },
+    "design": {
+      "value": "Bitumenband",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Ausführung: Bitumenband"
+    },
+    "suitable_substrate": {
+      "value": "Beton, Holz, Kunststoff, Metall",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Geeignet für Untergrund: Beton, Holz, Kunststoff, Metall"
+    },
+    "features": {
+      "value": "Selbstklebend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Eigenschaften: Selbstklebend"
+    },
+    "notes": {
+      "value": "Lagerung: im verschlossenen Originalgebinde, bei sachgerechter Lagerung, mindestens 60 Monate haltbar.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "Hinweis: Lagerung: im verschlossenen Originalgebinde, bei sachgerechter Lagerung, mindestens 60 Monate haltbar."
+    },
+    "ean_codes": {
+      "value": "4008373137701",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+      "raw": "EAN: 4008373137701"
+    }
+  },
   "product": {
     "manufacturer": "company:bostik",
     "model": "Bostik BLOCK B766 TOP TAPE Bitumenband Kupfer 10 m x 7,5 cm",

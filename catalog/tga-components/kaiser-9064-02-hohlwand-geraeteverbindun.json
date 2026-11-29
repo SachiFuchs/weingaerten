@@ -14,6 +14,92 @@
   "imported_from": [
     "hornbach-6760679_kaiser-9064-02-hohlwand-geraeteverbindun"
   ],
+  "properties": {
+    "mounting": {
+      "value": "Hohlwand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Montageart: Hohlwand"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Durchmesser: 68 mm"
+    },
+    "depth": {
+      "value": 0.062,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Tiefe: 62 mm"
+    },
+    "article_type": {
+      "value": "Schalterdose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Artikeltyp: Schalterdose"
+    },
+    "design": {
+      "value": "Hohlwanddose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Ausführung: Hohlwanddose"
+    },
+    "drill_diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Bohrdurchmesser: 68 mm"
+    },
+    "equipment": {
+      "value": "Schrauben",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Ausstattung: Schrauben"
+    },
+    "device_fixing": {
+      "value": "Schrauben",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Befestigung der Geräte: Schrauben"
+    },
+    "suitable_for": {
+      "value": "Plattenstärke 7 mm - 40 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Geeignet für: Plattenstärke 7 mm - 40 mm"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "SP65",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "AKN (Artikelkurznummer): SP65"
+    },
+    "ean_codes": {
+      "value": "4260484710307",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+      "raw": "EAN: 4260484710307"
+    }
+  },
   "product": {
     "manufacturer": "company:kaiser",
     "model": "Kaiser 9064-02 Hohlwand Geräteverbindungsdose Ø 68 x T 62 mm",

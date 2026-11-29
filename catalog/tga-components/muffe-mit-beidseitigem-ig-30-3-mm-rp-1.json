@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873222160_muffe-mit-beidseitigem-ig-30-3-mm-rp-1"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.089,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8395527",
+      "raw": "Gewicht: 89 g"
+    },
+    "height": {
+      "value": 0.041,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8395527",
+      "raw": "Höhe: 4,1 cm"
+    },
+    "width": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8395527",
+      "raw": "Breite: 4,0 cm"
+    },
+    "depth": {
+      "value": 0.041,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8395527",
+      "raw": "Tiefe: 4,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Muffe mit beidseitigem IG 30,3 mm (Rp 1)",
@@ -47,5 +73,8 @@
         "source": "Kassenbon 2022-08-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873222160_1.webp"
+  ]
 }

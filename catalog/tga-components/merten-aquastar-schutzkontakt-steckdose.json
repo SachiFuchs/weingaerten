@@ -12,6 +12,32 @@
   "imported_from": [
     "ean-4042811222277_merten-aquastar-schutzkontakt-steckdose"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.125,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8449910",
+      "raw": "Gewicht: 125 g"
+    },
+    "height": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8449910",
+      "raw": "Höhe: 5,8 cm"
+    },
+    "width": {
+      "value": 0.083,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8449910",
+      "raw": "Breite: 8,3 cm"
+    },
+    "depth": {
+      "value": 0.072,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8449910",
+      "raw": "Tiefe: 7,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Merten AQUASTAR Schutzkontakt-Steckdose",
@@ -64,5 +90,10 @@
       "N",
       "PE"
     ]
-  }
+  },
+  "photos": [
+    "4042811222277_1.webp",
+    "4042811222277_2.webp",
+    "4042811222277_3.webp"
+  ]
 }

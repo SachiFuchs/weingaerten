@@ -335,8 +335,13 @@
           "additionalProperties": false,
           "properties": {
             "name":     { "type": "string" },
+            "storey":   { "$ref": "#/$defs/id", "description": "Geschoss-ID des Verteilers (Default = eigenes Geschoss)" },
             "position": { "$ref": "#/$defs/point" },
-            "width":    { "type": "number", "exclusiveMinimum": 0 }
+            "z":        { "type": "number", "description": "Unterkante absolut in m (Default = Rohrebene z)" },
+            "width":    { "type": "number", "exclusiveMinimum": 0 },
+            "height":   { "type": "number", "exclusiveMinimum": 0, "description": "Höhe in m (Default 0.45)" },
+            "depth":    { "type": "number", "exclusiveMinimum": 0, "description": "Tiefe in m (Default 0.08)" },
+            "note":     { "type": "string" }
           }
         },
         "circuits": {
@@ -503,6 +508,32 @@
           "id":   { "$ref": "#/$defs/id" },
           "name": { "type": "string", "minLength": 1 },
           "rect": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4, "description": "[x, y, w, h]" }
+        }
+      }
+    },
+    "railings": {
+      "description": "Geländer / Absturzsicherungen (IfcRailing), z. B. Balkongeländer aus Metall",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "material", "height", "path"],
+        "additionalProperties": false,
+        "properties": {
+          "id":               { "$ref": "#/$defs/id" },
+          "name":             { "type": "string" },
+          "material":         { "type": "string", "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$" },
+          "paint":            { "type": "string", "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$" },
+          "height":           { "type": "number", "exclusiveMinimum": 0 },
+          "bottom_clearance": { "type": "number", "minimum": 0 },
+          "z0":               { "type": "number" },
+          "path":             { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/point" } },
+          "post_spacing":     { "type": "number", "exclusiveMinimum": 0 },
+          "baluster_spacing": { "type": "number", "exclusiveMinimum": 0 },
+          "wall_ends":        { "type": "array", "uniqueItems": true, "items": { "enum": ["start", "end"] } },
+          "ornament":         { "enum": ["none", "scrollwork"] },
+          "ifc":              { "$ref": "#/$defs/ifc" },
+          "estimated":        { "type": "boolean" },
+          "note":             { "type": "string" }
         }
       }
     },

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4003498365831_obi-teak-oel-transparent-750-ml"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.69,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7833056",
+      "raw": "Gewicht: 690 g"
+    },
+    "height": {
+      "value": 0.119,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7833056",
+      "raw": "Höhe: 11,9 cm"
+    },
+    "width": {
+      "value": 0.099,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7833056",
+      "raw": "Breite: 9,9 cm"
+    },
+    "depth": {
+      "value": 0.099,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7833056",
+      "raw": "Tiefe: 9,9 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:meffert-farbwerke",
     "model": "OBI Teak-Öl Transparent 750 ml",
@@ -49,5 +75,8 @@
     "color": "#C8C2B8",
     "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4003498365831_1.webp"
+  ]
 }

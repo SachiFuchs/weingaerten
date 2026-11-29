@@ -1,0 +1,32 @@
+{
+  "id": "vierkantstift-8x125mm-verzinkt-vierkant-fuer-eine-lo-b092tgydc9",
+  "name": "Vierkantstift 8x125mm verzinkt, Vierkant für eine lockzz Drückergarnitur",
+  "category": "Metall",
+  "description": "Vierkantstift 8x125mm verzinkt, Vierkant für eine lockzz Drückergarnitur Türdrücker Langschild BB/PZ (Türstärke 53-63mm)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Vierkantstift 8x125mm verzinkt, Vierkant für eine lockzz Drückergarnitur",
+    "article_no": "B092TGYDC9",
+    "url": "https://www.amazon.de/dp/B092TGYDC9?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 3.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-07-17",
+        "source": "Auftragsbestätigung 304-2360805-3703554, Pos. 1, je Stk",
+        "document": "document:2023-07-17-amazon-304-2360805-3703554-vierkantstift-8x125mm-verzinkt-v"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B092TGYDC9_1.jpg"
+  ]
+}

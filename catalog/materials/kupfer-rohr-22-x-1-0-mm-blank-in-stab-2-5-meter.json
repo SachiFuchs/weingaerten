@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4007111133241_kupfer-rohr-22-x-1-0-mm-blank-in-stab-2-5-meter"
   ],
+  "properties": {
+    "weight": {
+      "value": 1.47,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/6661813",
+      "raw": "Gewicht: 1,47 kg"
+    },
+    "height": {
+      "value": 2.5,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6661813",
+      "raw": "Höhe: 2,50 m"
+    },
+    "width": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6661813",
+      "raw": "Breite: 2,4 cm"
+    },
+    "depth": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6661813",
+      "raw": "Tiefe: 2,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:w-kirchhoff",
     "model": "Kupfer-Rohr 22 x 1,0 mm blank in Stab 2,5 Meter",
@@ -49,5 +75,9 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4007111133241_1.webp",
+    "4007111133241_2.webp"
+  ]
 }

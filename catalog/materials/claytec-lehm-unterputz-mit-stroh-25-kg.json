@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4042356101105_claytec-lehm-unterputz-mit-stroh-25-kg"
   ],
+  "properties": {
+    "weight": {
+      "value": 25.0,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3554789",
+      "raw": "Gewicht: 25,0 kg"
+    },
+    "height": {
+      "value": 0.13,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3554789",
+      "raw": "Höhe: 13,0 cm"
+    },
+    "width": {
+      "value": 0.56,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3554789",
+      "raw": "Breite: 56,0 cm"
+    },
+    "depth": {
+      "value": 0.31,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3554789",
+      "raw": "Tiefe: 31,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rudolf-laier",
     "model": "Claytec Lehm Unterputz mit Stroh 25 kg",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4042356101105_1.webp"
+  ]
 }

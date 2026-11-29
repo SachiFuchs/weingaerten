@@ -1,0 +1,29 @@
+{
+  "id": "glaswerk-westfalen-josefine-duschkabine-90x75x195",
+  "name": "Glaswerk Westfalen Josefine Eck-Duschkabine 90 × 75 × 195 cm",
+  "category": "Glas",
+  "description": "Eck-Duschkabine Josefine, Klarglas, Eckeinstieg, 90 × 75 × 195 cm",
+  "conductivity": null,
+  "values_source": "aus Beleg; Kennwerte sonst offen",
+  "product": {
+    "manufacturer": "company:glaswerk-westfalen",
+    "model": "Josefine 90x75x195cm Eck Duschkabine klar Eckeinstieg",
+    "article_no": "BL-407-9075",
+    "offers": [
+      {
+        "supplier": "company:glaswerk-westfalen",
+        "price": 394.12,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2026-09-27",
+        "source": "Rechnung 1521576, Pos. 1, je Stk",
+        "document": "document:2026-09-27-glaswerk-westfalen-1521576-duschkabine-josefine"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#A9D6EE",
+    "roughness": 0.05,
+    "hatch": "none"
+  }
+}

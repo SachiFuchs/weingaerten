@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007874113177_gewinde-reduzierstueck-21-mm-r-1-2-x-24-1-mm-rp-3-4-rotguss"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.097,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7218134",
+      "raw": "Gewicht: 97 g"
+    },
+    "height": {
+      "value": 0.103,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7218134",
+      "raw": "Höhe: 10,3 cm"
+    },
+    "width": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7218134",
+      "raw": "Breite: 4,5 cm"
+    },
+    "depth": {
+      "value": 0.032,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7218134",
+      "raw": "Tiefe: 3,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Gewinde-Reduzierstück 21 mm (R 1/2) x 24,1 mm (Rp 3/4) Rotguss",
@@ -47,5 +73,9 @@
         "source": "Kassenbon 2022-08-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874113177_1.webp",
+    "4007874113177_2.webp"
+  ]
 }

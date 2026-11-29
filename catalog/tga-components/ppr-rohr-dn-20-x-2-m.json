@@ -15,6 +15,32 @@
   "imported_from": [
     "ean-4007874149336_ppr-rohr-dn-20-x-2-m"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.352,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4135802",
+      "raw": "Gewicht: 352 g"
+    },
+    "height": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4135802",
+      "raw": "Höhe: 2,00 m"
+    },
+    "width": {
+      "value": 0.2,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4135802",
+      "raw": "Breite: 20,0 cm"
+    },
+    "depth": {
+      "value": 0.2,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4135802",
+      "raw": "Tiefe: 20,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "PPR-Rohr DN 20 x 2 m",
@@ -54,7 +80,7 @@
   },
   "stock": {
     "lengths": [
-      2.0
+      2
     ],
     "cuttable": true
   },
@@ -64,8 +90,8 @@
     "shape": "pipe",
     "outer_diameter": 0.02,
     "stretch": {
-      "max_length": 2.0,
-      "default_length": 1.0
+      "max_length": 2,
+      "default_length": 1
     },
     "ports": [
       {
@@ -116,6 +142,23 @@
         "dn": 20,
         "gender": "spigot"
       }
+    ]
+  },
+  "photos": [
+    "4007874149336_1.webp"
+  ],
+  "cut": {
+    "max_length": 50,
+    "default_length": 1
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
     ]
   }
 }

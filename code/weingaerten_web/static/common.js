@@ -16,3 +16,14 @@ function sel(opts,v){const s=h('select',{});opts.forEach(([k,l])=>s.appendChild(
 function msg(el,t){const k=el.closest('.kf');const m=k?k.querySelector('.kmsg'):null;if(m)m.textContent=t||'';el.style.outline=t?'2px solid #C62828':'';return !t}
 const SVGNS='http://www.w3.org/2000/svg';
 function sv(tag,attrs){const e=document.createElementNS(SVGNS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);return e}
+const PlanNav=(()=>{const KEY='weingaerten.plan.back',MAX=20;let btn=null,guard=null;
+ const read=()=>{try{const a=JSON.parse(sessionStorage.getItem(KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}};
+ const write=a=>{try{sessionStorage.setItem(KEY,JSON.stringify(a.slice(-MAX)))}catch(e){}};
+ const here=()=>location.pathname+location.search+location.hash;
+ function refresh(){if(!btn)return;const a=read();if(!a.length){btn.style.display='none';return}
+  const top=a[a.length-1];btn.style.display='';btn.textContent='← Zurück';btn.title='Zurück zu '+top.label}
+ function push(label,u){const a=read(),url=u||here();if(!a.length||a[a.length-1].url!==url){a.push({url,label:label||url});write(a)}refresh()}
+ function go(url,label){push(label);location.href=url}
+ function bind(el,fn){btn=el;guard=fn||null;if(!btn)return;btn.onclick=()=>{if(guard&&!guard())return;const a=read();if(!a.length)return;
+   const top=a.pop();write(a);refresh();location.href=top.url};refresh()}
+ return {push,go,bind,refresh}})();

@@ -8,6 +8,26 @@
   "imported_from": [
     "ean-8591000041596_osb-3-verlegeplatte-15-mm-mit-nut-und-feder-205-cm-x-62-5-cm"
   ],
+  "properties": {
+    "height": {
+      "value": 2.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5799010",
+      "raw": "Höhe: 2,05 m"
+    },
+    "width": {
+      "value": 0.625,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5799010",
+      "raw": "Breite: 62,5 cm"
+    },
+    "depth": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5799010",
+      "raw": "Tiefe: 1,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rudolf-laier",
     "model": "OSB-3-Verlegeplatte 15 mm mit Nut und Feder 205 cm x 62,5 cm",
@@ -53,5 +73,10 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "8591000041596_1.webp",
+    "8591000041596_2.webp",
+    "8591000041596_3.webp"
+  ]
 }

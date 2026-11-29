@@ -8,6 +8,134 @@
   "imported_from": [
     "hornbach-8404913_baumit-kalkin-kalkputz-weiss-25-kg"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Feuchtraum, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Einsatzbereich: Feuchtraum, Innen"
+    },
+    "application": {
+      "value": "Decke, Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Anwendungsbereich: Decke, Wand"
+    },
+    "base_colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Grundfarbe: Weiß"
+    },
+    "colour": {
+      "value": "Naturweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Farbton: Naturweiß"
+    },
+    "processing_temperature": {
+      "value": "5 °C - 25 °C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Verarbeitungstemperatur: 5 °C - 25 °C"
+    },
+    "article_type": {
+      "value": "Mörtel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Artikeltyp: Mörtel"
+    },
+    "design": {
+      "value": "Oberputz, Putzmörtel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Ausführung: Oberputz, Putzmörtel"
+    },
+    "suitable_for": {
+      "value": "Beton, Mauerwerk, Natursteinmauerwerk, Ziegelsteine",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Verwendbar für: Beton, Mauerwerk, Natursteinmauerwerk, Ziegelsteine"
+    },
+    "joint_width": {
+      "value": 0.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Fugenbreite: 0 mm"
+    },
+    "content": {
+      "value": "25 kg",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Inhalt: 25 kg"
+    },
+    "walkable_after": {
+      "value": 24.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Begehbar nach ca.: 24 h"
+    },
+    "loadable_after": {
+      "value": 24.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Belastbar nach: 24 h"
+    },
+    "processing_notes": {
+      "value": "Fest, Frei von haftungsmindernden Stoffen, Frostfrei, Sauber, Staubfrei, Tragfähig, Trocken",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Untergrundbeschaffenheit: Fest, Frei von haftungsmindernden Stoffen, Frostfrei, Sauber, Staubfrei, Tragfähig, Trocken"
+    },
+    "features": {
+      "value": "Feine Oberfläche, Hervorragende Haftung, Standfest",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Eigenschaft: Feine Oberfläche, Hervorragende Haftung, Standfest"
+    },
+    "ready_to_use": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Gebrauchsfertig: Nein"
+    },
+    "notes": {
+      "value": "Filzbar, Auf stark saugenden Untergründen mit Baumit Haftgrundierung vorstreichen., Glatte, nicht saugende Untergründe zuvor mit Baumit Putzspachtel abspachteln., Bei Gesamtputzdicken über 10 mm oder anderen ungünstigen Umständen mehrlagig arbeiten. Der Einsatzbereich kann deutlich um weitere Räume erweitert werden.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Hinweis: Filzbar, Auf stark saugenden Untergründen mit Baumit Haftgrundierung vorstreichen., Glatte, nicht saugende Untergründe zuvor mit Baumit Putzspachtel abspachteln., Bei Gesamtputzdicken über 10 mm oder anderen ungünstigen Umständen mehrlagig arbeiten. Der Einsatzbereich kann deutlich um weitere Räume erweitert werden."
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H315) Verursacht Hautreizungen., (H318) Verursacht schwere Augenschäden.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H315) Verursacht Hautreizungen., (H318) Verursacht schwere Augenschäden."
+    },
+    "precautionary_statements": {
+      "value": "(P103) Vor Gebrauch Kennzeichnungsetikett lesen., (P102) Darf nicht in die Hände von Kindern gelangen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P103) Vor Gebrauch Kennzeichnungsetikett lesen., (P102) Darf nicht in die Hände von Kindern gelangen."
+    },
+    "short_article_no": {
+      "value": "WRE5",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "AKN (Artikelkurznummer): WRE5"
+    },
+    "ean_codes": {
+      "value": "4005893006166",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+      "raw": "EAN: 4005893006166"
+    }
+  },
   "product": {
     "manufacturer": "company:baumit",
     "model": "Baumit Kalkin® Kalkputz weiß 25 kg",

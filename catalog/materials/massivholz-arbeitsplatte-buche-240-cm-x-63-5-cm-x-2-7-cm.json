@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4000868763433_massivholz-arbeitsplatte-buche-240-cm-x-63-5-cm-x-2-7-cm"
   ],
+  "properties": {
+    "weight": {
+      "value": 28.8,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8277683",
+      "raw": "Gewicht: 28,8 kg"
+    },
+    "height": {
+      "value": 0.027,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8277683",
+      "raw": "Höhe: 2,7 cm"
+    },
+    "width": {
+      "value": 2.4,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8277683",
+      "raw": "Breite: 2,40 m"
+    },
+    "depth": {
+      "value": 0.635,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8277683",
+      "raw": "Tiefe: 63,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rettenmeier-holzindustrie-wilburgstetten",
     "model": "Massivholz Arbeitsplatte Buche 240 cm x 63,5 cm x 2,7 cm",
@@ -49,5 +75,9 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4000868763433_1.webp",
+    "4000868763433_2.webp"
+  ]
 }

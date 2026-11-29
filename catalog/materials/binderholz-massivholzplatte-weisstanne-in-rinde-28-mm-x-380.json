@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4005014695743_binderholz-massivholzplatte-weisstanne-in-rinde-28-mm-x-380"
   ],
+  "properties": {
+    "weight": {
+      "value": 9.6,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2218527",
+      "raw": "Gewicht: 9,6 kg"
+    },
+    "height": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2218527",
+      "raw": "Höhe: 2,8 cm"
+    },
+    "width": {
+      "value": 0.38,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2218527",
+      "raw": "Breite: 38,0 cm"
+    },
+    "depth": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2218527",
+      "raw": "Tiefe: 2,00 m"
+    }
+  },
   "product": {
     "manufacturer": "company:binderholz-oberrot-baruth",
     "model": "Binderholz Massivholzplatte Weißtanne in Rinde 28 mm x 380 mm x 2000 mm",
@@ -49,5 +75,8 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "photos": [
+    "4005014695743_1.webp"
+  ]
 }

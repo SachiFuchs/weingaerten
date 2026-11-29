@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873221545_gewindenippel-reduzierstueck-ag-33-3-mm-r-1-x-ag-26-4-mm-r"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.08,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8394900",
+      "raw": "Gewicht: 80 g"
+    },
+    "height": {
+      "value": 0.038,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394900",
+      "raw": "Höhe: 3,8 cm"
+    },
+    "width": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394900",
+      "raw": "Breite: 3,0 cm"
+    },
+    "depth": {
+      "value": 0.034,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8394900",
+      "raw": "Tiefe: 3,4 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:gardena-germany-ab",
     "model": "Gewindenippel Reduzierstück AG 33,3 mm (R 1) x AG 26,4 mm (R 3/4)",
@@ -47,5 +73,8 @@
         "source": "Kassenbon 2022-08-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873221545_1.webp"
+  ]
 }

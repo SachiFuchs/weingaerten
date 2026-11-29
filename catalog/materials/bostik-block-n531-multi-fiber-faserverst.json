@@ -8,6 +8,104 @@
   "imported_from": [
     "hornbach-10715687_bostik-block-n531-multi-fiber-faserverst"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Dachrinne abdichten, Dach sanieren",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Einsatzbereich: Dachrinne abdichten, Dach sanieren"
+    },
+    "processing_temperature": {
+      "value": "5 °C - 38 °C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Verarbeitungstemperatur: 5 °C - 38 °C"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Farbton: Grau"
+    },
+    "article_type": {
+      "value": "Abdichtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Artikeltyp: Abdichtung"
+    },
+    "container_volume": {
+      "value": 0.5,
+      "unit": "l",
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Inhalt in ml: 500 ml"
+    },
+    "suitable_for": {
+      "value": "Asphaltdecken, Beton, Fliesen, Zementestrich",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Geeignet für: Asphaltdecken, Beton, Fliesen, Zementestrich"
+    },
+    "features": {
+      "value": "Faserverstärkt, Frostbeständig, UV-beständig, Flexibel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Eigenschaft: Faserverstärkt, Frostbeständig, UV-beständig, Flexibel"
+    },
+    "notes": {
+      "value": "Verbrauch: Ca. 2 kg/m², je nach Saugfähigkeit des Untergrundes",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Hinweis: Verbrauch: Ca. 2 kg/m², je nach Saugfähigkeit des Untergrundes"
+    },
+    "hazard_signal_word": {
+      "value": "Achtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Signalwort: Achtung"
+    },
+    "hazard_statements": {
+      "value": "(H226) Flüssigkeit und Dampf entzündbar., (H336) Kann Schläfrigkeit und Benommenheit verursachen., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition., (H412) Schädlich für Wasserorganismen, mit langfristiger Wirkung.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H226) Flüssigkeit und Dampf entzündbar., (H336) Kann Schläfrigkeit und Benommenheit verursachen., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition., (H412) Schädlich für Wasserorganismen, mit langfristiger Wirkung."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "euh_statements": {
+      "value": "(EUH066) Wiederholter Kontakt kann zu spröder oder rissiger Haut führen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH066) Wiederholter Kontakt kann zu spröder oder rissiger Haut führen."
+    },
+    "processing_notes": {
+      "value": "Sauber",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Untergrundbeschaffenheit: Sauber"
+    },
+    "ingredients": {
+      "value": "Harzlösung und anorganischen Füllstoffen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "Inhaltsstoffe: Harzlösung und anorganischen Füllstoffen"
+    },
+    "short_article_no": {
+      "value": "F2NZ",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "AKN (Artikelkurznummer): F2NZ"
+    },
+    "ean_codes": {
+      "value": "4008373138296",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+      "raw": "EAN: 4008373138296"
+    }
+  },
   "product": {
     "manufacturer": "company:bostik",
     "model": "Bostik BLOCK N531 MULTI FIBER Faserverstärkte Dichtungsmasse 500 ml",

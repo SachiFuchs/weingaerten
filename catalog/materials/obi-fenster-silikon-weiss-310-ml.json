@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-5411183117839_obi-fenster-silikon-weiss-310-ml"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.5,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/8215774",
+      "raw": "Gewicht: 500 g"
+    },
+    "height": {
+      "value": 0.23,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8215774",
+      "raw": "Höhe: 23,0 cm"
+    },
+    "width": {
+      "value": 0.041,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8215774",
+      "raw": "Breite: 4,1 cm"
+    },
+    "depth": {
+      "value": 0.041,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/8215774",
+      "raw": "Tiefe: 4,1 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:aerotrim",
     "model": "OBI Fenster-Silikon Weiß 310 ml",
@@ -49,5 +75,8 @@
     "color": "#D9D4CC",
     "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "5411183117839_1.webp"
+  ]
 }

@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4025345065008_qboard-bauplatte-1200-mm-x-600-mm-x-10-mm"
   ],
+  "properties": {
+    "weight": {
+      "value": 2.38,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/6494447",
+      "raw": "Gewicht: 2,38 kg"
+    },
+    "height": {
+      "value": 0.01,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6494447",
+      "raw": "Höhe: 10 mm"
+    },
+    "width": {
+      "value": 1.2,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6494447",
+      "raw": "Breite: 120,0 cm"
+    },
+    "depth": {
+      "value": 0.6,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6494447",
+      "raw": "Tiefe: 60,0 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:rudolf-laier",
     "model": "Qboard Bauplatte 1200 mm x 600 mm x 10 mm",
@@ -49,5 +75,8 @@
     "color": "#B8B4AC",
     "roughness": 0.9,
     "hatch": "plaster"
-  }
+  },
+  "photos": [
+    "4025345065008_1.webp"
+  ]
 }

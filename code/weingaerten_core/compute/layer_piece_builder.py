@@ -73,7 +73,15 @@ class LayerPieceBuilder:
             u_b = min(u_b, high)
         slope = (wall.top_at(u_b) - wall.top_at(u_a)) / (u_b - u_a)
         if abs(slope) < 1e-12:
-            return None
+            if wall.height <= wall.roof.knee + 1e-3:
+                return None
+            roof = wall.roof
+            west = wall.start[roof.axis] <= roof.ridge
+            rise = roof.slope if west else -roof.slope
+            eave = roof.eaves[0] if west else roof.eaves[1]
+            plane = [0.0, 0.0, self._z0 + roof.knee - rise * eave]
+            plane[roof.axis] = rise
+            return plane
         intercept = self._z0 + wall.top_at(u_a) - slope * u_a
         dx, dy = wall.direction
         return [slope * dx, slope * dy, intercept - slope * (dx * wall.start[0] + dy * wall.start[1])]

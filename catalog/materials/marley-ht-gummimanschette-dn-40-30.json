@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644094649_marley-ht-gummimanschette-dn-40-30"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.009,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2207082",
+      "raw": "Gewicht: 9 g"
+    },
+    "height": {
+      "value": 0.021,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2207082",
+      "raw": "Höhe: 2,1 cm"
+    },
+    "width": {
+      "value": 0.046,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2207082",
+      "raw": "Breite: 4,6 cm"
+    },
+    "depth": {
+      "value": 0.046,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2207082",
+      "raw": "Tiefe: 4,6 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley HT-Gummimanschette DN 40 / 30",
@@ -57,5 +83,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644094649_1.webp"
+  ]
 }

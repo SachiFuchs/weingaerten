@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007873900631_flex-armaturen-schlauchverbinder-14-9-mm-g-3-8-x-8-mm-x-300"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.085,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/6752505",
+      "raw": "Gewicht: 85 g"
+    },
+    "height": {
+      "value": 0.315,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6752505",
+      "raw": "Höhe: 31,5 cm"
+    },
+    "width": {
+      "value": 0.019,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6752505",
+      "raw": "Breite: 1,9 cm"
+    },
+    "depth": {
+      "value": 0.019,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6752505",
+      "raw": "Tiefe: 1,9 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "Flex-Armaturen-Schlauchverbinder 14,9 mm (G 3/8) x 8 mm x 300 mm",
@@ -47,5 +73,9 @@
         "source": "Kassenbon 2023-09-18, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007873900631_1.webp",
+    "4007873900631_2.webp"
+  ]
 }

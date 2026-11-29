@@ -8,6 +8,116 @@
   "imported_from": [
     "hornbach-205027_zambelli-fallrohr-titanzink-rund-100-mm"
   ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Einsatzbereich: Außen"
+    },
+    "application": {
+      "value": "Dachentwässerung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Anwendung: Dachentwässerung"
+    },
+    "material": {
+      "value": "Metall",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Material: Metall"
+    },
+    "material_spec": {
+      "value": "Zink",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Materialspezifizierung: Zink"
+    },
+    "nominal_diameter": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Nennweite: 100 mm"
+    },
+    "base_colour": {
+      "value": "Silber",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Grundfarbe: Silber"
+    },
+    "colour": {
+      "value": "Zinkgrau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Farbton: Zinkgrau"
+    },
+    "standard": {
+      "value": "EN 612",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Norm: EN 612"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Länge: 2.000 mm"
+    },
+    "diameter": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Durchmesser: 100 mm"
+    },
+    "article_type": {
+      "value": "Rohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Artikeltyp: Rohr"
+    },
+    "design": {
+      "value": "Fallrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Ausführung: Fallrohr"
+    },
+    "features": {
+      "value": "Farbbeständig, Hochbelastbar, Kratzbeständig, UV-beständig, Witterungsbeständig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Eigenschaft: Farbbeständig, Hochbelastbar, Kratzbeständig, UV-beständig, Witterungsbeständig"
+    },
+    "roof_area_range": {
+      "value": "51 m² - 100 m²",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Dachgrundfläche bis: 51 m² - 100 m²"
+    },
+    "suitable_for": {
+      "value": "Einfamilienhäuser, Garagen, Hausanbauten, Kleine Dächer, Mehrfamilienhäuser, Wochenendhäuser, Zweifamilienhäuser",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Geeignet für: Einfamilienhäuser, Garagen, Hausanbauten, Kleine Dächer, Mehrfamilienhäuser, Wochenendhäuser, Zweifamilienhäuser"
+    },
+    "shape": {
+      "value": "Rund",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "Rinnenform: Rund"
+    },
+    "short_article_no": {
+      "value": "78F5",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "AKN (Artikelkurznummer): 78F5"
+    },
+    "ean_codes": {
+      "value": "2000205027008, 4020646100229, 4029971100546, 4250035979659",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/zambelli-fallrohr-titanzink-rund-o-100-mm-l-2000-mm/205027/",
+      "raw": "EAN: 2000205027008, 4020646100229, 4029971100546, 4250035979659"
+    }
+  },
   "product": {
     "manufacturer": "company:zambelli",
     "model": "Zambelli Fallrohr Titanzink rund Ø 100 mm L = 2000 mm",

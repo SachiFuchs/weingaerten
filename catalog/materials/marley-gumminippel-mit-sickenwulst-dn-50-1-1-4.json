@@ -8,6 +8,32 @@
   "imported_from": [
     "ean-4002644094717_marley-gumminippel-mit-sickenwulst-dn-50-1-1-4"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.037,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3794401",
+      "raw": "Gewicht: 37 g"
+    },
+    "height": {
+      "value": 0.054,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3794401",
+      "raw": "Höhe: 5,4 cm"
+    },
+    "width": {
+      "value": 0.265,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3794401",
+      "raw": "Breite: 26,5 cm"
+    },
+    "depth": {
+      "value": 0.545,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3794401",
+      "raw": "Tiefe: 54,5 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:marley",
     "model": "Marley Gumminippel mit Sickenwulst DN 50-1 1 / 4",
@@ -49,5 +75,8 @@
     "color": "#6E6E6E",
     "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "4002644094717_1.webp"
+  ]
 }

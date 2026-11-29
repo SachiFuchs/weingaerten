@@ -7,7 +7,7 @@
     "face": "inside"
   },
   "u": 2.2,
-  "z": 2.734,
+  "z": 2.7,
   "depth": -0.0235,
   "rot": {
     "plane": 90,
@@ -15,7 +15,7 @@
     "turn": 0,
     "flip": true
   },
-  "length": 1,
+  "length": 0.966,
   "connections": {
     "b": "p-1.top"
   }

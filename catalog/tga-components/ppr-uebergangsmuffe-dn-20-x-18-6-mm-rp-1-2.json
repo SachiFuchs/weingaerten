@@ -11,6 +11,32 @@
   "imported_from": [
     "ean-4007874149183_ppr-uebergangsmuffe-dn-20-x-18-6-mm-rp-1-2"
   ],
+  "properties": {
+    "weight": {
+      "value": 0.1,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4136024",
+      "raw": "Gewicht: 100 g"
+    },
+    "height": {
+      "value": 0.037,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4136024",
+      "raw": "Höhe: 3,7 cm"
+    },
+    "width": {
+      "value": 0.037,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4136024",
+      "raw": "Breite: 3,7 cm"
+    },
+    "depth": {
+      "value": 0.042,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4136024",
+      "raw": "Tiefe: 4,2 cm"
+    }
+  },
   "product": {
     "manufacturer": "company:obi-group-sourcing",
     "model": "PPR-Übergangsmuffe DN 20 x 18,6 mm (Rp 1/2)",
@@ -71,5 +97,8 @@
         "gender": "socket"
       }
     ]
-  }
+  },
+  "photos": [
+    "4007874149183_1.webp"
+  ]
 }
