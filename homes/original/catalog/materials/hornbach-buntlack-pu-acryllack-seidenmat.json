@@ -1,0 +1,287 @@
+{
+  "id": "hornbach-buntlack-pu-acryllack-seidenmat",
+  "name": "HORNBACH Buntlack PU Acryllack seidenmatt RAL 8011 nußbraun 375 ml",
+  "category": "Farbe",
+  "description": "Du willst Oberflächen im Innen- und Außenbereich farbig gestalten und dabei eine robuste Beschichtung, die im Alltag standhält?  \n\nProduktmerkmale des HORNBACH Buntlack PU Acryllack seidenmatt RAL 8011 nußbraun 375 ml  \n\nDarum solltest Du zugreifen: Der seidenmatte Buntlack im Farbton RAL 8011 nussbraun sorgt für ein gleichmäßiges Erscheinungsbild, das kleine Gebrauchsspuren weniger auffällig wirken lässt. Durch hohe Deckkraft kommst Du mit zwei Anstrichen zügig zu einem deckenden Ergebnis, was Zeit bei der Renovierung spart. Schlag- und stoßfeste sowie hoch abriebfeste Eigenschaften machen die Oberfläche belastbar, sodass sich der Lack für häufig genutzte Bauteile wie Türen, Fenster oder Paneele eignet. Blockfestigkeit hilft dabei, dass lackierte Flächen nach dem Trocknen weniger zum Ankleben neigen, etwa bei Türen oder Fenstern.  \n\nDer Lack ist für Holz, Metall und hart-pvc geeignet und kann je nach Projekt gerollt, gestrichen oder gesprüht werden, wodurch Du die Verarbeitung an Bauteil und Arbeitsweise anpassen kannst. Für Heizkörper ist die Hitzebeständigkeit ein praktischer Vorteil, weil die Beschichtung auch bei Wärme stabil bleibt. Wetter- und uv-beständige Eigenschaften unterstützen den Einsatz im Außenbereich, damit der Farbton länger erhalten bleibt. Eine Grundierung wird empfohlen, damit der Untergrund passend vorbereitet ist und der Lack gleichmäßig haftet. Werkzeuge lassen sich mit Wasser reinigen, was die Nacharbeit nach dem Streichen erleichtert.  \n\nFestgezurrt: Mit diesem seidenmatten Buntlack in RAL 8011 erzielst Du auf Holz, Metall und hart-pvc eine belastbare, gut deckende Oberfläche für innen und außen, die sich für stark beanspruchte Bauteile wie Türen, Fenster und Heizkörper eignet.",
+  "conductivity": null,
+  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "imported_from": [
+    "hornbach-8735673_hornbach-buntlack-pu-acryllack-seidenmat"
+  ],
+  "properties": {
+    "base_colour": {
+      "value": "Braun",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Grundfarbe: Braun"
+    },
+    "colour": {
+      "value": "Nussbraun",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Farbton: Nussbraun"
+    },
+    "coats_recommended": {
+      "value": 2,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Empfohlene Anzahl Anstriche: 2"
+    },
+    "coverage": {
+      "value": 12.0,
+      "unit": "m²/l",
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Reichweite (ca.) bei einmaligem Anstrich: 12 m²/l"
+    },
+    "container_volume": {
+      "value": 0.375,
+      "unit": "l",
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Gebindegröße: 0,375 l"
+    },
+    "gloss": {
+      "value": "Seidenmatt",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Glanzgrad: Seidenmatt"
+    },
+    "binder_base": {
+      "value": "Wasserbasierend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Basis: Wasserbasierend"
+    },
+    "usage_area": {
+      "value": "Innen, Außen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Einsatzbereich: Innen, Außen"
+    },
+    "drying_time": {
+      "value": 12.0,
+      "unit": "h",
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Trockendauer ca.: 12 h"
+    },
+    "article_type": {
+      "value": "Lack",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Artikeltyp: Lack"
+    },
+    "design": {
+      "value": "Buntlack",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Ausführung: Buntlack"
+    },
+    "suitable_for": {
+      "value": "Fenster, Türen, Heizkörper, Dekoartikel, Paneele",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Ideal geeignet für: Fenster, Türen, Heizkörper, Dekoartikel, Paneele"
+    },
+    "suitable_substrate": {
+      "value": "Metall, Holz, Hart-PVC",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Geeignet für Untergrund: Metall, Holz, Hart-PVC"
+    },
+    "notes": {
+      "value": "Reinigung der Werkzeuge mit Wasser.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Hinweis: Reinigung der Werkzeuge mit Wasser."
+    },
+    "tintable": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Abtönbar im HORNBACH-Farbmischcenter: Ja"
+    },
+    "processing_method": {
+      "value": "Rollen, Streichen, Sprühen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Verarbeitung: Rollen, Streichen, Sprühen"
+    },
+    "hiding_power": {
+      "value": "2 - hohe Deckkraft",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Deckkraft: 2 - hohe Deckkraft"
+    },
+    "features": {
+      "value": "Schlagfest & Stoßfest, Hoch abriebfest, Blockfest, Hitzebeständig, Kinderspielzeug geeignet",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Eigenschaften: Schlagfest & Stoßfest, Hoch abriebfest, Blockfest, Hitzebeständig, Kinderspielzeug geeignet"
+    },
+    "weather_uv_resistant": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Wetter- und UV-Beständigkeit: Ja"
+    },
+    "blue_angel": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Blauer Engel: Ja"
+    },
+    "processing_notes": {
+      "value": "Je nach Untergrund vorbehandeln. (Siehe Technisches Datenblatt im Reiter Datenblätter)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Hinweis zur Untergrundvorbehandlung: Je nach Untergrund vorbehandeln. (Siehe Technisches Datenblatt im Reiter Datenblätter)"
+    },
+    "primer_recommended": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Grundierung empfohlen: Ja"
+    },
+    "euh_statements": {
+      "value": "(EUH208) Enthält 1,2-Benzisothiazol-3(2H)-on. Kann allergische Reaktionen hervorrufen., (EUH208) Enthält Reaktionsmasse aus: 5-Chlor-2-methyl-2H-isothiazol-3-on [EG nr. 247-500-7] und 2-Methyl-2H-isothiazol-3-on [EG nr. 220-239-6] (3:1). Kann allergische Reaktionen hervorrufen., (EUH208) Enthält 2,4,7,9-Tetramethyldec-5-in-4,7-diol (CAS: 126-86-3). Kann allergische Reaktionen hervorrufen., (EUH210) Sicherheitsdatenblatt auf Anfrage erhältlich.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "Ergänzende Gefahrenmerkmale (EUH-Sätze): (EUH208) Enthält 1,2-Benzisothiazol-3(2H)-on. Kann allergische Reaktionen hervorrufen., (EUH208) Enthält Reaktionsmasse aus: 5-Chlor-2-methyl-2H-isothiazol-3-on [EG nr. 247-500-7] und 2-Methyl-2H-isothiazol-3-on [EG nr. 220-239-6] (3:1). Kann allergische Reaktionen hervorrufen., (EUH208) Enthält 2,4,7,9-Tetramethyldec-5-in-4,7-diol (CAS: 126-86-3). Kann allergische Reaktionen hervorrufen., (EUH210) Sicherheitsdatenblatt auf Anfrage erhältlich."
+    },
+    "ean_codes": {
+      "value": "4306517151300",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+      "raw": "EAN: 4306517151300"
+    }
+  },
+  "product": {
+    "manufacturer": "company:hornbach",
+    "model": "HORNBACH Buntlack PU Acryllack seidenmatt RAL 8011 nußbraun 375 ml",
+    "article_no": "8735673",
+    "ean": "4306517151300",
+    "url": "https://www.hornbach.de/p/hornbach-buntlack-pu-acryllack-seidenmatt-ral-8011-nussbraun-375-ml/8735673/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Lack"
+        },
+        {
+          "label": "Ausführung",
+          "value": "Buntlack"
+        },
+        {
+          "label": "Ideal geeignet für",
+          "value": "Fenster, Türen, Heizkörper, Dekoartikel, Paneele"
+        },
+        {
+          "label": "Geeignet für Untergrund",
+          "value": "Metall, Holz, Hart-PVC"
+        },
+        {
+          "label": "Grundfarbe",
+          "value": "Braun"
+        },
+        {
+          "label": "Farbton",
+          "value": "Nussbraun"
+        },
+        {
+          "label": "Hinweis zum RAL- Farbton",
+          "value": "RAL 8011"
+        },
+        {
+          "label": "Abtönbar im HORNBACH-Farbmischcenter",
+          "value": "Ja"
+        },
+        {
+          "label": "Verarbeitung",
+          "value": "Rollen, Streichen, Sprühen"
+        },
+        {
+          "label": "Deckkraft",
+          "value": "2 - hohe Deckkraft"
+        },
+        {
+          "label": "Empfohlene Anzahl Anstriche",
+          "value": "2"
+        },
+        {
+          "label": "Reichweite (ca.) bei einmaligem Anstrich",
+          "value": "12 m²/l"
+        },
+        {
+          "label": "Gebindegröße",
+          "value": "0,375 l"
+        },
+        {
+          "label": "Glanzgrad",
+          "value": "Seidenmatt"
+        },
+        {
+          "label": "Eigenschaften",
+          "value": "Schlagfest & Stoßfest, Hoch abriebfest, Blockfest, Hitzebeständig, Kinderspielzeug geeignet"
+        },
+        {
+          "label": "Basis",
+          "value": "Wasserbasierend"
+        },
+        {
+          "label": "Wetter- und UV-Beständigkeit",
+          "value": "Ja"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Innen, Außen"
+        },
+        {
+          "label": "Hinweis",
+          "value": "Reinigung der Werkzeuge mit Wasser."
+        },
+        {
+          "label": "Trockendauer ca.",
+          "value": "12 h"
+        },
+        {
+          "label": "Blauer Engel",
+          "value": "Ja"
+        },
+        {
+          "label": "Hinweis zur Untergrundvorbehandlung",
+          "value": "Je nach Untergrund vorbehandeln. (Siehe Technisches Datenblatt im Reiter Datenblätter)"
+        },
+        {
+          "label": "Grundierung empfohlen",
+          "value": "Ja"
+        },
+        {
+          "label": "Ergänzende Gefahrenmerkmale (EUH-Sätze)",
+          "value": "(EUH208) Enthält 1,2-Benzisothiazol-3(2H)-on. Kann allergische Reaktionen hervorrufen., (EUH208) Enthält Reaktionsmasse aus: 5-Chlor-2-methyl-2H-isothiazol-3-on [EG nr. 247-500-7] und 2-Methyl-2H-isothiazol-3-on [EG nr. 220-239-6] (3:1). Kann allergische Reaktionen hervorrufen., (EUH208) Enthält 2,4,7,9-Tetramethyldec-5-in-4,7-diol (CAS: 126-86-3). Kann allergische Reaktionen hervorrufen., (EUH210) Sicherheitsdatenblatt auf Anfrage erhältlich."
+        },
+        {
+          "label": "EAN",
+          "value": "4306517151300"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 11.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-07-21",
+        "source": "Kassenbon 2023-07-21, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#C8C2B8",
+    "roughness": 0.7,
+    "hatch": "none"
+  },
+  "photos": [
+    "hornbach-8735673_1.jpg",
+    "hornbach-8735673_2.jpg"
+  ]
+}

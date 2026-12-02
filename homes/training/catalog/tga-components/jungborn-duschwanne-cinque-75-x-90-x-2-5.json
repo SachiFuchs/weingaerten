@@ -1,0 +1,229 @@
+{
+  "id": "jungborn-duschwanne-cinque-75-x-90-x-2-5",
+  "name": "Jungborn Duschwanne CINQUE 75 x 90 x 2.5 cm weiß glänzend 6037000",
+  "class": "tga-class:terminal",
+  "din276": "412",
+  "system_type": "Sanitär",
+  "params": {
+    "terminal_type": "sanitary",
+    "mounting": "free"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-12000531_jungborn-duschwanne-cinque-75-x-90-x-2-5"
+  ],
+  "properties": {
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Farbton: Weiß"
+    },
+    "material": {
+      "value": "Acryl",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Material: Acryl"
+    },
+    "material_spec": {
+      "value": "Sanitäracryl",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Materialspezifizierung: Sanitäracryl"
+    },
+    "series": {
+      "value": "Cinque",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Serie: Cinque"
+    },
+    "manufacturer_article_no": {
+      "value": "6037000",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Herstellerartikelnummer: 6037000"
+    },
+    "surface": {
+      "value": "Glänzend",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Oberfläche/Oberflächenbehandlung: Glänzend"
+    },
+    "weight": {
+      "value": 12.0,
+      "unit": "kg",
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Gewicht: 12 kg"
+    },
+    "depth": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Tiefe: 2,5 cm"
+    },
+    "article_type": {
+      "value": "Duschwanne",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Artikeltyp: Duschwanne"
+    },
+    "design": {
+      "value": "Einbauduschwanne, Bodenebenesduschelement",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Ausführung: Einbauduschwanne, Bodenebenesduschelement"
+    },
+    "variant": {
+      "value": "Rechteckduschwanne",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Variante: Rechteckduschwanne"
+    },
+    "features": {
+      "value": "Ablaufposition seitlich Mittig, Pflegeleicht, Eingearbeitetes Gefälle, Geeignet für Untermauer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Eigenschaft: Ablaufposition seitlich Mittig, Pflegeleicht, Eingearbeitetes Gefälle, Geeignet für Untermauer"
+    },
+    "rooms": {
+      "value": "Badezimmer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Räume: Badezimmer"
+    },
+    "dimensions_text": {
+      "value": "90 x 75 x 4 cm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Maße (LxBxH): 90 x 75 x 4 cm"
+    },
+    "scope_of_delivery": {
+      "value": "Montageanleitung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Im Lieferumfang enthalten: Montageanleitung"
+    },
+    "notes": {
+      "value": "Füße sind nicht im Lieferumfang enthalten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "Hinweis: Füße sind nicht im Lieferumfang enthalten"
+    },
+    "short_article_no": {
+      "value": "MVJM",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "AKN (Artikelkurznummer): MVJM"
+    },
+    "ean_codes": {
+      "value": "4306516023776",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+      "raw": "EAN: 4306516023776"
+    }
+  },
+  "product": {
+    "manufacturer": "company:jungborn",
+    "model": "Jungborn Duschwanne CINQUE 75 x 90 x 2.5 cm weiß glänzend 6037000",
+    "article_no": "12000531",
+    "ean": "4306516023776",
+    "url": "https://www.hornbach.de/p/jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weiss-glaenzend-6037000/12000531/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Duschwanne"
+        },
+        {
+          "label": "Ausführung",
+          "value": "Einbauduschwanne, Bodenebenesduschelement"
+        },
+        {
+          "label": "Variante",
+          "value": "Rechteckduschwanne"
+        },
+        {
+          "label": "Farbton",
+          "value": "Weiß"
+        },
+        {
+          "label": "Material",
+          "value": "Acryl"
+        },
+        {
+          "label": "Materialspezifizierung",
+          "value": "Sanitäracryl"
+        },
+        {
+          "label": "Eigenschaft",
+          "value": "Ablaufposition seitlich Mittig, Pflegeleicht, Eingearbeitetes Gefälle, Geeignet für Untermauer"
+        },
+        {
+          "label": "Räume",
+          "value": "Badezimmer"
+        },
+        {
+          "label": "Serie",
+          "value": "Cinque"
+        },
+        {
+          "label": "Herstellerartikelnummer",
+          "value": "6037000"
+        },
+        {
+          "label": "Nennmaß (LxB)",
+          "value": "90 x 75 cm"
+        },
+        {
+          "label": "Maße (LxBxH)",
+          "value": "90 x 75 x 4 cm"
+        },
+        {
+          "label": "Im Lieferumfang enthalten",
+          "value": "Montageanleitung"
+        },
+        {
+          "label": "Hinweis",
+          "value": "Füße sind nicht im Lieferumfang enthalten"
+        },
+        {
+          "label": "Oberfläche/Oberflächenbehandlung",
+          "value": "Glänzend"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "MVJM"
+        },
+        {
+          "label": "EAN",
+          "value": "4306516023776"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "12 kg"
+        },
+        {
+          "label": "Tiefe",
+          "value": "2,5 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 199,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-13",
+        "source": "Kassenbon 2026-07-13, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-12000531_1.jpg",
+    "hornbach-12000531_2.jpg",
+    "hornbach-12000531_3.jpg"
+  ]
+}

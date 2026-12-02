@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-zarter-lavendel",
+  "name": "Fesche Wand – zarter Lavendel (heller lavendel)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton zarter Lavendel (heller lavendel)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-zarter-lavendel.jpg"
+  ],
+  "appearance": {
+    "color": "#B3ACB0",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-zarter-lavendel.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "zarter Lavendel (heller lavendel)",
+    "article_no": "3000233",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643444933"
+  }
+}

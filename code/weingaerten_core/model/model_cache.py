@@ -15,6 +15,7 @@ class ModelCache:
 
     def __init__(self) -> None:
         self.lock = threading.Lock()
+        self._home: Optional[str] = None
         self._signature = None
         self._model = None
 
@@ -41,9 +42,10 @@ class ModelCache:
             return None
         with self.lock:
             signature = ModelLoader.file_signature(home)
-            if self._signature != signature or self._model is None:
+            if self._home != home or self._signature != signature or self._model is None:
                 logger.debug("data changed, recomputing model")
                 self._model = self.load_and_compute(home)
+                self._home = home
                 self._signature = signature
             return self._model
 

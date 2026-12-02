@@ -33,13 +33,13 @@ class DocTreePage:
 
     def render(self, node_id: Optional[str] = None) -> str:
         """Return the page of one node (unknown or missing id = first node)."""
-        home = self._context.settings.home()
-        path = os.path.join(home, self._doc_file)
-        if not home or not os.path.isfile(path):
+        root = self._context.settings.project_root
+        path = os.path.join(root, self._doc_file)
+        if not root or not os.path.isfile(path):
             return self._page(self._title, "<p>%s fehlt – %s anlegen</p>" % (HtmlTools.escape(self._title), HtmlTools.escape(self._doc_file)))
         with open(path, encoding="utf-8") as handle:
             text = handle.read()
-        pages = CodePages(self._inspector, self._context.settings.code_dir, home, self._url + "?node=")
+        pages = CodePages(self._inspector, self._context.settings.code_dir, root, self._url + "?node=")
         tree = DocTree(text, pages.generate)
         node = tree.node(node_id)
         if node is None:

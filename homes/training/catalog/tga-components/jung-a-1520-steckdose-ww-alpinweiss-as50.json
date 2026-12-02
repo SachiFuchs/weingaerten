@@ -1,0 +1,215 @@
+{
+  "id": "jung-a-1520-steckdose-ww-alpinweiss-as50",
+  "name": "Jung A 1520 Steckdose WW alpinweiß AS500",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "terminal_type": "socket",
+    "mounting": "flush"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-5628534_jung-a-1520-steckdose-ww-alpinweiss-as50"
+  ],
+  "properties": {
+    "series": {
+      "value": "AS500",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Serie: AS500"
+    },
+    "manufacturer_article_no": {
+      "value": "A1520WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Herstellerartikelnummer: A1520WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Schutzart: IP 20"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "width": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Breite: 55 mm"
+    },
+    "height": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Höhe: 55 mm"
+    },
+    "depth": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Tiefe: 40 mm"
+    },
+    "article_type": {
+      "value": "Steckdose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Artikeltyp: Steckdose"
+    },
+    "variant": {
+      "value": "1-Fach",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Variante: 1-Fach"
+    },
+    "equipment": {
+      "value": "Steckanschluß, 1-polig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Ausstattung: Steckanschluß, 1-polig"
+    },
+    "ral_colour": {
+      "value": "9010 Reinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Entspricht RAL-Farbton: 9010 Reinweiß"
+    },
+    "disposal_notes": {
+      "value": "Bitte beachte die Hinweise zur Entsorgung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "Hinweis zur Entsorgung: Bitte beachte die Hinweise zur Entsorgung"
+    },
+    "short_article_no": {
+      "value": "2EED",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "AKN (Artikelkurznummer): 2EED"
+    },
+    "ean_codes": {
+      "value": "4011377057487",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+      "raw": "EAN: 4011377057487"
+    }
+  },
+  "product": {
+    "manufacturer": "company:jung",
+    "model": "Jung A 1520 Steckdose WW alpinweiß AS500",
+    "article_no": "5628534",
+    "ean": "4011377057487",
+    "url": "https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Steckdose"
+        },
+        {
+          "label": "Variante",
+          "value": "1-Fach"
+        },
+        {
+          "label": "Ausstattung",
+          "value": "Steckanschluß, 1-polig"
+        },
+        {
+          "label": "Serie",
+          "value": "AS500"
+        },
+        {
+          "label": "Herstellerartikelnummer",
+          "value": "A1520WW"
+        },
+        {
+          "label": "Montageart",
+          "value": "Unterputz"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP 20"
+        },
+        {
+          "label": "Entspricht RAL-Farbton",
+          "value": "9010 Reinweiß"
+        },
+        {
+          "label": "Farbton",
+          "value": "Alpinweiß"
+        },
+        {
+          "label": "Nennspannung",
+          "value": "220 V - 250 V"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Innen"
+        },
+        {
+          "label": "Hinweis zur Entsorgung",
+          "value": "Bitte beachte die Hinweise zur Entsorgung"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "2EED"
+        },
+        {
+          "label": "EAN",
+          "value": "4011377057487"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "55 mm"
+        },
+        {
+          "label": "Höhe",
+          "value": "55 mm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "40 mm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.96,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Kassenbon 2025-11-22, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 2×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-5628534_1.jpg"
+  ],
+  "connection": {
+    "line": "power",
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ]
+  }
+}

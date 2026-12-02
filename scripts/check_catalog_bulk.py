@@ -6,7 +6,7 @@ import sys
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-os.environ.setdefault("WEINGAERTEN_HOME", str(ROOT))
+os.environ.setdefault("WEINGAERTEN_HOME", str(ROOT / "homes" / "original"))
 sys.path.insert(0, str(ROOT / "code"))
 import weingaerten_core  # noqa: E402
 

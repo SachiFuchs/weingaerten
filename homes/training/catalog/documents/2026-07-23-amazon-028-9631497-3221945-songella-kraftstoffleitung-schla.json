@@ -1,0 +1,34 @@
+{
+  "id": "2026-07-23-amazon-028-9631497-3221945-songella-kraftstoffleitung-schla",
+  "name": "Amazon 028-9631497-3221945 – Songella Kraftstoffleitung Schlauchschellen Befe",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2026-07-23",
+  "number": "028-9631497-3221945",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 028-9631497-3221945 vom 2026-07-23 (Gesamtbetrag 9.98 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Songella Kraftstoffleitung Schlauchschellen Befestigung Schlauch Federklemme 5mm Mangan Schlauchklemme für Automobilölrohr 16 Stück Silber (Bruttopreis)",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 4.99,
+      "total_price": 9.98,
+      "ref": "material:songella-kraftstoffleitung-schlauchschellen-befestig-b0fnm7r37m"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 8.39,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 8.39,
+  "vat_rate": 19.0,
+  "vat_amount": 1.59,
+  "total_gross": 9.98,
+  "currency": "EUR",
+  "pdf": null
+}

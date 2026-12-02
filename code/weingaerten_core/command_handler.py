@@ -97,10 +97,6 @@ class CommandHandler:
             return JsonValues.rounded(self._rooms.save_room(request))
         if command == "ROOM_DELETE":
             return self._rooms.delete_room(request)
-        if command == "SHAFT_SAVE":
-            return JsonValues.rounded(self._rooms.save_shaft(request))
-        if command == "SHAFT_DELETE":
-            return self._rooms.delete_shaft(request)
         if command == "PART_SAVE":
             return JsonValues.rounded(self._parts.save(request))
         if command == "PART_DELETE":

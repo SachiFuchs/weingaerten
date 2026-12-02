@@ -1,0 +1,87 @@
+{
+  "id": "feuchtraum-aus-wechselschalter-ip44-grau",
+  "name": "Feuchtraum Aus-Wechselschalter IP44 Grau",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "terminal_type": "switch",
+    "mounting": "flush"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "ean-4007873914621_feuchtraum-aus-wechselschalter-ip44-grau"
+  ],
+  "properties": {
+    "weight": {
+      "value": 0.089,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Gewicht: 89 g"
+    },
+    "height": {
+      "value": 0.077,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Höhe: 7,7 cm"
+    },
+    "width": {
+      "value": 0.069,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Breite: 6,9 cm"
+    },
+    "depth": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1697614",
+      "raw": "Tiefe: 5,8 cm"
+    }
+  },
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Feuchtraum Aus-Wechselschalter IP44 Grau",
+    "article_no": "1697614",
+    "ean": "4007873914621",
+    "url": "https://www.obi.de/p/1697614",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "89 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "7,7 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "6,9 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "5,8 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 4.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-04-08",
+        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "connection": {
+    "line": "power",
+    "accepts": [
+      "L"
+    ]
+  },
+  "photos": [
+    "4007873914621_1.webp"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "veporit-duschablauf-fuer-dusche-90-mm-h",
+  "name": "veporit Duschablauf für Dusche 90 mm H: 60 mm Ablauf waagerecht chrom",
+  "class": "tga-class:install-part",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "part_type": "drain"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-12187229_veporit-duschablauf-fuer-dusche-90-mm-h"
+  ],
+  "properties": {
+    "application": {
+      "value": "Dusche",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Anwendungsbereich: Dusche"
+    },
+    "base_colour": {
+      "value": "Chrom",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Grundfarbe: Chrom"
+    },
+    "connection": {
+      "value": "90 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Anschluss: 90 mm"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Material: Kunststoff"
+    },
+    "manufacturer_article_no": {
+      "value": "34.057.81..0006",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Herstellerartikelnummer: 34.057.81..0006"
+    },
+    "article_type": {
+      "value": "Ablaufgarnitur",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Artikeltyp: Ablaufgarnitur"
+    },
+    "design": {
+      "value": "Duschablauf",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Ausführung: Duschablauf"
+    },
+    "rooms": {
+      "value": "Badezimmer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Räume: Badezimmer"
+    },
+    "space_saving": {
+      "value": false,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Raumsparend: Nein"
+    },
+    "connection_type": {
+      "value": "Ablauf waagerecht DN 50",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "Ablauf: Ablauf waagerecht DN 50"
+    },
+    "ean_codes": {
+      "value": "4306516990634",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+      "raw": "EAN: 4306516990634"
+    }
+  },
+  "product": {
+    "manufacturer": "company:veporit",
+    "model": "veporit Duschablauf für Dusche 90 mm H: 60 mm Ablauf waagerecht chrom",
+    "article_no": "12187229",
+    "ean": "4306516990634",
+    "url": "https://www.hornbach.de/p/veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ablauf-waagerecht-chrom/12187229/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Ablaufgarnitur"
+        },
+        {
+          "label": "Ausführung",
+          "value": "Duschablauf"
+        },
+        {
+          "label": "Anwendung",
+          "value": "Wasserablauf"
+        },
+        {
+          "label": "Anwendungsbereich",
+          "value": "Dusche"
+        },
+        {
+          "label": "Räume",
+          "value": "Badezimmer"
+        },
+        {
+          "label": "Grundfarbe",
+          "value": "Chrom"
+        },
+        {
+          "label": "Anschluss",
+          "value": "90 mm"
+        },
+        {
+          "label": "Raumsparend",
+          "value": "Nein"
+        },
+        {
+          "label": "Material",
+          "value": "Kunststoff"
+        },
+        {
+          "label": "Ablauf",
+          "value": "Ablauf waagerecht DN 50"
+        },
+        {
+          "label": "Herstellerartikelnummer",
+          "value": "34.057.81..0006"
+        },
+        {
+          "label": "EAN",
+          "value": "4306516990634"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 29.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-13",
+        "source": "Kassenbon 2026-07-13, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-12187229_1.jpg",
+    "hornbach-12187229_2.jpg"
+  ]
+}

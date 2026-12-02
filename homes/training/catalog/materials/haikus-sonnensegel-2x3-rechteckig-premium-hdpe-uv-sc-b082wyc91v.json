@@ -1,0 +1,32 @@
+{
+  "id": "haikus-sonnensegel-2x3-rechteckig-premium-hdpe-uv-sc-b082wyc91v",
+  "name": "HAIKUS Sonnensegel 2x3 Rechteckig, Premium HDPE UV Schutz Sonnenschutz",
+  "category": "Kunststoff",
+  "description": "HAIKUS Sonnensegel 2x3 Rechteckig, Premium HDPE UV Schutz Sonnenschutz Atmungsaktiv Wetterbeständig für Garten Balkon und Terrasse, inkl Befestigungsseile, Rechteck Sand 2x3m",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HAIKUS Sonnensegel 2x3 Rechteckig, Premium HDPE UV Schutz Sonnenschutz",
+    "article_no": "B082WYC91V",
+    "url": "https://www.amazon.de/dp/B082WYC91V?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 25.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-06-30",
+        "source": "Auftragsbestätigung 306-9762550-4207505, Pos. 1, je Stk",
+        "document": "document:2025-06-30-amazon-306-9762550-4207505-haikus-sonnensegel-2x3-rechtecki"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "B082WYC91V_1.jpg"
+  ]
+}

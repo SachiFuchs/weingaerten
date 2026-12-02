@@ -1,0 +1,13 @@
+{
+  "id": "floor-boards-yellow",
+  "name": "Holzdielen gelb lackiert",
+  "category": "Holz",
+  "description": "Alte Bodendielen, gelb/ocker lackiert (Schlafzimmer DG bei Kauf Mai 2023)",
+  "conductivity": 0.13,
+  "density": 450,
+  "appearance": {
+    "color": "#D4A438",
+    "roughness": 0.55,
+    "hatch": "wood"
+  }
+}

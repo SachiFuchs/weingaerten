@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Import Amazon.de orders into catalog/.")
     parser.add_argument("--input", type=Path, help="Path to JSON file with scraped orders.")
-    parser.add_argument("--catalog-dir", type=Path, default=ROOT / "catalog", help="Target catalog directory.")
+    parser.add_argument("--catalog-dir", type=Path, default=ROOT / "homes" / "original" / "catalog", help="Target catalog directory.")
     parser.add_argument("--order", action="append", default=[], help="Filter to specific order number(s).")
     parser.add_argument("--relevant-only", action="store_true", help="Apply Weingärten relevance filter.")
     parser.add_argument("--list", action="store_true", help="List orders with relevance status and exit.")

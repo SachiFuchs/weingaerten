@@ -1,0 +1,23 @@
+{
+  "id": "ceiling-dg-rigips",
+  "name": "Decke DG Rigips-Platten, weiß gestrichen",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CEILING" },
+  "category": "slab",
+  "din276": "354",
+  "description": "Deckenbekleidung aus Rigips-Platten (GKB 12,5 mm), weiß gestrichen (Schlafzimmer DG bei Kauf Mai 2023)",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:gypsum-board-gkb",
+      "thickness": 0.0125
+    },
+    {
+      "material": "material:interior-paint-white",
+      "thickness": 0.002
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

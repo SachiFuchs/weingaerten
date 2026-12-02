@@ -1,0 +1,31 @@
+{
+  "id": "bamberger-farbwerke-fliesenlack-fliesenfarbe-matt-wa-b0blcwrlsp",
+  "name": "Bamberger Farbwerke Fliesenlack Fliesenfarbe matt (Wand- & Bodenfliesen)",
+  "category": "Farbe",
+  "description": "Bamberger Farbwerke Fliesenlack Fliesenfarbe matt (Wand- & Bodenfliesen) (Blassgrün matt, 2,5L)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bamberger Farbwerke Fliesenlack Fliesenfarbe matt (Wand- & Bodenfliesen)",
+    "article_no": "B0BLCWRLSP",
+    "url": "https://www.amazon.de/dp/B0BLCWRLSP?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 44.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-19",
+        "source": "Auftragsbestätigung 306-7917850-7388337, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#F2F2EE",
+    "roughness": 0.7,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0BLCWRLSP_1.jpg"
+  ]
+}

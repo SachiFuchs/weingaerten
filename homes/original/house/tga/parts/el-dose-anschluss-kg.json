@@ -1,0 +1,29 @@
+{
+  "id": "el-dose-anschluss-kg",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "storey": "basement",
+  "host": null,
+  "position": [
+    6.772,
+    5.12,
+    -0.33
+  ],
+  "axes": {
+    "x": [1, 0, 0],
+    "y": [0, 1, 0]
+  },
+  "path": [
+    [0.0, 0.0, -0.06],
+    [0.0, -0.115, -0.06],
+    [-0.667, -0.115, -0.06],
+    [-0.667, -0.115, -0.25]
+  ],
+  "connections": {
+    "a": "el-dose-rohr-fall.b",
+    "b": "el-sicherungskasten-kg.nym302"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Anschlussleitung Küche (NYM-J 3×2,5 mm²) von Deckendurchführung Küche oben an Sicherungskasten (nym302)"
+}

@@ -97,7 +97,7 @@ const portText=q=>(q.label?q.label+': ':'')+(q.line==='power'?'Kabel '+q.dn+'-ad
  function snap(w,p,pool){const c=cat(p.component);if(!c)return null;let best=null;
   const try1=rot=>{const g=geo(w,Object.assign({},p,{rot}));g.ports.forEach(a=>pool.forEach(([op,b])=>{if(!compatible(a,b)||againstFlow(a,b)||(!anyAngle(a,b)&&dot(a.direction,b.direction)>OPP))return;
    const dd=dist(a.position,b.position);if(SNAP>0&&dd<=SNAP&&(!best||dd<best.dd))best={dd,rot,a,b,op}}))};
-  try1(p.rot||{});if(!best)ROTS.forEach(r=>try1(r));if(!best)return null;
+  try1(p.rot||{});if(!best&&!['box','insert'].includes(c.shape))ROTS.forEach(r=>try1(r));if(!best)return null;
   const f=frame(w,Object.assign({},p,{rot:best.rot}));const dl=[0,1,2].map(i=>best.b.position[i]-best.a.position[i]);
   return {rot:best.rot,du:dot(dl,f.eu),dz:dl[2],ddep:dot(dl,f.eo),port:best.a.id,to:best.op.id+'.'+best.b.id}}
  // --- drawing --------------------------------------------------------------------------------------------
@@ -220,7 +220,7 @@ function cableEndMove(ev,w){const s=buf.get(drag.id),v=ptView(ev,w),st=ev.shiftK
   return out}
  function startDrag(ev,w,p){if(carry&&on)return;ev.preventDefault();ev.stopPropagation();cur=p.id;if(!on){buildPanel();draw();return}
   const ids=ev.altKey?[p.id]:group(p.id);const at=ptView(ev,w);
-  drag={w,id:p.id,ids,at,start:ids.map(id=>{const s=edit((last.own.find(x=>x.id===id)||{})._src||sources(w).find(x=>x.id===id));return [id,s.u,s.z,s.depth]}),clash0:clashOf(ids)};
+  drag={w,id:p.id,ids,at,start:ids.map(id=>{const s=edit((last.own.find(x=>x.id===id)||{})._src||sources(w).find(x=>x.id===id));return [id,s.u,s.z,s.depth,JSON.parse(JSON.stringify(s.rot||{}))]}),clash0:clashOf(ids)};
   svg.setPointerCapture(ev.pointerId);buildPanel();draw()}
  // straight pipe: change the length so that `end` (a or b) lands at length L; the other end stays where it is
  function setLength(w,s,end,L){const c=cat(s.component);const max=c.stretch.max_length;L=Math.min(max,Math.max(0.01,r4(L)));
@@ -243,7 +243,7 @@ function cableEndMove(ev,w){const s=buf.get(drag.id),v=ptView(ev,w),st=ev.shiftK
   if(drag&&drag.cable){cableEndMove(ev,w);return}
   if(drag&&drag.end){endMove(ev,w);return}
   if(!drag)return;const v=ptView(ev,w),st=ev.shiftKey?1000:100;const du=Math.round((v.u-drag.at.u)*st)/st,dz=Math.round((v.z-drag.at.z)*st)/st;
-  drag.start.forEach(([id,u,z])=>{const s=buf.get(id);s.u=r4(u+du);s.z=r4(z+dz)});
+  drag.start.forEach(([id,u,z,dep,rot])=>{const s=buf.get(id);s.u=r4(u+du);s.z=r4(z+dz);s.depth=dep;s.rot=JSON.parse(JSON.stringify(rot))});
   const s=buf.get(drag.id);const sn=snap(w,s,pool(drag.ids));
   if(sn&&(drag.ids.length===1||JSON.stringify(sn.rot)===JSON.stringify(s.rot||{})))drag.ids.forEach(id=>{const x=buf.get(id);if(id===drag.id&&drag.ids.length===1)x.rot=sn.rot;x.u=r4(x.u+sn.du);x.z=r4(x.z+sn.dz);x.depth=r4(x.depth+sn.ddep)});
   fill();draw()});
@@ -251,7 +251,7 @@ function cableEndMove(ev,w){const s=buf.get(drag.id),v=ptView(ev,w),st=ev.shiftK
  const clashOf=ids=>clashes().filter(c=>ids.includes(c.part)||ids.includes(c.other.split('.')[0])).length;
  const refuse=ev=>showTip(ev,['Hier nicht möglich: Anschluss belegt oder passt nicht','an einen freien passenden Anschluss setzen']);
  svg.addEventListener('pointerup',ev=>{if(!drag)return;const d=drag;drag=null;draw();
-  if(d.start&&clashOf(d.ids)>d.clash0){d.start.forEach(([id,u,z,dep])=>{const s=buf.get(id);s.u=u;s.z=z;s.depth=dep});fill();draw();refuse(ev,clashOf(d.ids)||'')}});
+  if(d.start&&clashOf(d.ids)>d.clash0){d.start.forEach(([id,u,z,dep,rot])=>{const s=buf.get(id);s.u=u;s.z=z;s.depth=dep;s.rot=JSON.parse(JSON.stringify(rot))});fill();draw();refuse(ev,clashOf(d.ids)||'')}});
  svg.addEventListener('click',ev=>{if(!carry||!on)return;ev.stopPropagation();if(!buf)buf=new Map();const c=carry;buf.set(c.id,c);carry=null;draw();
   if(clashOf([c.id])){buf.delete(c.id);carry=c;draw();refuse(ev,'');return}cur=c.id;buildPanel();draw()});
  function apply(p,s){p.rot=s.rot;p.u=r4(p.u+s.du);p.z=r4(p.z+s.dz);p.depth=r4(p.depth+s.ddep)}

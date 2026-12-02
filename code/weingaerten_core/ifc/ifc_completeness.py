@@ -86,8 +86,6 @@ class IfcCompletenessChecker:
         f_ref = (h_ref.get("foundation") or {}).get("volume")
         f_imp = (h_imp.get("foundation") or {}).get("volume")
         checks.append(cls._row("HOUSE", "Bodenplatte Volumen", f_ref, f_imp, cls._approx_equal(f_ref, f_imp)))
-        checks.append(cls._row("HOUSE", "Schächte", len(h_ref["shafts"]), len(h_imp["shafts"]),
-                               len(h_ref["shafts"]) == len(h_imp["shafts"])))
         for sys_key in ("waste_water", "water_supply", "electrical", "installation"):
             r_sys, i_sys = h_ref.get(sys_key), h_imp.get(sys_key)
             checks.append(cls._row("TGA", sys_key, bool(r_sys), bool(i_sys), bool(r_sys) == bool(i_sys)))

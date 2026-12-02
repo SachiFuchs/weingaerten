@@ -1,0 +1,10 @@
+{
+  "id": "electronics-black",
+  "name": "Kunststoff / Elektronik schwarz",
+  "category": "Ausstattung",
+  "description": "Schwarze Oberfläche für TV, Radio und Kachelofen-Abdeckung/Gitter",
+  "appearance": {
+    "color": "#1E1E1E",
+    "roughness": 0.6
+  }
+}

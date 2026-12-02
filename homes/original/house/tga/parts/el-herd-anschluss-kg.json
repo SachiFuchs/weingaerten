@@ -1,0 +1,29 @@
+{
+  "id": "el-herd-anschluss-kg",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m",
+  "storey": "basement",
+  "host": null,
+  "position": [
+    6.575,
+    5.06,
+    -0.33
+  ],
+  "axes": {
+    "x": [1, 0, 0],
+    "y": [0, 1, 0]
+  },
+  "path": [
+    [0.0, 0.0, -0.03],
+    [0.0, -0.055, -0.03],
+    [-0.3325, -0.055, -0.03],
+    [-0.3325, -0.055, -0.25]
+  ],
+  "connections": {
+    "a": "el-herd-rohr-fall.b",
+    "b": "el-sicherungskasten-kg.nym51"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Herd",
+  "estimated": true,
+  "note": "Anschlussleitung Herd (NYM-J 5×2,5 mm²) von Deckendurchführung Küche oben an Sicherungskasten (nym51)"
+}

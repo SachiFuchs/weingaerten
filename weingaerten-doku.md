@@ -50,11 +50,11 @@ Gesamtdicke 32,8 cm. Der Wärmeleitwert der Materialien folgt später.
 - Der Core zerlegt jede Schicht in **Stücke** um die Öffnungen – Volumen und Flächen werden dadurch automatisch um die Öffnungen vermindert; Laibungen werden als eigene Flächen gezählt.
 - Ein **Durchgang** hat keine Teile; Tiefe, Rahmen und Einbautiefe sind 0, die Laibung läuft über die ganze Wanddicke.
 
-## Räume, Beläge und Schächte
+## Räume und Beläge
 
 - **Raum** (`storey.rooms[]`, IFC `IfcSpace`): ein Vieleck im **Lichtmaß** (`polygon`, fertige Innenoberflächen) mit nur rechten Winkeln – wie die Wände im 90°-Raster. Ein L-förmiger Raum wie das Wohnzimmer ist **ein** Raum mit 8 Ecken. Dazu `number` (im Haus eindeutig, z. B. `0.06`), `name`, `usage` (Nutzung nach DIN 277: NUF 1–7, TF 8 Technik, VF 9 Verkehr) und optional die lichte Höhe `height`. Ohne Höhe gilt Geschosshöhe minus Bodenaufbau. Der Core rechnet Fläche, Umfang, Volumen und die Wandflächen je Raum; intern zerlegt er das Vieleck in Rechtecke (für Böden, Heizung, Durchbrüche). Mehrere Räume dürfen gleich heißen (z. B. die Abseiten im DG); Boden und Heizung meinen dann alle Räume dieses Namens.
 - **Belag** (`room.coverings[]`, IFC `IfcCovering`): ein eigener **Aufbau** der Kategorie `covering` (Schichten vom Untergrund zum Raum, z. B. Kleber + Fliese). Am **Boden** gilt er für den ganzen Raum (`area: "room"`) oder für eine rechtwinklige Teilfläche; Teilflächen ersetzen dort den Raumbelag und dürfen sich nicht überlappen. An der **Wand** (Fliesenspiegel, Sockelleiste) gilt er für alle oder einzelne Wandflächen des Raums (Bereich `u` entlang der Wand) und einen Höhenbereich `z`; Türen und Fenster werden ausgespart. Der Oberbelag liegt **auf** dem Bodenaufbau; der Bodenaufbau (Estrich, Heizung, Dämmung, Bestand) bleibt unverändert.
-- **Schacht** (`house.shafts[]`, IFC `IfcOpeningElement`): eine rechtwinklige Öffnung durch mehrere Geschosse, von `from_storey` (dessen Boden geöffnet wird) bis `to_storey` (dessen Decke geöffnet wird, dessen Boden bleibt zu). Er schneidet Böden, Decken und Beläge dazwischen; Heizkreise und Deckenbalken im Schacht werden gemeldet. Leitungen im Schacht (`penetrations`) müssen ihn wirklich durchlaufen. Beispiel: Versorgungsschacht Küche vom DG bis in den Keller um Fallleitung und Trinkwasser-Steigleitungen (Lage geschätzt).
+- **Decken- und Bodenplattenaussparungen** (`foundation.cutouts[]` bzw. `ceilings[].cutouts[]`, IFC `IfcOpeningElement` via `IfcRelVoidsElement`): Jede Geschossdecke (`IfcSlab`) erhält ihre Aussparungen direkt als Rechtecke `[x, y, w, h]`. Im IFC4-Export wird jede Aussparung als `IfcOpeningElement` (`OPENING`) über `IfcRelVoidsElement` mit der jeweiligen `IfcSlab` verknüpft; Treppen (`IfcStair`) und Leitungen führen geometrisch durch diese Öffnungen hindurch. Bodenaufbauten und Bodenbeläge des darüberliegenden Geschosses werden im Bereich der Aussparung ausgespart; Deckenbalken in einer Aussparung erzeugen eine Warnung.
 - **Möblierung** (`room.furniture[]`) ist im Schema vorbereitet und wird noch nicht ausgewertet.
 
 ## Tragwerk und Außenflächen
@@ -132,7 +132,7 @@ Klassen, Aufbauten, TGA-Klassen und Bauteile können das optionale Feld `ifc` tr
 | Deckenbekleidung / Fußbodenaufbau | `IfcCovering` `CEILING` / `FLOORING` |
 | Raum | `IfcSpace` `INTERNAL` (Grundfläche = `polygon`, Nutzung DIN 277, Nummer) |
 | Bodenbelag / Wandbelag / Sockelleiste | `IfcCovering` `FLOORING` / `CLADDING` / `SKIRTINGBOARD` (Aufbauten der Kategorie `covering`) |
-| Schacht | `IfcOpeningElement` `OPENING` (durch mehrere `IfcSlab`) |
+| Decken-/Bodenplattenaussparung | `IfcOpeningElement` `OPENING` (verknüpft via `IfcRelVoidsElement` mit `IfcSlab`) |
 | Fenster / Tür / Durchgang | `IfcWindow` `WINDOW` / `IfcDoor` `DOOR` / `IfcOpeningElement` `OPENING` |
 | Dachbauteil (allgemein) | `IfcBuildingElementProxy` `ELEMENT`, Bauteile mit eigener Zuordnung (Covering, Member, Beam, DiscreteAccessory) |
 | Rohr / Leitung / Kanal / Endstelle | `IfcPipeSegment` / `IfcCableSegment` / `IfcDuctSegment` / `IfcFlowTerminal` |

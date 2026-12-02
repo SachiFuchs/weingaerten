@@ -1,0 +1,41 @@
+{
+  "id": "blivrig-50w-led-strahler-aussen-5000lm-superhell-aus-b0886hzmg9",
+  "name": "Blivrig 50W LED Strahler Außen,5000LM Superhell Außenstrahler, IP66 Wasserdicht",
+  "category": "Elektro/Elektronik",
+  "description": "Blivrig 50W LED Strahler Außen,5000LM Superhell Außenstrahler, IP66 Wasserdicht LED Fluter, 3000K Warmes Weiß Aussenstrahler Flutlicht, Aussenlampe für Gärten, Innenhöfe, Hotel",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Blivrig 50W LED Strahler Außen,5000LM Superhell Außenstrahler, IP66 Wasserdicht",
+    "article_no": "B0886HZMG9",
+    "url": "https://www.amazon.de/dp/B0886HZMG9?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 19.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-07-13",
+        "source": "Auftragsbestätigung 304-9611647-8605941, Pos. 1, je Stk",
+        "document": "document:2023-07-13-amazon-304-9611647-8605941-blivrig-50w-led-strahler-aussen"
+      },
+      {
+        "supplier": "company:amazon",
+        "price": 19.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-06-25",
+        "source": "Auftragsbestätigung 304-8655217-6825968, Pos. 1, je Stk",
+        "document": "document:2023-06-25-amazon-304-8655217-6825968-blivrig-50w-led-strahler-aussen"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0886HZMG9_1.jpg"
+  ]
+}

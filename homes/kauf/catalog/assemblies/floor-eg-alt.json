@@ -1,0 +1,22 @@
+{
+  "id": "floor-eg-alt",
+  "name": "Fußboden EG Altbestand (Dielen / Kork / Laminat)",
+  "ifc": {
+    "entity": "IfcSlab",
+    "predefined_type": "FLOOR"
+  },
+  "category": "slab",
+  "din276": "350",
+  "description": "Altbelag vor Kauf (Mai 2023): Dielen 3 cm / Kork 0,5 cm / Laminat grau 0,2 cm",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:spruce-wood",
+      "thickness": 0.037
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

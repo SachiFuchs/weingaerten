@@ -57,7 +57,6 @@ FORM_ENUMS = {
                    ["NUF3", "NUF 3 Produktion, Hand- und Maschinenarbeit"], ["NUF4", "NUF 4 Lagern, Verteilen, Verkaufen"],
                    ["NUF5", "NUF 5 Bildung, Unterricht, Kultur"], ["NUF6", "NUF 6 Heilen und Pflegen"],
                    ["NUF7", "NUF 7 Sonstige Nutzungen"], ["TF8", "TF 8 Technikfläche"], ["VF9", "VF 9 Verkehrsfläche"]],
-    "shaft_purpose": [["supply", "Versorgung"], ["ventilation", "Lüftung"], ["chimney", "Kamin"], ["other", "Sonstiges"]],
     "hatch_css": HATCH_CSS,
     "ifc_entities": IFC_ENTITIES,
     "ifc_page_entities": IFC_PAGE_ENTITIES,

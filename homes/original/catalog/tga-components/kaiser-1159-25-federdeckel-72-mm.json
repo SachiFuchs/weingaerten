@@ -1,0 +1,146 @@
+{
+  "id": "kaiser-1159-25-federdeckel-72-mm",
+  "name": "Kaiser 1159-25 Federdeckel 72 mm",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "other"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-6060661_kaiser-1159-25-federdeckel-72-mm"
+  ],
+  "properties": {
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Montageart: Unterputz"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Außen, Feuchtraum, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Einsatzbereich: Außen, Feuchtraum, Innen"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Farbton: Weiß"
+    },
+    "article_type": {
+      "value": "Deckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Artikeltyp: Deckel"
+    },
+    "design": {
+      "value": "Federdeckel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Ausführung: Federdeckel"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "notes": {
+      "value": "mit bruchsicherer Feder",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "Hinweis: mit bruchsicherer Feder"
+    },
+    "short_article_no": {
+      "value": "S2H5",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "AKN (Artikelkurznummer): S2H5"
+    },
+    "ean_codes": {
+      "value": "2007005763037, 4260484710086, 9008243007221",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+      "raw": "EAN: 2007005763037, 4260484710086, 9008243007221"
+    }
+  },
+  "product": {
+    "manufacturer": "company:kaiser",
+    "model": "Kaiser 1159-25 Federdeckel 72 mm",
+    "article_no": "6060661",
+    "ean": "4260484710086",
+    "url": "https://www.hornbach.de/p/kaiser-1159-25-federdeckel-72-mm/6060661/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Deckel"
+        },
+        {
+          "label": "Ausführung",
+          "value": "Federdeckel"
+        },
+        {
+          "label": "Montageart",
+          "value": "Unterputz"
+        },
+        {
+          "label": "Inhalt",
+          "value": "1 Stück"
+        },
+        {
+          "label": "Material",
+          "value": "Kunststoff"
+        },
+        {
+          "label": "Hinweis",
+          "value": "mit bruchsicherer Feder"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Außen, Feuchtraum, Innen"
+        },
+        {
+          "label": "Farbton",
+          "value": "Weiß"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "S2H5"
+        },
+        {
+          "label": "EAN",
+          "value": "2007005763037, 4260484710086, 9008243007221"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Durchmesser",
+          "value": "72 mm, 60 mm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.41,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-07-21",
+        "source": "Kassenbon 2023-07-21, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-6060661_1.jpg"
+  ]
+}

@@ -1,4 +1,4 @@
-"""Exports primary KG 300 architectural elements (foundation, walls, openings, rooms, floors, ceilings, shafts)."""
+"""Exports primary KG 300 architectural elements (foundation, walls, openings, rooms, floors, ceilings)."""
 import logging
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 
 
 class IfcArchExporter:
-    """Emits IFC4 building elements for foundation, walls, openings, rooms, coverings, floors, ceilings and shafts."""
+    """Emits IFC4 building elements for foundation, walls, openings, rooms, coverings, floors and ceilings."""
 
     def __init__(self, writer: StepWriter, geom: IfcGeometry, owner_history: int,
                  elements: Dict[str, Any], mat_layers: Dict[str, int], materials: Dict[str, int]) -> None:
@@ -34,16 +34,17 @@ class IfcArchExporter:
         self._parts = IfcArchPartsExporter(geom, self._add_product, self._bind_material)
 
     def export_foundation(self, foundation: Optional[Dict[str, Any]], container_id: int) -> None:
-        """Export the foundation slab (`IfcSlab` `BASESLAB`) with cutouts and material layer set."""
+        """Export the foundation slab (`IfcSlab` `BASESLAB`) with `IfcOpeningElement` cutouts and material layer set."""
         if not foundation or not foundation.get("polygon"):
             return
         z_top = float(foundation["top"])
         z_bot = z_top - float(foundation["thickness"])
-        shape = self._g.extruded_polygon(foundation["polygon"], z_bot, z_top, holes=foundation.get("cutouts"))
+        shape = self._g.extruded_polygon(foundation["polygon"], z_bot, z_top)
         eid = self._add_product("IFCSLAB", "foundation:main", "Bodenplatte", "BASESLAB", shape,
                                 container_id, {"Assembly": foundation["assembly"], "Area": foundation.get("area"),
                                                "Volume": foundation.get("volume")})
         self._bind_material(eid, foundation["assembly"])
+        self._export_slab_cutouts(foundation.get("cutouts"), eid, "foundation:cutout", z_bot, z_top)
 
     def export_storey_elements(self, storey: Dict[str, Any], storey_id: int) -> None:
         """Export all KG 300 architectural elements belonging to one computed storey."""
@@ -163,6 +164,8 @@ class IfcArchExporter:
                                     ceiling.get("name") or ceiling["id"], "FLOOR", shape, storey_id,
                                     {"Assembly": ceiling["assembly"], "Area": ceiling.get("area")})
             self._bind_material(eid, ceiling["assembly"])
+            self._export_slab_cutouts(ceiling.get("cutouts"), eid, "ceil:%s:%s:cutout" % (sref, ceiling["id"]),
+                                      ceiling["z_bottom"], ceiling["z_top"])
             joists = ceiling.get("joists")
             if joists:
                 solids = [self._g.extruded_solid(b["polygon"], joists["z0"], joists["z1"]) for b in joists["beams"]]
@@ -170,13 +173,18 @@ class IfcArchExporter:
                                          self._g.multi_solid(solids), storey_id, {"Material": joists["material"]})
                 self._bind_material(jeid, joists["material"])
 
-    def export_shafts(self, shafts: List[Dict[str, Any]], container_id: int) -> None:
-        """Export multi-storey shafts (`IfcOpeningElement` `OPENING`) attached to the building."""
-        for shaft in shafts:
-            shape = self._g.extruded_polygon(shaft["polygon"], 0.0, 3.0)
-            self._add_product("IFCOPENINGELEMENT", "shaft:%s" % shaft["id"], shaft.get("name") or shaft["id"],
-                              "OPENING", shape, container_id, {"WeingaertenId": shaft["id"],
-                                                                "Purpose": shaft.get("purpose")})
+    def _export_slab_cutouts(self, cutouts: Optional[List[Any]], slab_eid: int, key_prefix: str,
+                             z_bot: float, z_top: float) -> None:
+        # IFC4 standard: each slab cutout is an IfcOpeningElement voiding the IfcSlab via IfcRelVoidsElement
+        for index, poly in enumerate(cutouts or []):
+            open_shape = self._g.extruded_polygon(poly, z_bot, z_top)
+            key = "%s:%d" % (key_prefix, index)
+            open_eid = self._w.add("IFCOPENINGELEMENT", IfcGuid.from_key("opening:" + key),
+                                   self._w.ref(self._oh), "Aussparung %d" % (index + 1), None, None,
+                                   self._origin_place, self._w.ref(open_shape) if open_shape else None, None,
+                                   self._w.enum("OPENING"))
+            self._w.add("IFCRELVOIDSELEMENT", IfcGuid.from_key("void:" + key),
+                        self._w.ref(self._oh), None, None, self._w.ref(slab_eid), self._w.ref(open_eid))
 
     def _ifc_type(self, ref1: Optional[str], ref2: Optional[str],
                   default_entity: str, default_predef: str) -> Tuple[str, Optional[str], Optional[str]]:

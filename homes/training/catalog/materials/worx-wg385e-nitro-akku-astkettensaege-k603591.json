@@ -1,0 +1,72 @@
+{
+  "id": "worx-wg385e-nitro-akku-astkettensaege-k603591",
+  "name": "WORX WG385E NITRO Akku-Astkettensäge 2x20V/4Ah (40 cm)",
+  "category": "Metall",
+  "description": "Elektrische Akku-Astkettensäge WORX WG385E NITRO mit zwei 20V / 4Ah Akkus und 40 cm Schwert. Bedienungsanleitung liegt in Dokumente vor.",
+  "conductivity": null,
+  "values_source": "AgriEuro Bestellung 3089093 / Bedienungsanleitung WORX WG385E",
+  "properties": {
+    "battery_system": {
+      "value": "2x 20V / 4Ah",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/worx-wg385e-nitro-akku-astkettensage-p-72812_33048.html",
+      "raw": "Akkusystem: 2x 20V / 4Ah"
+    },
+    "bar_length": {
+      "value": 0.4,
+      "unit": "m",
+      "source": "shop:https://www.agrieuro.de/worx-wg385e-nitro-akku-astkettensage-p-72812_33048.html",
+      "raw": "Schwertlänge: 40 cm"
+    },
+    "manual": {
+      "value": "Worx WG385E Nitro Akku-Kettensaege (PDF in Dokumente)",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/worx-wg385e-nitro-akku-astkettensage-p-72812_33048.html",
+      "raw": "Bedienungsanleitung: Worx WG385E Nitro Akku-Kettensaege (PDF in Dokumente)"
+    }
+  },
+  "product": {
+    "manufacturer": "company:worx",
+    "model": "WG385E NITRO",
+    "article_no": "K603591",
+    "ean": "6924328394518",
+    "url": "https://www.agrieuro.de/worx-wg385e-nitro-akku-astkettensage-p-72812_33048.html",
+    "offers": [
+      {
+        "supplier": "company:agrieuro",
+        "price": 313.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-02-04",
+        "source": "AgriEuro Rechnung 2535/2025DE (Bestellung Nr. 3089093 vom 02.02.2025)",
+        "document": "document:2025-02-04-agrieuro-2535-2025de-akku-astkettensaege-worx"
+      }
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "Akkusystem",
+          "value": "2x 20V / 4Ah"
+        },
+        {
+          "label": "Schwertlänge",
+          "value": "40 cm"
+        },
+        {
+          "label": "Bedienungsanleitung",
+          "value": "Worx WG385E Nitro Akku-Kettensaege (PDF in Dokumente)"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "k603591_1.png",
+    "k603591_2.jpg",
+    "k603591_3.jpg"
+  ]
+}

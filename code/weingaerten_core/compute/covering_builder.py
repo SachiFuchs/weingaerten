@@ -18,15 +18,16 @@ AREA_LIMIT = TOLERANCE * TOLERANCE
 class CoveringBuilder:
     """Adds `coverings` to every computed room; errors are covering errors (tolerated by WALLS_SAVE)."""
 
-    def __init__(self, model: Dict[str, Any], issues: IssueLog, shaft_rects: List[List[float]]) -> None:
+    def __init__(self, model: Dict[str, Any], issues: IssueLog,
+                 cutout_rects: Optional[List[List[float]]] = None) -> None:
         """Args:
             model: the loaded model (assemblies, materials).
             issues: receives covering errors.
-            shaft_rects: rects of the shafts through the floor of this storey (cut out of floor coverings).
+            cutout_rects: slab cutout rects `[x, y, w, h]` through the floor of this storey.
         """
         self._model = model
         self._issues = issues
-        self._shaft_rects = shaft_rects
+        self._cutout_rects = cutout_rects or []
         self._walls = WallCoveringBuilder(issues)
 
     def build(self, storey_ref: str, parsed: List[Dict[str, Any]], rooms: List[Dict[str, Any]],
@@ -112,12 +113,12 @@ class CoveringBuilder:
         gross = sum(r[2] * r[3] for r in rects)
         z0 = room["floor_top"]
         return dict(base, scope="room" if polygon is None else "zone", polygon=polygon, rects=rects,
-                    gross_area=gross, shaft_area=OrthoPolygon.overlap_area(rects, self._shaft_rects),
+                    gross_area=gross, cutout_area=OrthoPolygon.overlap_area(rects, self._cutout_rects),
                     zone_area=0.0, area=gross, z0=z0, z1=z0 + info["thickness"], layers=[], volume=0.0, info=info)
 
     def _finish_floor(self, storey_ref: str, room: Dict[str, Any], whole: List[Dict[str, Any]],
                       zones: List[Dict[str, Any]]) -> None:
-        # zones replace the whole-room covering where they lie; the shaft opens every floor covering
+        # zones replace the whole-room covering where they lie; slab cutouts open every floor covering
         for extra in whole[1:]:
             self._issues.covering_error("%s.%s.%s" % (storey_ref, room["id"], extra["id"]),
                                         "mehrere Beläge für den ganzen Raum")
@@ -130,9 +131,9 @@ class CoveringBuilder:
         for covering in whole + zones:
             if covering["scope"] == "room":
                 covering["zone_area"] = sum(zone["gross_area"] for zone in zones)
-                zone_shaft = OrthoPolygon.overlap_area(zone_rects, self._shaft_rects)
-                covering["shaft_area"] -= zone_shaft
-            covering["area"] = covering["gross_area"] - covering["zone_area"] - covering["shaft_area"]
+                zone_cutout = OrthoPolygon.overlap_area(zone_rects, self._cutout_rects)
+                covering["cutout_area"] -= zone_cutout
+            covering["area"] = covering["gross_area"] - covering["zone_area"] - covering["cutout_area"]
             covering["layers"] = self.layers(covering.pop("info"), covering["area"])
             covering["volume"] = sum(layer["volume"] for layer in covering["layers"])
 

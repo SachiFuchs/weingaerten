@@ -1,0 +1,32 @@
+{
+  "id": "moderne-edelstahl-aussen-wand-leuchte-lampe-wien-d-d-b06xtnnzqf",
+  "name": "Moderne Edelstahl-Außen-Wand-Leuchte-Lampe WIEN D: Deckel 18cm, H: 26cm, E27",
+  "category": "Elektro/Elektronik",
+  "description": "Moderne Edelstahl-Außen-Wand-Leuchte-Lampe WIEN D: Deckel 18cm, H: 26cm, E27 max. (Leuchtmittel nicht enthalten), IP 44",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Moderne Edelstahl-Außen-Wand-Leuchte-Lampe WIEN D: Deckel 18cm, H: 26cm, E27",
+    "article_no": "B06XTNNZQF",
+    "url": "https://www.amazon.de/dp/B06XTNNZQF?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 19.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-09-28",
+        "source": "Auftragsbestätigung 304-8273382-7261167, Pos. 1, je Stk",
+        "document": "document:2023-09-28-amazon-304-8273382-7261167-moderne-edelstahl-aussen-wand-le"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B06XTNNZQF_1.jpg"
+  ]
+}

@@ -1,12 +1,12 @@
 @echo off
 rem Start, stop, restart, or manage the Weingaerten web server as a Windows service.
-rem Usage: start.cmd [-port ####] [-home original^|training^|<path>] [-stop | -restart | -service start|stop|restart|auto|manual|status|uninstall]   (default port 8008)
+rem Usage: start.cmd [-port ####] [-home original^|training^|kauf^|<path>] [-start | -stop | -restart | -service start|stop|restart|auto|manual|status|uninstall]   (default port 8008)
 rem The generated server code lives in code\weingaerten_web (run weingaerten-web.md once to create it).
 setlocal
 set "PORT=8008"
 set "PORT_EXPLICIT=0"
 set "HOME_ARG=original"
-set "ACTION=start"
+set "ACTION="
 set "SERVICE_CMD="
 :args
 if "%~1"=="" goto argsdone
@@ -23,20 +23,26 @@ if /i "%~1"=="-home" (
   shift & shift
   goto args
 )
+if /i "%~1"=="-start" (
+  if not "%ACTION%"=="" goto usage
+  set "ACTION=start"
+  shift
+  goto args
+)
 if /i "%~1"=="-stop" (
-  if not "%ACTION%"=="start" goto usage
+  if not "%ACTION%"=="" goto usage
   set "ACTION=stop"
   shift
   goto args
 )
 if /i "%~1"=="-restart" (
-  if not "%ACTION%"=="start" goto usage
+  if not "%ACTION%"=="" goto usage
   set "ACTION=restart"
   shift
   goto args
 )
 if /i "%~1"=="-service" (
-  if not "%ACTION%"=="start" goto usage
+  if not "%ACTION%"=="" goto usage
   if "%~2"=="" goto usage
   set "ACTION=service"
   set "SERVICE_CMD=%~2"
@@ -45,9 +51,10 @@ if /i "%~1"=="-service" (
 )
 goto usage
 :usage
-echo Usage: start.cmd [-port ####] [-stop ^| -restart ^| -service start^|stop^|restart^|auto]
+echo Usage: start.cmd [-port ####] [-home original^|training^|kauf^|^<path^>] [-start ^| -stop ^| -restart ^| -service start^|stop^|restart^|auto]
 exit /b 1
 :argsdone
+if "%ACTION%"=="" set "ACTION=start"
 echo %PORT%| findstr /r "^[0-9][0-9]*$" >nul || goto usage
 if "%ACTION%"=="stop" goto do_stop
 if "%ACTION%"=="restart" goto do_restart
@@ -91,11 +98,14 @@ if not exist "%SERVER%\__main__.py" (
   echo Server code missing: %SERVER% - run weingaerten-web.md first.
   exit /b 1
 )
-set "WEINGAERTEN_HOME=%HERE%"
-if /i "%HOME_ARG%"=="training" set "WEINGAERTEN_HOME=%HERE%\tests\training_home"
-if /i not "%HOME_ARG%"=="original" if /i not "%HOME_ARG%"=="training" set "WEINGAERTEN_HOME=%HOME_ARG%"
+set "WEINGAERTEN_HOME=%HERE%\homes\%HOME_ARG%"
+if not exist "%WEINGAERTEN_HOME%" (
+  if /i not "%HOME_ARG%"=="original" if /i not "%HOME_ARG%"=="training" if /i not "%HOME_ARG%"=="kauf" set "WEINGAERTEN_HOME=%HOME_ARG%"
+)
 set "PYTHON=python"
 if exist "%HERE%\.env\Scripts\python.exe" set "PYTHON=%HERE%\.env\Scripts\python.exe"
+"%PYTHON%" "%SERVER%" --check-lock
+if errorlevel 1 exit /b 1
 start "Weingaerten web :%PORT% (%HOME_ARG%)" /min "%PYTHON%" "%SERVER%" %PORT%
 echo Weingaerten web server starting on http://localhost:%PORT%/haus3d [home=%WEINGAERTEN_HOME%]
 endlocal

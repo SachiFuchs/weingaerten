@@ -1,0 +1,31 @@
+{
+  "id": "el-wz1-muffe-west",
+  "component": "tga-component:steckmuffe-m20-fuer-installationsrohr-5",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    0.48,
+    6.9325,
+    2.4825
+  ],
+  "axes": {
+    "x": [
+      0,
+      -1,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "connections": {
+    "a": "el-wz1-rohr-west-1.b",
+    "b": "el-wz1-rohr-west-2.a"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Steckmuffe M20 am Stoß des Decken-Hohlrohrs West"
+}

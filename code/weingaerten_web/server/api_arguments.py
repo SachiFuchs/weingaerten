@@ -28,7 +28,7 @@ class ApiArguments:
             return ApiArguments._wall_item(path, request)
         if path == "/api/walls/save":
             return ApiArguments._walls(request)
-        if path in ("/api/room/save", "/api/room/delete", "/api/shaft/save", "/api/shaft/delete"):
+        if path in ("/api/room/save", "/api/room/delete"):
             return ApiArguments._room_item(path, request)
         if path in ("/api/part/save", "/api/part/delete"):
             return ApiArguments._parts(path, request)
@@ -51,21 +51,16 @@ class ApiArguments:
 
     @staticmethod
     def _room_item(path: str, request: Dict[str, Any]) -> Optional[Dict[str, Any]]:
-        # rooms of a storey: save {storey, room, create}, delete {storey, id}; shafts of the house: save {shaft, create},
-        # delete {id}
-        room = path.startswith("/api/room/")
-        arguments: Dict[str, Any] = {}
-        if room:
-            if not ApiArguments._is_id(request.get("storey")):
-                return None
-            arguments["storey"] = request["storey"]
+        # rooms of a storey: save {storey, room, create}, delete {storey, id}
+        if not ApiArguments._is_id(request.get("storey")):
+            return None
+        arguments: Dict[str, Any] = {"storey": request["storey"]}
         if path.endswith("/save"):
-            key = "room" if room else "shaft"
-            item = request.get(key)
+            item = request.get("room")
             if not isinstance(item, dict) or not ApiArguments._is_id(item.get("id")) \
                     or not isinstance(request.get("create"), bool):
                 return None
-            arguments.update({key: item, "create": request["create"]})
+            arguments.update({"room": item, "create": request["create"]})
         elif ApiArguments._is_id(request.get("id")):
             arguments["id"] = request["id"]
         else:
@@ -154,7 +149,12 @@ class ApiArguments:
             vid = request.get("id")
             if not isinstance(vid, str) or not ApiArguments._is_id(vid):
                 return None
-            return {"id": vid, "create_backup": bool(request.get("create_backup", True)),
-                    "overwrite_catalog": bool(request.get("overwrite_catalog", True)),
-                    "confirm_original": bool(request.get("confirm_original", False))}
+            out: Dict[str, Any] = {
+                "id": vid, "create_backup": bool(request.get("create_backup", True)),
+                "overwrite_catalog": bool(request.get("overwrite_catalog", True)),
+                "confirm_original": bool(request.get("confirm_original", False)),
+            }
+            if isinstance(request.get("display_name"), str):
+                out["display_name"] = request["display_name"].strip()
+            return out
         return None

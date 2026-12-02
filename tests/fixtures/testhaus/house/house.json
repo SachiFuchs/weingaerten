@@ -8,15 +8,8 @@
     "overhang": 0,
     "top": 0.0
   },
-  "storeys": [ "storey:ground", "storey:upper" ],
-  "shafts": [
-    {
-      "id": "schacht-test",
-      "name": "Testschacht",
-      "purpose": "supply",
-      "polygon": [ [5.3, 0.328], [5.672, 0.328], [5.672, 0.7], [5.3, 0.7] ],
-      "from_storey": "storey:upper",
-      "to_storey": "storey:ground"
-    }
+  "storeys": [
+    "storey:ground",
+    "storey:upper"
   ]
 }

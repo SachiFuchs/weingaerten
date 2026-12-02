@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-voller-klang",
+  "name": "Fesche Wand – voller Klang (kräftiges altrosé)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton voller Klang (kräftiges altrosé)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-voller-klang.jpg"
+  ],
+  "appearance": {
+    "color": "#936357",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-voller-klang.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "voller Klang (kräftiges altrosé)",
+    "article_no": "3000316",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643248325"
+  }
+}

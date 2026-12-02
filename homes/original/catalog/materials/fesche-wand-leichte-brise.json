@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-leichte-brise",
+  "name": "Fesche Wand – leichte Brise (blaugrau)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton leichte Brise (blaugrau)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-leichte-brise.jpg"
+  ],
+  "appearance": {
+    "color": "#C4C9C6",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-leichte-brise.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "leichte Brise (blaugrau)",
+    "article_no": "3000235",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642494661"
+  }
+}

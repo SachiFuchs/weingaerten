@@ -1,0 +1,70 @@
+{
+  "id": "agrieuro-duraflex-maehfaden-3-3mm-46m-7694",
+  "name": "Duraflex Mähfaden für Motorsense Ø 3,3 mm - 46 m (rund)",
+  "category": "Kunststoff",
+  "description": "Duraflex Faden für Motorsense mit 3,3 mm Durchmesser, 46 Meter Länge und rundem Querschnitt.",
+  "conductivity": null,
+  "values_source": "AgriEuro Bestellung 1958160",
+  "properties": {
+    "diameter": {
+      "value": 0.0033,
+      "unit": "m",
+      "source": "shop:https://www.agrieuro.de/duraflex-faden-fur-motorsense-33-mm-46-meter-querschnitt-rund-p-3300.html",
+      "raw": "Durchmesser: 3,3 mm"
+    },
+    "length": {
+      "value": 46.0,
+      "unit": "m",
+      "source": "shop:https://www.agrieuro.de/duraflex-faden-fur-motorsense-33-mm-46-meter-querschnitt-rund-p-3300.html",
+      "raw": "Länge: 46 m"
+    },
+    "shape": {
+      "value": "rund",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/duraflex-faden-fur-motorsense-33-mm-46-meter-querschnitt-rund-p-3300.html",
+      "raw": "Querschnitt: rund"
+    }
+  },
+  "product": {
+    "manufacturer": "company:agrieuro-premium",
+    "model": "Duraflex Ø 3,3 mm - 46 m (rund)",
+    "article_no": "7694",
+    "ean": "8023453103397",
+    "url": "https://www.agrieuro.de/duraflex-faden-fur-motorsense-33-mm-46-meter-querschnitt-rund-p-3300.html",
+    "offers": [
+      {
+        "supplier": "company:agrieuro",
+        "price": 12.05,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-09-23",
+        "source": "AgriEuro Rechnung 28633/2022DE (Bestellung Nr. 1958160 vom 21.09.2022)",
+        "document": "document:2022-09-23-agrieuro-28633-2022de-motorsense-zubehoer"
+      }
+    ],
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Durchmesser",
+          "value": "3,3 mm"
+        },
+        {
+          "label": "Länge",
+          "value": "46 m"
+        },
+        {
+          "label": "Querschnitt",
+          "value": "rund"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "7694_1.jpg"
+  ]
+}

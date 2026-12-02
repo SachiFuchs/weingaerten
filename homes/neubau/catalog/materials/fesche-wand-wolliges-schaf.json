@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-wolliges-schaf",
+  "name": "Fesche Wand – wolliges Schaf (warmes beige)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton wolliges Schaf (warmes beige)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-wolliges-schaf.jpg"
+  ],
+  "appearance": {
+    "color": "#E9E4D6",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-wolliges-schaf.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "wolliges Schaf (warmes beige)",
+    "article_no": "3000227",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643379397"
+  }
+}

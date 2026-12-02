@@ -1,0 +1,34 @@
+{
+  "id": "2022-07-26-vevor-22072600914320167253-tiefbrunnenpumpe-750w",
+  "name": "VEVOR 22072600914320167253 – 0,75 kW Tiefbrunnenpumpe",
+  "doc_type": "order_confirmation",
+  "supplier": "company:vevor",
+  "date": "2022-07-26",
+  "number": "22072600914320167253",
+  "customer_number": null,
+  "category": "wasser-abwasser",
+  "object": "weingaerten-8",
+  "description": "VEVOR.de-Bestellung 22072600914320167253 vom 2022-07-26 (Gesamtbetrag 99,99 EUR brutto; Status: Geliefert-zugestellt; Zahlung: PayPal). VEVOR weist auf der Bestellseite 2022 keine separate MwSt (0,00 EUR) aus.",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "VEVOR 0,75 KW Brunnenpumpe Tiefbrunnenpumpe 2850 U/min Sandwasser Schraubenpumpe, Brunnenpumpe mit 20 m Ablassseil, Maximaler Druck 6,7 bar [Débit: 92 L/min; Méthode de Commande: Eingebaut] (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 99.99,
+      "total_price": 99.99,
+      "ref": "material:vevor-tiefbrunnenpumpe-750w-92lmin"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 99.99,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 99.99,
+  "vat_rate": 0.0,
+  "vat_amount": 0.0,
+  "total_gross": 99.99,
+  "currency": "EUR",
+  "pdf": null
+}

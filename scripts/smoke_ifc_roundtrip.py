@@ -78,10 +78,11 @@ def main() -> int:
             fails.append(label)
 
     try:
+        orig_root = os.path.join(PROJECT, "homes", "original")
         for sub in ("catalog", "house"):
-            shutil.copytree(os.path.join(PROJECT, sub), os.path.join(orig_copy, sub),
+            shutil.copytree(os.path.join(orig_root, sub), os.path.join(orig_copy, sub),
                             ignore=lambda d, names: [n for n in names if n.startswith("imported_")])
-            shutil.copytree(os.path.join(PROJECT, "tests", "training_home", sub), os.path.join(train_copy, sub))
+            shutil.copytree(os.path.join(PROJECT, "homes", "training", sub), os.path.join(train_copy, sub))
         os.environ["WEINGAERTEN_IFC_DIR"] = ifc_dir
 
         # 1. Export Original ("used" and "full")
@@ -94,7 +95,7 @@ def main() -> int:
         check("Export Original (full)", exp_full.get("ok") and exp_full["version"]["version"] == "v2")
 
         # 2. Original overwrite guard
-        os.environ["WEINGAERTEN_HOME"] = PROJECT
+        os.environ["WEINGAERTEN_HOME"] = orig_root
         guard_real = _call("IFC_IMPORT", id=v1_id, confirm_original=False)
         check("Original overwrite guard rejects unconfirmed import", "error" in guard_real and "Sicherheitsabfrage" in guard_real["error"])
 

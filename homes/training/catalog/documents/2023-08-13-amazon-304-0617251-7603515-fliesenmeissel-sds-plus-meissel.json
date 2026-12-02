@@ -1,0 +1,34 @@
+{
+  "id": "2023-08-13-amazon-304-0617251-7603515-fliesenmeissel-sds-plus-meissel",
+  "name": "Amazon 304-0617251-7603515 – Fliesenmeißel SDS Plus Meißel - 165 x 75 mm, MJI",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-08-13",
+  "number": "304-0617251-7603515",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-0617251-7603515 vom 2023-08-13 (Gesamtbetrag 12.74 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Fliesenmeißel SDS Plus Meißel - 165 x 75 mm, MJIIM 35° Abgewinkelter Breitmeißel Meißel für Bohrhammer, Professional Hochwertige Turbo Fliesenmeißel Meißel für Keramik und Bodenfliesen (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.74,
+      "total_price": 12.74,
+      "ref": "material:fliesenmeissel-sds-plus-meissel-165-x-75-mm-mjiim-35-b098l1646g"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 10.71,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 10.71,
+  "vat_rate": 19.0,
+  "vat_amount": 2.03,
+  "total_gross": 12.74,
+  "currency": "EUR",
+  "pdf": null
+}

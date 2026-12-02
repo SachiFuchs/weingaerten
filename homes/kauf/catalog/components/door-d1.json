@@ -1,0 +1,20 @@
+{
+  "id": "door-d1",
+  "name": "Haustür Holz 1,05 × 2,01 (Altbestand)",
+  "description": "Alte Holz-Haustür (Bestand bei Kauf Mai 2023, vor Marquardt-Austausch)",
+  "class": "class:door",
+  "opening_capable": true,
+  "params": {
+    "width": 1.05,
+    "height": 2.01,
+    "depth": 0.077,
+    "frame_width": 0.08,
+    "swing": "right",
+    "leaf_type": "glazed",
+    "uw_value": 2.5
+  },
+  "materials": {
+    "frame": "material:spruce-wood",
+    "leaf": "material:wood-door"
+  }
+}

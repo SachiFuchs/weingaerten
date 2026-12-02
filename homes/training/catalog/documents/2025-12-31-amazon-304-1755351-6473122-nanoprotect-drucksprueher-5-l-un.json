@@ -1,0 +1,34 @@
+{
+  "id": "2025-12-31-amazon-304-1755351-6473122-nanoprotect-drucksprueher-5-l-un",
+  "name": "Amazon 304-1755351-6473122 – Nanoprotect Drucksprüher 5 L | Universelle Sprüh",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2025-12-31",
+  "number": "304-1755351-6473122",
+  "customer_number": null,
+  "category": "garten-baustoffe",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-1755351-6473122 vom 2025-12-31 (Gesamtbetrag 14.70 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Nanoprotect Drucksprüher 5 L | Universelle Sprühflasche für Essigsäure, Wasser, Dünger und mehr | Mit Schlauch, Tragegurt und Verstellbarer Düse aus Kunststoff | Pumpsprüher (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 14.7,
+      "total_price": 14.7,
+      "ref": "material:nanoprotect-drucksprueher-5-l-universelle-spruehflas-b0812c1tsc"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 12.35,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 12.35,
+  "vat_rate": 19.0,
+  "vat_amount": 2.35,
+  "total_gross": 14.7,
+  "currency": "EUR",
+  "pdf": null
+}

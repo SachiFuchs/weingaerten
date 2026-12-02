@@ -1,0 +1,31 @@
+{
+  "id": "bosch-3x-pro-soft-material-t313aw-stichsaegeblatt-fu-b000r5ltgc",
+  "name": "Bosch 3x PRO Soft Material T313AW Stichsägeblatt (für Gummi, Gummi, Länge 152",
+  "category": "Metall",
+  "description": "Bosch 3x PRO Soft Material T313AW Stichsägeblatt (für Gummi, Gummi, Länge 152 mm, Professional Zubehör Stichsäge)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bosch 3x PRO Soft Material T313AW Stichsägeblatt (für Gummi, Gummi, Länge 152",
+    "article_no": "B000R5LTGC",
+    "url": "https://www.amazon.de/dp/B000R5LTGC?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 9.46,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-09-16",
+        "source": "Auftragsbestätigung 028-5334989-1690746, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B000R5LTGC_1.jpg"
+  ]
+}

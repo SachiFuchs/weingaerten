@@ -1,0 +1,71 @@
+{
+  "id": "greenbay-gb-wrc-100-h-benzin-haecksler-k602900",
+  "name": "GreenBay GB-WRC 100 H professioneller Benzin-Häcksler (Honda GX200)",
+  "category": "Metall",
+  "description": "Professioneller Benzin-Gartenhäcksler GreenBay GB-WRC 100 H (GS650, Code 107860) mit 6,5 PS Honda GX200 4-Takt-Verbrennungsmotor. Bedienungsanleitungen für Häcksler und Honda GX200-Motor liegen in Dokumente vor.",
+  "conductivity": null,
+  "values_source": "AgriEuro Bestellung 2043427 / Bedienungsanleitung GreenBay GB-WRC 100 H & Honda GX200",
+  "properties": {
+    "engine": {
+      "value": "Honda GX200 (6,5 PS)",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/greenbay-gb-wrc-100-profi-hacksler-mit-verbrennungsmotor-65-ps-honda-gx200-motor-p-30324.html",
+      "raw": "Motor: Honda GX200 (6,5 PS)"
+    },
+    "manufacturer_article_no": {
+      "value": "GS650 / 107860",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/greenbay-gb-wrc-100-profi-hacksler-mit-verbrennungsmotor-65-ps-honda-gx200-motor-p-30324.html",
+      "raw": "Hersteller-Code: GS650 / 107860"
+    },
+    "manual": {
+      "value": "GreenBay GB-WRC 100 H & Honda GX120-GX160-GX200 (PDF in Dokumente)",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/greenbay-gb-wrc-100-profi-hacksler-mit-verbrennungsmotor-65-ps-honda-gx200-motor-p-30324.html",
+      "raw": "Bedienungsanleitung: GreenBay GB-WRC 100 H & Honda GX120-GX160-GX200 (PDF in Dokumente)"
+    }
+  },
+  "product": {
+    "manufacturer": "company:greenbay",
+    "model": "GB-WRC 100 H",
+    "article_no": "K602900",
+    "ean": "8054141543317",
+    "url": "https://www.agrieuro.de/greenbay-gb-wrc-100-profi-hacksler-mit-verbrennungsmotor-65-ps-honda-gx200-motor-p-30324.html",
+    "offers": [
+      {
+        "supplier": "company:agrieuro",
+        "price": 806.46,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-12-05",
+        "source": "AgriEuro Rechnung 38109/2022DE (Bestellung Nr. 2043427 vom 28.11.2022)"
+      }
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "Motor",
+          "value": "Honda GX200 (6,5 PS)"
+        },
+        {
+          "label": "Hersteller-Code",
+          "value": "GS650 / 107860"
+        },
+        {
+          "label": "Bedienungsanleitung",
+          "value": "GreenBay GB-WRC 100 H & Honda GX120-GX160-GX200 (PDF in Dokumente)"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "k602900_1.png",
+    "k602900_2.jpg",
+    "k602900_3.jpg"
+  ]
+}

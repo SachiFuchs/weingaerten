@@ -1,0 +1,43 @@
+{
+  "id": "2025-02-23-amazon-302-4249245-5385963-ht-rohr-abzweig-bogen-top-90-dn",
+  "name": "Amazon 302-4249245-5385963 – HT Rohr Abzweig Bogen TOP 90° DN 110 mm x 50 mm",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2025-02-23",
+  "number": "302-4249245-5385963",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 302-4249245-5385963 vom 2025-02-23 (Gesamtbetrag 19.77 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "HT Rohr Abzweig Bogen TOP 90° DN 110 mm x 50 mm Grau | Abwasser Winkel Kunststoff Abflussrohr Kunststoffbogen PVC PP Doppelabzweig Verbindung Anschlussstück (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 6.89,
+      "total_price": 6.89,
+      "ref": "material:ht-rohr-abzweig-bogen-top-90-dn-110-mm-x-50-mm-grau-b07xfmky2v"
+    },
+    {
+      "position": "2",
+      "description": "HT Rohr Abzweig Bogen LINKS 90° DN 110 mm x 50 mm Grau | Abwasser Winkel Kunststoff Abflussrohr Kunststoffbogen PVC PP Doppelabzweig Verbindung Anschlussstück (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 6.89,
+      "total_price": 6.89,
+      "ref": "material:ht-rohr-abzweig-bogen-links-90-dn-110-mm-x-50-mm-gra-b07xfmd1m7"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 11.58,
+  "discount_net": 0.0,
+  "shipping_net": 5.03,
+  "total_net": 16.61,
+  "vat_rate": 19.0,
+  "vat_amount": 3.16,
+  "total_gross": 19.77,
+  "currency": "EUR",
+  "pdf": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "el-wz1-dose-decke-sw",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    0.48,
+    9.5,
+    2.5
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "connections": {
+    "right2": "el-wz1-rohr-sued-2b.b",
+    "bot2": "el-wz1-rohr-west-1.a",
+    "left2": "el-wz1-kabel-sw-abgang.a"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Wohnzimmer 1 – Decken-Verteilerdose Südwest-Ecke mit Abgang in der Holzfaserdämmung nach unten"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ht-rohr-abzweig-bogen-top-90-dn-110-mm-x-50-mm-grau-b07xfmky2v",
+  "name": "HT Rohr Abzweig Bogen TOP 90° DN 110 mm x 50 mm Grau | Abwasser Winkel",
+  "category": "Baustoffe",
+  "description": "HT Rohr Abzweig Bogen TOP 90° DN 110 mm x 50 mm Grau | Abwasser Winkel Kunststoff Abflussrohr Kunststoffbogen PVC PP Doppelabzweig Verbindung Anschlussstück",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HT Rohr Abzweig Bogen TOP 90° DN 110 mm x 50 mm Grau | Abwasser Winkel",
+    "article_no": "B07XFMKY2V",
+    "url": "https://www.amazon.de/dp/B07XFMKY2V?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 6.89,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-02-23",
+        "source": "Auftragsbestätigung 302-4249245-5385963, Pos. 1, je Stk",
+        "document": "document:2025-02-23-amazon-302-4249245-5385963-ht-rohr-abzweig-bogen-top-90-dn"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B07XFMKY2V_1.jpg"
+  ]
+}

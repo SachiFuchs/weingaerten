@@ -1,0 +1,297 @@
+{
+  "id": "montageschaum-beige-500-ml",
+  "name": "Montageschaum beige 500 ml",
+  "category": "Baustoffe",
+  "description": "Benötigst Du eine zuverlässige Lösung für Abdichtungs- und Befestigungsarbeiten? Der MONTAGESCHAUM, 500ML bietet Dir genau das.\n\nProduktmerkmale des Montageschaums beige 500 ml\nDarum solltest Du zugreifen: Der PU-Schaum eignet sich ideal zum Abdichten, Ausfüllen, Dämmen und Isolieren von Fugen, Hohlräumen und Anschlussstellen. Mit einer Aushärtungszeit von nur 45 Minuten ist er schnell einsatzbereit und überzeugt durch seine hohe Formstabilität. Der Schaum haftet zuverlässig auf Beton, Holz, Metall und Kunststoff, was ihn vielseitig einsetzbar macht. Die beige Farbe ermöglicht eine dezente Optik bei sichtbaren Anwendungen. Seine schwindarmen und lösemittelfreien Eigenschaften sorgen für eine sichere Anwendung, während die überputzbare und überstreichbare Oberfläche eine einfache Weiterverarbeitung ermöglicht. Mit einer Schaumausbeute von ca. 20 Litern und einer Verarbeitungstemperatur von 5-30 °C ist der Schaum sowohl für Innen- als auch Außenbereiche geeignet. \n\nFestgezurrt: Der MONTAGESCHAUM, 500ML ist die ideale Wahl für präzise und dauerhafte Abdichtungsarbeiten mit vielseitigen Einsatzmöglichkeiten.",
+  "conductivity": null,
+  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "imported_from": [
+    "hornbach-253612_montageschaum-beige-500-ml"
+  ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Einsatzbereich: Außen, Innen"
+    },
+    "application": {
+      "value": "Boden, Decke, Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Anwendungsbereich: Boden, Decke, Wand"
+    },
+    "base_colour": {
+      "value": "Beige",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Grundfarbe: Beige"
+    },
+    "processing_temperature": {
+      "value": "5 °C - 30 °C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Verarbeitungstemperatur: 5 °C - 30 °C"
+    },
+    "fire_class_text": {
+      "value": "B2 normal entflammbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Baustoffklasse: B2 normal entflammbar"
+    },
+    "density": {
+      "value": 25.0,
+      "unit": "kg/m³",
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Rohdichteklasse: 25 kg/m³"
+    },
+    "article_type": {
+      "value": "Schaum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Artikeltyp: Schaum"
+    },
+    "design": {
+      "value": "PU-Schaum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Ausführung: PU-Schaum"
+    },
+    "features": {
+      "value": "Schwindarm, Ohne Zusatz von Lösemitteln, Überputzbar, Überstreichbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Eigenschaft: Schwindarm, Ohne Zusatz von Lösemitteln, Überputzbar, Überstreichbar"
+    },
+    "content": {
+      "value": "500 ml",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Inhalt: 500 ml"
+    },
+    "ingredients": {
+      "value": "Polyurethan (PU)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Inhaltsstoffe: Polyurethan (PU)"
+    },
+    "isocyanate_content": {
+      "value": "> 1 %",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Isocyanatgehalt: > 1 %"
+    },
+    "suitable_for": {
+      "value": "Fenster, Haustür, Badewannen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Geeignet für: Fenster, Haustür, Badewannen"
+    },
+    "order_notes": {
+      "value": "Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Transporthinweis: Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond"
+    },
+    "processing_notes": {
+      "value": "Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Verarbeitungshinweis: Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen"
+    },
+    "foam_yield": {
+      "value": "Ca. 20 Liter",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Schaumausbeute: Ca. 20 Liter"
+    },
+    "disposal_notes": {
+      "value": "Bitte beachte die Hinweise zur Entsorgung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Hinweis zur Entsorgung: Bitte beachte die Hinweise zur Entsorgung"
+    },
+    "notes": {
+      "value": "Schaumdose vor der Anwendung gut schütteln (20-30x), Der Untergrund auf der der Schaum aufgetragen wird, MUSS ausreichend befeuchtet werden",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Hinweis: Schaumdose vor der Anwendung gut schütteln (20-30x), Der Untergrund auf der der Schaum aufgetragen wird, MUSS ausreichend befeuchtet werden"
+    },
+    "curing_time": {
+      "value": "Schneidbar nach 45 Minuten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Aushärtungszeit: Schneidbar nach 45 Minuten"
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H362) Kann Säuglinge über die Muttermilch schädigen., (H410) Sehr giftig für Wasserorganismen mit langfristiger Wirkung., (H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H362) Kann Säuglinge über die Muttermilch schädigen., (H410) Sehr giftig für Wasserorganismen mit langfristiger Wirkung., (H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "short_article_no": {
+      "value": "P8Y3",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "AKN (Artikelkurznummer): P8Y3"
+    },
+    "ean_codes": {
+      "value": "2000253612003, 3498781000840, 3498781002301, 4306517007225",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+      "raw": "EAN: 2000253612003, 3498781000840, 3498781002301, 4306517007225"
+    }
+  },
+  "product": {
+    "model": "Montageschaum beige 500 ml",
+    "article_no": "253612",
+    "ean": "3498781002301",
+    "url": "https://www.hornbach.de/p/montageschaum-beige-500-ml/253612/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Schaum"
+        },
+        {
+          "label": "Ausführung",
+          "value": "PU-Schaum"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Außen, Innen"
+        },
+        {
+          "label": "Anwendung",
+          "value": "Abdichten, Ausfüllen, Dämmen, Isolieren"
+        },
+        {
+          "label": "Anwendungsbereich",
+          "value": "Boden, Decke, Wand"
+        },
+        {
+          "label": "Eigenschaft",
+          "value": "Schwindarm, Ohne Zusatz von Lösemitteln, Überputzbar, Überstreichbar"
+        },
+        {
+          "label": "Inhalt",
+          "value": "500 ml"
+        },
+        {
+          "label": "Grundfarbe",
+          "value": "Beige"
+        },
+        {
+          "label": "Inhaltsstoffe",
+          "value": "Polyurethan (PU)"
+        },
+        {
+          "label": "Verarbeitungstemperatur",
+          "value": "5 °C - 30 °C"
+        },
+        {
+          "label": "Isocyanatgehalt",
+          "value": "> 1 %"
+        },
+        {
+          "label": "Geeignet für",
+          "value": "Fenster, Haustür, Badewannen"
+        },
+        {
+          "label": "Baustoffklasse",
+          "value": "B2 normal entflammbar"
+        },
+        {
+          "label": "Transporthinweis",
+          "value": "Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond"
+        },
+        {
+          "label": "Verarbeitungshinweis",
+          "value": "Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen"
+        },
+        {
+          "label": "Schaumausbeute",
+          "value": "Ca. 20 Liter"
+        },
+        {
+          "label": "Entsorgungshinweis",
+          "value": "Gebrauchte PU-Schaumdosen können kostenfrei im Markt zurückgegeben werden"
+        },
+        {
+          "label": "Hinweis",
+          "value": "Schaumdose vor der Anwendung gut schütteln (20-30x), Der Untergrund auf der der Schaum aufgetragen wird, MUSS ausreichend befeuchtet werden"
+        },
+        {
+          "label": "Aushärtungszeit",
+          "value": "Schneidbar nach 45 Minuten"
+        },
+        {
+          "label": "Signalwort",
+          "value": "Gefahr"
+        },
+        {
+          "label": "Gefahrenhinweise (H-Sätze)",
+          "value": "(H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H362) Kann Säuglinge über die Muttermilch schädigen., (H410) Sehr giftig für Wasserorganismen mit langfristiger Wirkung., (H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition."
+        },
+        {
+          "label": "Sicherheitshinweise (P-Sätze)",
+          "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+        },
+        {
+          "label": "Rohdichteklasse",
+          "value": "25 kg/m³"
+        },
+        {
+          "label": "Hinweis zur Entsorgung",
+          "value": "Bitte beachte die Hinweise zur Entsorgung"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "P8Y3"
+        },
+        {
+          "label": "EAN",
+          "value": "2000253612003, 3498781000840, 3498781002301, 4306517007225"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-07-21",
+        "source": "Kassenbon 2023-07-21, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-10-14",
+        "source": "Kassenbon 2023-10-14, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "hornbach-253612_1.jpg"
+  ]
+}

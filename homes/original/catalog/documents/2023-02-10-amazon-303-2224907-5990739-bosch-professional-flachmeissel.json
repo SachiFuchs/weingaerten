@@ -1,0 +1,34 @@
+{
+  "id": "2023-02-10-amazon-303-2224907-5990739-bosch-professional-flachmeissel",
+  "name": "Amazon 303-2224907-5990739 – Bosch Professional Flachmeißel SDS-max (Länge 40",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-02-10",
+  "number": "303-2224907-5990739",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 303-2224907-5990739 vom 2023-02-10 (Gesamtbetrag 12.39 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Bosch Professional Flachmeißel SDS-max (Länge 400 mm) (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.39,
+      "total_price": 12.39,
+      "ref": "material:bosch-professional-flachmeissel-sds-max-laenge-400-m-b0053pwdg6"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 10.41,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 10.41,
+  "vat_rate": 19.0,
+  "vat_amount": 1.98,
+  "total_gross": 12.39,
+  "currency": "EUR",
+  "pdf": null
+}

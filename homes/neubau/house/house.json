@@ -1,0 +1,15 @@
+{
+  "id": "neubau",
+  "name": "Neubau",
+  "foundation": {
+    "assembly": "assembly:base-slab-bs1",
+    "follow": "outline",
+    "overhang": 0,
+    "top": 0.0
+  },
+  "storeys": [
+    "storey:ground",
+    "storey:upper",
+    "storey:basement"
+  ]
+}

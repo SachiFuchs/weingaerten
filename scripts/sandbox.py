@@ -23,7 +23,7 @@ from typing import Any, Callable, Dict, List, Set
 SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 PROJECT = os.path.dirname(SCRIPTS)
 FIXTURES = os.path.join(PROJECT, "tests", "fixtures")
-CATALOG = os.path.join(PROJECT, "catalog")
+CATALOG = os.path.join(PROJECT, "homes", "original", "catalog")
 SKIP_CATALOG = ("imported_", "photos")
 REF_RE = re.compile(r'"(material|assembly|assembly-class|class|component|company|document):([a-z0-9][a-z0-9-]*)"')
 FOLDERS = {"material": "materials", "assembly": "assemblies", "assembly-class": "assembly-classes", "class": "classes",

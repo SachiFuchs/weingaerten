@@ -1,0 +1,43 @@
+{
+  "id": "2023-06-11-amazon-304-3843243-1541142-heckenpracht-profi-unkrautbuerst",
+  "name": "Amazon 304-3843243-1541142 – HECKENPRACHT© Profi Unkrautbürste für Freischnei",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-06-11",
+  "number": "304-3843243-1541142",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-3843243-1541142 vom 2023-06-11 (Gesamtbetrag 54.75 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "HECKENPRACHT© Profi Unkrautbürste für Freischneider | Verbessertes Konzept 2023 - Wildkrautbürste für Motorsense zur effektiven Unkrautentfernung - 25,4mm Bohrung | Drahtbürste Freischneider (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 38.99,
+      "total_price": 38.99,
+      "ref": "material:heckenpracht-profi-unkrautbuerste-fuer-freischneider-b08qb965gj"
+    },
+    {
+      "position": "2",
+      "description": "M8x100 Bügelschraube 304 Edelstahl U Bolzen (2 Stück) (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 15.76,
+      "total_price": 15.76,
+      "ref": "material:m8x100-buegelschraube-304-edelstahl-u-bolzen-2-stuec-b07d7tyrgx"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 46.01,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 46.01,
+  "vat_rate": 19.0,
+  "vat_amount": 8.74,
+  "total_gross": 54.75,
+  "currency": "EUR",
+  "pdf": null
+}

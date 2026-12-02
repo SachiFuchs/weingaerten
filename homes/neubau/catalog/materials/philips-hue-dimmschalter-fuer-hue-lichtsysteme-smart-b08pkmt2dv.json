@@ -1,0 +1,31 @@
+{
+  "id": "philips-hue-dimmschalter-fuer-hue-lichtsysteme-smart-b08pkmt2dv",
+  "name": "Philips Hue Dimmschalter für Hue Lichtsysteme, smarter Dimmer zur Steuerung von",
+  "category": "Elektro/Elektronik",
+  "description": "Philips Hue Dimmschalter für Hue Lichtsysteme, smarter Dimmer zur Steuerung von Leuchten und Lichtszenen, kabelloser Lichtschalter ohne Installation, weiß",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Philips Hue Dimmschalter für Hue Lichtsysteme, smarter Dimmer zur Steuerung von",
+    "article_no": "B08PKMT2DV",
+    "url": "https://www.amazon.de/dp/B08PKMT2DV?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 15.29,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-02",
+        "source": "Auftragsbestätigung 304-5581074-9330713, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B08PKMT2DV_1.jpg"
+  ]
+}

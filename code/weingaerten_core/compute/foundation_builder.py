@@ -43,24 +43,26 @@ class FoundationBuilder:
         if "plinth" in foundation:
             self._issues.warning("house.foundation.plinth", "Sockel noch nicht unterstützt")
         polygon = self._rect_polygon(foundation)
-        cutouts = self._cutouts(foundation)
+        cutouts, cutout_rects = self._cutouts(foundation)
         if info:
             self._model["foundation_spec"] = {
                 "assembly": assembly_ref, "name": assembly.get("name"), "info": info,
                 "top": float(foundation.get("top", 0.0)), "poly": polygon, "cutouts": cutouts,
+                "cutout_rects": cutout_rects,
                 "follow": foundation.get("follow") == "outline", "overhang": float(foundation.get("overhang", 0) or 0)}
 
-    def _cutouts(self, foundation: Dict[str, Any]) -> List[List[tuple]]:
-        # holes through the slab (e.g. a basement stair); invalid rects are reported and ignored
-        result = []
+    def _cutouts(self, foundation: Dict[str, Any]) -> tuple:
+        # holes through the slab (e.g. a basement stair or pipe opening); invalid rects are reported and ignored
+        polygons, rects = [], []
         for index, rect in enumerate(foundation.get("cutouts") or []):
             if not (isinstance(rect, list) and len(rect) == 4 and all(JsonValues.is_number(v) for v in rect)
                     and rect[2] > 0 and rect[3] > 0):
                 self._issues.error("house.foundation.cutouts.%d" % index, "Aussparung ungültig")
                 continue
             x, y, w, h = map(float, rect)
-            result.append([(x, y), (x + w, y), (x + w, y + h), (x, y + h)])
-        return result
+            polygons.append([(x, y), (x + w, y), (x + w, y + h), (x, y + h)])
+            rects.append([x, y, w, h])
+        return polygons, rects
 
     def _rect_polygon(self, foundation: Dict[str, Any]) -> Optional[List[tuple]]:
         rect = foundation.get("rect")

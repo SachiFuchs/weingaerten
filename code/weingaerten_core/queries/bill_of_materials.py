@@ -38,7 +38,7 @@ class BillOfMaterials:
                         "lining_area": 0.0, "lining_volume": 0.0, "waste_water_length": 0.0, "penetration_count": 0,
                         "fitting_count": 0, "water_supply_length": 0.0, "water_fitting_count": 0,
                         "covering_floor_area": 0.0, "covering_wall_area": 0.0, "covering_wall_length": 0.0,
-                        "covering_volume": 0.0, "shaft_cut_area": 0.0, "room_area": 0.0, "room_volume": 0.0,
+                        "covering_volume": 0.0, "room_area": 0.0, "room_volume": 0.0,
                         "electrical_conduit_length": 0.0, "electrical_cable_length": 0.0, "electrical_price": 0.0,
                         **PartTally.ZERO_TOTALS, **WALL_HEATING_TOTALS, **RAILING_TOTALS}
         self._floor_heating = FloorHeatingTally(self._materials, self._totals)
@@ -83,7 +83,7 @@ class BillOfMaterials:
             "water_supply": WaterSupplyTally(self._totals).block(self._model.get("water_supply")),
             "electrical": ElectricalTally(self._totals).block(self._model.get("electrical")),
             "installation": PartTally(self._totals, self._model).block(self._model.get("installation")),
-            "coverings": coverings, "shafts": self._coverings.shafts(self._model.get("shafts") or []),
+            "coverings": coverings,
             "totals": dict(self._totals)}, 3)
 
     def _facade(self, storey: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -213,6 +213,8 @@ class BillOfMaterials:
             for side in ("left", "right"):
                 self._materials.add(faces[side]["material"], "area_inside", faces[side]["area"])
             length_outside, length_inside = faces["left"]["length"], faces["right"]["length"]
+        for end_cap in wall.get("end_caps") or []:
+            self._materials.add(end_cap["material"], "area_reveal", end_cap["area"])
         for opening in wall["openings"]:
             self._add_opening(opening)
         return {"wall": wall["id"], "assembly": wall["assembly"], "length_outside": length_outside,

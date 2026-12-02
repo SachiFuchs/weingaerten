@@ -12,18 +12,23 @@ EDIT_RE = re.compile(r"^(material|assembly|class|component|company|tga-class|tga
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CATALOG_TYPES = ("material", "assembly", "class", "component", "company", "document")
 
-PLANUNG_URLS = ("/grundriss", "/waende", "/raeume")
+PLANUNG_URLS = ("/grundriss", "/waende", "/raeume", "/fotos")
+ADMIN_URLS = ("/homes", "/ifc")
 
 # (label, url, is sub entry)
 MENU = [("Haus 3D", "/haus3d", 0),
         ("Planung", "/planung", 0),
-        ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1),
+        ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1), ("Fotos", "/fotos", 1),
         ("Katalog", "/katalog", 0),
         ("Materialien", "/katalog/materialien", 1), ("Aufbauten", "/katalog/aufbauten", 1),
         ("Bauteile", "/katalog/bauteile", 1),
         ("Klassen", "/katalog/klassen", 1), ("Firmen", "/katalog/firmen", 1),
         ("Dokumente", "/katalog/dokumente", 1), ("TGA", "/katalog/tga", 1),
-        ("Mengen", "/mengen", 0), ("IFC", "/ifc", 0), ("Benutzerhandbuch", "/handbuch", 0), ("Tech.Doku", "/techdoku", 0), ("About", "/about", 0)]
+        ("Mengen", "/mengen", 0),
+        ("Administration", "/administration", 0),
+        ("Homes", "/homes", 1),
+        ("Export/Import", "/ifc", 1),
+        ("Benutzerhandbuch", "/handbuch", 0), ("Tech.Doku", "/techdoku", 0), ("About", "/about", 0)]
 
 # catalog page slug -> (element type, title, label of the "new" button)
 CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufbauten": ("assembly", "Aufbauten", "+ Aufbau"),
@@ -31,7 +36,13 @@ CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufb
                  "firmen": ("company", "Firmen", "+ Firma"),
                  "dokumente": ("document", "Dokumente", "")}  # documents are read-only: no "new" button
 
-REDIRECTS = {"/": "/haus3d", "/planung": "/grundriss", "/katalog": "/katalog/materialien", "/doku": "/handbuch"}
+REDIRECTS = {"/": "/haus3d", "/planung": "/grundriss", "/katalog": "/katalog/materialien", "/administration": "/homes", "/doku": "/handbuch"}
+
+HOME_API_ROUTES = ("/api/homes/list", "/api/homes/switch", "/api/homes/rename",
+                   "/api/homes/clone", "/api/homes/create", "/api/homes/delete")
+VIEWPOINT_API_ROUTES = ("/api/viewpoints/list", "/api/viewpoints/save", "/api/viewpoints/delete")
+PHOTO_API_ROUTES = ("/api/photos/list", "/api/photos/upload", "/api/photos/update",
+                    "/api/photos/camera", "/api/photos/thumb", "/api/photos/delete")
 
 API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve": "RESOLVE",
                 "/api/validate": "VALIDATE", "/api/bom": "BOM", "/api/usage": "USAGE",
@@ -39,7 +50,6 @@ API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve"
                 "/api/opening/save": "OPENING_SAVE", "/api/opening/delete": "OPENING_DELETE",
                 "/api/lining/save": "LINING_SAVE", "/api/lining/delete": "LINING_DELETE",
                 "/api/walls/save": "WALLS_SAVE", "/api/room/save": "ROOM_SAVE", "/api/room/delete": "ROOM_DELETE",
-                "/api/shaft/save": "SHAFT_SAVE", "/api/shaft/delete": "SHAFT_DELETE",
                 "/api/part/save": "PART_SAVE", "/api/part/delete": "PART_DELETE",
                 "/api/ifc/list": "IFC_LIST", "/api/ifc/export": "IFC_EXPORT",
                 "/api/ifc/upload": "IFC_UPLOAD", "/api/ifc/preview": "IFC_PREVIEW",
@@ -48,4 +58,4 @@ API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve"
 
 MAX_BODY_BYTES = 65536
 MAX_IFC_BODY_BYTES = 32 * 1024 * 1024
-LARGE_BODY_ROUTES = ("/api/ifc/upload", "/api/ifc/preview")
+LARGE_BODY_ROUTES = ("/api/ifc/upload", "/api/ifc/preview", "/api/photos/upload", "/api/photos/thumb")

@@ -15,17 +15,24 @@ logger = logging.getLogger(__name__)
 class PageContext:
     """Everything a page needs; every page request asks the core again, so data edits show on reload."""
 
-    def __init__(self, settings: ServerSettings, core: CoreClient, assets: StaticAssets, layout: PageLayout) -> None:
+    def __init__(self, settings: ServerSettings, core: CoreClient, assets: StaticAssets, layout: PageLayout,
+                 homes: Any = None, viewpoints: Any = None, photos: Any = None) -> None:
         """Args:
             settings: port, paths, start time.
             core: the core client.
             assets: the static assets.
             layout: the page frame.
+            homes: optional HomeManager for admin home operations.
+            viewpoints: optional ViewpointStore for 3D camera viewpoints of the active HOME.
+            photos: optional HousePhotoStore for real house photos of the active HOME.
         """
         self.settings = settings
         self.core = core
         self.assets = assets
         self.layout = layout
+        self.homes = homes
+        self.viewpoints = viewpoints
+        self.photos = photos
 
     def house_or_none(self) -> Optional[Dict[str, Any]]:
         """Return the HOUSE answer, or None if the core is missing."""

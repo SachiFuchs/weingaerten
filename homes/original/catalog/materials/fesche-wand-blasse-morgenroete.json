@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-blasse-morgenroete",
+  "name": "Fesche Wand – blasse Morgenröte (hell-rosa)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton blasse Morgenröte (hell-rosa)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-blasse-morgenroete.jpg"
+  ],
+  "appearance": {
+    "color": "#EBD8D2",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-blasse-morgenroete.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "blasse Morgenröte (hell-rosa)",
+    "article_no": "3000116",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641642693"
+  }
+}

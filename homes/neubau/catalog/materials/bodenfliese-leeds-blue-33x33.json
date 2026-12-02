@@ -1,0 +1,34 @@
+{
+  "id": "bodenfliese-leeds-blue-33x33",
+  "name": "Bodenfliese Leeds Blue Matt 33 × 33 cm",
+  "category": "Fliesen",
+  "description": "Realonda, Paket",
+  "conductivity": null,
+  "values_source": "aus Beleg; Kennwerte sonst offen",
+  "product": {
+    "model": "Bodenfliese Leeds Blue Matt 33 × 33 cm",
+    "offers": [
+      {
+        "supplier": "company:nexterio-de",
+        "price": 32.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-15",
+        "source": "Auftragsbestätigung AUF/WWW/2026/02/05996, Pos. 1, je Paket"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#C9D6E5",
+    "roughness": 0.75,
+    "hatch": "none",
+    "texture": {
+      "photo": "leeds-blue-33x33.jpg",
+      "width": 0.33,
+      "height": 0.33
+    }
+  },
+  "photos": [
+    "leeds-blue-33x33.jpg"
+  ]
+}

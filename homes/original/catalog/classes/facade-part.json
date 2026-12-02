@@ -1,0 +1,19 @@
+{
+  "id": "facade-part",
+  "name": "Fassadenbauteil",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CLADDING" },
+  "description": "Außenwandbekleidung (z. B. Holzfassade aus Brettern) als Quader je Brett/Element mit Menge und Einheit; wird über cladding.component einer Fassadenschicht im Wandaufbau zugeordnet, nicht für Wandöffnungen",
+  "geometry": "box",
+  "opening_capable": false,
+  "din276": "335",
+  "parameters": [
+    { "key": "width",    "name": "Länge",   "type": "length", "default": 5.0,  "min": 0.01, "max": 20, "required": true },
+    { "key": "height",   "name": "Breite",  "type": "length", "default": 0.2,  "min": 0.005, "max": 2, "required": true },
+    { "key": "depth",    "name": "Dicke",   "type": "length", "default": 0.025, "min": 0.001, "max": 0.5, "required": true },
+    { "key": "quantity", "name": "Menge",   "type": "number", "default": 1,    "min": 0, "max": 10000, "required": false },
+    { "key": "unit",     "name": "Einheit", "type": "choice", "default": "pcs", "options": ["pcs", "m", "m2"], "required": false }
+  ],
+  "material_roles": [
+    { "key": "main", "name": "Material", "default": "material:facade-board-spruce" }
+  ]
+}

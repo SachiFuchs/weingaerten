@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-liebliches-rosenwasser",
+  "name": "Fesche Wand – liebliches Rosenwasser (zartes rosé)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton liebliches Rosenwasser (zartes rosé)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-liebliches-rosenwasser.jpg"
+  ],
+  "appearance": {
+    "color": "#EEE4DA",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-liebliches-rosenwasser.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "liebliches Rosenwasser (zartes rosé)",
+    "article_no": "3000132",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642625733"
+  }
+}

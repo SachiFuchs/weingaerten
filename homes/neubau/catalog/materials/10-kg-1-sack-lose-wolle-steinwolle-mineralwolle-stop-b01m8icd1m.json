@@ -1,0 +1,31 @@
+{
+  "id": "10-kg-1-sack-lose-wolle-steinwolle-mineralwolle-stop-b01m8icd1m",
+  "name": "10 KG (1 Sack) - lose Wolle - Steinwolle - Mineralwolle - Stopfwolle ",
+  "category": "Dämmung",
+  "description": "10 KG (1 Sack) - lose Wolle - Steinwolle - Mineralwolle - Stopfwolle - Dämmwolle - nicht brennbar , schall- und wärmedämmend , ohne Bindemittel",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "10 KG (1 Sack) - lose Wolle - Steinwolle - Mineralwolle - Stopfwolle ",
+    "article_no": "B01M8ICD1M",
+    "url": "https://www.amazon.de/dp/B01M8ICD1M?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 36.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-10-23",
+        "source": "Auftragsbestätigung 302-6770536-7653117, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#C9B48A",
+    "roughness": 0.9,
+    "hatch": "insulation"
+  },
+  "photos": [
+    "B01M8ICD1M_1.jpg"
+  ]
+}

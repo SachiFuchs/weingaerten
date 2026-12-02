@@ -1,0 +1,32 @@
+{
+  "id": "philips-hue-secure-kabelgebundene-smart-home-ueberwa-b0cdm81y2f",
+  "name": "Philips Hue Secure kabelgebundene Smart Home Überwachungskamera, Full HD Video",
+  "category": "Elektro/Elektronik",
+  "description": "Philips Hue Secure kabelgebundene Smart Home Überwachungskamera, Full HD Video, für drinnen oder draußen, Smart Home Security und Lichtsteuerung mit nur Einer App, schwarz",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Philips Hue Secure kabelgebundene Smart Home Überwachungskamera, Full HD Video",
+    "article_no": "B0CDM81Y2F",
+    "url": "https://www.amazon.de/dp/B0CDM81Y2F?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 98.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-19",
+        "source": "Auftragsbestätigung 028-6996448-3155558, Pos. 1, je Stk",
+        "document": "document:2025-05-19-amazon-028-6996448-3155558-philips-hue-secure-kabelgebunden"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0CDM81Y2F_1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "vevor-digital-multimeter-6000-counts",
+  "name": "VEVOR Digital Multimeter 6000 Counts",
+  "category": "Elektro/Elektronik",
+  "description": "VEVOR Digital Multimeter 6000 Counts Voltmeter Batterietester Spannungsprüfer Durchgangsprüfer Ohm Volt Ampere Messgerät AC/DC Spannung Strom Widerstand Diode Großes LCD-Anzeige und Hintergrundlicht",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "Digital Multimeter 6000 Counts (SPU 08252)",
+    "article_no": "ZD600010A600VXDM7V0",
+    "url": "https://www.vevor.de/multimeter-c_12139/vevor-digital-multimeter-6000-counts-voltmeter-batterietester-spannungspruefer-durchgangspruefer-ohm-volt-ampere-messgeraet-ac-dc-spannung-strom-widerstand-diode-grosses-lcd-anzeige-und-hintergrundlicht-p_010105083520",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 24.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-10-04",
+        "source": "Auftragsbestätigung 23100400914319255945, Pos. 2, je Stk (Prämienpunkte -4,24 € auf Gesamtbestellung)"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "ZD600010A600VXDM7V0_1.jpg"
+  ]
+}

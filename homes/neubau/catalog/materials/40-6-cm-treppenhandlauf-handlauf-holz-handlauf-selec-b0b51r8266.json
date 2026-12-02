@@ -1,0 +1,31 @@
+{
+  "id": "40-6-cm-treppenhandlauf-handlauf-holz-handlauf-selec-b0b51r8266",
+  "name": "40,6 cm Treppenhandlauf, Handlauf, Holz, Handlauf, Selecware",
+  "category": "Holz",
+  "description": "40,6 cm Treppenhandlauf, Handlauf, Holz, Handlauf, Selecware",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "40,6 cm Treppenhandlauf, Handlauf, Holz, Handlauf, Selecware",
+    "article_no": "B0B51R8266",
+    "url": "https://www.amazon.de/dp/B0B51R8266?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 23.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-04-04",
+        "source": "Auftragsbestätigung 302-4103771-5734761, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D8B991",
+    "roughness": 0.7,
+    "hatch": "wood"
+  },
+  "photos": [
+    "B0B51R8266_1.jpg"
+  ]
+}

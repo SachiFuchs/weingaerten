@@ -1,0 +1,797 @@
+{
+  "id": "upper",
+  "name": "Dachgeschoss",
+  "elevation": 2.7,
+  "height": 2.4,
+  "roof": {
+    "kind": "gable",
+    "pitch": 30,
+    "knee_wall_height": 1.25,
+    "ridge_direction": "south_north",
+    "eaves": [
+      0,
+      7.12
+    ],
+    "note": "Firsthöhe aus Kniestock 1,25 m + 30° berechnet"
+  },
+  "roof_structure": {
+    "material": "material:spruce-wood",
+    "estimated": true,
+    "note": "Pfettendach mit Mittelpfetten (Fotos Nov 2026), Maße geschätzt; Westseite läuft über Kammer 2 weiter bis zum First (Balkonzimmer.docx), dort getragen von einer Firstpfette 9,94–13,13",
+    "rafters": {
+      "width": 0.08,
+      "height": 0.16,
+      "spacing": 0.8
+    },
+    "purlins": {
+      "width": 0.14,
+      "height": 0.2,
+      "z_top": 2.1
+    },
+    "foot_purlins": {
+      "width": 0.12,
+      "height": 0.12
+    },
+    "collars": {
+      "width": 0.06,
+      "height": 0.16,
+      "z": 2.4
+    },
+    "slopes": [
+      {
+        "id": "west",
+        "side": "west",
+        "range": [
+          2.08,
+          9.94
+        ]
+      },
+      {
+        "id": "west-kammer",
+        "side": "west",
+        "range": [
+          9.94,
+          13.13
+        ]
+      },
+      {
+        "id": "east",
+        "side": "east",
+        "range": [
+          2.08,
+          9.94
+        ]
+      }
+    ],
+    "ridge_purlins": [
+      {
+        "id": "ridge-purlin-kammer",
+        "range": [
+          9.94,
+          13.13
+        ],
+        "width": 0.14,
+        "height": 0.2
+      }
+    ]
+  },
+  "roof_covering": {
+    "assembly": "assembly:roof-r1",
+    "estimated": true,
+    "note": "Altbestand Dach (vor Schuck-Sanierung 2023); Lage Kamin geschätzt",
+    "eaves_overhang": 1.2,
+    "verge_overhang": 1.2,
+    "openings": [
+      {
+        "id": "kamin",
+        "kind": "chimney",
+        "name": "Kamin",
+        "slope": "east",
+        "rect_plan": [
+          3.62,
+          3.52,
+          0.5,
+          0.5
+        ],
+        "parts": [
+          "component:chimney-flashing",
+          "component:chimney-cladding",
+          "component:chimney-cap"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "component": "component:roof-ridge",
+        "measure": "ridge"
+      },
+      {
+        "component": "component:roof-verge-tile",
+        "measure": "verge"
+      },
+      {
+        "component": "component:roof-gutter",
+        "measure": "eaves"
+      },
+      {
+        "component": "component:roof-eaves-flashing",
+        "measure": "eaves"
+      },
+      {
+        "component": "component:roof-eaves-vent-comb",
+        "measure": "eaves"
+      },
+      {
+        "component": "component:roof-eaves-boards",
+        "measure": "eaves"
+      },
+      {
+        "component": "component:roof-gutter-bracket",
+        "measure": "eaves",
+        "per_m": 1.5
+      },
+      {
+        "component": "component:roof-soffit-cladding",
+        "measure": "invoice"
+      },
+      {
+        "component": "component:roof-trimmer",
+        "measure": "invoice"
+      }
+    ]
+  },
+  "outdoor_areas": [
+    {
+      "id": "t-balkon",
+      "name": "Balkon",
+      "rect": [
+        2.72,
+        9.94,
+        4.4,
+        3.19
+      ]
+    }
+  ],
+  "railings": [
+    {
+      "id": "g-balkon",
+      "name": "Balkongeländer",
+      "material": "material:steel-painted-white",
+      "paint": "material:hammerite-metallschutzlack-ultima-ral-90",
+      "height": 0.9,
+      "bottom_clearance": 0.09,
+      "path": [
+        [
+          3.56,
+          13.09
+        ],
+        [
+          7.09,
+          13.09
+        ],
+        [
+          7.09,
+          9.94
+        ]
+      ],
+      "post_spacing": 2.0,
+      "baluster_spacing": 0.13,
+      "wall_ends": [
+        "start",
+        "end"
+      ],
+      "ornament": "scrollwork",
+      "ifc": {
+        "entity": "IfcRailing",
+        "predefined_type": "BALUSTRADE"
+      },
+      "estimated": true,
+      "note": "Schmiedeeisernes Metallgeländer weiß lackiert (RAL 9016) nach Fotos; umschließt Süd- und Ostseite des Balkons; Höhe 0,90 m"
+    }
+  ],
+  "walls": [
+    {
+      "id": "w-dg-north",
+      "name": "Außenwand Nord DG",
+      "assembly": "assembly:exterior-wall-ew1-holz",
+      "start": [
+        -0.011,
+        2.069
+      ],
+      "end": [
+        7.131,
+        2.069
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "o-balkon-treppenzimmer",
+          "component": "component:door-balkon-treppenzimmer",
+          "offset": 3.036,
+          "sill": 0,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
+    },
+    {
+      "id": "w-dg-east",
+      "name": "Kniestock Ost",
+      "assembly": "assembly:exterior-wall-ew1-holz",
+      "start": [
+        7.131,
+        2.069
+      ],
+      "end": [
+        7.131,
+        9.94
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": []
+    },
+    {
+      "id": "w-dg-south-balkon",
+      "name": "Außenwand Schlafzimmer/Balkon",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        7.131,
+        9.94
+      ],
+      "end": [
+        2.72,
+        9.94
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "o-fenster-schlaf",
+          "component": "component:window-schlafzimmer",
+          "offset": 1.776,
+          "sill": 0.8,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        },
+        {
+          "id": "o-balkon-schlaf",
+          "component": "component:door-balkon-schlafzimmer",
+          "offset": 2.981,
+          "sill": 0,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
+    },
+    {
+      "id": "w-dg-kammer-ost",
+      "name": "Außenwand Kammer 2/Balkon",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        2.72,
+        9.94
+      ],
+      "end": [
+        2.72,
+        13.141
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "o-balkon-kammer2",
+          "component": "component:door-balkon-kammer2",
+          "offset": 0.8,
+          "sill": 0,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
+    },
+    {
+      "id": "w-dg-south-kammer",
+      "name": "Außenwand Süd Kammer 2",
+      "assembly": "assembly:exterior-wall-ew1-holz",
+      "start": [
+        2.72,
+        13.141
+      ],
+      "end": [
+        -0.011,
+        13.141
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "o-1",
+          "component": "component:window-balkonkammer",
+          "offset": 0.77,
+          "sill": 0.57,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
+    },
+    {
+      "id": "w-dg-west",
+      "name": "Kniestock West",
+      "assembly": "assembly:exterior-wall-ew1-holz",
+      "start": [
+        -0.011,
+        13.141
+      ],
+      "end": [
+        -0.011,
+        2.069
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": []
+    },
+    {
+      "id": "iw-dg-durchgang-schlaf",
+      "name": "Innenwand Treppenzimmer/Schlafzimmer",
+      "assembly": "assembly:interior-wall-iw1",
+      "start": [
+        0.328,
+        5.46
+      ],
+      "end": [
+        6.792,
+        5.46
+      ],
+      "reference": "center",
+      "shape": {
+        "kind": "roof"
+      },
+      "openings": [
+        {
+          "id": "o-tuer-schlaf",
+          "component": "component:door-dg-durchgang",
+          "offset": 2.9,
+          "sill": 0,
+          "joint": 0.01,
+          "inset": 0.03,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
+    },
+    {
+      "id": "iw-dg-schlaf-kammer2",
+      "name": "Innenwand Schlafzimmer/Kammer 2",
+      "assembly": "assembly:interior-wall-iw2",
+      "start": [
+        0.328,
+        9.762
+      ],
+      "end": [
+        2.392,
+        9.762
+      ],
+      "reference": "center",
+      "shape": {
+        "kind": "roof"
+      },
+      "openings": []
+    },
+    {
+      "id": "iw-dg-balkon-trenn",
+      "name": "Trennwand Balkon vor Kammer 2",
+      "assembly": "assembly:interior-wall-iw1-holz",
+      "start": [
+        3.56,
+        13.073
+      ],
+      "end": [
+        2.72,
+        13.073
+      ],
+      "reference": "center",
+      "free_ends": [
+        "start"
+      ],
+      "shape": {
+        "kind": "roof"
+      },
+      "openings": []
+    },
+    {
+      "id": "iw-dg-schlaf-abseite-west",
+      "name": "Abseitenwand Schlafzimmer West (10 cm Blähton)",
+      "assembly": "assembly:interior-wall-blahton-10",
+      "start": [
+        1.35,
+        5.52
+      ],
+      "end": [
+        1.35,
+        9.612
+      ],
+      "reference": "center",
+      "height": 1.25,
+      "shape": {
+        "kind": "rect"
+      },
+      "openings": []
+    },
+    {
+      "id": "iw-dg-schlaf-abseite-ost",
+      "name": "Abseitenwand Schlafzimmer Ost (10 cm Blähton)",
+      "assembly": "assembly:interior-wall-blahton-10",
+      "start": [
+        5.77,
+        5.52
+      ],
+      "end": [
+        5.77,
+        9.612
+      ],
+      "reference": "center",
+      "height": 1.25,
+      "shape": {
+        "kind": "rect"
+      },
+      "openings": []
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-dg-treppe",
+      "number": "1.01",
+      "name": "Treppenzimmer",
+      "usage": "NUF1",
+      "polygon": [
+        [
+          0.328,
+          2.408
+        ],
+        [
+          6.792,
+          2.408
+        ],
+        [
+          6.792,
+          5.4
+        ],
+        [
+          0.328,
+          5.4
+        ]
+      ],
+      "estimated": true,
+      "note": "Volle Breite ohne Bad-Trennwand (Kaufzustand Mai 2023)"
+    },
+    {
+      "id": "room-dg-schlaf",
+      "number": "1.02",
+      "name": "Schlafzimmer",
+      "usage": "NUF1",
+      "polygon": [
+        [
+          1.41,
+          5.52
+        ],
+        [
+          5.71,
+          5.52
+        ],
+        [
+          5.71,
+          9.612
+        ],
+        [
+          1.41,
+          9.612
+        ]
+      ],
+      "estimated": true,
+      "note": "Zwischen den 10 cm Blähton-Abseitenwänden; Bodendielen gelb lackiert (Kaufzustand Mai 2023)",
+      "furniture": [
+        {
+          "id": "m-sz-bettgestell",
+          "name": "Holz-Doppelbettgestell (ohne Matratzen, Westseite)"
+        },
+        {
+          "id": "m-sz-lattenrost-west",
+          "name": "Lattenrost an West-Abseite angelehnt"
+        },
+        {
+          "id": "m-sz-nachtkaestchen",
+          "name": "Kleines Holz-Nachtkästchen (Nordwest)"
+        },
+        {
+          "id": "m-sz-kommode",
+          "name": "Kleine Holz-Kommode (Nordwest)"
+        },
+        {
+          "id": "m-sz-heizgeraet",
+          "name": "Kleines Heizgerät (Nordost)"
+        },
+        {
+          "id": "m-sz-lattenrost-ost",
+          "name": "Metall-Rahmen / Lattenrost (Ostseite)"
+        },
+        {
+          "id": "m-sz-tisch-ost",
+          "name": "Weißer Klapptisch mit Unterlagen (Ost-Abseite)"
+        },
+        {
+          "id": "m-sz-truhe",
+          "name": "Braune Holz-Truhe (Südost)"
+        },
+        {
+          "id": "m-sz-schreibtisch",
+          "name": "Schreibtisch vor Südfenster"
+        },
+        {
+          "id": "m-sz-deckelampe",
+          "name": "Runde weiße Deckenleuchte"
+        }
+      ]
+    },
+    {
+      "id": "room-dg-kammer2",
+      "number": "1.03",
+      "name": "Kammer 2",
+      "usage": "NUF1",
+      "polygon": [
+        [
+          0.328,
+          9.912
+        ],
+        [
+          2.392,
+          9.912
+        ],
+        [
+          2.392,
+          12.802
+        ],
+        [
+          0.328,
+          12.802
+        ]
+      ],
+      "estimated": true,
+      "note": "Nummer und Nutzung geschätzt (Migration Rechteck → Polygon)",
+      "coverings": []
+    }
+  ],
+  "floors": [
+    {
+      "id": "f-dg-treppe",
+      "name": "Dielen-Altbelag Treppenzimmer",
+      "assembly": "assembly:floor-dg-dielen",
+      "rooms": [
+        "Treppenzimmer"
+      ],
+      "note": "Schlichter Dielen-Altbelag in Nord-Süd-Richtung (360°-Aufnahme Mai 2023)."
+    },
+    {
+      "id": "f-dg-schlaf",
+      "name": "Bodendielen gelb lackiert Schlafzimmer",
+      "assembly": "assembly:floor-dg-dielen-gelb",
+      "rooms": [
+        "Schlafzimmer"
+      ],
+      "note": "Gelb lackierte Holzdielen (360°-Aufnahme Mai 2023)."
+    }
+  ],
+  "ceilings": [
+    {
+      "id": "c-dg-treppe",
+      "name": "Holzpaneel-Decke Treppenzimmer",
+      "assembly": "assembly:ceiling-dg-holzpaneel",
+      "z": 2.38,
+      "outline": [
+        [
+          2.0,
+          2.408
+        ],
+        [
+          5.13,
+          2.408
+        ],
+        [
+          5.13,
+          4.7
+        ],
+        [
+          2.0,
+          4.7
+        ]
+      ]
+    },
+    {
+      "id": "c-dg-schlaf",
+      "name": "Rigips-Decke Schlafzimmer",
+      "assembly": "assembly:ceiling-dg-rigips",
+      "z": 2.38,
+      "outline": [
+        [
+          2.0,
+          5.52
+        ],
+        [
+          5.13,
+          5.52
+        ],
+        [
+          5.13,
+          9.612
+        ],
+        [
+          2.0,
+          9.612
+        ]
+      ]
+    }
+  ],
+  "structure": [
+    {
+      "id": "m-sz-bettgestell",
+      "name": "Holz-Doppelbettgestell (Westseite)",
+      "kind": "post",
+      "material": "material:wood-door",
+      "width": 2.05,
+      "depth": 1.85,
+      "position": [
+        2.46,
+        7.55
+      ],
+      "z0": 0.0,
+      "z1": 0.42
+    },
+    {
+      "id": "m-sz-bettkopfteil",
+      "name": "Bett-Kopfteil Holz",
+      "kind": "post",
+      "material": "material:wood-door",
+      "width": 0.08,
+      "depth": 1.85,
+      "position": [
+        1.46,
+        7.55
+      ],
+      "z0": 0.42,
+      "z1": 0.85
+    },
+    {
+      "id": "m-sz-lattenrost-west",
+      "name": "Lattenrost angelehnt (Südwest)",
+      "kind": "post",
+      "material": "material:spruce-wood",
+      "width": 0.12,
+      "depth": 0.9,
+      "position": [
+        1.5,
+        9.05
+      ],
+      "z0": 0.0,
+      "z1": 1.75
+    },
+    {
+      "id": "m-sz-nachtkaestchen",
+      "name": "Holz-Nachtkästchen (Nordwest)",
+      "kind": "post",
+      "material": "material:wood-door",
+      "width": 0.45,
+      "depth": 0.45,
+      "position": [
+        1.66,
+        6.2
+      ],
+      "z0": 0.0,
+      "z1": 0.55
+    },
+    {
+      "id": "m-sz-kommode",
+      "name": "Kleine Holz-Kommode (Nordwest)",
+      "kind": "post",
+      "material": "material:wood-door",
+      "width": 0.45,
+      "depth": 0.85,
+      "position": [
+        1.66,
+        5.75
+      ],
+      "z0": 0.0,
+      "z1": 0.78
+    },
+    {
+      "id": "m-sz-heizgeraet",
+      "name": "Kleines Heizgerät (Nordost)",
+      "kind": "post",
+      "material": "material:interior-paint-white",
+      "width": 0.25,
+      "depth": 0.55,
+      "position": [
+        5.52,
+        5.85
+      ],
+      "z0": 0.0,
+      "z1": 0.58
+    },
+    {
+      "id": "m-sz-tisch-ost",
+      "name": "Weißer Klapptisch (Ost-Abseite)",
+      "kind": "post",
+      "material": "material:interior-paint-white",
+      "width": 0.75,
+      "depth": 1.15,
+      "position": [
+        5.28,
+        7.65
+      ],
+      "z0": 0.0,
+      "z1": 0.74
+    },
+    {
+      "id": "m-sz-truhe",
+      "name": "Braune Holz-Truhe (Südost)",
+      "kind": "post",
+      "material": "material:wood-door",
+      "width": 0.55,
+      "depth": 1.05,
+      "position": [
+        5.38,
+        8.95
+      ],
+      "z0": 0.0,
+      "z1": 0.58
+    },
+    {
+      "id": "m-sz-schreibtisch",
+      "name": "Schreibtisch vor Südfenster",
+      "kind": "post",
+      "material": "material:spruce-wood",
+      "width": 1.25,
+      "depth": 0.65,
+      "position": [
+        4.35,
+        9.22
+      ],
+      "z0": 0.0,
+      "z1": 0.76
+    },
+    {
+      "id": "m-sz-deckelampe",
+      "name": "Runde weiße Deckenleuchte",
+      "kind": "post",
+      "material": "material:interior-paint-white",
+      "width": 0.45,
+      "depth": 0.45,
+      "position": [
+        3.56,
+        7.55
+      ],
+      "z0": 2.24,
+      "z1": 2.38
+    }
+  ]
+}

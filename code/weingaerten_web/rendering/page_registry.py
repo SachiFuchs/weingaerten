@@ -4,8 +4,10 @@ from typing import Dict, List, Optional
 
 from ..constants import CATALOG_PAGES
 from ..pages.about_page import AboutPage
+from ..pages.fotos_page import FotosPage
 from ..pages.grundriss_page import GrundrissPage
 from ..pages.haus3d_page import Haus3dPage
+from ..pages.homes_page import HomesPage
 from ..pages.ifc_page import IfcPage
 from ..pages.katalog_page import KatalogPage
 from ..pages.mengen_page import MengenPage
@@ -32,8 +34,9 @@ class PageRegistry:
         """
         self._context = context
         self._pages = {"/haus3d": Haus3dPage(context), "/grundriss": GrundrissPage(context),
-                       "/waende": WaendePage(context), "/raeume": RaeumePage(context), "/mengen": MengenPage(context),
-                       "/ifc": IfcPage(context),
+                       "/waende": WaendePage(context), "/raeume": RaeumePage(context), "/fotos": FotosPage(context),
+                       "/mengen": MengenPage(context),
+                       "/homes": HomesPage(context), "/ifc": IfcPage(context),
                        "/handbuch": DocTreePage(context, "/handbuch", "Benutzerhandbuch", "weingaerten-handbuch.md"),
                        "/techdoku": DocTreePage(context, "/techdoku", "Tech.Doku", "weingaerten-techdoku.md"),
                        "/about": AboutPage(context), "/katalog/tga": TgaKatalogPage(context)}

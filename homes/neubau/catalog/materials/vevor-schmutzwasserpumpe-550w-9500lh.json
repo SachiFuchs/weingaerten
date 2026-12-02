@@ -1,0 +1,32 @@
+{
+  "id": "vevor-schmutzwasserpumpe-550w-9500lh",
+  "name": "VEVOR Schmutzwasserpumpe 550 W Tauchpumpe (9500 L/h)",
+  "category": "Entwässerung",
+  "description": "VEVOR Schmutzwasserpumpe 550W Tauchpumpe 230V Gartenpumpe Durchfluss 9500L/h Schmutzwassertauchpumpe IPX8 CE-zertifiziert Auslass zuschneidbar zum Pumpen von Wasser aus Schwimmbädern Teichen Kellern",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "Schmutzwasserpumpe 550 W 9500 L/h (SPU 07213)",
+    "article_no": "WSBB075HP220V0FVJV2",
+    "url": "https://www.vevor.de/schmutzwasserpumpen-c_11101/vevor-schmutzwasserpumpe-tauchpumpe-230-v-550-w-9500-l-h-gartenpumpe-pumpe-p_010664480228",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 59.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-10-04",
+        "source": "Auftragsbestätigung 23100400914319255945, Pos. 1, je Stk (Prämienpunkte -4,24 € auf Gesamtbestellung)"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#6E6E6E",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "WSBB075HP220V0FVJV2_1.jpg"
+  ]
+}

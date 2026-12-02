@@ -1,0 +1,34 @@
+{
+  "id": "agrieuro-schutzhelm-mit-schutzkopfhoerer-6360",
+  "name": "Professioneller Schutzhelm mit Mützenschirm und Schutzkopfhörer",
+  "category": "Kunststoff",
+  "description": "Professioneller Forst- und Gartenschutzhelm mit Mützenschirm, Visier und Gehörschutzkopfhörer (AgriEuro Premium / AMA 8838).",
+  "conductivity": null,
+  "values_source": "AgriEuro Bestellung 1958160",
+  "product": {
+    "manufacturer": "company:agrieuro-premium",
+    "model": "AMA 8838",
+    "article_no": "6360",
+    "ean": "8023453088380",
+    "url": "https://www.agrieuro.de/professioneller-schutzhelm-mit-mutzenschirm-und-schutzkopfhorer-p-3572.html",
+    "offers": [
+      {
+        "supplier": "company:agrieuro",
+        "price": 36.1,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-09-23",
+        "source": "AgriEuro Rechnung 28633/2022DE (Bestellung Nr. 1958160 vom 21.09.2022)"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "6360_1.png",
+    "6360_2.jpg"
+  ]
+}

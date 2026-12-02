@@ -1,0 +1,16 @@
+{
+  "id": "facade-paint-taubenblau",
+  "name": "Holzfarbe taubenblau",
+  "category": "Farbe",
+  "description": "Deckende Holzfarbe außen, taubenblau, für die Stülpschalung im DG (Farbton geschätzt)",
+  "conductivity": null,
+  "values_source": "Beschichtung, bauphysikalisch vernachlässigbar",
+  "appearance": {
+    "color": "#7D8FA6",
+    "roughness": 0.8,
+    "hatch": "none"
+  },
+  "product": {
+    "offers": []
+  }
+}

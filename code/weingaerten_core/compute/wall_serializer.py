@@ -3,6 +3,7 @@ import logging
 from typing import Any, Dict
 
 from .wall_data import WallData
+from .wall_end_cap_builder import WallEndCapBuilder
 
 logger = logging.getLogger(__name__)
 
@@ -30,4 +31,5 @@ class WallSerializer:
                 "direction": wall.degrees, "normal_in": list(wall.normal), "thickness": wall.thickness,
                 "height": wall.height, "z0": z0, "z1": z0 + wall.height, "profile": wall.profile(*first_range),
                 "footprint": [list(p) for p in wall.footprint],
-                "u_range": u_range, "layers": wall.layers, "faces": wall.faces, "openings": wall.openings_out}
+                "u_range": u_range, "layers": wall.layers, "faces": wall.faces,
+                "end_caps": WallEndCapBuilder(z0).build(wall), "openings": wall.openings_out}

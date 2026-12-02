@@ -1,0 +1,292 @@
+{
+  "id": "installationsrohr-m20-starr-lichtgrau-dr",
+  "name": "Installationsrohr M20 starr lichtgrau Druckfestigkeit 320N/5cm 3m",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "conduit",
+    "unit": "pcs",
+    "size": "M20",
+    "outer_diameter": 0.02,
+    "inner_diameter": 0.0175,
+    "stock_length": 3.0
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-5715556_installationsrohr-m20-starr-lichtgrau-dr"
+  ],
+  "properties": {
+    "protection_rating": {
+      "value": "Keine",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Schutzart: Keine"
+    },
+    "application": {
+      "value": "Schutz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Anwendung: Schutz"
+    },
+    "mounting": {
+      "value": "Aufputz, Einbau, Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Montageart: Aufputz, Einbau, Unterputz"
+    },
+    "colour": {
+      "value": "Grau",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Farbton: Grau"
+    },
+    "material_spec": {
+      "value": "Polyvinylchlorid (PVC)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Materialspezifizierung: Polyvinylchlorid (PVC)"
+    },
+    "usage_area": {
+      "value": "Feuchtraum, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Einsatzbereich: Feuchtraum, Innen"
+    },
+    "diameter": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Durchmesser: 20 mm"
+    },
+    "inner_diameter": {
+      "value": 0.0175,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Durchmesser innen: 17,5 mm"
+    },
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Breite: 20 mm"
+    },
+    "length": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Länge: 3 m"
+    },
+    "article_type": {
+      "value": "Rohr, Installationsrohr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Artikeltyp: Rohr, Installationsrohr"
+    },
+    "design": {
+      "value": "Steckmuffe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Ausführung: Steckmuffe"
+    },
+    "features": {
+      "value": "Starr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Eigenschaft: Starr"
+    },
+    "suitable_for": {
+      "value": "Kabel",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Geeignet für: Kabel"
+    },
+    "size": {
+      "value": "M20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Größe: M20"
+    },
+    "compressive_strength_text": {
+      "value": "320 N/5 cm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Druckfestigkeit: 320 N/5 cm"
+    },
+    "quantity": {
+      "value": 1,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "Anzahl: 1 Stück"
+    },
+    "short_article_no": {
+      "value": "PJY2",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "AKN (Artikelkurznummer): PJY2"
+    },
+    "ean_codes": {
+      "value": "9002579005241, 9010749000118",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+      "raw": "EAN: 9002579005241, 9010749000118"
+    }
+  },
+  "product": {
+    "model": "Installationsrohr M20 starr lichtgrau Druckfestigkeit 320N/5cm 3m",
+    "article_no": "5715556",
+    "ean": "9010749000118",
+    "url": "https://www.hornbach.de/p/installationsrohr-m20-starr-lichtgrau-druckfestigkeit-320n-5cm-3m/5715556/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Rohr, Installationsrohr"
+        },
+        {
+          "label": "Ausführung",
+          "value": "Steckmuffe"
+        },
+        {
+          "label": "Schutzart",
+          "value": "Keine"
+        },
+        {
+          "label": "Eigenschaft",
+          "value": "Starr"
+        },
+        {
+          "label": "Anwendung",
+          "value": "Schutz"
+        },
+        {
+          "label": "Montageart",
+          "value": "Aufputz, Einbau, Unterputz"
+        },
+        {
+          "label": "Farbton",
+          "value": "Grau"
+        },
+        {
+          "label": "Geeignet für",
+          "value": "Kabel"
+        },
+        {
+          "label": "Größe",
+          "value": "M20"
+        },
+        {
+          "label": "Druckfestigkeit",
+          "value": "320 N/5 cm"
+        },
+        {
+          "label": "Anzahl",
+          "value": "1 Stück"
+        },
+        {
+          "label": "Materialspezifizierung",
+          "value": "Polyvinylchlorid (PVC)"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Feuchtraum, Innen"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "PJY2"
+        },
+        {
+          "label": "EAN",
+          "value": "9002579005241, 9010749000118"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Durchmesser",
+          "value": "20 mm"
+        },
+        {
+          "label": "Durchmesser innen",
+          "value": "17,5 mm"
+        },
+        {
+          "label": "Breite",
+          "value": "20 mm"
+        },
+        {
+          "label": "Länge",
+          "value": "3 m"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.77,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Kassenbon 2025-12-23, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 5×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 1.77,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-03",
+        "source": "Kassenbon 2026-09-03, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 3×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-5715556_1.jpg",
+    "hornbach-5715556_2.jpg",
+    "hornbach-5715556_3.jpg",
+    "hornbach-5715556_4.jpg"
+  ],
+  "install": {
+    "trade": "electrical",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.02,
+    "stretch": {
+      "max_length": 3.0,
+      "default_length": 1.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "spigot"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "spigot",
+        "at_length": true
+      }
+    ]
+  }
+}

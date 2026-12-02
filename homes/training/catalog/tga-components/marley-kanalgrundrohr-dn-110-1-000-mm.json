@@ -1,0 +1,165 @@
+{
+  "id": "marley-kanalgrundrohr-dn-110-1-000-mm",
+  "name": "Marley Kanalgrundrohr DN 110 1.000 mm",
+  "class": "tga-class:pipe",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "nominal_size_dn": 110,
+    "outer_diameter": 0.11,
+    "medium": "waste_water",
+    "system_line": "kg"
+  },
+  "description": "Das Marley Kanalgrundrohr DN 110 besteht aus robusten PVC. Kanalrohre und Formstücke aus PVC werden zur Fortleitung von Abwasser eingesetzt. Deutlich erkennbar dank orange-brauner Farbe Mit dem Abwasserrohr gelingt die Ableitung von chemisch aggressiven Abwässern im pH-Bereich 2 (sauer) und pH 12 (basisch). Bei der Ableitung industrieller Abwässer ist die DIN 16929 sowie der Entwurf Beiblatt 1 zu DIN 8061 Teil 1 zu beachten. Die Temperaturen dürfen +60°C nicht überschreiten. Dank der orange-braunen Farbe heben sich die Kanalgrundrohre deutlich und erkennbar von den grauen Hochtemperaturrohren ab. Das Rohr kann ohne viel Mühe auch angeschrägt oder entgratet werden. Beachten Sie besonders, dass Regenleitungen unter keinen Umständen an Schmutzwasserleitungen angeschlossen werden dürfen.",
+  "stock": {
+    "lengths": [
+      1.0
+    ],
+    "cuttable": true
+  },
+  "imported_from": [
+    "ean-4250244300015_marley-kanalgrundrohr-dn-110-1-000-mm"
+  ],
+  "catalog_material": "material:marley-kanalgrundrohr-dn-110-1-000-mm",
+  "note": "aus Material übernommen (scripts/migrate_drain_materials.py); Baulänge geschätzt",
+  "connection": {
+    "line": "kg",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in"
+      },
+      {
+        "id": "b",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ]
+  },
+  "photos": [
+    "4250244300015_1.webp"
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "cut": {
+    "max_length": 1.0,
+    "default_length": 1.0
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.11,
+    "stretch": {
+      "max_length": 1.0,
+      "default_length": 1.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "at_length": true,
+        "line": "kg",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.5357,
+          "y": 0,
+          "w": 0.9285,
+          "h": 0.11,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0357,
+          "y": 0,
+          "w": 0.0715,
+          "h": 0.1485,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "line",
+          "x": 0.3732,
+          "y": 0,
+          "x2": 0.6982,
+          "y2": 0,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.6982,
+          "y": 0,
+          "x2": 0.663,
+          "y2": 0.0246,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.6982,
+          "y": 0,
+          "x2": 0.663,
+          "y2": -0.0246,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "text",
+          "x": 0.5357,
+          "y": 0.1127,
+          "text": "KG DN 110",
+          "size": 0.0352,
+          "stroke": "#4A1F08"
+        }
+      ]
+    }
+  }
+}

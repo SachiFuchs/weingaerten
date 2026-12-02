@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-fahles-licht",
+  "name": "Fesche Wand – fahles Licht (zartes violett)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton fahles Licht (zartes violett)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-fahles-licht.jpg"
+  ],
+  "appearance": {
+    "color": "#E3E2E0",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-fahles-licht.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "fahles Licht (zartes violett)",
+    "article_no": "3000133",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641904837"
+  }
+}

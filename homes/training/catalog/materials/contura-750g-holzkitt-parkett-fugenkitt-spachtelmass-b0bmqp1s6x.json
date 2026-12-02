@@ -1,0 +1,32 @@
+{
+  "id": "contura-750g-holzkitt-parkett-fugenkitt-spachtelmass-b0bmqp1s6x",
+  "name": "Contura 750g. Holzkitt Parkett Fugenkitt Spachtelmasse Kitt Holz Spachtel",
+  "category": "Farbe",
+  "description": "Contura 750g. Holzkitt Parkett Fugenkitt Spachtelmasse Kitt Holz Spachtel Holzpaste Knetholz (03 Fichte - Kiefer - Weichholz)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Contura 750g. Holzkitt Parkett Fugenkitt Spachtelmasse Kitt Holz Spachtel",
+    "article_no": "B0BMQP1S6X",
+    "url": "https://www.amazon.de/dp/B0BMQP1S6X?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 15.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-08-25",
+        "source": "Auftragsbestätigung 303-0616205-3825918, Pos. 1, je Stk",
+        "document": "document:2024-08-25-amazon-303-0616205-3825918-contura-750g-holzkitt-parkett-fu"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#F2F2EE",
+    "roughness": 0.7,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0BMQP1S6X_1.jpg"
+  ]
+}

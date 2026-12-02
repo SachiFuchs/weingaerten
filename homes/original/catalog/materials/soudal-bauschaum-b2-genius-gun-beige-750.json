@@ -1,0 +1,283 @@
+{
+  "id": "soudal-bauschaum-b2-genius-gun-beige-750",
+  "name": "Soudal Bauschaum B2 Genius Gun beige 750 ml",
+  "category": "Baustoffe",
+  "description": "Möchtest Du Fenster- und Türrahmen effektiv abdichten? Der Soudal Bauschaum B2 Genius Gun bietet Dir die Lösung.\n\nProduktmerkmale des Soudal Bauschaum B2 Genius Gun beige 750 ml\nDarum solltest Du zugreifen: Dieser einkomponentige PU-Schaum ist ideal zum Abdichten, Ausfüllen und Dämmen von Hohlräumen an Boden, Decke und Wand. Dank der schnellen Aushärtungszeit ist der Schaum bereits nach 45 Minuten schneidbar, was eine zügige Weiterverarbeitung ermöglicht. Der Schaum ist schwindarm, lösemittelfrei und kann nach dem Aushärten überstrichen oder überputzt werden, was Dir Flexibilität bei der Gestaltung bietet. Die wiederverschließbare Genius Gun sorgt für eine einfache Handhabung und ermöglicht eine präzise Dosierung. Der Schaum ist sowohl für den Innen- als auch Außenbereich geeignet und bietet eine zuverlässige Abdichtung für Fenster, Haustüren und Badewannen. Mit einer Baustoffklasse B2 ist der Schaum normal entflammbar und bietet somit eine solide Sicherheit.\n\nFestgezurrt: Der Soudal Bauschaum B2 Genius Gun ist die ideale Wahl für schnelle und effektive Abdichtungsarbeiten im Innen- und Außenbereich.",
+  "conductivity": null,
+  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "imported_from": [
+    "hornbach-5125626_soudal-bauschaum-b2-genius-gun-beige-750"
+  ],
+  "properties": {
+    "usage_area": {
+      "value": "Außen, Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Einsatzbereich: Außen, Innen"
+    },
+    "application": {
+      "value": "Boden, Decke, Wand",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Anwendungsbereich: Boden, Decke, Wand"
+    },
+    "base_colour": {
+      "value": "Beige",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Grundfarbe: Beige"
+    },
+    "emission_class": {
+      "value": "EC1 plus",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Emissionsklasse: EC1 plus"
+    },
+    "processing_temperature": {
+      "value": "5 °C - 30 °C",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Verarbeitungstemperatur: 5 °C - 30 °C"
+    },
+    "fire_class_text": {
+      "value": "B2 normal entflammbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Baustoffklasse: B2 normal entflammbar"
+    },
+    "density": {
+      "value": 25.0,
+      "unit": "kg/m³",
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Rohdichteklasse: 25 kg/m³"
+    },
+    "article_type": {
+      "value": "Schaum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Artikeltyp: Schaum"
+    },
+    "design": {
+      "value": "PU-Schaum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Ausführung: PU-Schaum"
+    },
+    "features": {
+      "value": "Schwindarm, Wiederverschließbar, Ohne Zusatz von Lösemitteln, Überstreichbar, Überputzbar",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Eigenschaft: Schwindarm, Wiederverschließbar, Ohne Zusatz von Lösemitteln, Überstreichbar, Überputzbar"
+    },
+    "content": {
+      "value": "750 ml",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Inhalt: 750 ml"
+    },
+    "ingredients": {
+      "value": "Polyurethan (PU)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Inhaltsstoffe: Polyurethan (PU)"
+    },
+    "isocyanate_content": {
+      "value": "> 1 %",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Isocyanatgehalt: > 1 %"
+    },
+    "suitable_for": {
+      "value": "Fenster, Haustür, Badewannen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Geeignet für: Fenster, Haustür, Badewannen"
+    },
+    "order_notes": {
+      "value": "Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Transporthinweis: Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond"
+    },
+    "processing_notes": {
+      "value": "Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Verarbeitungshinweis: Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen"
+    },
+    "disposal_notes": {
+      "value": "Bitte beachte die Hinweise zur Entsorgung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Hinweis zur Entsorgung: Bitte beachte die Hinweise zur Entsorgung"
+    },
+    "curing_time": {
+      "value": "Schneidbar nach 45 Minuten",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Aushärtungszeit: Schneidbar nach 45 Minuten"
+    },
+    "hazard_signal_word": {
+      "value": "Gefahr",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Signalwort: Gefahr"
+    },
+    "hazard_statements": {
+      "value": "(H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H332) Gesundheitsschädlich bei Einatmen., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Gefahrenhinweise (H-Sätze): (H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H332) Gesundheitsschädlich bei Einatmen., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition."
+    },
+    "precautionary_statements": {
+      "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen.",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "Sicherheitshinweise (P-Sätze): (P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+    },
+    "short_article_no": {
+      "value": "T52M",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "AKN (Artikelkurznummer): T52M"
+    },
+    "ean_codes": {
+      "value": "2005125626003, 5411183102279",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+      "raw": "EAN: 2005125626003, 5411183102279"
+    }
+  },
+  "product": {
+    "manufacturer": "company:soudal",
+    "model": "Soudal Bauschaum B2 Genius Gun beige 750 ml",
+    "article_no": "5125626",
+    "ean": "5411183102279",
+    "url": "https://www.hornbach.de/p/soudal-bauschaum-b2-genius-gun-beige-750-ml/5125626/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Schaum"
+        },
+        {
+          "label": "Ausführung",
+          "value": "PU-Schaum"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Außen, Innen"
+        },
+        {
+          "label": "Anwendung",
+          "value": "Abdichten, Ausfüllen, Dämmen, Isolieren"
+        },
+        {
+          "label": "Anwendungsbereich",
+          "value": "Boden, Decke, Wand"
+        },
+        {
+          "label": "Eigenschaft",
+          "value": "Schwindarm, Wiederverschließbar, Ohne Zusatz von Lösemitteln, Überstreichbar, Überputzbar"
+        },
+        {
+          "label": "Inhalt",
+          "value": "750 ml"
+        },
+        {
+          "label": "Grundfarbe",
+          "value": "Beige"
+        },
+        {
+          "label": "Inhaltsstoffe",
+          "value": "Polyurethan (PU)"
+        },
+        {
+          "label": "Emissionsklasse",
+          "value": "EC1 plus"
+        },
+        {
+          "label": "Verarbeitungstemperatur",
+          "value": "5 °C - 30 °C"
+        },
+        {
+          "label": "Isocyanatgehalt",
+          "value": "> 1 %"
+        },
+        {
+          "label": "Geeignet für",
+          "value": "Fenster, Haustür, Badewannen"
+        },
+        {
+          "label": "Baustoffklasse",
+          "value": "B2 normal entflammbar"
+        },
+        {
+          "label": "Transporthinweis",
+          "value": "Beim Transport im KFZ die Dose stehend im Karton bzw. Laderaum lagern - keinesfalls im Fond"
+        },
+        {
+          "label": "Verarbeitungshinweis",
+          "value": "Während der Verarbeitung Schutzhandschuhe und Schutzbrille tragen"
+        },
+        {
+          "label": "Entsorgungshinweis",
+          "value": "Gebrauchte PU-Schaumdosen können kostenfrei im Markt zurückgegeben werden"
+        },
+        {
+          "label": "Aushärtungszeit",
+          "value": "Schneidbar nach 45 Minuten"
+        },
+        {
+          "label": "Signalwort",
+          "value": "Gefahr"
+        },
+        {
+          "label": "Gefahrenhinweise (H-Sätze)",
+          "value": "(H222) Extrem entzündbares Aerosol., (H229) Behälter steht unter Druck: kann bei Erwärmung bersten., (H315) Verursacht Hautreizungen., (H317) Kann allergische Hautreaktionen verursachen., (H319) Verursacht schwere Augenreizung., (H332) Gesundheitsschädlich bei Einatmen., (H334) Kann bei Einatmen Allergie, asthmaartige Symptome oder Atembeschwerden verursachen., (H335) Kann die Atemwege reizen., (H351) Kann vermutlich Krebs erzeugen., (H373) Kann die Organe schädigen bei längerer oder wiederholter Exposition."
+        },
+        {
+          "label": "Sicherheitshinweise (P-Sätze)",
+          "value": "(P102) Darf nicht in die Hände von Kindern gelangen., (P103) Vor Gebrauch Kennzeichnungsetikett lesen."
+        },
+        {
+          "label": "Rohdichteklasse",
+          "value": "25 kg/m³"
+        },
+        {
+          "label": "Hinweis zur Entsorgung",
+          "value": "Bitte beachte die Hinweise zur Entsorgung"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "T52M"
+        },
+        {
+          "label": "EAN",
+          "value": "2005125626003, 5411183102279"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 11.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-22",
+        "source": "Kassenbon 2026-07-22, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "hornbach-5125626_1.jpg",
+    "5411183102279_1.webp",
+    "5411183102279_2.webp",
+    "5411183102279_3.webp"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bosch-trimmerfaden-zum-auffuellen-aller-aktuellen-tr-b01ibh5wre",
+  "name": "Bosch Trimmerfaden zum Auffüllen aller Aktuellen Trimmerspulen (24 m × 1.6 mm",
+  "category": "Kunststoff",
+  "description": "Bosch Trimmerfaden zum Auffüllen aller Aktuellen Trimmerspulen (24 m × 1.6 mm, 1 Stück)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bosch Trimmerfaden zum Auffüllen aller Aktuellen Trimmerspulen (24 m × 1.6 mm",
+    "article_no": "B01IBH5WRE",
+    "url": "https://www.amazon.de/dp/B01IBH5WRE?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 13.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-02-25",
+        "source": "Auftragsbestätigung 306-0971032-4418705, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "B01IBH5WRE_1.jpg"
+  ]
+}

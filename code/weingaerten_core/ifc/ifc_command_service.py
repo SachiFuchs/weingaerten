@@ -115,12 +115,14 @@ class IfcCommandService:
         text, err = self._resolve_ifc_text(store, request)
         if err:
             return err
+        display_name = request.get("display_name") if isinstance(request.get("display_name"), str) else None
         with self._cache.lock:
             result = IfcImporter.apply(
                 text, model, home, store,
                 create_backup=bool(request.get("create_backup", True)),
                 overwrite_catalog=bool(request.get("overwrite_catalog", True)),
                 confirm_original=bool(request.get("confirm_original", False)),
+                display_name=display_name,
             )
             if result.get("ok"):
                 self._cache.invalidate()

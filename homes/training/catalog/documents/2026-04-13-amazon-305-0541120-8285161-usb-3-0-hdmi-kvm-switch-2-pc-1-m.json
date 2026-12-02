@@ -1,0 +1,34 @@
+{
+  "id": "2026-04-13-amazon-305-0541120-8285161-usb-3-0-hdmi-kvm-switch-2-pc-1-m",
+  "name": "Amazon 305-0541120-8285161 – USB 3.0 HDMI KVM Switch 2 PC 1 Monitore 4K60Hz K",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2026-04-13",
+  "number": "305-0541120-8285161",
+  "customer_number": null,
+  "category": "anschluss-elektrik-strom",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 305-0541120-8285161 vom 2026-04-13 (Gesamtbetrag 23.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "USB 3.0 HDMI KVM Switch 2 PC 1 Monitore 4K60Hz KVM Switches für Zwei Computer Teilen Sich 1 Satz Maus, Tastatur, U-Disk-Drucker, Inklusive 2 USB 3.0 Kabeln und Desktop Controller (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 23.99,
+      "total_price": 23.99,
+      "ref": "material:usb-3-0-hdmi-kvm-switch-2-pc-1-monitore-4k60hz-kvm-s-b0c5wmsrsc"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 20.16,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 20.16,
+  "vat_rate": 19.0,
+  "vat_amount": 3.83,
+  "total_gross": 23.99,
+  "currency": "EUR",
+  "pdf": null
+}

@@ -1,0 +1,82 @@
+{
+  "id": "muffe-fuer-starre-isolierrohre-en-20-glatt-5-stk-grau",
+  "name": "Muffe für starre Isolierrohre EN 20 Glatt 5 Stk. Grau",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "conduit"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "ean-4007873916823_muffe-fuer-starre-isolierrohre-en-20-glatt-5-stk-grau"
+  ],
+  "properties": {
+    "weight": {
+      "value": 0.01,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5372040",
+      "raw": "Gewicht: 10 g"
+    },
+    "height": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372040",
+      "raw": "Höhe: 12,0 cm"
+    },
+    "width": {
+      "value": 0.24,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372040",
+      "raw": "Breite: 24,0 cm"
+    },
+    "depth": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5372040",
+      "raw": "Tiefe: 4,0 cm"
+    }
+  },
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Muffe für starre Isolierrohre EN 20 Glatt 5 Stk. Grau",
+    "article_no": "5372040",
+    "ean": "4007873916823",
+    "url": "https://www.obi.de/p/5372040",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "10 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "12,0 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "24,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "4,0 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 2.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-04-01",
+        "source": "Kassenbon 2023-04-01, OBI München-Westend, Westendstr. 221, 80686 München, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "4007873916823_1.webp",
+    "4007873916823_2.webp",
+    "4007873916823_3.webp"
+  ]
+}

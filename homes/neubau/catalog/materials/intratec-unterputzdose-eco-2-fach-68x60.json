@@ -1,0 +1,28 @@
+{
+  "id": "intratec-unterputzdose-eco-2-fach-68x60",
+  "name": "Intratec Unterputzdose ECO 2-fach Ø 68 × 60 mm",
+  "category": "Kunststoff",
+  "description": "Unterputz-Gerätedose ECO 2-fach aus nachhaltigem WPC-Rohstoff (Holzfasern & Recyclingkunststoff), IP30, hellbraun/schwarz, Ø 68 mm, 60 mm tief",
+  "conductivity": null,
+  "values_source": "aus Beleg; Kennwerte sonst offen",
+  "product": {
+    "manufacturer": "company:intratec",
+    "model": "Intratec Unterputzdose ECO 2-fach Ø 68 × 60 mm",
+    "article_no": "SQGPOWD2X68x60-ECO",
+    "offers": [
+      {
+        "supplier": "company:intratec",
+        "price": 3.78,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2025-12-15",
+        "source": "Rechnung RG410853, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  }
+}

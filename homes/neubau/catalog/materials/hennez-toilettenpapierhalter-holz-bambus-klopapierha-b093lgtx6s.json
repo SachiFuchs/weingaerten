@@ -1,0 +1,31 @@
+{
+  "id": "hennez-toilettenpapierhalter-holz-bambus-klopapierha-b093lgtx6s",
+  "name": "HENNEZ Toilettenpapierhalter Holz Bambus, Klopapierhalter ohne Bohren",
+  "category": "Baustoffe",
+  "description": "HENNEZ Toilettenpapierhalter Holz Bambus, Klopapierhalter ohne Bohren, Klorollenhalter WC Rollenhalter Toilettenpapier Halter - Toilet Paper Holder - Toilettenrollenhalter Holz - Bad Zubehör Bambus",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HENNEZ Toilettenpapierhalter Holz Bambus, Klopapierhalter ohne Bohren",
+    "article_no": "B093LGTX6S",
+    "url": "https://www.amazon.de/dp/B093LGTX6S?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 14.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-02-06",
+        "source": "Auftragsbestätigung 306-5674694-2248302, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B093LGTX6S_1.jpg"
+  ]
+}

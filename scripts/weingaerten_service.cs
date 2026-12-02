@@ -26,8 +26,11 @@ namespace WeingaertenServiceHost
             string homeDir = args[0];
             string pythonExe = args[1];
             string port = args.Length >= 3 && !string.IsNullOrWhiteSpace(args[2]) ? args[2] : "8008";
+            string dataHome = args.Length >= 4 && !string.IsNullOrWhiteSpace(args[3])
+                ? args[3]
+                : Path.Combine(homeDir, "homes", "original");
 
-            ServiceBase.Run(new WeingaertenService(homeDir, pythonExe, port));
+            ServiceBase.Run(new WeingaertenService(homeDir, pythonExe, port, dataHome));
             return 0;
         }
 
@@ -67,6 +70,7 @@ namespace WeingaertenServiceHost
         private readonly string _homeDir;
         private readonly string _pythonExe;
         private readonly string _port;
+        private readonly string _dataHome;
         private readonly object _sync = new object();
 
         private Process _child;
@@ -74,7 +78,7 @@ namespace WeingaertenServiceHost
         private StreamWriter _logWriter;
         private volatile bool _stopping;
 
-        public WeingaertenService(string homeDir, string pythonExe, string port)
+        public WeingaertenService(string homeDir, string pythonExe, string port, string dataHome)
         {
             ServiceName = ServiceId;
             CanStop = true;
@@ -84,13 +88,14 @@ namespace WeingaertenServiceHost
             _homeDir = homeDir;
             _pythonExe = pythonExe;
             _port = port;
+            _dataHome = dataHome;
         }
 
         protected override void OnStart(string[] args)
         {
             _stopping = false;
             OpenLog();
-            Log("Starting WeingaertenWeb (home=" + _homeDir + ", python=" + _pythonExe + ", port=" + _port + ")");
+            Log("Starting WeingaertenWeb (project=" + _homeDir + ", dataHome=" + _dataHome + ", python=" + _pythonExe + ", port=" + _port + ")");
 
             string entryPoint = Path.Combine(_homeDir, "code", "weingaerten_web", "__main__.py");
             if (!File.Exists(_pythonExe))
@@ -125,7 +130,7 @@ namespace WeingaertenServiceHost
                 StandardOutputEncoding = Encoding.UTF8,
                 StandardErrorEncoding = Encoding.UTF8
             };
-            psi.EnvironmentVariables["WEINGAERTEN_HOME"] = _homeDir;
+            psi.EnvironmentVariables["WEINGAERTEN_HOME"] = _dataHome;
             psi.EnvironmentVariables["PYTHONUNBUFFERED"] = "1";
             psi.EnvironmentVariables["PYTHONIOENCODING"] = "utf-8";
 

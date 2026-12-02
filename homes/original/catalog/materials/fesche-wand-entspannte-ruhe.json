@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-entspannte-ruhe",
+  "name": "Fesche Wand – entspannte Ruhe (sattes blaugrau)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton entspannte Ruhe (sattes blaugrau)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-entspannte-ruhe.jpg"
+  ],
+  "appearance": {
+    "color": "#677077",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-entspannte-ruhe.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "entspannte Ruhe (sattes blaugrau)",
+    "article_no": "3000307",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641839301"
+  }
+}

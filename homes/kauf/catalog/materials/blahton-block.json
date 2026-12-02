@@ -1,0 +1,13 @@
+{
+  "id": "blahton-block",
+  "name": "Blähton-Mauerwerk 10 cm",
+  "category": "Mauerwerk",
+  "description": "Leichtbeton-/Blähton-Trennwand 10 cm (Abseitenwand Schlafzimmer DG)",
+  "conductivity": 0.35,
+  "density": 900,
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "masonry"
+  }
+}

@@ -114,7 +114,7 @@ class IfcImporter:
     @classmethod
     def apply(cls, ifc_text: str, active_model: Dict[str, Any], home: str, store: IfcVersionStore,
               create_backup: bool = True, overwrite_catalog: bool = True,
-              confirm_original: bool = False) -> Dict[str, Any]:
+              confirm_original: bool = False, display_name: Optional[str] = None) -> Dict[str, Any]:
         """Validate and write the imported IFC house & catalog into the active `home` only."""
         home_info = store.describe_home(home)
         if home_info["is_original"] and not confirm_original:
@@ -140,6 +140,9 @@ class IfcImporter:
                     catalog_scope="used", kind="backup",
                 )
         written = cls._write_payload(payload, home, overwrite_catalog=overwrite_catalog)
+        if display_name is not None:
+            store.write_instance_display_name(home, display_name)
+            home_info = store.describe_home(home)
         return {
             "ok": True,
             "mode": payload["mode"],

@@ -63,7 +63,18 @@ class WallParser:
         normal, shift = placement
         if not self._free_ends_valid(where, source, category):
             return None
+        if not self._end_cap_material_valid(where, source):
+            return None
         return WallData(source, where, category, info, start, end, normal, shift)
+
+    def _end_cap_material_valid(self, where: str, source: Dict[str, Any]) -> bool:
+        mat_ref = source.get("end_cap_material")
+        if mat_ref is None:
+            return True
+        if not isinstance(mat_ref, str) or not mat_ref.startswith("material:") or mat_ref not in self._model["elements"]:
+            self._issues.error(where, "end_cap_material ungültig: %s" % mat_ref)
+            return False
+        return True
 
     def _free_ends_valid(self, where: str, source: Dict[str, Any], category: str) -> bool:
         # optional `free_ends`: interior wall ends released without a connection

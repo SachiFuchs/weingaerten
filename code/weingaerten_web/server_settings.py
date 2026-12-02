@@ -1,8 +1,9 @@
 """Port, code paths and start time of the web server."""
 import datetime
+import json
 import logging
 import os
-from typing import List
+from typing import Dict, List
 
 logger = logging.getLogger(__name__)
 
@@ -52,7 +53,41 @@ class ServerSettings:
         """The `static` folder of the web package."""
         return os.path.join(PACKAGE_DIR, "static")
 
+    @property
+    def project_root(self) -> str:
+        """Root folder of the project (parent of `code`)."""
+        return os.path.dirname(self.code_dir)
+
     @staticmethod
     def home(default: str = "") -> str:
         """WEINGAERTEN_HOME of the running process (default if unset)."""
         return os.environ.get("WEINGAERTEN_HOME", default)
+
+    def resolved_home(self) -> str:
+        """Absolute path of the active `WEINGAERTEN_HOME` (`homes/original` if unset)."""
+        default_home = os.path.join(self.project_root, "homes", "original")
+        return os.path.abspath(self.home() or default_home)
+
+    def instance_info(self) -> Dict[str, str]:
+        """Return `{display_name, kind}` for the active `WEINGAERTEN_HOME`."""
+        home = self.resolved_home()
+        norm_home = os.path.normcase(home)
+        original_root = os.path.join(self.project_root, "homes", "original")
+        training_root = os.path.join(self.project_root, "homes", "training")
+        if norm_home == os.path.normcase(os.path.abspath(original_root)):
+            kind, default_name = "original", "Original"
+        elif norm_home == os.path.normcase(os.path.abspath(training_root)):
+            kind, default_name = "training", "Training"
+        else:
+            kind, default_name = "external", os.path.basename(home)
+        custom = ""
+        inst_path = os.path.join(home, "house", "instance.json")
+        if os.path.isfile(inst_path):
+            try:
+                with open(inst_path, "r", encoding="utf-8") as handle:
+                    data = json.load(handle)
+                if isinstance(data, dict) and isinstance(data.get("display_name"), str):
+                    custom = data["display_name"].strip()
+            except Exception:
+                custom = ""
+        return {"display_name": custom or default_name, "kind": kind}

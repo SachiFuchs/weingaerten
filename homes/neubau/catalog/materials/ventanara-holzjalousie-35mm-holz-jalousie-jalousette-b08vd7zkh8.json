@@ -1,0 +1,31 @@
+{
+  "id": "ventanara-holzjalousie-35mm-holz-jalousie-jalousette-b08vd7zkh8",
+  "name": "Ventanara® Holzjalousie 35mm Holz Jalousie Jalousette Echtholz (140 x 160 cm",
+  "category": "Holz",
+  "description": "Ventanara® Holzjalousie 35mm Holz Jalousie Jalousette Echtholz (140 x 160 cm, Buche)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Ventanara® Holzjalousie 35mm Holz Jalousie Jalousette Echtholz (140 x 160 cm",
+    "article_no": "B08VD7ZKH8",
+    "url": "https://www.amazon.de/dp/B08VD7ZKH8?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 63.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-01-21",
+        "source": "Auftragsbestätigung 303-1554825-8157961, Pos. 2, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D8B991",
+    "roughness": 0.7,
+    "hatch": "wood"
+  },
+  "photos": [
+    "B08VD7ZKH8_1.jpg"
+  ]
+}

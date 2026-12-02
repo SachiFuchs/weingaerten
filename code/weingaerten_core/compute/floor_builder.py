@@ -14,15 +14,16 @@ logger = logging.getLogger(__name__)
 class FloorBuilder:
     """Builds the `floors` answer of a storey."""
 
-    def __init__(self, model: Dict[str, Any], issues: IssueLog, shaft_rects: List[List[float]]) -> None:
+    def __init__(self, model: Dict[str, Any], issues: IssueLog,
+                 cutout_rects: Optional[List[List[float]]] = None) -> None:
         """Args:
             model: the loaded model (assemblies, materials, companies).
             issues: receives floor errors and warnings.
-            shaft_rects: rects of the shafts that open the floors of this storey (`ShaftBuilder`).
+            cutout_rects: slab cutout rects `[x, y, w, h]` that open the floor of this storey.
         """
         self._model = model
         self._issues = issues
-        self._shaft_rects = shaft_rects
+        self._cutout_rects = cutout_rects or []
 
     def build(self, storey_ref: str, storey: Dict[str, Any], z0: float,
               rooms: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -67,8 +68,8 @@ class FloorBuilder:
                 self._issues.error(where, "Raum unbekannt: %s" % name)
                 continue
             gross = sum(r[2] * r[3] for r in rects)
-            shaft_area = OrthoPolygon.overlap_area(rects, self._shaft_rects)
-            floor_rooms.append({"name": name, "rects": rects, "area": gross - shaft_area, "shaft_area": shaft_area,
+            cutout_area = OrthoPolygon.overlap_area(rects, self._cutout_rects)
+            floor_rooms.append({"name": name, "rects": rects, "area": gross - cutout_area, "cutout_area": cutout_area,
                                 "edge_length": self._union_perimeter(rects)})
         area = sum(r["area"] for r in floor_rooms)
         bottom = z0 + float(floor["z"] if JsonValues.is_number(floor.get("z")) else 0.0)

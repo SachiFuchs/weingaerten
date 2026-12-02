@@ -1,0 +1,196 @@
+{
+  "id": "avital-brauseschlauch-metall-edelstahl-2",
+  "name": "AVITAL Brauseschlauch Metall edelstahl 2 m x 1/2\"",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "tap"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-6703579_avital-brauseschlauch-metall-edelstahl-2"
+  ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Badewanne, Dusche",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Anwendungsbereich: Badewanne, Dusche"
+    },
+    "material": {
+      "value": "Metall, Edelstahl",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Material: Metall, Edelstahl"
+    },
+    "base_colour": {
+      "value": "Chrom",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Grundfarbe: Chrom"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Länge: 200 cm"
+    },
+    "article_type": {
+      "value": "Schlauch",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Artikeltyp: Schlauch"
+    },
+    "design": {
+      "value": "Brauseschlauch",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Ausführung: Brauseschlauch"
+    },
+    "rooms": {
+      "value": "Badezimmer",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Räume: Badezimmer"
+    },
+    "features": {
+      "value": "Drehkonus (verhindert das Verdrehen des Schlauches)",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Eigenschaft: Drehkonus (verhindert das Verdrehen des Schlauches)"
+    },
+    "equipment": {
+      "value": "Drehkonus",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Ausstattung: Drehkonus"
+    },
+    "anti_twist": {
+      "value": true,
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Verdrehschutz: Ja"
+    },
+    "notes": {
+      "value": "Auch für Niederdruck geeignet",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Hinweis: Auch für Niederdruck geeignet"
+    },
+    "connection_type": {
+      "value": "1/2 Zoll",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "Brauseanschluss: 1/2 Zoll"
+    },
+    "short_article_no": {
+      "value": "R78D",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "AKN (Artikelkurznummer): R78D"
+    },
+    "ean_codes": {
+      "value": "4306517360856",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+      "raw": "EAN: 4306517360856"
+    }
+  },
+  "product": {
+    "manufacturer": "company:avital",
+    "model": "AVITAL Brauseschlauch Metall edelstahl 2 m x 1/2\"",
+    "article_no": "6703579",
+    "ean": "4306517360856",
+    "url": "https://www.hornbach.de/p/avital-brauseschlauch-metall-edelstahl-2-m-x-1-2/6703579/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Schlauch"
+        },
+        {
+          "label": "Ausführung",
+          "value": "Brauseschlauch"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Innen"
+        },
+        {
+          "label": "Anwendung",
+          "value": "Baden, Duschen"
+        },
+        {
+          "label": "Anwendungsbereich",
+          "value": "Badewanne, Dusche"
+        },
+        {
+          "label": "Räume",
+          "value": "Badezimmer"
+        },
+        {
+          "label": "Material",
+          "value": "Metall, Edelstahl"
+        },
+        {
+          "label": "Grundfarbe",
+          "value": "Chrom"
+        },
+        {
+          "label": "Eigenschaft",
+          "value": "Drehkonus (verhindert das Verdrehen des Schlauches)"
+        },
+        {
+          "label": "Ausstattung",
+          "value": "Drehkonus"
+        },
+        {
+          "label": "Verdrehschutz",
+          "value": "Ja"
+        },
+        {
+          "label": "Hinweis",
+          "value": "Auch für Niederdruck geeignet"
+        },
+        {
+          "label": "Brauseanschluss",
+          "value": "1/2 Zoll"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "R78D"
+        },
+        {
+          "label": "EAN",
+          "value": "4306517360856"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Länge",
+          "value": "200 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 16.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-03-23",
+        "source": "Kassenbon 2024-03-23, HORNBACH München-Freiham, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-6703579_1.jpg"
+  ]
+}

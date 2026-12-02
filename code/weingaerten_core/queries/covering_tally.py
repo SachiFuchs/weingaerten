@@ -1,4 +1,4 @@
-"""BOM rows of the rooms (DIN 277), their coverings (Beläge) and the shafts."""
+"""BOM rows of the rooms (DIN 277) and their coverings (Beläge)."""
 import logging
 from typing import Any, Dict, List
 
@@ -10,13 +10,13 @@ LAYER_KEYS = ("material", "thickness", "area", "volume")
 
 
 class CoveringTally:
-    """Adds the covering layers to the materials and the totals; returns the `rooms`, `coverings` and `shafts` rows."""
+    """Adds the covering layers to the materials and the totals; returns the `rooms` and `coverings` rows."""
 
     def __init__(self, materials: MaterialTally, totals: Dict[str, Any]) -> None:
         """Args:
             materials: the material tally of the BOM.
             totals: the BOM totals (`room_area`, `room_volume`, `covering_floor_area`, `covering_wall_area`,
-                `covering_wall_length`, `covering_volume`, `shaft_cut_area` are added up).
+                `covering_wall_length`, `covering_volume` are added up).
         """
         self._materials = materials
         self._totals = totals
@@ -51,14 +51,3 @@ class CoveringTally:
                 "length": None if floor else covering["length"], "thickness": covering["thickness"],
                 "volume": covering["volume"], "estimated": covering["estimated"],
                 "layers": [{key: layer[key] for key in LAYER_KEYS} for layer in covering["layers"]]}
-
-    def shafts(self, shafts: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-        """Return one row per shaft with its cut areas."""
-        rows = []
-        for shaft in shafts:
-            self._totals["shaft_cut_area"] += shaft["cut_area"]
-            rows.append({"shaft": shaft["id"], "name": shaft["name"], "purpose": shaft["purpose"],
-                         "from_storey": shaft["from_storey"], "to_storey": shaft["to_storey"], "area": shaft["area"],
-                         "cuts": shaft["cuts"], "cut_area": shaft["cut_area"], "penetrations": shaft["penetrations"],
-                         "estimated": shaft["estimated"]})
-        return rows

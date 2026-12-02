@@ -1,0 +1,32 @@
+{
+  "id": "vevor-oberfraese-710w",
+  "name": "VEVOR Oberfräse 710 W Kantenfräse (Feste Basis)",
+  "category": "Elektro/Elektronik",
+  "description": "VEVOR Oberfräse, 710 W, Drehzahlregulierung, Kantenfräse mit Fester Basis & Staubabsaugung, Parallelanschlag, Fräsmaschine für Holzbearbeitung, Trimmen, Heimwerkerprojekte, Kabelgebunden (Produkttyp: Mit Kabel; Typ der Basis: Feste Basis)",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "Oberfräse 710 W Feste Basis (SPU 16689)",
+    "article_no": "YXKBJGDSDZJSRZTKS001V2",
+    "url": "https://www.vevor.de/holz-fraese-c_44287/vevor-oberfraese-710-w-drehzahlregulierung-kantenfraese-mit-fester-basis-staubabsaugung-parallelanschlag-fraesmaschine-fuer-holzbearbeitung-trimmen-heimwerkerprojekte-kabelgebunden-p_010296252449",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 49.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-07",
+        "source": "Auftragsbestätigung 26060700914317577190, Pos. 2, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "YXKBJGDSDZJSRZTKS001V2_1.jpg"
+  ]
+}

@@ -66,7 +66,7 @@ class PlanSvg:
                'font-family="Arial, Helvetica, sans-serif">' % self._size, self._hatch_defs]
         for room in storey["rooms"]:
             svg.append('<polygon points="%s" fill="#F7F3EA"/>' % self._points(room["polygon"]))
-        svg.append(self._shafts())
+        svg.append(self._slab_cutouts())
         svg.append(OutdoorAreaSvg.render(storey, self.to_x, self.to_y, SCALE))
         svg.append(StairSvg(self.to_x, self.to_y).render(storey))
         cut = self._cut
@@ -129,22 +129,29 @@ class PlanSvg:
     def _points(self, polygon: Any) -> str:
         return " ".join("%.2f,%.2f" % (self.to_x(p[0]), self.to_y(p[1])) for p in polygon)
 
-    def _shafts(self) -> str:
-        # shafts opening a floor or a ceiling of this storey: hatched, with their name
+    def _slab_cutouts(self) -> str:
+        # slab cutouts (IfcOpeningElement) in foundation (ground storey) and ceilings of this storey
+        polys = []
+        foundation = self._house.get("foundation") or {}
+        if abs(self._storey["elevation"] - float(foundation.get("top", 0.0))) < 1e-6:
+            for poly in foundation.get("cutouts") or []:
+                polys.append(("Aussparung Bodenplatte", poly))
+        for ceiling in self._storey.get("ceilings") or []:
+            label = "Aussparung %s" % (ceiling.get("name") or ceiling.get("id"))
+            for poly in ceiling.get("cutouts") or []:
+                polys.append((label, poly))
         parts = []
-        for shaft in self._house.get("shafts") or []:
-            if self._storey["ref"] not in shaft["floor_storeys"] + shaft["ceiling_storeys"]:
-                continue
-            xs, ys = [p[0] for p in shaft["polygon"]], [p[1] for p in shaft["polygon"]]
-            parts.append('<g class="shaft"><title>%s</title><polygon points="%s" fill="url(#hatch-shaft)" stroke="#6A1B9A" '
+        for label, poly in polys:
+            xs, ys = [p[0] for p in poly], [p[1] for p in poly]
+            parts.append('<g class="cutout"><title>%s</title><polygon points="%s" fill="url(#hatch-cutout)" stroke="#6A1B9A" '
                          'stroke-width="1.5" stroke-dasharray="5 3"/><line x1="%.2f" y1="%.2f" x2="%.2f" y2="%.2f" '
                          'stroke="#6A1B9A"/><line x1="%.2f" y1="%.2f" x2="%.2f" y2="%.2f" stroke="#6A1B9A"/></g>'
-                         % (HtmlTools.escape("Schacht %s (%s)" % (shaft["name"], shaft["id"])), self._points(shaft["polygon"]),
+                         % (HtmlTools.escape(label), self._points(poly),
                             self.to_x(min(xs)), self.to_y(min(ys)), self.to_x(max(xs)), self.to_y(max(ys)),
                             self.to_x(min(xs)), self.to_y(max(ys)), self.to_x(max(xs)), self.to_y(min(ys))))
         if not parts:
             return ""
-        return ('<defs><pattern id="hatch-shaft" width="6" height="6" patternUnits="userSpaceOnUse">'
+        return ('<defs><pattern id="hatch-cutout" width="6" height="6" patternUnits="userSpaceOnUse">'
                 '<rect width="6" height="6" fill="#F3E5F5"/><path d="M0,6 L6,0" stroke="#AB47BC" stroke-width="1"/>'
                 '</pattern></defs>' + "".join(parts))
 

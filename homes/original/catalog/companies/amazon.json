@@ -1,0 +1,9 @@
+{
+  "id": "amazon",
+  "name": "Amazon.de",
+  "roles": [
+    "supplier"
+  ],
+  "description": "Online-Händler (Amazon.de)",
+  "web": "https://www.amazon.de"
+}

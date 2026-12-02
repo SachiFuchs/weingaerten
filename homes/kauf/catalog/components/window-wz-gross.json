@@ -1,0 +1,25 @@
+{
+  "id": "window-wz-gross",
+  "name": "Fenster Wohnzimmer groß 2 (Holz, 2-fach)",
+  "description": "Altes Holzfenster, 2-fach verglast (Bestand bei Kauf Mai 2023)",
+  "class": "class:window",
+  "opening_capable": true,
+  "params": {
+    "width": 2.97,
+    "height": 1.175,
+    "depth": 0.085,
+    "frame_width": 0.07,
+    "sashes": 3,
+    "opening_1": "tilt_turn_left",
+    "opening_2": "tilt_turn_left",
+    "opening_3": "tilt_turn_right",
+    "glazing_type": "double",
+    "ug_value": 2.8,
+    "sound_class": "SSK2",
+    "glazing_bars": true
+  },
+  "materials": {
+    "frame": "material:spruce-wood",
+    "glazing": "material:glass"
+  }
+}

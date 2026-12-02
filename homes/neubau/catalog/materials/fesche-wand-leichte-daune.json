@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-leichte-daune",
+  "name": "Fesche Wand – leichte Daune (zartes umbra-weiß)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton leichte Daune (zartes umbra-weiß)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-leichte-daune.jpg"
+  ],
+  "appearance": {
+    "color": "#F0ECE4",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-leichte-daune.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "leichte Daune (zartes umbra-weiß)",
+    "article_no": "3000126",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642527429"
+  }
+}

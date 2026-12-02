@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "weingaerten/house",
+  "title": "Haus (house/house.json)",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "foundation",
+    "storeys"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "foundation": {
+      "type": "object",
+      "required": [
+        "assembly",
+        "top"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "assembly": {
+          "type": "string",
+          "pattern": "^assembly:[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "rect": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "description": "[x, y, w, h] – alternativ zu follow"
+        },
+        "follow": {
+          "enum": [
+            "outline"
+          ],
+          "description": "Bodenplatte folgt dem Außenumriss des Erdgeschosses"
+        },
+        "overhang": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Überstand über den Umriss in m (bei follow)"
+        },
+        "top": {
+          "type": "number",
+          "description": "Oberkante, vorerst 0"
+        },
+        "cutouts": {
+          "type": "array",
+          "description": "Aussparungen in der Platte (IfcOpeningElement via IfcRelVoidsElement, z. B. Kellertreppe, Leitungsdurchbruch), je [x, y, w, h]",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          }
+        },
+        "plinth": {
+          "type": "object",
+          "description": "später: { assembly, height }"
+        }
+      }
+    },
+    "storeys": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^storey:[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "roof": {
+      "description": "VORSCHLAG (noch nicht ausgewertet): Dach über dem obersten Geschoss, KG 360",
+      "type": "object",
+      "required": [
+        "assembly",
+        "form"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "assembly": {
+          "type": "string",
+          "pattern": "^assembly:[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Aufbau der Kategorie roof"
+        },
+        "form": {
+          "enum": [
+            "gable",
+            "hip",
+            "mono",
+            "flat"
+          ],
+          "description": "Satteldach, Walmdach, Pultdach, Flachdach"
+        },
+        "pitch_deg": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 75,
+          "description": "Dachneigung in Grad"
+        },
+        "eaves_overhang": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Dachüberstand Traufe in m"
+        },
+        "verge_overhang": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Dachüberstand Ortgang in m"
+        },
+        "ridge_direction": {
+          "enum": [
+            "x",
+            "y"
+          ],
+          "description": "Firstrichtung (gable/hip/mono: Richtung der Traufe)"
+        }
+      }
+    }
+  }
+}

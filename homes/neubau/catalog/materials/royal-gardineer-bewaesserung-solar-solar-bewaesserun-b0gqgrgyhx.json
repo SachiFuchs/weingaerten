@@ -1,0 +1,31 @@
+{
+  "id": "royal-gardineer-bewaesserung-solar-solar-bewaesserun-b0gqgrgyhx",
+  "name": "Royal Gardineer Bewässerung Solar: Solar-Bewässerungssystem für 15 Pflanzen",
+  "category": "Kunststoff",
+  "description": "Royal Gardineer Bewässerung Solar: Solar-Bewässerungssystem für 15 Pflanzen, bis 45 l/Std., LCD-Display (Bewässerungscomputer mit Pumpe, Bewässerung Systeme Gewächshaus)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Royal Gardineer Bewässerung Solar: Solar-Bewässerungssystem für 15 Pflanzen",
+    "article_no": "B0GQGRGYHX",
+    "url": "https://www.amazon.de/dp/B0GQGRGYHX?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 58.54,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-26",
+        "source": "Auftragsbestätigung 305-6159987-2475545, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0GQGRGYHX_1.jpg"
+  ]
+}

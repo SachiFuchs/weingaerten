@@ -1,0 +1,19 @@
+{
+  "id": "ceiling-dg-holzpaneel",
+  "name": "Holzpaneel-Decke DG (Profilholz)",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CEILING" },
+  "category": "slab",
+  "din276": "354",
+  "description": "Profilholz-/Nut-und-Feder-Deckenbekleidung im Treppenzimmer DG (Bestand bei Kauf Mai 2023)",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:wood-door",
+      "thickness": 0.015
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

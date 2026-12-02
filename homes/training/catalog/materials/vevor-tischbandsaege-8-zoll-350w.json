@@ -1,0 +1,33 @@
+{
+  "id": "vevor-tischbandsaege-8-zoll-350w",
+  "name": "VEVOR 8 Zoll Tischbandsäge 350 W (80 mm)",
+  "category": "Elektro/Elektronik",
+  "description": "VEVOR 8 Inch Benchtop Bandsaw 350W 80mm Bandsäge Metallbandsäge Tischbandsäge für Holzbearbeitung Verstellbare Arbeitsfläche",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "8 Zoll Tischbandsäge 350 W (SPU 07324)",
+    "article_no": "TJ8YCMGDJ00000001V2",
+    "url": "https://www.vevor.de/tischsaege-c_11019/bandsaege-metallbandsaege-8-zoll-80mm-diy-woodworking-small-bandsaw-230v-holz-p_010536010016",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 159.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-10-24",
+        "source": "Auftragsbestätigung 23102400914319183070, Pos. 1, je Stk (abzgl. 32,00 € Förderung = 127,99 € brutto)",
+        "document": "document:2023-10-24-vevor-23102400914319183070-tischbandsaege-8-zoll"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "TJ8YCMGDJ00000001V2_1.jpg"
+  ]
+}

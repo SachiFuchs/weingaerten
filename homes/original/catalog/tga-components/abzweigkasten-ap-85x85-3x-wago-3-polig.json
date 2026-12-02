@@ -1,0 +1,331 @@
+{
+  "id": "abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "name": "Abzweigkasten AP 85 × 85 mm IP54 mit 3 × WAGO 3-polig",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "surface",
+    "box_function": "junction",
+    "size": "85 × 85 × 35 mm"
+  },
+  "assembly": {
+    "main": "tga-component:abzweigkasten-aufputz-85-mm-x-85-mm-grau-ip54",
+    "parts": [
+      {
+        "ref": "tga-component:wago-verbindungsdosenklemme-3-polig-0-5-mm-2-5-mm-orange",
+        "role": "L"
+      },
+      {
+        "ref": "tga-component:wago-verbindungsdosenklemme-3-polig-0-5-mm-2-5-mm-orange",
+        "role": "N"
+      },
+      {
+        "ref": "tga-component:wago-verbindungsdosenklemme-3-polig-0-5-mm-2-5-mm-orange",
+        "role": "PE"
+      }
+    ],
+    "max_connections": 3
+  },
+  "note": "TGA-Baugruppe aus OBI 1758481 (Aufputz-Abzweigkasten 85 × 85 × 35 mm IP54) mit 3 × 3-poliger WAGO-Klemme (L, N, PE); 12 Anschlusspunkte (je 3 pro Seite) für NYM-J 1,5 mm² oder 2,5 mm², max. 3 Leitungen belegbar",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "power",
+    "mounting": "surface",
+    "box_function": "junction"
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Verteilerdosen",
+    "shape": "box",
+    "size": [
+      0.085,
+      0.085,
+      0.035
+    ],
+    "layout": {
+      "points": {
+        "top": 3,
+        "bottom": 3,
+        "left": 3,
+        "right": 3
+      },
+      "max_connections": 3
+    },
+    "ports": [
+      {
+        "id": "top1",
+        "pos": [
+          -0.025,
+          0.0425,
+          -0.0175
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "top2",
+        "pos": [
+          0.0,
+          0.0425,
+          -0.0175
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "top3",
+        "pos": [
+          0.025,
+          0.0425,
+          -0.0175
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "bot1",
+        "pos": [
+          -0.025,
+          -0.0425,
+          -0.0175
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "bot2",
+        "pos": [
+          0.0,
+          -0.0425,
+          -0.0175
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "bot3",
+        "pos": [
+          0.025,
+          -0.0425,
+          -0.0175
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "left1",
+        "pos": [
+          -0.0425,
+          -0.025,
+          -0.0175
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "left2",
+        "pos": [
+          -0.0425,
+          0.0,
+          -0.0175
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "left3",
+        "pos": [
+          -0.0425,
+          0.025,
+          -0.0175
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "right1",
+        "pos": [
+          0.0425,
+          -0.025,
+          -0.0175
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "right2",
+        "pos": [
+          0.0425,
+          0.0,
+          -0.0175
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "right3",
+        "pos": [
+          0.0425,
+          0.025,
+          -0.0175
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      }
+    ]
+  }
+}

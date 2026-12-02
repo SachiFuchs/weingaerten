@@ -1,0 +1,31 @@
+{
+  "id": "wangcl-smart-wassersensor-wifi-wasserlecksucher-komp-b0ckyxhv6w",
+  "name": "WANGCL Smart Wassersensor WiFi Wasserlecksucher Kompatibel mit Tuya Smart Life",
+  "category": "Elektro/Elektronik",
+  "description": "WANGCL Smart Wassersensor WiFi Wasserlecksucher Kompatibel mit Tuya Smart Life Google Assistant Amazon Alexa",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "WANGCL Smart Wassersensor WiFi Wasserlecksucher Kompatibel mit Tuya Smart Life",
+    "article_no": "B0CKYXHV6W",
+    "url": "https://www.amazon.de/dp/B0CKYXHV6W?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 10.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-20",
+        "source": "Auftragsbestätigung 028-9876295-9449946, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0CKYXHV6W_1.jpg"
+  ]
+}

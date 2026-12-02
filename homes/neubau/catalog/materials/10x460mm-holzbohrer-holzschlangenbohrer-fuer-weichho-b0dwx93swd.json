@@ -1,0 +1,31 @@
+{
+  "id": "10x460mm-holzbohrer-holzschlangenbohrer-fuer-weichho-b0dwx93swd",
+  "name": "10x460mm Holzbohrer Holzschlangenbohrer für Weichholz, Hartholz mit",
+  "category": "Metall",
+  "description": "10x460mm Holzbohrer Holzschlangenbohrer für Weichholz, Hartholz mit Zentrierspitze und E 6.35 Schaft",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "10x460mm Holzbohrer Holzschlangenbohrer für Weichholz, Hartholz mit",
+    "article_no": "B0DWX93SWD",
+    "url": "https://www.amazon.de/dp/B0DWX93SWD?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 13.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-08",
+        "source": "Auftragsbestätigung 305-0916209-4368318, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0DWX93SWD_1.jpg"
+  ]
+}

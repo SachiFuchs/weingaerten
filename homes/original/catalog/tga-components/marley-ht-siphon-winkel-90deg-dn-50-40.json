@@ -1,0 +1,80 @@
+{
+  "id": "marley-ht-siphon-winkel-90deg-dn-50-40",
+  "name": "Marley HT-Siphon-Winkel 90° DN 50 / 40",
+  "class": "tga-class:install-part",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "part_type": "drain"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "ean-4006395642838_marley-ht-siphon-winkel-90deg-dn-50-40"
+  ],
+  "properties": {
+    "weight": {
+      "value": 0.04,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7432966",
+      "raw": "Gewicht: 40 g"
+    },
+    "height": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7432966",
+      "raw": "Höhe: 5,5 cm"
+    },
+    "width": {
+      "value": 0.083,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7432966",
+      "raw": "Breite: 8,3 cm"
+    },
+    "depth": {
+      "value": 0.111,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7432966",
+      "raw": "Tiefe: 11,1 cm"
+    }
+  },
+  "product": {
+    "manufacturer": "company:marley",
+    "model": "Marley HT-Siphon-Winkel 90° DN 50 / 40",
+    "article_no": "7432966",
+    "ean": "4006395642838",
+    "url": "https://www.obi.de/p/7432966",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "40 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "5,5 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "8,3 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "11,1 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 1.79,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-05-02",
+        "source": "Kassenbon 2023-05-02, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "4006395642838_1.webp"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "door-terrasse",
+  "name": "Terrassentür Wohnzimmer 1 (Holz, 2-fach)",
+  "description": "Alte Holztür 2-fach verglast (1.0 × 2.1 m), Bestand bei Kauf Mai 2023",
+  "class": "class:door",
+  "opening_capable": true,
+  "params": {
+    "width": 1.0,
+    "height": 2.1,
+    "depth": 0.08,
+    "frame_width": 0.08,
+    "swing": "left",
+    "uw_value": 2.8
+  },
+  "materials": {
+    "frame": "material:spruce-wood",
+    "leaf": "material:wood-door"
+  }
+}

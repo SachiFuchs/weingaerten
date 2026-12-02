@@ -1,0 +1,20 @@
+{
+  "id": "window-eg-flur",
+  "name": "Fenster EG Flur 1 (Holz, 2-fach)",
+  "description": "Altes Holzfenster, 2-fach verglast (Bestand bei Kauf Mai 2023)",
+  "class": "class:window",
+  "opening_capable": true,
+  "params": {
+    "width": 1.0,
+    "height": 0.65,
+    "depth": 0.085,
+    "frame_width": 0.07,
+    "sashes": 0,
+    "glazing_type": "double",
+    "ug_value": 2.8
+  },
+  "materials": {
+    "frame": "material:spruce-wood",
+    "glazing": "material:glass"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "floor-dg-dielen",
+  "name": "Dielen-Altbelag DG (Fichte 25 mm)",
+  "ifc": { "entity": "IfcSlab", "predefined_type": "FLOOR" },
+  "category": "slab",
+  "din276": "350",
+  "description": "Schlichter Dielen-Altbelag im DG (Bestand bei Kauf Mai 2023)",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:spruce-wood",
+      "thickness": 0.025
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

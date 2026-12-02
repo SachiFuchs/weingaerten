@@ -1,0 +1,32 @@
+{
+  "id": "el-sicherungskasten-kg",
+  "component": "tga-component:sicherungskasten-aufputz-500x600x150",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-sued",
+    "face": "inside"
+  },
+  "u": 1.07,
+  "z": 1.37,
+  "depth": 0.15,
+  "open_ok": [
+    "nyy1",
+    "nym52",
+    "nym53",
+    "nym54",
+    "nym303",
+    "nym304",
+    "nym305",
+    "nym306",
+    "nym307",
+    "nym308",
+    "nym309",
+    "nym310",
+    "nym311",
+    "nym312"
+  ],
+  "system": "electrical-keller",
+  "estimated": true,
+  "note": "Sicherungskasten im Keller an Kellerwand Süd neben dem Schacht (UK 1,30 m über Boden, B 50 × H 60 × T 15 cm, alle Zuleitungen von oben)",
+  "rot": {}
+}

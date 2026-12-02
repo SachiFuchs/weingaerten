@@ -1,0 +1,34 @@
+{
+  "id": "2023-02-06-amazon-306-5674694-2248302-hennez-toilettenpapierhalter-hol",
+  "name": "Amazon 306-5674694-2248302 – HENNEZ Toilettenpapierhalter Holz Bambus, Klopap",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-02-06",
+  "number": "306-5674694-2248302",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 306-5674694-2248302 vom 2023-02-06 (Gesamtbetrag 14.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "HENNEZ Toilettenpapierhalter Holz Bambus, Klopapierhalter ohne Bohren, Klorollenhalter WC Rollenhalter Toilettenpapier Halter - Toilet Paper Holder - Toilettenrollenhalter Holz - Bad Zubehör Bambus (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 14.99,
+      "total_price": 14.99,
+      "ref": "material:hennez-toilettenpapierhalter-holz-bambus-klopapierha-b093lgtx6s"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 12.6,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 12.6,
+  "vat_rate": 19.0,
+  "vat_amount": 2.39,
+  "total_gross": 14.99,
+  "currency": "EUR",
+  "pdf": null
+}

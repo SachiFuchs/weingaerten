@@ -1,0 +1,32 @@
+{
+  "id": "vevor-waermebildkamera-240x180",
+  "name": "VEVOR Handheld Wärmebildkamera 240x180 (-20–550 °C)",
+  "category": "Elektro/Elektronik",
+  "description": "VEVOR Handheld Wärmebildkamera 240x180 IR-Auflösung Infrarotkamera Thermometer 40mK Thermografie Kamera -20-550°C Thermokamera Identifizierung von Wilden Tiere Elektrisch Hotspots Fehlenden Isolierung (Aufnahmefrequenz: Mit)",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "Handheld Wärmebildkamera 240x180 (SPU 07109)",
+    "article_no": "FYHWRXYWYWIFIR7JZV0",
+    "url": "https://www.vevor.de/waermebildkamera-c_11961/vevor-handheld-waermebildkamera-infrarotkamera-kamera-ir-thermometer-20-550--p_010843079257",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 299.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-09-01",
+        "source": "Auftragsbestätigung 23090100914320454688, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "FYHWRXYWYWIFIR7JZV0_1.jpg"
+  ]
+}

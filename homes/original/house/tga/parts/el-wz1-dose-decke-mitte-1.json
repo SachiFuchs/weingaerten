@@ -1,0 +1,31 @@
+{
+  "id": "el-wz1-dose-decke-mitte-1",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    3.84,
+    8.1,
+    2.5
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "connections": {
+    "right2": "el-wz1-rohr-mitte-1.b",
+    "left2": "el-wz1-rohr-mitte-2.a"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Wohnzimmer 1 – Decken-Verteilerdose Mitte-Ost (unter den Deckenbalken, auf Achse Mauervorsprung)"
+}

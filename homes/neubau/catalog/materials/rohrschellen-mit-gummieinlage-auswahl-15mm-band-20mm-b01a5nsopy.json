@@ -1,0 +1,31 @@
+{
+  "id": "rohrschellen-mit-gummieinlage-auswahl-15mm-band-20mm-b01a5nsopy",
+  "name": "Rohrschellen mit Gummieinlage Auswahl: Ø 15mm / Band 20mm, 10 Stück",
+  "category": "Metall",
+  "description": "Rohrschellen mit Gummieinlage Auswahl: Ø 15mm / Band 20mm, 10 Stück",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Rohrschellen mit Gummieinlage Auswahl: Ø 15mm / Band 20mm, 10 Stück",
+    "article_no": "B01A5NSOPY",
+    "url": "https://www.amazon.de/dp/B01A5NSOPY?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 13.09,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-05-13",
+        "source": "Auftragsbestätigung 303-8212406-4473122, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B01A5NSOPY_1.jpg"
+  ]
+}

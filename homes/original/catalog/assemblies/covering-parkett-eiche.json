@@ -1,0 +1,14 @@
+{
+  "id": "covering-parkett-eiche",
+  "name": "Bodenbelag Parkett Landhausdiele Eiche Primitivo, verklebt",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "FLOORING" },
+  "category": "covering",
+  "din276": "352",
+  "description": "Landhausdiele Eiche Primitivo, Naturöl (14 mm) vollflächig verklebt mit Bona R 848 Parkettklebstoff (2 mm) auf Estrich; Schichten vom Untergrund zum Raum",
+  "layer_order": "wall_out",
+  "layers": [
+    { "material": "material:bona-r848-parkettklebstoff", "thickness": 0.002 },
+    { "material": "material:landhausdiele-eiche-primitivo", "thickness": 0.014 }
+  ],
+  "visualization": { "view": "all_layers", "section": "all_layers" }
+}

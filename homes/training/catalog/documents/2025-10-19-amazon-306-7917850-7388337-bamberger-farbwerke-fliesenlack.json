@@ -1,0 +1,34 @@
+{
+  "id": "2025-10-19-amazon-306-7917850-7388337-bamberger-farbwerke-fliesenlack",
+  "name": "Amazon 306-7917850-7388337 – Bamberger Farbwerke Fliesenlack Fliesenfarbe mat",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2025-10-19",
+  "number": "306-7917850-7388337",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 306-7917850-7388337 vom 2025-10-19 (Gesamtbetrag 44.95 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Bamberger Farbwerke Fliesenlack Fliesenfarbe matt (Wand- & Bodenfliesen) (Blassgrün matt, 2,5L) (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 44.95,
+      "total_price": 44.95,
+      "ref": "material:bamberger-farbwerke-fliesenlack-fliesenfarbe-matt-wa-b0blcwrlsp"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 37.77,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 37.77,
+  "vat_rate": 19.0,
+  "vat_amount": 7.18,
+  "total_gross": 44.95,
+  "currency": "EUR",
+  "pdf": null
+}

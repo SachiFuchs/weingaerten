@@ -26,7 +26,7 @@ class IfcPage:
         payload_json = json.dumps(initial, ensure_ascii=False).replace("<", "\\u003c")
         script = self._context.assets.text("ifc.js")
         active = initial.get("active_instance") or {}
-        label = HtmlTools.escape(str(active.get("label") or "Unbekannt"))
+        label = HtmlTools.escape(str(active.get("display_name") or active.get("label") or "Unbekannt"))
         home = HtmlTools.escape(str(active.get("home") or "–"))
         badge_cls = "ifc-banner-orig" if active.get("is_original") else "ifc-banner-train"
         body = (
@@ -62,7 +62,8 @@ class IfcPage:
             '<div id="ifc-status"></div>'
             '<section class="card" style="max-width:none"><h2>Gespeicherte IFC-Versionen (alle Quellen)</h2>'
             '<div class="ifc-filters" id="ifc-filters"></div>'
-            '<div id="ifc-table-wrap"></div></section>'
+            '<div id="ifc-table-wrap"></div>'
+            '<div id="ifc-busy" class="ifc-busy" style="display:none"></div></section>'
             '<section class="card" id="ifc-check-box" style="display:none;max-width:none"></section>'
             '<dialog id="ifc-modal" class="ifc-modal"><div id="ifc-modal-body"></div></dialog>'
             '<script type="application/json" id="ifcdata">%s</script>'

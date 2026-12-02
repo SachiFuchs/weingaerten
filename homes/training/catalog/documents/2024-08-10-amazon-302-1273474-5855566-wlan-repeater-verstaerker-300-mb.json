@@ -1,0 +1,34 @@
+{
+  "id": "2024-08-10-amazon-302-1273474-5855566-wlan-repeater-verstaerker-300-mb",
+  "name": "Amazon 302-1273474-5855566 – WLAN Repeater Verstärker 300 Mbit/s 2.4GHz, WLAN",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2024-08-10",
+  "number": "302-1273474-5855566",
+  "customer_number": null,
+  "category": "anschluss-elektrik-strom",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 302-1273474-5855566 vom 2024-08-10 (Gesamtbetrag 23.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "WLAN Repeater Verstärker 300 Mbit/s 2.4GHz, WLAN Verstaerker mit WAN/LAN Anschluss &WPS Taste, WiFi Extender Booster für zu Hause, Mini WiFi Repeater, Kompatibel zu Allen WLAN Geräten-802.11B/G/N (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 23.99,
+      "total_price": 23.99,
+      "ref": "material:wlan-repeater-verstaerker-300-mbit-s-2-4ghz-wlan-ver-b0d14pwkmb"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 20.16,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 20.16,
+  "vat_rate": 19.0,
+  "vat_amount": 3.83,
+  "total_gross": 23.99,
+  "currency": "EUR",
+  "pdf": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "floor-dg-dielen-gelb",
+  "name": "Dielen-Altbelag DG gelb lackiert",
+  "ifc": { "entity": "IfcSlab", "predefined_type": "FLOOR" },
+  "category": "slab",
+  "din276": "350",
+  "description": "Alte Bodendielen gelb lackiert im Schlafzimmer DG (Bestand bei Kauf Mai 2023)",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:floor-boards-yellow",
+      "thickness": 0.025
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

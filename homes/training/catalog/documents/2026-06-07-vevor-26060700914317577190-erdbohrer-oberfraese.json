@@ -1,0 +1,43 @@
+{
+  "id": "2026-06-07-vevor-26060700914317577190-erdbohrer-oberfraese",
+  "name": "VEVOR 26060700914317577190 – Erdbohrer & Oberfräse",
+  "doc_type": "order_confirmation",
+  "supplier": "company:vevor",
+  "date": "2026-06-07",
+  "number": "26060700914317577190",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "VEVOR.de-Bestellung 26060700914317577190 vom 2026-06-07 (Gesamtbetrag 70,89 EUR brutto; Status: Geliefert-zugestellt; Zahlung: Klarna).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "VEVOR Erdbohrer für Bohrmaschine, Ø 60x790 mm Gartenbohrer, kompatibel mit Bohrern mit 20 mm Innendurchmesser,Pfahlbohrer, Pfostenloch-Bohraufsätze für Gartenbagger und Zäune (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 20.9,
+      "total_price": 20.9,
+      "ref": "material:vevor-erdbohrer-60x790mm"
+    },
+    {
+      "position": "2",
+      "description": "VEVOR Oberfräse, 710 W, Drehzahlregulierung, Kantenfräse mit Fester Basis & Staubabsaugung, Parallelanschlag, Fräsmaschine für Holzbearbeitung, Trimmen, Heimwerkerprojekte, Kabelgebunden [Produkttyp: Mit Kabel; Typ der Basis: Feste Basis] (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 49.99,
+      "total_price": 49.99,
+      "ref": "material:vevor-oberfraese-710w"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 59.57,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 59.57,
+  "vat_rate": 19.0,
+  "vat_amount": 11.32,
+  "total_gross": 70.89,
+  "currency": "EUR",
+  "pdf": null
+}

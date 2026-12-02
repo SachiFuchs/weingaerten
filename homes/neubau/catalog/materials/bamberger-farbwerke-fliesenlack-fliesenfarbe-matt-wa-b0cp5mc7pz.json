@@ -1,0 +1,31 @@
+{
+  "id": "bamberger-farbwerke-fliesenlack-fliesenfarbe-matt-wa-b0cp5mc7pz",
+  "name": "Bamberger Farbwerke Fliesenlack Fliesenfarbe matt (Wand- & Bodenfliesen)",
+  "category": "Farbe",
+  "description": "Bamberger Farbwerke Fliesenlack Fliesenfarbe matt (Wand- & Bodenfliesen) (Wüstensand matt, 750ml)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bamberger Farbwerke Fliesenlack Fliesenfarbe matt (Wand- & Bodenfliesen)",
+    "article_no": "B0CP5MC7PZ",
+    "url": "https://www.amazon.de/dp/B0CP5MC7PZ?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 21.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-09-18",
+        "source": "Auftragsbestätigung 306-3730524-0302748, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#F2F2EE",
+    "roughness": 0.7,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0CP5MC7PZ_1.jpg"
+  ]
+}

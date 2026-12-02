@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-milchiger-kaffee",
+  "name": "Fesche Wand – milchiger Kaffee (beige-braun)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton milchiger Kaffee (beige-braun)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-milchiger-kaffee.jpg"
+  ],
+  "appearance": {
+    "color": "#DFDBD5",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-milchiger-kaffee.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "milchiger Kaffee (beige-braun)",
+    "article_no": "3000118",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642691269"
+  }
+}

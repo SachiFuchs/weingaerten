@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-feiner-muskat",
+  "name": "Fesche Wand – feiner Muskat (helles braun)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton feiner Muskat (helles braun)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-feiner-muskat.jpg"
+  ],
+  "appearance": {
+    "color": "#ABA09A",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-feiner-muskat.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "feiner Muskat (helles braun)",
+    "article_no": "3000218",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641970373"
+  }
+}

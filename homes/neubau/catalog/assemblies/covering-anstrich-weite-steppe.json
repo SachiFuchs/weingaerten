@@ -1,0 +1,12 @@
+{
+  "id": "covering-anstrich-weite-steppe",
+  "name": "Wandanstrich Fesche Wand – weite Steppe (umbra-beige)",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CLADDING" },
+  "category": "covering",
+  "din276": "345",
+  "description": "Innenanstrich mit mineralischer Wandfarbe Fesche Wand im Farbton weite Steppe (umbra-beige)",
+  "layer_order": "wall_out",
+  "layers": [
+    { "material": "material:fesche-wand-weite-steppe", "thickness": 0.001 }
+  ]
+}

@@ -1,28 +1,51 @@
 """Forwards a checked API request to the core command and maps the answer to an HTTP status."""
 import logging
-from typing import Any, Dict, Tuple
+from typing import Any, Dict, Optional, Tuple
 
-from ..constants import API_COMMANDS, CORE_MISSING
+from ..constants import API_COMMANDS, CORE_MISSING, HOME_API_ROUTES, PHOTO_API_ROUTES, VIEWPOINT_API_ROUTES
 from ..core_client import CoreClient
 from .api_arguments import ApiArguments
+from .home_manager import HomeManager
+from .house_photo_store import HousePhotoStore
+from .viewpoint_store import ViewpointStore
 
 logger = logging.getLogger(__name__)
 
 
 class ApiRouter:
-    """POST /api/* → core command."""
+    """POST /api/* → core command, HomeManager, ViewpointStore or HousePhotoStore."""
 
-    def __init__(self, core: CoreClient) -> None:
+    def __init__(self, core: CoreClient, homes: Optional[HomeManager] = None,
+                 viewpoints: Optional[ViewpointStore] = None,
+                 photos: Optional[HousePhotoStore] = None) -> None:
         """Args:
             core: the core client.
+            homes: optional HomeManager for `/api/homes/*` routes.
+            viewpoints: optional ViewpointStore for `/api/viewpoints/*` routes.
+            photos: optional HousePhotoStore for `/api/photos/*` routes.
         """
         self._core = core
+        self._homes = homes
+        self._viewpoints = viewpoints
+        self._photos = photos
 
     def answer(self, path: str, request: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
         """Return (status, JSON body) of an API call.
 
         Core errors become 400 with `{error, errors?}`; a successful answer is returned unchanged.
         """
+        if path in HOME_API_ROUTES:
+            if self._homes is None:
+                return 500, {"error": "Home-Verwaltung nicht verfügbar"}
+            return self._homes.handle_api(path, request)
+        if path in VIEWPOINT_API_ROUTES:
+            if self._viewpoints is None:
+                return 500, {"error": "Standort-Verwaltung nicht verfügbar"}
+            return self._viewpoints.handle_api(path, request)
+        if path in PHOTO_API_ROUTES:
+            if self._photos is None:
+                return 500, {"error": "Foto-Verwaltung nicht verfügbar"}
+            return self._photos.handle_api(path, request)
         if path not in API_COMMANDS:
             return 404, {"error": "not found"}
         if not self._core.available:

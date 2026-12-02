@@ -1,0 +1,32 @@
+{
+  "id": "bosch-professional-flachmeissel-sds-max-laenge-400-m-b0053pwdg6",
+  "name": "Bosch Professional Flachmeißel SDS-max (Länge 400 mm)",
+  "category": "Metall",
+  "description": "Bosch Professional Flachmeißel SDS-max (Länge 400 mm)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bosch Professional Flachmeißel SDS-max (Länge 400 mm)",
+    "article_no": "B0053PWDG6",
+    "url": "https://www.amazon.de/dp/B0053PWDG6?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 12.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-02-10",
+        "source": "Auftragsbestätigung 303-2224907-5990739, Pos. 1, je Stk",
+        "document": "document:2023-02-10-amazon-303-2224907-5990739-bosch-professional-flachmeissel"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0053PWDG6_1.jpg"
+  ]
+}

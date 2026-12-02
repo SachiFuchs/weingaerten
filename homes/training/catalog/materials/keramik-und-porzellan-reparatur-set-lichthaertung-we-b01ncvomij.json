@@ -1,0 +1,32 @@
+{
+  "id": "keramik-und-porzellan-reparatur-set-lichthaertung-we-b01ncvomij",
+  "name": "Keramik- und Porzellan-Reparatur-Set, Lichthärtung, weiß",
+  "category": "Baustoffe",
+  "description": "Keramik- und Porzellan-Reparatur-Set, Lichthärtung, weiß",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Keramik- und Porzellan-Reparatur-Set, Lichthärtung, weiß",
+    "article_no": "B01NCVOMIJ",
+    "url": "https://www.amazon.de/dp/B01NCVOMIJ?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 19.98,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-29",
+        "source": "Auftragsbestätigung 302-9006313-4889113, Pos. 1, je Stk",
+        "document": "document:2025-10-29-amazon-302-9006313-4889113-keramik-und-porzellan-reparatur"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B01NCVOMIJ_1.jpg"
+  ]
+}

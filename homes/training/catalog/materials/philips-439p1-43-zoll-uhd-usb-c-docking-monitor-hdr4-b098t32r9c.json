@@ -1,0 +1,32 @@
+{
+  "id": "philips-439p1-43-zoll-uhd-usb-c-docking-monitor-hdr4-b098t32r9c",
+  "name": "Philips 439P1 - 43 Zoll UHD USB-C Docking Monitor, HDR400, höhenverstellbar",
+  "category": "Elektro/Elektronik",
+  "description": "Philips 439P1 - 43 Zoll UHD USB-C Docking Monitor, HDR400, höhenverstellbar (3840x2160, 60 Hz, HDMI 2.0, DisplayPort, USB-C, RJ45, USB Hub) schwarz",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Philips 439P1 - 43 Zoll UHD USB-C Docking Monitor, HDR400, höhenverstellbar",
+    "article_no": "B098T32R9C",
+    "url": "https://www.amazon.de/dp/B098T32R9C?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 602.8,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-06-29",
+        "source": "Auftragsbestätigung 302-1261395-3081161, Pos. 1, je Stk",
+        "document": "document:2024-06-29-amazon-302-1261395-3081161-philips-439p1-43-zoll-uhd-usb-c"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B098T32R9C_1.jpg"
+  ]
+}

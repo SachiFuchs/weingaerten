@@ -31,16 +31,18 @@ Begriffe:
 |---|---|
 | `weingaerten-core.md`, `weingaerten-web.md` | die Spezifikationen (Programme) |
 | `weingaerten-doku.md`, `weingaerten-handbuch.md`, `weingaerten-techdoku.md` | fachliches Modell, Benutzerhandbuch, technische Dokumentation |
-| `catalog\` | Katalog als JSON: `materials`, `assemblies`, `components`, `classes`, `companies`, `tga-classes`, `tga-components`, `photos`, `schema` (JSON-Schemas), `reference`, `imported_*` |
-| `house\storeys\` | ein JSON pro Geschoss: Wände, Räume, Öffnungen, Decken, Dach … |
+| `homes\<name>\` | Haus-Instanzen (`WEINGAERTEN_HOME`), z. B. `homes\original\`, `homes\training\`, `homes\kauf\` – jede Instanz enthält `catalog\` und `house\` |
+| `homes\<name>\catalog\` | Katalog als JSON: `materials`, `assemblies`, `components`, `classes`, `companies`, `documents`, `tga-classes`, `tga-components`, `tga-trees`, `photos`, `schema` (JSON-Schemas), `reference`, `imported_*` |
+| `homes\<name>\house\` | `house.json`, `storeys\*.json` (ein JSON pro Geschoss: Wände, Räume, Öffnungen, Decken, Dach …), `tga\`, `penetrations.json`, optional `instance.json` |
+| `ifc-versions\` | zentraler IFC4-Versionsspeicher (Exporte, Uploads, Backups) gemeinsam für alle Instanzen |
 | `code\weingaerten_core\` | generierter Core |
 | `code\weingaerten_web\` | generierter Web-Server mit `static\` (Seitenrahmen, CSS, Browser-Skripte) und `lib\` (three.js) |
 | `code\.hash\` | Hash je Paket (Cache-Schlüssel) |
-| `scripts\` | Prüf-, Smoke-, Import- und Refactoring-Skripte |
+| `scripts\` | Prüf-, Smoke-, Import-, Service- und Refactoring-Skripte |
 | `skills\` | Regeln für den Agenten (Clean Code) |
-| `start.cmd` | startet den Server mit `WEINGAERTEN_HOME` |
+| `start.cmd` | startet/stoppt den Server oder Windows-Service mit `WEINGAERTEN_HOME` (Standard: `homes\original`) |
 
-Datenfluss: `catalog\` + `house\` → Core (laden, prüfen, rechnen) → JSON-Antwort → Web (HTML, SVG, 3D) → Browser. Änderungen aus dem Browser gehen als POST an den Web-Server, der sie als Befehl an den Core gibt; nur der Core schreibt Dateien.
+Datenfluss: `homes\<name>\catalog\` + `homes\<name>\house\` → Core (laden, prüfen, rechnen) → JSON-Antwort → Web (HTML, SVG, 3D) → Browser. Dokumentationsseiten (`/handbuch`, `/techdoku`) werden unabhängig vom aktiven Home aus dem Projekt-Root geladen. Änderungen aus dem Browser gehen als POST an den Web-Server, der sie als Befehl an den Core gibt; nur der Core schreibt Dateien.
 
 ## Dokumentationsdateien (*.md)
 
@@ -167,7 +169,6 @@ weingaerten_core.handle(command_json: str) -> str      # JSON rein, JSON raus
 | Schreiben | `LINING_SAVE`, `LINING_DELETE` | `LiningEditor` | Innendämmung einer Wand |
 | Schreiben | `WALLS_SAVE` | `WallsEditor` | Wände/Räume/Höhe eines Geschosses |
 | Schreiben | `ROOM_SAVE`, `ROOM_DELETE` | `RoomEditor` | Raum mit Belägen |
-| Schreiben | `SHAFT_SAVE`, `SHAFT_DELETE` | `RoomEditor` | Schacht in `house\house.json` |
 | Schreiben | `PART_SAVE`, `PART_DELETE` | `PartEditor` | Einbauteile (Elektro, Abwasser, Zuwasser) |
 
 #### Ablauf Lesen (Beispiel `HOUSE`)
@@ -242,7 +243,7 @@ Regeln aller Schreibbefehle:
 #### Nutzung ohne Web
 
 ```
-set WEINGAERTEN_HOME=C:\Development\weingaerten
+set WEINGAERTEN_HOME=<projekt>\homes\original
 python -c "import weingaerten_core as c; print(c.handle('{\"command\": \"VALIDATE\"}'))"
 ```
 
@@ -612,8 +613,6 @@ Alle API-Aufrufe sind `POST` mit JSON-Body an `http://localhost:8008`. Antwort `
 | `/api/walls/save` | `WALLS_SAVE` | `storey`, `upsert?`, `delete?`, `rooms?`, `height?` |
 | `/api/room/save` | `ROOM_SAVE` | `storey`, `room` (vollständiges Raum-JSON mit Belägen), `create` |
 | `/api/room/delete` | `ROOM_DELETE` | `storey`, `id` |
-| `/api/shaft/save` | `SHAFT_SAVE` | `shaft`, `create` (schreibt `house\house.json`, nur `shafts`) |
-| `/api/shaft/delete` | `SHAFT_DELETE` | `id` |
 
 GET-Seiten: `/haus3d`, `/grundriss?storey=&cut=`, `/waende?storey=`, `/raeume?storey=`, `/katalog/<seite>`, `/mengen`, `/handbuch?node=`, `/techdoku?node=`, `/about` (`/doku` leitet auf das Benutzerhandbuch um); dazu `/lib/<datei>`, `/favicon.svg`, `/catalog-photo/<id>/<datei>`.
 
@@ -645,7 +644,10 @@ Folgen: Die laufende Anwendung ist deterministisch und offline lauffähig; Daten
 
 ## Build und Start
 
-- Start: `start.cmd` (setzt `WEINGAERTEN_HOME`), anderer Port `start.cmd -port ####`. Vorher laufende `python …weingaerten_web`-Prozesse beenden.
+- Start / Stop / Neustart: `start.cmd [-port ####] [-home original|training|kauf|<name>|<pfad>] [-start | -stop | -restart]`.
+  - Alle benannten Homes liegen einheitlich unter `homes\<name>\` (Standard: `homes\original`). Ein bestehender Ordner unter `homes\` kann direkt über seinen Namen angegeben werden; beliebige andere Werte werden als Pfad für `WEINGAERTEN_HOME` verwendet.
+  - Ein Lock (`HomeLock`) verhindert, dass dasselbe Home mehrfach gleichzeitig gestartet wird.
+- Windows-Service: `start.cmd -service start|stop|restart|auto|manual|status|uninstall` (über `scripts\manage_service.py` und `scripts\weingaerten_service.cs`, Standard-`WEINGAERTEN_HOME`: `homes\original`).
 - Nach einer Codeänderung: `python scripts\rehash_cache.py` (Hash + compileall), danach die Tests (siehe **Test**).
 
 ## Test
@@ -712,13 +714,13 @@ Was versioniert wird (laut `.gitignore`):
 
 | Versioniert | Nicht versioniert |
 |---|---|
-| alle `*.md` (Spezifikationen, Dokumentation, Pläne), `catalog\` (ohne Importe), `house\`, `people\` | `data\` (private Quelldokumente), `catalog\imported_material\` (Baumarkt-Rohdaten, Bilder), `catalog\imported_purchases\` (Kassenbons), `catalog\imported_documents\` (Belege-Eingang), `people\state\`, `.token\`, Laufzeitdateien (`*.pid`, `*.tmp`, `server*.log`) |
+| alle `*.md` (Spezifikationen, Dokumentation, Pläne), `homes\<name>\catalog\` (ohne Importe), `homes\<name>\house\`, `people\` | `data\` (private Quelldokumente), `homes\*\catalog\imported_material\` (Baumarkt-Rohdaten, Bilder), `homes\*\catalog\imported_purchases\` (Kassenbons), `homes\*\catalog\imported_documents\` (Belege-Eingang), `ifc-versions\`, `people\state\`, `.token\`, Laufzeitdateien (`*.pid`, `*.tmp`, `*.lock`, `server*.log`) |
 | `code\weingaerten_core\**\*.py`, `code\weingaerten_web\**\*.py` (inkl. `vendor\pygments`) | `__pycache__\`, `*.pyc` |
 | `code\weingaerten_web\lib\*.js` (three.js), `code\weingaerten_web\static\*` (Seitenrahmen, CSS, Browser-Skripte, SVG) | übrige `*.js`, `*.css`, `*.html` |
 | `scripts\*.py` | sonstige Dateien in `scripts\` (Caches, Ausgaben) |
 | `start.cmd` | übrige `*.cmd`, `*.ps1`, `*.bat` |
 
-Ein frischer Klon ist damit sofort lauffähig (`start.cmd`). Die Baumarkt-Importe fehlen dort; die daraus übernommenen Materialien in `catalog\materials\` sind versioniert, ein neuer Import braucht die Rohdaten lokal.
+Ein frischer Klon ist damit sofort lauffähig (`start.cmd`). Die Baumarkt-Importe fehlen dort; die daraus übernommenen Materialien in `homes\original\catalog\materials\` sind versioniert, ein neuer Import braucht die Rohdaten lokal.
 
 Arbeitsweise:
 

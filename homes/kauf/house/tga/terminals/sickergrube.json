@@ -1,0 +1,18 @@
+{
+  "id": "sickergrube",
+  "name": "Sickergrube (1 m × 1 m × 1 m, unter Erde)",
+  "component": "tga-component:sewage-transfer",
+  "storey": "storey:ground",
+  "position": [
+    8.12,
+    4.0,
+    -1.0
+  ],
+  "size": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "estimated": true,
+  "note": "Bestand bei Kauf (Mai 2023): Sickergrube vor Küche, ca. 1 m x 1 m x 1 m unter Erde."
+}

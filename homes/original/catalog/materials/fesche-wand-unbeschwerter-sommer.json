@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-unbeschwerter-sommer",
+  "name": "Fesche Wand – unbeschwerter Sommer (gelb)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton unbeschwerter Sommer (gelb)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-unbeschwerter-sommer.jpg"
+  ],
+  "appearance": {
+    "color": "#F0EA9C",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-unbeschwerter-sommer.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "unbeschwerter Sommer (gelb)",
+    "article_no": "3000321",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643150021"
+  }
+}

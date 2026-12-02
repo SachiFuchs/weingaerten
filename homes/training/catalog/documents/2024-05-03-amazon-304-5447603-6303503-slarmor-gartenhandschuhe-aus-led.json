@@ -1,0 +1,34 @@
+{
+  "id": "2024-05-03-amazon-304-5447603-6303503-slarmor-gartenhandschuhe-aus-led",
+  "name": "Amazon 304-5447603-6303503 – SLARMOR Gartenhandschuhe aus Leder für Damen und",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2024-05-03",
+  "number": "304-5447603-6303503",
+  "customer_number": null,
+  "category": "garten-baustoffe",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-5447603-6303503 vom 2024-05-03 (Gesamtbetrag 17.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "SLARMOR Gartenhandschuhe aus Leder für Damen und Herren - Dornensicher zum Beschneiden von Rosen, mit Unterarmschutz, Lange Rindsleder Arbeitshandschuhe für Garten und Haushaltsaufgaben, Größe XL Gelb (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 17.99,
+      "total_price": 17.99,
+      "ref": "material:slarmor-gartenhandschuhe-aus-leder-fuer-damen-und-he-b08vwpddyc"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 15.12,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 15.12,
+  "vat_rate": 19.0,
+  "vat_amount": 2.87,
+  "total_gross": 17.99,
+  "currency": "EUR",
+  "pdf": null
+}

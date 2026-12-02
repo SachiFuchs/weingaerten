@@ -1,0 +1,19 @@
+{
+  "id": "el-wz1-dose-winterraum",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-wz-z2",
+    "face": "right"
+  },
+  "u": 2.86,
+  "z": 2.525,
+  "depth": 0.035,
+  "connections": {
+    "right2": "el-wz1-kabel-winterraum.b"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Wohnzimmer 1 – Verteilerdose (AP 85 × 85, 3 Abzweigungen) im Winterraum (Zimmer 2) an der gegenüberliegenden Wandseite hinter der 5er-Dose"
+}

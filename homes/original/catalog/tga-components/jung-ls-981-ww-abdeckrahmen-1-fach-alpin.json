@@ -1,0 +1,191 @@
+{
+  "id": "jung-ls-981-ww-abdeckrahmen-1-fach-alpin",
+  "name": "Jung LS 981 WW Abdeckrahmen 1-fach alpinweiß LS990",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "other"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-7790532_jung-ls-981-ww-abdeckrahmen-1-fach-alpin"
+  ],
+  "properties": {
+    "series": {
+      "value": "LS990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Serie: LS990"
+    },
+    "manufacturer_article_no": {
+      "value": "LS981WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Herstellerartikelnummer: LS981WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 44",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Schutzart: IP 44"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "width": {
+      "value": 0.081,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Breite: 81 mm"
+    },
+    "height": {
+      "value": 0.081,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Höhe: 81 mm"
+    },
+    "article_type": {
+      "value": "Rahmen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Artikeltyp: Rahmen"
+    },
+    "variant": {
+      "value": "1-Fach",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Variante: 1-Fach"
+    },
+    "installation_position": {
+      "value": "Senkrecht, Waagerecht",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Einbau: Senkrecht, Waagerecht"
+    },
+    "notes": {
+      "value": "Schutzgrad IP44 nur mit Dichtungsflansch 551WU",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Hinweis: Schutzgrad IP44 nur mit Dichtungsflansch 551WU"
+    },
+    "short_article_no": {
+      "value": "HCFP",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "AKN (Artikelkurznummer): HCFP"
+    },
+    "ean_codes": {
+      "value": "4011377114609",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "EAN: 4011377114609"
+    }
+  },
+  "product": {
+    "manufacturer": "company:jung",
+    "model": "Jung LS 981 WW Abdeckrahmen 1-fach alpinweiß LS990",
+    "article_no": "7790532",
+    "ean": "4011377114609",
+    "url": "https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Rahmen"
+        },
+        {
+          "label": "Variante",
+          "value": "1-Fach"
+        },
+        {
+          "label": "Serie",
+          "value": "LS990"
+        },
+        {
+          "label": "Herstellerartikelnummer",
+          "value": "LS981WW"
+        },
+        {
+          "label": "Einbau",
+          "value": "Senkrecht, Waagerecht"
+        },
+        {
+          "label": "Montageart",
+          "value": "Unterputz"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP 44"
+        },
+        {
+          "label": "Farbton",
+          "value": "Alpinweiß"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Innen, Feuchtraum"
+        },
+        {
+          "label": "Hinweis",
+          "value": "Schutzgrad IP44 nur mit Dichtungsflansch 551WU"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "HCFP"
+        },
+        {
+          "label": "EAN",
+          "value": "4011377114609"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "81 mm"
+        },
+        {
+          "label": "Höhe",
+          "value": "81 mm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.28,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Kassenbon 2025-12-23, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 3.28,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-03",
+        "source": "Kassenbon 2026-09-03, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 2×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-7790532_1.jpg",
+    "4011377114609_1.webp"
+  ]
+}

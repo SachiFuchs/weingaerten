@@ -1,0 +1,23 @@
+{
+  "id": "roof-r1",
+  "name": "Steildach Altbestand (alte Ziegel auf Lattung)",
+  "ifc": { "entity": "IfcSlab", "predefined_type": "ROOF" },
+  "category": "roof",
+  "din276": "360",
+  "description": "Altbestand vor Kauf (Mai 2023): alte Dachziegel auf Lattung (ohne Aufsparrendämmung PIR 140 mm und ohne Dampfbremse).",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:clay-tile-rubin",
+      "thickness": 0.02
+    },
+    {
+      "material": "material:softwood-battens",
+      "thickness": 0.03
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

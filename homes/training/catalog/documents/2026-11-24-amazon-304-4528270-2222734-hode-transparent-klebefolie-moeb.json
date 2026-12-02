@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-24-amazon-304-4528270-2222734-hode-transparent-klebefolie-moeb",
+  "name": "Amazon 304-4528270-2222734 – Hode Transparent Klebefolie Möbel Schutzfolie Wa",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2026-11-24",
+  "number": "304-4528270-2222734",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 304-4528270-2222734 vom 2026-11-24 (Gesamtbetrag 8.41 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Hode Transparent Klebefolie Möbel Schutzfolie Wandschutzfolie Buchfolie | 40X300cm Selbstklebende Folie Möbelfolie Buchfolie Spritzschutz Küchenrückwand Tapete Wasserdicht (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 8.41,
+      "total_price": 8.41,
+      "ref": "material:hode-transparent-klebefolie-moebel-schutzfolie-wands-b082vwc25q"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 7.07,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 7.07,
+  "vat_rate": 19.0,
+  "vat_amount": 1.34,
+  "total_gross": 8.41,
+  "currency": "EUR",
+  "pdf": null
+}

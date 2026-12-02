@@ -14,7 +14,8 @@ logger = logging.getLogger(__name__)
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 DEFAULT_IFC_DIR = os.path.join(PROJECT_ROOT, "ifc-versions")
-TRAINING_ROOT = os.path.join(PROJECT_ROOT, "tests", "training_home")
+ORIGINAL_ROOT = os.path.join(PROJECT_ROOT, "homes", "original")
+TRAINING_ROOT = os.path.join(PROJECT_ROOT, "homes", "training")
 SLUG_RE = re.compile(r"[^a-z0-9]+")
 
 
@@ -34,19 +35,54 @@ class IfcVersionStore:
         return self._dir
 
     @staticmethod
-    def describe_home(home: str) -> Dict[str, Any]:
+    def instance_path(home: str) -> str:
+        """Return the path to `house/instance.json` inside `home`."""
+        return os.path.join(os.path.abspath(home), "house", "instance.json")
+
+    @classmethod
+    def read_instance_display_name(cls, home: str) -> str:
+        """Read an optional custom `display_name` from `house/instance.json`."""
+        path = cls.instance_path(home)
+        if not os.path.isfile(path):
+            return ""
+        try:
+            with open(path, "r", encoding="utf-8") as handle:
+                data = json.load(handle)
+            name = data.get("display_name") if isinstance(data, dict) else ""
+            return name.strip() if isinstance(name, str) else ""
+        except Exception:
+            return ""
+
+    @classmethod
+    def write_instance_display_name(cls, home: str, display_name: str) -> None:
+        """Persist or clear the custom `display_name` in `house/instance.json`."""
+        path = cls.instance_path(home)
+        cleaned = display_name.strip()
+        if cleaned:
+            JsonFileWriter.write(path, {"display_name": cleaned})
+        elif os.path.isfile(path):
+            os.remove(path)
+
+    @classmethod
+    def describe_home(cls, home: str) -> Dict[str, Any]:
         """Classify a `WEINGAERTEN_HOME` path as Original, Trainingshaus, or external instance."""
         norm_home = os.path.normcase(os.path.abspath(home))
-        is_original = norm_home == os.path.normcase(os.path.abspath(PROJECT_ROOT))
+        is_original = norm_home == os.path.normcase(os.path.abspath(ORIGINAL_ROOT))
         is_training = norm_home == os.path.normcase(os.path.abspath(TRAINING_ROOT))
         if is_original:
             label = "Original"
+            default_display = "Original"
         elif is_training:
             label = "Trainingshaus"
+            default_display = "Training"
         else:
-            label = "Instanz (%s)" % os.path.basename(os.path.abspath(home))
+            base = os.path.basename(os.path.abspath(home))
+            label = "Instanz (%s)" % base
+            default_display = base
+        display_name = cls.read_instance_display_name(home) or default_display
         return {"home": os.path.abspath(home), "is_original": is_original,
-                "is_training": is_training, "label": label}
+                "is_training": is_training, "label": label,
+                "default_display_name": default_display, "display_name": display_name}
 
     def list_versions(self) -> List[Dict[str, Any]]:
         """Return all stored versions sorted newest first."""

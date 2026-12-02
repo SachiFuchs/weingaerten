@@ -1,0 +1,32 @@
+{
+  "id": "klarstein-glaskeramik-kochfeld-einbau-kochfeld-mit-2-b082pypvmt",
+  "name": "Klarstein Glaskeramik Kochfeld, Einbau-Kochfeld mit 2 Platten, 3000 W Elektro",
+  "category": "Elektro/Elektronik",
+  "description": "Klarstein Glaskeramik Kochfeld, Einbau-Kochfeld mit 2 Platten, 3000 W Elektro Kochfeld zum Kochen, Modernes Glaskeramikkochfeld, Glaskeramik Herdplatte mit 2 Kochfelder, Einbau Kochfeld Keramik",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Klarstein Glaskeramik Kochfeld, Einbau-Kochfeld mit 2 Platten, 3000 W Elektro",
+    "article_no": "B082PYPVMT",
+    "url": "https://www.amazon.de/dp/B082PYPVMT?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 118.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-13",
+        "source": "Auftragsbestätigung 306-8937154-5460317, Pos. 1, je Stk",
+        "document": "document:2025-10-13-amazon-306-8937154-5460317-klarstein-glaskeramik-kochfeld-e"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B082PYPVMT_1.jpg"
+  ]
+}

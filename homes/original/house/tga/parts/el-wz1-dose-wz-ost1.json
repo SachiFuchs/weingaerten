@@ -1,0 +1,21 @@
+{
+  "id": "el-wz1-dose-wz-ost1",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "w-east",
+    "face": "inside"
+  },
+  "u": 8.1,
+  "z": 2.525,
+  "depth": 0.035,
+  "connections": {
+    "left2": "el-wz1-kabel-wz-ost1.b",
+    "right2": "el-wz1-kabel-wz-ost2.a",
+    "bot2": "el-wz1-rohr-mitte-1.a"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Wohnzimmer 1 – Verteilerdose (AP 85 × 85, 3 Abzweigungen) an der Ostwand im Wohnzimmer"
+}

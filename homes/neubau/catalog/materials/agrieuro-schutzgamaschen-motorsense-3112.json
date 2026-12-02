@@ -1,0 +1,31 @@
+{
+  "id": "agrieuro-schutzgamaschen-motorsense-3112",
+  "name": "Schutzgamaschen für Motorsense / Freischneider",
+  "category": "Kunststoff",
+  "description": "Schutzgamaschen für Arbeiten mit Motorsense oder Freischneider (AgriEuro Premium).",
+  "conductivity": null,
+  "values_source": "AgriEuro Bestellung 1958160",
+  "product": {
+    "manufacturer": "company:agrieuro-premium",
+    "model": "Schutzgamaschen für Motorsense, Freischneider",
+    "article_no": "3112",
+    "offers": [
+      {
+        "supplier": "company:agrieuro",
+        "price": 11.11,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-09-23",
+        "source": "AgriEuro Rechnung 28633/2022DE (Bestellung Nr. 1958160 vom 21.09.2022)"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "3112_1.jpg"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "steel-painted-white",
+  "name": "Stahl weiß lackiert (Schmiedeeisen)",
+  "category": "Metall",
+  "description": "Schmiedeeisernes Metallgeländer, weiß lackiert (RAL 9016 verkehrsweiß)",
+  "conductivity": 50,
+  "density": 7850,
+  "fire_class": "A1",
+  "values_source": "Richtwert Stahl (DIN EN ISO 10456)",
+  "appearance": { "color": "#F4F4F0", "roughness": 0.45, "hatch": "none" }
+}

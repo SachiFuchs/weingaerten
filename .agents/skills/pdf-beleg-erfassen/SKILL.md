@@ -93,7 +93,7 @@ Schema: `catalog/schema/document.schema.json`
 
 Nach dem Anlegen aller Dateien immer die Core-Validierung prüfen:
 ```powershell
-python -c "import json, os, sys; sys.path.insert(0, 'code'); os.environ['WEINGAERTEN_HOME'] = os.getcwd(); import weingaerten_core as c; v = json.loads(c.handle(json.dumps({'command': 'VALIDATE'}))); print('OK:', v['ok'], 'Errors:', v['errors'], 'Sum warnings:', [w for w in v['warnings'] if 'Belegsumme' in w['message']])"
+python -c "import json, os, sys; sys.path.insert(0, 'code'); os.environ['WEINGAERTEN_HOME'] = os.path.join(os.getcwd(), 'homes', 'original'); import weingaerten_core as c; v = json.loads(c.handle(json.dumps({'command': 'VALIDATE'}))); print('OK:', v['ok'], 'Errors:', v['errors'], 'Sum warnings:', [w for w in v['warnings'] if 'Belegsumme' in w['message']])"
 ```
 Es dürfen keine Schema-/Referenzfehler (`errors`) und keine `Belegsumme weicht ab`-Warnungen auftreten.
 

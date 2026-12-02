@@ -1,0 +1,25 @@
+{
+  "id": "door-balkon-treppenzimmer",
+  "name": "Balkontür Treppenzimmer 1 (Holz, 2-fach)",
+  "ifc": {
+    "entity": "IfcDoor",
+    "predefined_type": "DOOR"
+  },
+  "description": "Alte Holztür 2-fach verglast (1.05 × 2.1 m), Bestand bei Kauf Mai 2023",
+  "class": "class:window",
+  "opening_capable": true,
+  "params": {
+    "width": 1.05,
+    "height": 2.1,
+    "depth": 0.085,
+    "frame_width": 0.07,
+    "sashes": 1,
+    "opening_1": "tilt_turn_left",
+    "glazing_type": "double",
+    "ug_value": 2.8
+  },
+  "materials": {
+    "frame": "material:spruce-wood",
+    "glazing": "material:glass"
+  }
+}

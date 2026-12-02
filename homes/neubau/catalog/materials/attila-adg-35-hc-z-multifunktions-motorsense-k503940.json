@@ -1,0 +1,70 @@
+{
+  "id": "attila-adg-35-hc-z-multifunktions-motorsense-k503940",
+  "name": "Attila ADG 35 HC-Z Multifunktions-Motorsense (Honda GX 35)",
+  "category": "Metall",
+  "description": "Rückentragbare 4-Takt-Multifunktions-Motorsense Attila ADG 35 HC-Z (Brumar S.r.l.) mit Honda GX 35 Motor, Hochentaster- und Heckenscheren-Aufsatz. Bedienungsanleitung liegt in Dokumente vor.",
+  "conductivity": null,
+  "values_source": "AgriEuro Bestellung 1958160 / Bedienungsanleitung Attila (Brumar S.r.l.)",
+  "properties": {
+    "engine": {
+      "value": "Honda GX 35 (4-Takt)",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/honda-adg-35-hc-ruckentragbare-4-takt-benzinmotorsense-attila-schaft-p-17871.html",
+      "raw": "Motor: Honda GX 35 (4-Takt)"
+    },
+    "attachments": {
+      "value": "Motorsense, Hochentaster, Heckenschere",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/honda-adg-35-hc-ruckentragbare-4-takt-benzinmotorsense-attila-schaft-p-17871.html",
+      "raw": "Aufsätze: Motorsense, Hochentaster, Heckenschere"
+    },
+    "manual": {
+      "value": "Attila ADG 35 HC-Z Multitool (PDF in Dokumente)",
+      "unit": null,
+      "source": "shop:https://www.agrieuro.de/honda-adg-35-hc-ruckentragbare-4-takt-benzinmotorsense-attila-schaft-p-17871.html",
+      "raw": "Bedienungsanleitung: Attila ADG 35 HC-Z Multitool (PDF in Dokumente)"
+    }
+  },
+  "product": {
+    "manufacturer": "company:attila",
+    "model": "ADG 35 HC-Z (Honda GX 35)",
+    "article_no": "K503940",
+    "ean": "8033655489007",
+    "url": "https://www.agrieuro.de/honda-adg-35-hc-ruckentragbare-4-takt-benzinmotorsense-attila-schaft-p-17871.html",
+    "offers": [
+      {
+        "supplier": "company:agrieuro",
+        "price": 568.33,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-09-23",
+        "source": "AgriEuro Rechnung 28633/2022DE (Bestellung Nr. 1958160 vom 21.09.2022)"
+      }
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "Motor",
+          "value": "Honda GX 35 (4-Takt)"
+        },
+        {
+          "label": "Aufsätze",
+          "value": "Motorsense, Hochentaster, Heckenschere"
+        },
+        {
+          "label": "Bedienungsanleitung",
+          "value": "Attila ADG 35 HC-Z Multitool (PDF in Dokumente)"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "k503940_1.png",
+    "k503940_2.jpg"
+  ]
+}

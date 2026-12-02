@@ -1,0 +1,32 @@
+{
+  "id": "philips-hue-white-e27-3er-starter-set-inkl-smart-but-b099ns31kv",
+  "name": "Philips Hue White E27 3er Starter Set inkl. Smart Button und Bridge, 3x1055lm",
+  "category": "Elektro/Elektronik",
+  "description": "Philips Hue White E27 3er Starter Set inkl. Smart Button und Bridge, 3x1055lm, warmweißes Licht, dimmbar, steuerbar via App, kompatibel mit Amazon Alexa (Echo, Echo Dot)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Philips Hue White E27 3er Starter Set inkl. Smart Button und Bridge, 3x1055lm",
+    "article_no": "B099NS31KV",
+    "url": "https://www.amazon.de/dp/B099NS31KV?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 99.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-09-03",
+        "source": "Auftragsbestätigung 304-2386687-5222742, Pos. 1, je Stk",
+        "document": "document:2023-09-03-amazon-304-2386687-5222742-philips-hue-white-e27-3er-starte"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B099NS31KV_1.jpg"
+  ]
+}

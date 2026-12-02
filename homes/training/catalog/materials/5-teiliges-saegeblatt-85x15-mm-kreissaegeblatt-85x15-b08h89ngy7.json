@@ -1,0 +1,32 @@
+{
+  "id": "5-teiliges-saegeblatt-85x15-mm-kreissaegeblatt-85x15-b08h89ngy7",
+  "name": "5-teiliges sägeblatt 85x15 mm kreissägeblatt 85x15 mm topstools sägeblatt",
+  "category": "Metall",
+  "description": "5-teiliges sägeblatt 85x15 mm kreissägeblatt 85x15 mm topstools sägeblatt Hartmetall-Kreissägeblatt, 24 Zähnen TCT, 36 Zähne Kunststoff, 80 Zähne HSS, Diamant, Harz, 85 mm Innendurchmesser 15 mm",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "5-teiliges sägeblatt 85x15 mm kreissägeblatt 85x15 mm topstools sägeblatt",
+    "article_no": "B08H89NGY7",
+    "url": "https://www.amazon.de/dp/B08H89NGY7?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 16.15,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-09-21",
+        "source": "Auftragsbestätigung 302-3251200-3520323, Pos. 1, je Stk",
+        "document": "document:2025-09-21-amazon-302-3251200-3520323-5-teiliges-saegeblatt-85x15-mm-k"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B08H89NGY7_1.jpg"
+  ]
+}

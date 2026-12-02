@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-tiefe-inspiration",
+  "name": "Fesche Wand – tiefe Inspiration (kühles grau)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton tiefe Inspiration (kühles grau)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-tiefe-inspiration.jpg"
+  ],
+  "appearance": {
+    "color": "#949A9E",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-tiefe-inspiration.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "tiefe Inspiration (kühles grau)",
+    "article_no": "3000207",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643117253"
+  }
+}

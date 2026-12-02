@@ -1,0 +1,430 @@
+{
+  "id": "sicherungskasten-aufputz-500x600x150",
+  "name": "Sicherungskasten Aufputz 500 x 600 x 150 mm",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "surface",
+    "box_function": "junction",
+    "size": "500 × 600 × 150 mm"
+  },
+  "estimated": true,
+  "note": "Unterverteilung / Sicherungskasten im Keller als Quader (B 50 cm × H 60 cm × T 15 cm), alle Zuleitungen von oben: 1× NYY-J 5×6,0 mm² (Eingang), 4× NYM-J 5×2,5 mm², 12× NYM-J 3×1,5/2,5 mm²",
+  "connection": {
+    "line": "power",
+    "mounting": "surface",
+    "box_function": "junction"
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Verteiler",
+    "shape": "box",
+    "size": [
+      0.5,
+      0.6,
+      0.15
+    ],
+    "ports": [
+      {
+        "id": "nyy1",
+        "pos": [
+          -0.22,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 25,
+        "gender": "any",
+        "cores": [
+          5
+        ],
+        "cable_types": [
+          "NYY-J"
+        ],
+        "cross_section": 6.0
+      },
+      {
+        "id": "nym51",
+        "pos": [
+          -0.1925,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          5
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 2.5
+      },
+      {
+        "id": "nym52",
+        "pos": [
+          -0.165,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          5
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 2.5
+      },
+      {
+        "id": "nym53",
+        "pos": [
+          -0.1375,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          5
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 2.5
+      },
+      {
+        "id": "nym54",
+        "pos": [
+          -0.11,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          5
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 2.5
+      },
+      {
+        "id": "nym301",
+        "pos": [
+          -0.0825,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "nym302",
+        "pos": [
+          -0.055,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "nym303",
+        "pos": [
+          -0.0275,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym304",
+        "pos": [
+          0.0,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym305",
+        "pos": [
+          0.0275,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym306",
+        "pos": [
+          0.055,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym307",
+        "pos": [
+          0.0825,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym308",
+        "pos": [
+          0.11,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym309",
+        "pos": [
+          0.1375,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym310",
+        "pos": [
+          0.165,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym311",
+        "pos": [
+          0.1925,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      },
+      {
+        "id": "nym312",
+        "pos": [
+          0.22,
+          0.3,
+          -0.075
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "cross_section": 1.5
+      }
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ],
+    "estimated": true
+  }
+}

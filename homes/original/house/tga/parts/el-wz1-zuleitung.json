@@ -1,0 +1,63 @@
+{
+  "id": "el-wz1-zuleitung",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.1325,
+    5.005,
+    -0.58
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.6075,
+      0.0,
+      0.31
+    ],
+    [
+      0.6075,
+      0.175,
+      0.31
+    ],
+    [
+      0.6075,
+      0.175,
+      3.105
+    ],
+    [
+      0.642,
+      0.175,
+      3.105
+    ],
+    [
+      0.642,
+      1.3725,
+      3.105
+    ]
+  ],
+  "connections": {
+    "a": "el-sicherungskasten-kg.nym301",
+    "b": "el-wz1-dose-kammer.left2"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Zuleitung NYM-J 3×2,5 mm² vom Sicherungskasten Keller durch den Schacht in die Küche, oben im Schachteck durch die Wand in die Kammer bis zur 1. Verteilerdose"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "debflex-718385-box-gehaeuse-trockenbauwand-stopair-2-b00gwpg6og",
+  "name": "Debflex 718385 Box Gehäuse Trockenbauwand stopair 2 Positionen, Durchmesser",
+  "category": "Elektro/Elektronik",
+  "description": "Debflex 718385 Box Gehäuse Trockenbauwand stopair 2 Positionen, Durchmesser 67/Tiefe 40, grau/blau, 2-Wege, 71 mm Stichmaß",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Debflex 718385 Box Gehäuse Trockenbauwand stopair 2 Positionen, Durchmesser",
+    "article_no": "B00GWPG6OG",
+    "url": "https://www.amazon.de/dp/B00GWPG6OG?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 8.05,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-29",
+        "source": "Auftragsbestätigung 028-6453093-3817108, Pos. 1, je Stk",
+        "document": "document:2026-08-29-amazon-028-6453093-3817108-debflex-718385-box-gehaeuse-troc"
+      },
+      {
+        "supplier": "company:amazon",
+        "price": 5.72,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-21",
+        "source": "Auftragsbestätigung 302-8911103-4337162, Pos. 1, je Stk",
+        "document": "document:2025-12-21-amazon-302-8911103-4337162-debflex-718385-box-gehaeuse-troc"
+      },
+      {
+        "supplier": "company:amazon",
+        "price": 5.72,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-14",
+        "source": "Auftragsbestätigung 302-6647610-1377904, Pos. 1, je Stk",
+        "document": "document:2025-12-14-amazon-302-6647610-1377904-debflex-718385-box-gehaeuse-troc"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B00GWPG6OG_1.jpg"
+  ]
+}

@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 
 
 class StoreyChangeCheck:
-    """Shared "compute a copy, compare the errors, then write" step of the opening, wall, room and shaft editors."""
+    """Shared "compute a copy, compare the errors, then write" step of the opening, wall and room editors."""
 
     def __init__(self, cache: ModelCache) -> None:
         """Args:
@@ -36,7 +36,7 @@ class StoreyChangeCheck:
         return self._compare(model, changed)
 
     def new_house_errors(self, model: Dict[str, Any], house: Dict[str, Any]) -> tuple:
-        """Like `new_errors`, for a changed `house.json` (e.g. its shafts)."""
+        """Like `new_errors`, for a changed `house.json`."""
         changed = ModelLoader(self._cache.home()).load()
         changed["house"] = house
         return self._compare(model, changed)

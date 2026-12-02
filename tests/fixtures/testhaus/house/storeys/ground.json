@@ -8,14 +8,39 @@
       "id": "c-eg",
       "name": "Decke EG",
       "assembly": "assembly:ceiling-lining-cl1",
-      "outline": [ [0.328, 0.328], [5.672, 0.328], [5.672, 7.672], [0.328, 7.672] ],
+      "outline": [
+        [
+          0.328,
+          0.328
+        ],
+        [
+          5.672,
+          0.328
+        ],
+        [
+          5.672,
+          7.672
+        ],
+        [
+          0.328,
+          7.672
+        ]
+      ],
       "joists": {
         "material": "material:spruce-wood",
         "width": 0.12,
         "height": 0.18,
         "spacing": 0.8,
         "direction": "west_east"
-      }
+      },
+      "cutouts": [
+        [
+          5.3,
+          0.328,
+          0.372,
+          0.372
+        ]
+      ]
     }
   ],
   "walls": [
@@ -23,8 +48,14 @@
       "id": "w-north",
       "name": "Außenwand Nord",
       "assembly": "assembly:exterior-wall-ew1",
-      "start": [0, 0],
-      "end": [6, 0],
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        6,
+        0
+      ],
       "reference": "outside_face",
       "outside": "left",
       "openings": [
@@ -43,8 +74,14 @@
       "id": "w-east",
       "name": "Außenwand Ost",
       "assembly": "assembly:exterior-wall-ew1",
-      "start": [6, 0],
-      "end": [6, 8],
+      "start": [
+        6,
+        0
+      ],
+      "end": [
+        6,
+        8
+      ],
       "reference": "outside_face",
       "outside": "left",
       "openings": [
@@ -63,8 +100,14 @@
       "id": "w-south",
       "name": "Außenwand Süd",
       "assembly": "assembly:exterior-wall-ew1",
-      "start": [6, 8],
-      "end": [0, 8],
+      "start": [
+        6,
+        8
+      ],
+      "end": [
+        0,
+        8
+      ],
       "reference": "outside_face",
       "outside": "left",
       "openings": [
@@ -83,8 +126,14 @@
       "id": "w-west",
       "name": "Außenwand West",
       "assembly": "assembly:exterior-wall-ew1",
-      "start": [0, 8],
-      "end": [0, 0],
+      "start": [
+        0,
+        8
+      ],
+      "end": [
+        0,
+        0
+      ],
       "reference": "outside_face",
       "outside": "left",
       "openings": [
@@ -103,8 +152,14 @@
       "id": "iw-mitte",
       "name": "Innenwand Mitte",
       "assembly": "assembly:interior-wall-iw1",
-      "start": [0.328, 4.0],
-      "end": [5.672, 4.0],
+      "start": [
+        0.328,
+        4.0
+      ],
+      "end": [
+        5.672,
+        4.0
+      ],
       "reference": "center",
       "openings": [
         {
@@ -122,8 +177,14 @@
       "id": "iw-kammer",
       "name": "Innenwand Kammer West",
       "assembly": "assembly:interior-wall-iw1",
-      "start": [4.5, 4.0],
-      "end": [4.5, 6.0],
+      "start": [
+        4.5,
+        4.0
+      ],
+      "end": [
+        4.5,
+        6.0
+      ],
       "reference": "center",
       "openings": []
     },
@@ -131,8 +192,14 @@
       "id": "iw-kammer-sued",
       "name": "Innenwand Kammer Süd",
       "assembly": "assembly:interior-wall-iw1",
-      "start": [4.5, 6.0],
-      "end": [5.672, 6.0],
+      "start": [
+        4.5,
+        6.0
+      ],
+      "end": [
+        5.672,
+        6.0
+      ],
       "reference": "center",
       "openings": []
     }
@@ -143,9 +210,32 @@
       "number": "0.01",
       "name": "Raum Nord",
       "usage": "NUF1",
-      "polygon": [ [0.328, 0.328], [5.672, 0.328], [5.672, 3.94], [0.328, 3.94] ],
+      "polygon": [
+        [
+          0.328,
+          0.328
+        ],
+        [
+          5.672,
+          0.328
+        ],
+        [
+          5.672,
+          3.94
+        ],
+        [
+          0.328,
+          3.94
+        ]
+      ],
       "coverings": [
-        { "id": "bel-nord", "surface": "floor", "assembly": "assembly:covering-parkett-eiche", "area": "room", "name": "Parkett Nord" }
+        {
+          "id": "bel-nord",
+          "surface": "floor",
+          "assembly": "assembly:covering-parkett-eiche",
+          "area": "room",
+          "name": "Parkett Nord"
+        }
       ]
     },
     {
@@ -153,16 +243,64 @@
       "number": "0.02",
       "name": "Raum Süd (L)",
       "usage": "NUF1",
-      "polygon": [ [0.328, 4.06], [4.44, 4.06], [4.44, 6.06], [5.672, 6.06], [5.672, 7.672], [0.328, 7.672] ]
+      "polygon": [
+        [
+          0.328,
+          4.06
+        ],
+        [
+          4.44,
+          4.06
+        ],
+        [
+          4.44,
+          6.06
+        ],
+        [
+          5.672,
+          6.06
+        ],
+        [
+          5.672,
+          7.672
+        ],
+        [
+          0.328,
+          7.672
+        ]
+      ]
     },
     {
       "id": "room-kammer",
       "number": "0.03",
       "name": "Kammer",
       "usage": "NUF4",
-      "polygon": [ [4.56, 4.06], [5.672, 4.06], [5.672, 5.94], [4.56, 5.94] ],
+      "polygon": [
+        [
+          4.56,
+          4.06
+        ],
+        [
+          5.672,
+          4.06
+        ],
+        [
+          5.672,
+          5.94
+        ],
+        [
+          4.56,
+          5.94
+        ]
+      ],
       "coverings": [
-        { "id": "bel-kammer", "surface": "floor", "assembly": "assembly:covering-fliese-boden", "area": "room", "name": "Fliese Kammer" }
+        {
+          "id": "bel-kammer",
+          "surface": "floor",
+          "assembly": "assembly:covering-fliese-boden",
+          "area": "room",
+          "name": "Fliese Kammer"
+        }
       ]
     }
   ]

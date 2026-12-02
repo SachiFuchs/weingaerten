@@ -1,0 +1,31 @@
+{
+  "id": "voss-12m-frostschutz-heizkabel-heizleitung-frostschu-b009oysola",
+  "name": "VOSS 12m Frostschutz Heizkabel Heizleitung Frostschutzkabel Rohrbegleitheizung",
+  "category": "Elektro/Elektronik",
+  "description": "VOSS 12m Frostschutz Heizkabel Heizleitung Frostschutzkabel Rohrbegleitheizung",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "VOSS 12m Frostschutz Heizkabel Heizleitung Frostschutzkabel Rohrbegleitheizung",
+    "article_no": "B009OYSOLA",
+    "url": "https://www.amazon.de/dp/B009OYSOLA?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 44.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-12-01",
+        "source": "Auftragsbestätigung 303-1690952-3453100, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B009OYSOLA_1.jpg"
+  ]
+}

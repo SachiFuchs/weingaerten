@@ -1,0 +1,31 @@
+{
+  "id": "philips-hue-white-color-ambiance-e27-led-lampen-2-er-b099nrdql4",
+  "name": "Philips Hue White & Color Ambiance E27 LED Lampen 2-er Pack (806 lm), dimmbare",
+  "category": "Elektro/Elektronik",
+  "description": "Philips Hue White & Color Ambiance E27 LED Lampen 2-er Pack (806 lm), dimmbare LED Leuchtmittel für das Hue Lichtsystem mit 16 Mio. Farben, smarte Lichtsteuerung über Sprache und App",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Philips Hue White & Color Ambiance E27 LED Lampen 2-er Pack (806 lm), dimmbare",
+    "article_no": "B099NRDQL4",
+    "url": "https://www.amazon.de/dp/B099NRDQL4?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 71.12,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-06-17",
+        "source": "Auftragsbestätigung 306-6739152-2101111, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B099NRDQL4_1.jpg"
+  ]
+}

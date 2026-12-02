@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-cremige-vanille",
+  "name": "Fesche Wand – cremige Vanille (creme-weiß)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton cremige Vanille (creme-weiß)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-cremige-vanille.jpg"
+  ],
+  "appearance": {
+    "color": "#F0ECE0",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-cremige-vanille.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "cremige Vanille (creme-weiß)",
+    "article_no": "3000123",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641675461"
+  }
+}

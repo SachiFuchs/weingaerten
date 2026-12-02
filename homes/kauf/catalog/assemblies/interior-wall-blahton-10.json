@@ -1,0 +1,35 @@
+{
+  "id": "interior-wall-blahton-10",
+  "name": "Abseitenwand Blähton 10 cm, verputzt",
+  "ifc": { "entity": "IfcWall", "predefined_type": "STANDARD" },
+  "category": "interior_wall",
+  "din276": "340",
+  "description": "Abseitenwand im Schlafzimmer DG aus 10 cm Blähton, beidseitig verputzt und weiß gestrichen",
+  "layer_order": "left_right",
+  "layers": [
+    {
+      "material": "material:interior-paint-white",
+      "thickness": 0.002
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    },
+    {
+      "material": "material:blahton-block",
+      "thickness": 0.10
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    },
+    {
+      "material": "material:interior-paint-white",
+      "thickness": 0.002
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-09-27-glaswerk-westfalen-1521576-duschkabine-josefine",
+  "name": "Glaswerk Westfalen 1521576 – Duschkabine Josefine",
+  "doc_type": "invoice",
+  "supplier": "company:glaswerk-westfalen",
+  "date": "2026-09-27",
+  "number": "1521576",
+  "customer_number": "28971",
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "project": "Rechnungsadresse: Sachindra Suri, Blumenauer Strasse 20, 80689 München (Auftragsnr. GW58-21254GW580-, Zahlung ADEO Pay vom 28.09.2026, Lieferdatum 03.10.2026)",
+  "description": "Rechnung der BuyLando GmbH – Glaswerk Westfalen (Hagen) vom 27.09.2026 über eine Eck-Duschkabine Josefine 90x75x195 cm (Klarglas, Eckeinstieg, Art.-Nr. BL-407-9075) inklusive Versand per GEL (Sendungsnr. 5826628834, 0,00 €). Beglichen am 28.09.2026 per ADEO Pay (469,00 € brutto).",
+  "prices_are_net": true,
+  "items": [
+    {
+      "position": "1",
+      "description": "BL-407-9075 Glaswerk Westfalen - Josefine 90x75x195cm Eck Duschkabine klar Eckeinstieg",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 394.12,
+      "total_price": 394.12,
+      "ref": "material:glaswerk-westfalen-josefine-duschkabine-90x75x195"
+    },
+    {
+      "position": "2",
+      "description": "GEL 5826628834",
+      "quantity": 1,
+      "unit": "Stk",
+      "unit_price": 0.0,
+      "total_price": 0.0
+    }
+  ],
+  "subtotal_net": 394.12,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 394.12,
+  "vat_rate": 19,
+  "vat_amount": 74.88,
+  "total_gross": 469.0,
+  "currency": "EUR",
+  "pdf": null
+}

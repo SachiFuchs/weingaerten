@@ -1,0 +1,24 @@
+{
+  "id": "roof-gutter-bracket",
+  "name": "Rinnenhalter kupferummantelt 28er",
+  "ifc": {
+    "entity": "IfcDiscreteAccessory",
+    "predefined_type": "BRACKET"
+  },
+  "description": "Schuck Dach RE 17.07.2023, Pos. 06.02: 35 Stk à 8,50 € = 297,50 €",
+  "class": "class:roof-part",
+  "opening_capable": false,
+  "params": {
+    "width": 0.4,
+    "height": 0.03,
+    "depth": 0.03,
+    "quantity": 35,
+    "unit": "pcs"
+  },
+  "materials": {
+    "main": "material:copper-sheet"
+  },
+  "product": {
+    "offers": []
+  }
+}

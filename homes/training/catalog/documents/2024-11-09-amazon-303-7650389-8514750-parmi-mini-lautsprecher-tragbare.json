@@ -1,0 +1,34 @@
+{
+  "id": "2024-11-09-amazon-303-7650389-8514750-parmi-mini-lautsprecher-tragbare",
+  "name": "Amazon 303-7650389-8514750 – PARMI Mini Lautsprecher Tragbarer Wiederaufladba",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2024-11-09",
+  "number": "303-7650389-8514750",
+  "customer_number": null,
+  "category": "anschluss-elektrik-strom",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 303-7650389-8514750 vom 2024-11-09 (Gesamtbetrag 4.28 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "PARMI Mini Lautsprecher Tragbarer Wiederaufladbarer Lautsprecher mit Aux Eingang Kabel Gebundener 3,5 Mm KopfhöRer Anschluss (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.28,
+      "total_price": 4.28,
+      "ref": "material:parmi-mini-lautsprecher-tragbarer-wiederaufladbarer-b0d5v7kkvq"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 3.6,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 3.6,
+  "vat_rate": 19.0,
+  "vat_amount": 0.68,
+  "total_gross": 4.28,
+  "currency": "EUR",
+  "pdf": null
+}

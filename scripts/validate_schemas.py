@@ -5,7 +5,7 @@ import sys
 
 import jsonschema
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "homes" / "original"
 SCHEMA = ROOT / "catalog" / "schema"
 
 MAP = {

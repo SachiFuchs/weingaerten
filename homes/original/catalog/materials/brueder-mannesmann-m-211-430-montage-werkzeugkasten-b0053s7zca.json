@@ -1,0 +1,32 @@
+{
+  "id": "brueder-mannesmann-m-211-430-montage-werkzeugkasten-b0053s7zca",
+  "name": "Brüder Mannesmann M 211-430 Montage Werkzeugkasten",
+  "category": "Metall",
+  "description": "Brüder Mannesmann M 211-430 Montage Werkzeugkasten",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Brüder Mannesmann M 211-430 Montage Werkzeugkasten",
+    "article_no": "B0053S7ZCA",
+    "url": "https://www.amazon.de/dp/B0053S7ZCA?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 37.07,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-04-23",
+        "source": "Auftragsbestätigung 304-5691656-3221947, Pos. 1, je Stk",
+        "document": "document:2023-04-23-amazon-304-5691656-3221947-brueder-mannesmann-m-211-430-mon"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0053S7ZCA_1.jpg"
+  ]
+}

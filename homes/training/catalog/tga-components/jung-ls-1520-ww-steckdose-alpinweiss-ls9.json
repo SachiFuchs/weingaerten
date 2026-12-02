@@ -1,0 +1,221 @@
+{
+  "id": "jung-ls-1520-ww-steckdose-alpinweiss-ls9",
+  "name": "Jung LS 1520 WW Steckdose alpinweiß LS990/LS-Design",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "terminal_type": "socket",
+    "mounting": "flush"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-5628540_jung-ls-1520-ww-steckdose-alpinweiss-ls9"
+  ],
+  "properties": {
+    "series": {
+      "value": "LS990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Serie: LS990"
+    },
+    "manufacturer_article_no": {
+      "value": "LS1520WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Herstellerartikelnummer: LS1520WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 20",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Schutzart: IP 20"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "width": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Breite: 70 mm"
+    },
+    "height": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Höhe: 70 mm"
+    },
+    "depth": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Tiefe: 40 mm"
+    },
+    "article_type": {
+      "value": "Steckdose",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Artikeltyp: Steckdose"
+    },
+    "equipment": {
+      "value": "Steckanschluß, 1-polig",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Ausstattung: Steckanschluß, 1-polig"
+    },
+    "ral_colour": {
+      "value": "9010 Reinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Entspricht RAL-Farbton: 9010 Reinweiß"
+    },
+    "disposal_notes": {
+      "value": "Bitte beachte die Hinweise zur Entsorgung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "Hinweis zur Entsorgung: Bitte beachte die Hinweise zur Entsorgung"
+    },
+    "short_article_no": {
+      "value": "NTX8",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "AKN (Artikelkurznummer): NTX8"
+    },
+    "ean_codes": {
+      "value": "4011377062917",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+      "raw": "EAN: 4011377062917"
+    }
+  },
+  "product": {
+    "manufacturer": "company:jung",
+    "model": "Jung LS 1520 WW Steckdose alpinweiß LS990/LS-Design",
+    "article_no": "5628540",
+    "ean": "4011377062917",
+    "url": "https://www.hornbach.de/p/jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-design/5628540/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Steckdose"
+        },
+        {
+          "label": "Ausstattung",
+          "value": "Steckanschluß, 1-polig"
+        },
+        {
+          "label": "Serie",
+          "value": "LS990"
+        },
+        {
+          "label": "Herstellerartikelnummer",
+          "value": "LS1520WW"
+        },
+        {
+          "label": "Montageart",
+          "value": "Unterputz"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP 20"
+        },
+        {
+          "label": "Entspricht RAL-Farbton",
+          "value": "9010 Reinweiß"
+        },
+        {
+          "label": "Farbton",
+          "value": "Alpinweiß"
+        },
+        {
+          "label": "Nennspannung",
+          "value": "220 V - 250 V"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Innen"
+        },
+        {
+          "label": "Hinweis zur Entsorgung",
+          "value": "Bitte beachte die Hinweise zur Entsorgung"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "NTX8"
+        },
+        {
+          "label": "EAN",
+          "value": "4011377062917"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "70 mm"
+        },
+        {
+          "label": "Höhe",
+          "value": "70 mm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "40 mm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Kassenbon 2025-12-23, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 5×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-05",
+        "source": "Kassenbon 2026-01-05, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 5×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-17",
+        "source": "Kassenbon 2026-08-17, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-5628540_1.jpg"
+  ],
+  "connection": {
+    "line": "power",
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ]
+  }
+}

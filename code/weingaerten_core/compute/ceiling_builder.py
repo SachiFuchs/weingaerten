@@ -14,15 +14,13 @@ logger = logging.getLogger(__name__)
 class CeilingBuilder:
     """Builds the `ceilings` answer of a storey."""
 
-    def __init__(self, model: Dict[str, Any], issues: IssueLog, shaft_rects: List[List[float]]) -> None:
+    def __init__(self, model: Dict[str, Any], issues: IssueLog) -> None:
         """Args:
             model: the loaded model (assemblies, materials).
             issues: receives ceiling errors and warnings.
-            shaft_rects: rects of the shafts that open the ceilings of this storey (`ShaftBuilder`).
         """
         self._model = model
         self._issues = issues
-        self._shaft_rects = shaft_rects
 
     def build(self, storey_ref: str, storey: Dict[str, Any], z0: float, height: float,
               ring: Optional[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -67,17 +65,38 @@ class CeilingBuilder:
         else:
             polygon = [tuple(map(float, p)) for p in outline]
         polygon = Polygon.counter_clockwise(polygon)
-        # a shaft opens the ceiling: its layers lose the cut area, the joists stay (warning by the shaft)
-        shaft_area = OrthoPolygon.polygon_overlap(polygon, self._shaft_rects)
-        area = abs(Polygon.signed_area(polygon)) - shaft_area
+        cutouts, cutout_rects = self._cutouts(where, ceiling)
+        # slab cutouts (IfcOpeningElement via IfcRelVoidsElement) subtract their clipped area from the ceiling layers
+        cutout_area = sum(abs(Polygon.signed_area(Polygon.clip(polygon, c))) for c in cutouts)
+        area = abs(Polygon.signed_area(polygon)) - cutout_area
         # the ceiling level is the top of the assembly and the underside of the joists
         level = z0 + float(ceiling["z"] if JsonValues.is_number(ceiling.get("z")) else height)
-        return {"id": ceiling.get("id"), "name": ceiling.get("name"), "assembly": assembly_ref,
-                "polygon": [list(p) for p in polygon], "area": area, "shaft_area": shaft_area,
-                "z_bottom": level - info["thickness"],
-                "z_top": level, "thickness": info["thickness"],
-                "layers": self._layers(assembly, info, level, area),
-                "joists": self._joists(where, ceiling.get("joists"), polygon, level)}
+        joists = self._joists(where, ceiling.get("joists"), polygon, level)
+        if joists and cutout_rects:
+            if any(OrthoPolygon.polygon_overlap([tuple(p) for p in b["polygon"]], cutout_rects) > 1e-6
+                   for b in joists["beams"]):
+                self._issues.warning(where, "Deckenbalken in Aussparung – Wechsel nötig")
+        result = {"id": ceiling.get("id"), "name": ceiling.get("name"), "assembly": assembly_ref,
+                  "polygon": [list(p) for p in polygon], "area": area, "cutout_area": cutout_area,
+                  "z_bottom": level - info["thickness"],
+                  "z_top": level, "thickness": info["thickness"],
+                  "layers": self._layers(assembly, info, level, area),
+                  "joists": joists}
+        if cutouts:
+            result["cutouts"] = [[list(p) for p in c] for c in cutouts]
+        return result
+
+    def _cutouts(self, where: str, ceiling: Dict[str, Any]) -> tuple:
+        polygons, rects = [], []
+        for index, rect in enumerate(ceiling.get("cutouts") or []):
+            if not (isinstance(rect, list) and len(rect) == 4 and all(JsonValues.is_number(v) for v in rect)
+                    and rect[2] > 0 and rect[3] > 0):
+                self._issues.error("%s.cutouts.%d" % (where, index), "Aussparung ungültig")
+                continue
+            x, y, w, h = map(float, rect)
+            polygons.append(Polygon.counter_clockwise([(x, y), (x + w, y), (x + w, y + h), (x, y + h)]))
+            rects.append([x, y, w, h])
+        return polygons, rects
 
     def _layers(self, assembly: Dict[str, Any], info: Dict[str, Any], level: float, area: float) -> List[Dict[str, Any]]:
         layers = []

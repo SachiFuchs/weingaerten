@@ -1,0 +1,144 @@
+{
+  "id": "landhausdiele-eiche-primitivo",
+  "name": "Landhausdiele Eiche Primitivo, Naturöl",
+  "category": "Belag",
+  "description": "1-Stab Landhausdiele Eiche Primitivo, Sortierung rustikal, handgehobelt, Oberfläche Naturöl, 14 × 190 × 1900 mm, Verlegesystem Woodloc 2G.",
+  "conductivity": null,
+  "values_source": "aus Beleg und Holz Metzger Shop; Wärmeleitfähigkeit offen",
+  "properties": {
+    "length": {
+      "value": 1.9,
+      "unit": "m",
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Länge: 1900 mm"
+    },
+    "width": {
+      "value": 0.19,
+      "unit": "m",
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Breite: 190 mm"
+    },
+    "thickness": {
+      "value": 0.014,
+      "unit": "m",
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Stärke: 14,0 mm"
+    },
+    "quality": {
+      "value": "rustikal, handgehobelt",
+      "unit": null,
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Sortierung: rustikal, handgehobelt"
+    },
+    "surface": {
+      "value": "Naturöl",
+      "unit": null,
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Oberfläche: Naturöl"
+    },
+    "laying_system": {
+      "value": "Woodloc 2G",
+      "unit": null,
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Verlegesystem: Woodloc 2G"
+    },
+    "pack_content": {
+      "value": "2,888 m² (8 Dielen)",
+      "unit": null,
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Paketinhalt: 2,888 m² (8 Dielen)"
+    },
+    "supplier_article_no": {
+      "value": "141070185",
+      "unit": null,
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Lieferanten-Artikel-Nummer: 141070185"
+    },
+    "customs_tariff_no": {
+      "value": "44187500",
+      "unit": null,
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Zolltarifnummer: 44187500"
+    },
+    "weight_per_area": {
+      "value": 7.78,
+      "unit": "kg/m²",
+      "source": "shop:https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+      "raw": "Totalgewicht per Qm: 7,78 Kg"
+    }
+  },
+  "product": {
+    "model": "Landhausdiele Eiche Primitivo 1-Stab, Naturöl",
+    "article_no": "650006",
+    "url": "https://shop.holz-metzger.de/de/boden/parkett/fertigparkett-lhd/landhausdiele-eiche-primitivo-1-stab-product-7275079993838876956.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Sortierung",
+          "value": "rustikal, handgehobelt"
+        },
+        {
+          "label": "Oberfläche",
+          "value": "Naturöl"
+        },
+        {
+          "label": "Verlegesystem",
+          "value": "Woodloc 2G"
+        },
+        {
+          "label": "Paketinhalt",
+          "value": "2,888 m² (8 Dielen)"
+        },
+        {
+          "label": "Lieferanten-Artikel-Nummer",
+          "value": "141070185"
+        },
+        {
+          "label": "Zolltarifnummer",
+          "value": "44187500"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Länge",
+          "value": "1900 mm"
+        },
+        {
+          "label": "Breite",
+          "value": "190 mm"
+        },
+        {
+          "label": "Stärke",
+          "value": "14,0 mm"
+        },
+        {
+          "label": "Totalgewicht per Qm",
+          "value": "7,78 Kg"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:holz-metzger",
+        "price": 41.9,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2026-01-23",
+        "source": "Angebot 2048550, Pos. 1, je m²"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#9A7650",
+    "roughness": 0.6,
+    "hatch": "wood",
+    "texture": {
+      "photo": "650006-eiche-primitivo.jpg",
+      "width": 1.43,
+      "height": 2.02
+    }
+  },
+  "photos": [
+    "650006-eiche-primitivo.jpg"
+  ]
+}

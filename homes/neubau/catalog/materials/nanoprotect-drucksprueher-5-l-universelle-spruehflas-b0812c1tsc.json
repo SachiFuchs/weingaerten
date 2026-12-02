@@ -1,0 +1,31 @@
+{
+  "id": "nanoprotect-drucksprueher-5-l-universelle-spruehflas-b0812c1tsc",
+  "name": "Nanoprotect Drucksprüher 5 L | Universelle Sprühflasche für Essigsäure, Wasser",
+  "category": "Kunststoff",
+  "description": "Nanoprotect Drucksprüher 5 L | Universelle Sprühflasche für Essigsäure, Wasser, Dünger und mehr | Mit Schlauch, Tragegurt und Verstellbarer Düse aus Kunststoff | Pumpsprüher",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Nanoprotect Drucksprüher 5 L | Universelle Sprühflasche für Essigsäure, Wasser",
+    "article_no": "B0812C1TSC",
+    "url": "https://www.amazon.de/dp/B0812C1TSC?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 14.7,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-31",
+        "source": "Auftragsbestätigung 304-1755351-6473122, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0812C1TSC_1.jpg"
+  ]
+}

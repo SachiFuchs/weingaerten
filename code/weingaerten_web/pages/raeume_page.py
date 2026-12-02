@@ -1,4 +1,4 @@
-"""Page /raeume: rooms with number, usage and height, floor and wall coverings and shafts (`raum.js`)."""
+"""Page /raeume: rooms with number, usage and height, floor and wall coverings (`raum.js`)."""
 import logging
 from typing import Optional
 
@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 TITLE, URL = "Räume", "/raeume"
 # element types the covering forms need (assemblies of category covering and their materials)
 EMBEDDED_TYPES = ("material", "assembly")
-TABS = (("floor", "Bodenbeläge"), ("wall", "Wandbeläge"), ("shaft", "Schächte"), ("furniture", "Möblierung"))
+TABS = (("floor", "Bodenbeläge"), ("wall", "Wandbeläge"), ("furniture", "Möblierung"))
 
 
 class RaeumePage:
@@ -38,8 +38,8 @@ class RaeumePage:
                        % (key, ' disabled title="später"' if key == "furniture" else "", label) for key, label in TABS)
         assets = context.assets
         # same master-detail frame as the wall page (katgrid/katside/katsplit/katmain, KatLayout splitter)
-        body = ['<h1>Räume</h1><p class="sub">Raumdaten, Bodenbeläge (ganzer Raum oder Teilflächen), Wandbeläge '
-                '(Fliesenspiegel, Sockelleiste) und Schächte – Maße in cm; die Raumform wird im Grundriss bearbeitet</p>',
+        body = ['<h1>Räume</h1><p class="sub">Raumdaten, Bodenbeläge (ganzer Raum oder Teilflächen) und Wandbeläge '
+                '(Fliesenspiegel, Sockelleiste) – Maße in cm; die Raumform wird im Grundriss bearbeitet</p>',
                 '<div id="katgrid"><div id="katside"><div id="kattool">'
                 '<label>Geschoss <select id="rfloor"></select></label>'
                 '<input id="rsearch" type="search" placeholder="Suchen …" style="padding:5px 8px;flex:1;min-width:100px">'

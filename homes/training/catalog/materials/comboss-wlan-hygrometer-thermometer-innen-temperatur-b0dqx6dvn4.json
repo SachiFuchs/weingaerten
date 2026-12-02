@@ -1,0 +1,32 @@
+{
+  "id": "comboss-wlan-hygrometer-thermometer-innen-temperatur-b0dqx6dvn4",
+  "name": "Comboss WLAN Hygrometer Thermometer Innen, Temperaturs- und Feuchtigkeitssensor",
+  "category": "Elektro/Elektronik",
+  "description": "Comboss WLAN Hygrometer Thermometer Innen, Temperaturs- und Feuchtigkeitssensor mit Benachrichtigungsalarm für Remote-Applikationen, kostenloser Datenexport, kompatibel mit Alexa (2 Stück)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Comboss WLAN Hygrometer Thermometer Innen, Temperaturs- und Feuchtigkeitssensor",
+    "article_no": "B0DQX6DVN4",
+    "url": "https://www.amazon.de/dp/B0DQX6DVN4?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 23.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-11",
+        "source": "Auftragsbestätigung 302-6763419-2097117, Pos. 1, je Stk",
+        "document": "document:2025-12-11-amazon-302-6763419-2097117-comboss-wlan-hygrometer-thermome"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0DQX6DVN4_1.jpg"
+  ]
+}

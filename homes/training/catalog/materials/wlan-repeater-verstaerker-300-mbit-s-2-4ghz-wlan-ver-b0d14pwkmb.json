@@ -1,0 +1,32 @@
+{
+  "id": "wlan-repeater-verstaerker-300-mbit-s-2-4ghz-wlan-ver-b0d14pwkmb",
+  "name": "WLAN Repeater Verstärker 300 Mbit/s 2.4GHz, WLAN Verstaerker mit WAN/LAN",
+  "category": "Elektro/Elektronik",
+  "description": "WLAN Repeater Verstärker 300 Mbit/s 2.4GHz, WLAN Verstaerker mit WAN/LAN Anschluss &WPS Taste, WiFi Extender Booster für zu Hause, Mini WiFi Repeater, Kompatibel zu Allen WLAN Geräten-802.11B/G/N",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "WLAN Repeater Verstärker 300 Mbit/s 2.4GHz, WLAN Verstaerker mit WAN/LAN",
+    "article_no": "B0D14PWKMB",
+    "url": "https://www.amazon.de/dp/B0D14PWKMB?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 23.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-08-10",
+        "source": "Auftragsbestätigung 302-1273474-5855566, Pos. 1, je Stk",
+        "document": "document:2024-08-10-amazon-302-1273474-5855566-wlan-repeater-verstaerker-300-mb"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0D14PWKMB_1.jpg"
+  ]
+}

@@ -47,6 +47,10 @@ scripts/*
 data/
 catalog/imported_material/
 catalog/imported_purchases/
+homes/*/catalog/imported_material/
+homes/*/catalog/imported_purchases/
+homes/*/catalog/imported_documents/
+homes/*/.weingaerten.lock
 
 # Exception: versioned package sources
 !code/weingaerten_web/**/*.py

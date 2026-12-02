@@ -13,7 +13,7 @@ def load(p):
 
 
 def main():
-    cat = ROOT / "catalog"
+    cat = ROOT / "homes" / "original" / "catalog"
     errors = []
     products = {p.stem for p in (cat / "imported_material").glob("*.json")}
     pv = SchemaValidator(load(cat / "schema" / "product.schema.json"))

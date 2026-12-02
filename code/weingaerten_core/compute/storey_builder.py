@@ -25,7 +25,6 @@ from .room_parser import RoomParser
 from .roof_covering_builder import RoofCoveringBuilder
 from .roof_profile import RoofProfile
 from .roof_structure_builder import RoofStructureBuilder
-from .shaft_builder import ShaftBuilder
 from .stair_builder import StairBuilder
 from .storey_checks import StoreyChecks
 from .structure_builder import StructureBuilder
@@ -71,7 +70,7 @@ class StoreyBuilder:
         rooms_in = [r for r in (storey.get("rooms") or []) if isinstance(r, dict)]
         self._check_duplicate_ids(storey_ref, walls_in, rooms_in)
         parsed_rooms = RoomParser(self._issues).parse(storey_ref, rooms_in)
-        shaft_cuts = ShaftBuilder.cuts_of(self._model, storey_ref)
+        floor_cutouts = self._floor_cutout_rects(z0, is_ground)
 
         walls = WallParser(self._model, self._issues).parse(storey_ref, walls_in)
         WallJoints(self._issues).connect(walls)
@@ -87,9 +86,9 @@ class StoreyBuilder:
             self._place_foundation(walls, largest, foundation_spec)
         outline = [tuple(p) for p in largest["inner"]] if largest else None
         rooms = RoomBuilder(self._issues).build(storey_ref, parsed_rooms, walls, outline)
-        floors = FloorBuilder(self._model, self._issues, shaft_cuts["floor"]).build(storey_ref, storey, z0, rooms)
+        floors = FloorBuilder(self._model, self._issues, floor_cutouts).build(storey_ref, storey, z0, rooms)
         RoomBuilder.apply_floors(rooms, floors, z0, height)
-        CoveringBuilder(self._model, self._issues, shaft_cuts["floor"]).build(storey_ref, parsed_rooms, rooms, walls)
+        CoveringBuilder(self._model, self._issues, floor_cutouts).build(storey_ref, parsed_rooms, rooms, walls)
         heating = HeatingBuilder(self._issues).build(storey_ref, storey, floors, rooms)
         roof_structure = RoofStructureBuilder(self._model, self._issues).build(storey_ref, storey, z0, roof, walls)
         walls_out = [WallSerializer.to_json(wall, z0) for wall in walls]
@@ -99,8 +98,7 @@ class StoreyBuilder:
                 "height": height, "roof": roof.to_json() if roof else None, "outline": rings,
                 "walls": walls_out, "rooms": rooms,
                 "floors": floors, "heating": heating, "wall_heating": wall_heating,
-                "ceilings": CeilingBuilder(self._model, self._issues, shaft_cuts["ceiling"]).build(
-                    storey_ref, storey, z0, height, largest),
+                "ceilings": CeilingBuilder(self._model, self._issues).build(storey_ref, storey, z0, height, largest),
                 "structure": StructureBuilder(self._model, self._issues).build(storey_ref, storey, z0, height),
                 "outdoor_areas": OutdoorAreaBuilder(self._issues).build(storey_ref, storey),
                 "stairs": StairBuilder(self._model, self._issues).build(storey_ref, storey, z0),
@@ -176,3 +174,21 @@ class StoreyBuilder:
         if self._model["foundation"]:
             polygon = [tuple(p) for p in self._model["foundation"]["polygon"]]
             StoreyChecks(self._issues).check_on_foundation(walls, polygon)
+
+    def _floor_cutout_rects(self, z0: float, is_ground: bool) -> List[List[float]]:
+        # slab cutouts below this storey (foundation for ground, ceilings of the storey below for upper)
+        rects: List[List[float]] = []
+        spec = self._model.get("foundation_spec")
+        if is_ground and spec:
+            rects.extend(spec.get("cutout_rects") or [])
+        for other in (self._model.get("storeys") or {}).values():
+            other_z = float(other.get("elevation", 0.0) or 0.0)
+            other_h = float(other.get("height", 0.0) or 0.0)
+            if other_z < z0 - TOLERANCE and abs((other_z + other_h) - z0) <= 0.5:
+                for ceiling in other.get("ceilings") or []:
+                    if not isinstance(ceiling, dict):
+                        continue
+                    for rect in ceiling.get("cutouts") or []:
+                        if isinstance(rect, list) and len(rect) == 4 and all(isinstance(v, (int, float)) for v in rect):
+                            rects.append([float(v) for v in rect])
+        return rects

@@ -9,7 +9,8 @@ logger = logging.getLogger(__name__)
 ASSET_NAMES = ("page.html", "style.css", "roundel.svg", "hatch_defs.svg", "tip.js", "common.js", "front.js",
                "haus3d.js", "detail3d.js", "plan.js", "plan_zoom.js", "plan_tooltips.js", "katalog.js", "katalog_layout.js", "katalog_ifc.js", "katalog_docs.js", "katalog_mat.js", "katalog_tga_tree.js", "katalog_tga_draw.js", "katalog_tga.js", "wand.js", "waende_layout.js",
                "lining.js", "tga_wall.js", "techdoku.js", "waste3d.js", "water3d.js", "electric3d.js", "room3d.js", "raum.js",
-               "install_tree.js", "install.js", "parts3d.js", "install3d.js", "wallheat3d.js", "railing3d.js", "ifc.js")
+               "install_tree.js", "install.js", "parts3d.js", "install3d.js", "wallheat3d.js", "railing3d.js",
+               "ifc.js", "homes.js", "fotos.js", "fotos_dialog.js", "photos3d.js", "photopanel3d.js")
 
 
 class StaticAssets:

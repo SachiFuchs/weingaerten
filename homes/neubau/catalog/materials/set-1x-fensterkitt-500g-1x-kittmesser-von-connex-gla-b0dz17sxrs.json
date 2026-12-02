@@ -1,0 +1,31 @@
+{
+  "id": "set-1x-fensterkitt-500g-1x-kittmesser-von-connex-gla-b0dz17sxrs",
+  "name": "SET: 1x Fensterkitt 500g + 1x Kittmesser von Connex, Glaserkitt +Kittmesser für",
+  "category": "Baustoffe",
+  "description": "SET: 1x Fensterkitt 500g + 1x Kittmesser von Connex, Glaserkitt +Kittmesser für Holzfenster",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "SET: 1x Fensterkitt 500g + 1x Kittmesser von Connex, Glaserkitt +Kittmesser für",
+    "article_no": "B0DZ17SXRS",
+    "url": "https://www.amazon.de/dp/B0DZ17SXRS?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 13.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-18",
+        "source": "Auftragsbestätigung 306-0707860-2145949, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B0DZ17SXRS_1.jpg"
+  ]
+}

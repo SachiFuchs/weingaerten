@@ -37,6 +37,5 @@ class ElementCounter:
         counts["facade_parts"] = sum(len(s["facade"]["parts"]) for s in storeys if s.get("facade"))
         counts["linings"] = sum(len(s.get("linings") or []) for s in storeys)
         counts["coverings"] = sum(len(r.get("coverings") or []) for s in storeys for r in s["rooms"])
-        counts["shafts"] = len(model.get("shafts") or [])
         counts["parts"] = len((model.get("installation") or {}).get("parts") or [])
         return counts

@@ -1,0 +1,32 @@
+{
+  "id": "nuyikaso-10mm-handpumpe-benzinpumpe-umfuellpumpe-mit-b09t5k58ff",
+  "name": "nuyikaso 10mm Handpumpe Benzinpumpe Umfüllpumpe mit 2M Absaugpumpe",
+  "category": "Baustoffe",
+  "description": "nuyikaso 10mm Handpumpe Benzinpumpe Umfüllpumpe mit 2M Absaugpumpe Kraftstoffpumpe Tragbare Universal Hand Siphon Schlauch für Boot Auto Diesel Benzin Gas Öl Wasser Kraftstoff",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "nuyikaso 10mm Handpumpe Benzinpumpe Umfüllpumpe mit 2M Absaugpumpe",
+    "article_no": "B09T5K58FF",
+    "url": "https://www.amazon.de/dp/B09T5K58FF?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 7.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-04-17",
+        "source": "Auftragsbestätigung 304-9165735-4825928, Pos. 1, je Stk",
+        "document": "document:2023-04-17-amazon-304-9165735-4825928-nuyikaso-10mm-handpumpe-benzinpu"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B09T5K58FF_1.jpg"
+  ]
+}

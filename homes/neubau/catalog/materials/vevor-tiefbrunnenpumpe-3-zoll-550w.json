@@ -1,0 +1,32 @@
+{
+  "id": "vevor-tiefbrunnenpumpe-3-zoll-550w",
+  "name": "VEVOR 3\" Tiefbrunnenpumpe 550 W (35 L/min, 108 m)",
+  "category": "Trinkwasser",
+  "description": "VEVOR 3\" Tiefbrunnenpumpe 550 W Brunnenpumpe max. Durchfluss 35 L/min Tauchpumpe max. Förderhöhe 108 m Tauchwasserpumpe sandbeständig <5% max. Drehzahl (Durchflussmenge: 35 L/min; Stromversorgung & Steuerungsmethode: 550W Schneckenpumpe)",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "3\" Tiefbrunnenpumpe 550 W (SPU 07295)",
+    "article_no": "SJQSBLGBOC5503XPYV2",
+    "url": "https://www.vevor.de/tiefbrunnenpumpe-c_11104/vevor-550w-tiefbrunnenpumpe-rohrpumpe-brunnenpumpe-sandpumpe-pumpe-35l-min-108m-p_010336290132",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 67.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-11",
+        "source": "Auftragsbestätigung 25051100914319230291, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#1F1F1F",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "SJQSBLGBOC5503XPYV2_1.jpg"
+  ]
+}

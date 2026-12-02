@@ -1,0 +1,45 @@
+{
+  "id": "el-wz1-kabel-nw-abgang",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    0.4375,
+    4.5,
+    2.4825
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      -0.0925,
+      0.0,
+      0.0
+    ],
+    [
+      -0.0925,
+      0.0,
+      -2.0825
+    ]
+  ],
+  "connections": {
+    "a": "el-wz1-dose-decke-nw.left2"
+  },
+  "open_ok": [
+    "b"
+  ],
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Abgang NYM-J 3×2,5 mm² in der Holzfaserdämmung (Außenseite / wandnah an Westwand Nordwest-Ecke) bis 40 cm über dem Boden"
+}

@@ -1,6 +1,6 @@
 // Installed parts (Einbauteile) in /haus3d: pipe legs as cylinders, boxes and inserts as flat boxes, ports as
 // small spheres (red open, green connected, blue deliberately open / transfer to a neighbouring room).
-// window.Parts3d.build(THREE, group, pick, inst) adds meshes; tip(u) returns tooltip lines for kinds ip_*.
+// window.Parts3d.build(THREE, group, pick, inst, trade) adds meshes (optionally filtered by trade); tip(u) returns tooltip lines for kinds ip_*.
 window.Parts3d=(function(){
  const PORT={open:'#E53935',connected:'#2E7D32',open_ok:'#1C69D4',transfer:'#1C69D4'};
  const STATUS_DE={open:'offen',connected:'verbunden',open_ok:'bewusst offen',transfer:'Übergabe'};
@@ -18,8 +18,9 @@ window.Parts3d=(function(){
   // the plan -> scene swap of y and z mirrors, so the third axis is rebuilt as a cross product (box is symmetric)
   const X=v3(T,ax.x),Y=v3(T,ax.y),basis=new T.Matrix4().makeBasis(X,Y,X.clone().cross(Y));m.quaternion.setFromRotationMatrix(basis);
   const off=p.shape==='box'?-d/2:d/2;m.position.copy(v3(T,p.origin.map((c,i)=>c+ax.w[i]*off)));return m}
- function build(T,group,pick,inst){if(!inst||!inst.parts)return;
-  inst.parts.forEach(p=>{const r=(p.outer_diameter||0.02)/2;
+ function build(T,group,pick,inst,trade){if(!inst||!inst.parts)return;
+  const parts=trade?inst.parts.filter(p=>p.trade===trade):inst.parts;
+  parts.forEach(p=>{const r=(p.outer_diameter||0.02)/2;
    if(p.shape==='box'||p.shape==='insert')add(group,pick,body(T,p),{kind:'ip_part',p});
    p.legs.forEach(([a,b])=>add(group,pick,cylinder(T,a,b,r,p.color),{kind:'ip_part',p}));
    // socket ends (Muffe) thicker: shows the flow direction of HT pipes (socket upstream)

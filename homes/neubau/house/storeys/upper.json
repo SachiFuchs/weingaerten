@@ -1,0 +1,81 @@
+{
+  "id": "upper",
+  "name": "Obergeschoss",
+  "elevation": 2.7,
+  "height": 2.5,
+  "walls": [
+    {
+      "id": "w-north",
+      "name": "Außenwand Nord",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        10.0,
+        0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left"
+    },
+    {
+      "id": "w-east",
+      "name": "Außenwand Ost",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        10.0,
+        0
+      ],
+      "end": [
+        10.0,
+        8.0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left"
+    },
+    {
+      "id": "w-south",
+      "name": "Außenwand Süd",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        10.0,
+        8.0
+      ],
+      "end": [
+        0,
+        8.0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left"
+    },
+    {
+      "id": "w-west",
+      "name": "Außenwand West",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        0,
+        8.0
+      ],
+      "end": [
+        0,
+        0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left"
+    }
+  ],
+  "rooms": []
+}

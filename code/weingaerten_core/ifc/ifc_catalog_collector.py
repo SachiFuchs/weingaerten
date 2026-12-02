@@ -55,7 +55,6 @@ class IfcCatalogCollector:
             tga.get("penetrations"),
             model.get("foundation"),
             model.get("storeys_out"),
-            model.get("shafts"),
             model.get("waste_water"),
             model.get("water_supply"),
             model.get("electrical"),

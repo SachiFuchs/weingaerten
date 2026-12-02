@@ -11,7 +11,6 @@ from ..validation.document_validator import DocumentValidator
 from ..validation.element_validator import ElementValidator
 from ..validation.schema_validator import SchemaValidator
 from .foundation_builder import FoundationBuilder
-from .shaft_builder import ShaftBuilder
 from .storey_builder import StoreyBuilder
 from .waste_water_builder import WasteWaterBuilder
 from .water_supply_builder import WaterSupplyBuilder
@@ -47,8 +46,6 @@ class ModelComputer:
         self._check_connections(validator)
         foundation = FoundationBuilder(model, self._issues)
         foundation.read_spec()
-        shafts = ShaftBuilder(model, self._issues)
-        shafts.plan()
         model["storeys_out"] = []
         ground_ref = self._ground_ref()
         for storey_ref, storey in model["storeys"].items():
@@ -62,7 +59,6 @@ class ModelComputer:
         model["water_supply"] = WaterSupplyBuilder(model, self._issues).build()
         model["electrical"] = ElectricalBuilder(model, self._issues).build()
         model["installation"] = PartBuilder(model, self._issues).build()
-        shafts.finish()
         self._check_room_numbers()
         logger.debug("model computed: %d errors, %d warnings", len(model["errors"]), len(model["warnings"]))
 

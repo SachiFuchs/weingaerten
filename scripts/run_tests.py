@@ -18,7 +18,8 @@ from typing import Any, Dict, List
 logger = logging.getLogger(__name__)
 
 SCRIPTS = os.path.dirname(os.path.abspath(__file__))
-HOME = os.path.dirname(SCRIPTS)
+PROJECT = os.path.dirname(SCRIPTS)
+HOME = os.path.join(PROJECT, "homes", "original")
 RESULT_FILE = os.path.join(SCRIPTS, "test_results.json")
 HISTORY_DIR = os.path.join(SCRIPTS, "test_history")
 HISTORY_DAYS = 31
@@ -84,7 +85,7 @@ class TestRunner:
         env = dict(os.environ, WEINGAERTEN_HOME=HOME, PYTHONIOENCODING="utf-8")
         start = time.time()
         try:
-            done = subprocess.run([sys.executable, os.path.join(SCRIPTS, name)], cwd=HOME, env=env,
+            done = subprocess.run([sys.executable, os.path.join(SCRIPTS, name)], cwd=PROJECT, env=env,
                                   capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=TIMEOUT)
             lines = [line for line in (done.stdout + "\n" + done.stderr).splitlines() if line.strip()]
             status = "ok" if done.returncode == 0 else "fehler"

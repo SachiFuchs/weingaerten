@@ -1,0 +1,31 @@
+{
+  "id": "m8x100-buegelschraube-304-edelstahl-u-bolzen-2-stuec-b07d7tyrgx",
+  "name": "M8x100 Bügelschraube 304 Edelstahl U Bolzen (2 Stück)",
+  "category": "Metall",
+  "description": "M8x100 Bügelschraube 304 Edelstahl U Bolzen (2 Stück)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "M8x100 Bügelschraube 304 Edelstahl U Bolzen (2 Stück)",
+    "article_no": "B07D7TYRGX",
+    "url": "https://www.amazon.de/dp/B07D7TYRGX?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 15.76,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-06-11",
+        "source": "Auftragsbestätigung 304-3843243-1541142, Pos. 2, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B07D7TYRGX_1.jpg"
+  ]
+}

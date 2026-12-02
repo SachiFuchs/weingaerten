@@ -1,0 +1,34 @@
+{
+  "id": "2023-09-01-vevor-23090100914320454688-waermebildkamera-240x180",
+  "name": "VEVOR 23090100914320454688 – Wärmebildkamera 240x180",
+  "doc_type": "order_confirmation",
+  "supplier": "company:vevor",
+  "date": "2023-09-01",
+  "number": "23090100914320454688",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "VEVOR.de-Bestellung 23090100914320454688 vom 2023-09-01 (Gesamtbetrag 299,99 EUR brutto; Status: Geliefert-zugestellt; Zahlung: PayPal).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "VEVOR Handheld Wärmebildkamera 240x180 IR-Auflösung Infrarotkamera Thermometer 40mK Thermografie Kamera -20-550°C Thermokamera Identifizierung von Wilden Tiere Elektrisch Hotspots Fehlenden Isolierung [Aufnahmefrequenz: Mit] (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 299.99,
+      "total_price": 299.99,
+      "ref": "material:vevor-waermebildkamera-240x180"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 252.09,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 252.09,
+  "vat_rate": 19.0,
+  "vat_amount": 47.9,
+  "total_gross": 299.99,
+  "currency": "EUR",
+  "pdf": null
+}

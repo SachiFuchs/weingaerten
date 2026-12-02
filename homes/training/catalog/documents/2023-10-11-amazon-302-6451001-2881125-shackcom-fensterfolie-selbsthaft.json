@@ -1,0 +1,34 @@
+{
+  "id": "2023-10-11-amazon-302-6451001-2881125-shackcom-fensterfolie-selbsthaft",
+  "name": "Amazon 302-6451001-2881125 – Shackcom Fensterfolie Selbsthaftend Fenster Spli",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2023-10-11",
+  "number": "302-6451001-2881125",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 302-6451001-2881125 vom 2023-10-11 (Gesamtbetrag 16.99 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Shackcom Fensterfolie Selbsthaftend Fenster Splitterschutz Folie Sicherheitsfolie Glasschutzfolie Splitterschutzfolie Fensterfolie für Sicherheits Schutzfolie Autoscheibenfolie - 44x300cm Transparent (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 16.99,
+      "total_price": 16.99,
+      "ref": "material:shackcom-fensterfolie-selbsthaftend-fenster-splitter-b0bntznq2m"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 14.28,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 14.28,
+  "vat_rate": 19.0,
+  "vat_amount": 2.71,
+  "total_gross": 16.99,
+  "currency": "EUR",
+  "pdf": null
+}

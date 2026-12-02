@@ -1,0 +1,31 @@
+{
+  "id": "bosch-18v-akku-und-ladegeraet-2-5ah-18v-starter-set-b0bg88k9vx",
+  "name": "Bosch 18V Akku und Ladegerät 2.5Ah (18V Starter Set, POWER FOR ALL)",
+  "category": "Elektro/Elektronik",
+  "description": "Bosch 18V Akku und Ladegerät 2.5Ah (18V Starter Set, POWER FOR ALL)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bosch 18V Akku und Ladegerät 2.5Ah (18V Starter Set, POWER FOR ALL)",
+    "article_no": "B0BG88K9VX",
+    "url": "https://www.amazon.de/dp/B0BG88K9VX?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 32.74,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-10-14",
+        "source": "Auftragsbestätigung 303-0471455-3598734, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0BG88K9VX_1.jpg"
+  ]
+}

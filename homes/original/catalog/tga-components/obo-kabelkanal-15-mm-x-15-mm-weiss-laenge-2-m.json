@@ -1,0 +1,83 @@
+{
+  "id": "obo-kabelkanal-15-mm-x-15-mm-weiss-laenge-2-m",
+  "name": "Obo Kabelkanal 15 mm x 15 mm Weiß Länge 2 m",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "cable_duct",
+    "unit": "m"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "ean-4007873116438_obo-kabelkanal-15-mm-x-15-mm-weiss-laenge-2-m"
+  ],
+  "properties": {
+    "weight": {
+      "value": 0.178,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3621216",
+      "raw": "Gewicht: 178 g"
+    },
+    "height": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3621216",
+      "raw": "Höhe: 1,5 cm"
+    },
+    "width": {
+      "value": 0.015,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3621216",
+      "raw": "Breite: 1,5 cm"
+    },
+    "depth": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3621216",
+      "raw": "Tiefe: 2,00 m"
+    }
+  },
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Obo Kabelkanal 15 mm x 15 mm Weiß Länge 2 m",
+    "article_no": "3621216",
+    "ean": "4007873116438",
+    "url": "https://www.obi.de/p/3621216",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "178 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "1,5 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "1,5 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "2,00 m"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 2.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-03-23",
+        "source": "Kassenbon 2023-03-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "4007873116438_1.webp",
+    "4007873116438_2.webp",
+    "4007873116438_3.webp"
+  ]
+}

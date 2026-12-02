@@ -1,0 +1,39 @@
+{
+  "id": "dalsys-t-profil-uebergangsprofil-100cm-x-13mm-bodenp-b098pqcnht",
+  "name": "Dalsys T-Profil, Übergangsprofil 100cm x 13mm Bodenprofil aus eloxiertem",
+  "category": "Baustoffe",
+  "description": "Dalsys T-Profil, Übergangsprofil 100cm x 13mm Bodenprofil aus eloxiertem Aluminium, Champagner",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Dalsys T-Profil, Übergangsprofil 100cm x 13mm Bodenprofil aus eloxiertem",
+    "article_no": "B098PQCNHT",
+    "url": "https://www.amazon.de/dp/B098PQCNHT?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 12.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-02",
+        "source": "Auftragsbestätigung 306-1111632-9928359, Pos. 1, je Stk"
+      },
+      {
+        "supplier": "company:amazon",
+        "price": 12.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-04-20",
+        "source": "Auftragsbestätigung 306-9047171-8573951, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "B098PQCNHT_1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "slarmor-gartenhandschuhe-aus-leder-fuer-damen-und-he-b08vwpddyc",
+  "name": "SLARMOR Gartenhandschuhe aus Leder für Damen und Herren - Dornensicher zum",
+  "category": "Kunststoff",
+  "description": "SLARMOR Gartenhandschuhe aus Leder für Damen und Herren - Dornensicher zum Beschneiden von Rosen, mit Unterarmschutz, Lange Rindsleder Arbeitshandschuhe für Garten und Haushaltsaufgaben, Größe XL Gelb",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "SLARMOR Gartenhandschuhe aus Leder für Damen und Herren - Dornensicher zum",
+    "article_no": "B08VWPDDYC",
+    "url": "https://www.amazon.de/dp/B08VWPDDYC?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 17.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-03",
+        "source": "Auftragsbestätigung 304-5447603-6303503, Pos. 1, je Stk",
+        "document": "document:2024-05-03-amazon-304-5447603-6303503-slarmor-gartenhandschuhe-aus-led"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "B08VWPDDYC_1.jpg"
+  ]
+}

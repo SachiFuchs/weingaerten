@@ -1,0 +1,32 @@
+{
+  "id": "kesser-sonnensegel-sonnenschutz-windschutz-inkl-befe-b085n6tm65",
+  "name": "KESSER® Sonnensegel Sonnenschutz Windschutz Inkl. Befestigungsmaterial mit",
+  "category": "Kunststoff",
+  "description": "KESSER® Sonnensegel Sonnenschutz Windschutz Inkl. Befestigungsmaterial mit Ösen| HDPE Gewebe | wasserabweisend & windabweisend | Reißfest | Quadrat 4x4m | Schattenspender Garten Balkon Terrasse",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "KESSER® Sonnensegel Sonnenschutz Windschutz Inkl. Befestigungsmaterial mit",
+    "article_no": "B085N6TM65",
+    "url": "https://www.amazon.de/dp/B085N6TM65?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 49.8,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-05-29",
+        "source": "Auftragsbestätigung 304-6192208-4942704, Pos. 1, je Stk",
+        "document": "document:2023-05-29-amazon-304-6192208-4942704-kesser-sonnensegel-sonnenschutz"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "B085N6TM65_1.jpg"
+  ]
+}

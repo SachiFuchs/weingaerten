@@ -32,13 +32,13 @@ for src, dst in (("/", "/haus3d"), ("/planung", "/grundriss"), ("/katalog", "/ka
         urllib.request.build_opener(NoRedir).open(B + src, timeout=5); chk(False, src + " no redirect")
     except urllib.error.HTTPError as e:
         chk(e.code == 302 and e.headers.get("Location") == dst, src + " redirect")
-pages = ["/haus3d", "/grundriss", "/waende", "/katalog/materialien", "/katalog/aufbauten", "/katalog/bauteile", "/katalog/klassen",
+pages = ["/haus3d", "/grundriss", "/waende", "/fotos", "/katalog/materialien", "/katalog/aufbauten", "/katalog/bauteile", "/katalog/klassen",
          "/mengen", "/handbuch", "/techdoku", "/about", "/favicon.svg", "/katalog/dokumente"]
 pg = {}
 for p in pages:
     s, ct, t = get(p); pg[p] = t; chk(s == 200, p + " %s" % s)
 h = pg["/haus3d"]; chk("Haus 3D" in h and "importmap" in h and '<script type="module"' in h and "geschoss3d-" in h, "haus3d")
-chk(all(x in h for x in ("Stockwerke", "Technik", "details3d", "split3d", "detailframe", "detailtoggle", "tiplinks", "Detail3d")), "haus3d detail panel")
+chk(all(x in h for x in ("Stockwerke", "Technik", "details3d", "fotos3d", "detailtabs3d", "photopane3d", "split3d", "detailframe", "detailtoggle", "tiplinks", "Detail3d", "PhotoPanel3d")), "haus3d detail panel")
 chk("weingaerten.scene3d.width" not in h, "haus3d width no longer stored")
 for p, key in (("/waende?embed=1", "wanddata"), ("/katalog/bauteile?embed=1", "katdata"), ("/katalog/materialien?embed=1", "katdata")):
     s, ct, t = get(p); chk(s == 200 and key in t and "html.embed" in t, p + " embed")
@@ -47,15 +47,16 @@ g = pg["/grundriss"]; chk('class="layer"' in g and g.count('class="opening"') ==
                          "grundriss openings %d/%d" % (g.count('class="opening"'), nops))
 w = pg["/waende"]; chk(all(x in w for x in ("wanddata", "wallist", "wallsvg", 'id="planback"', 'href="/planung" class="grp"')), "waende")
 s, ct, ra = get("/raeume"); chk(s == 200 and all(x in ra for x in ("raumdata", "roomlist", "roomsvg", "rtabs", "navtoggle", 'id="planback"', 'href="/planung" class="grp"')), "raeume")
+ft = pg["/fotos"]; chk(all(x in ft for x in ("fotodata", "fotogrid", "foto-dlg", "FotoDialog", 'href="/planung" class="grp"')), "fotos")
 s, _ = post("/api/room/save", {"storey": "../x", "room": {"id": "r"}, "create": False}); chk(s == 400, "room save bad storey 400")
 s, _ = post("/api/shaft/delete", {"id": "../x"}); chk(s == 400, "shaft delete bad id 400")
-for p in pages[3:7]:
+for p in pages[4:8]:
     chk("katdata" in pg[p] and 'id="katnew"' in pg[p] and "<textarea" not in pg[p], "katalog " + p)
     chk(all('id="%s"' % x in pg[p] for x in ("katgrid", "katlist", "katdetail", "katedit", "katsplit", "katphotos")), "katalog layout " + p)
 d = pg["/katalog/dokumente"]
 chk("Katalog – Dokumente" in d and "KatDocs" in d and 'id="katnew"' not in d and "<textarea" not in d
     and all('id="%s"' % x in d for x in ("katgrid", "katlist", "katdetail")), "katalog dokumente")
-for bad in ("/catalog-photo/x/..%2Fa.jpg", "/catalog-photo/../catalog/x.jpg", "/catalog-photo/a/b.txt", "/catalog-photo/nicht-da/x.jpg"):
+for bad in ("/catalog-photo/x/..%2Fa.jpg", "/catalog-photo/../catalog/x.jpg", "/catalog-photo/a/b.txt", "/catalog-photo/nicht-da/x.jpg", "/house-photo/nicht-da", "/house-photo/../secret"):
     try:
         urllib.request.urlopen(B + bad, timeout=10); chk(False, "photo 404 " + bad)
     except urllib.error.HTTPError as ex:
@@ -82,7 +83,7 @@ _, _, im = get("/techdoku?node=code-importierte-module"); chk("Standardbibliothe
 _, _, ki = get("/techdoku?node=schnittstellen-ki-module-und-modelle"); chk("keine KI" in ki, "techdoku ki")
 _, _, gi = get("/techdoku?node=versionsverwaltung-git"); chk("bmw.ghe.com/Sachindra-Suri/weingaerten" in gi, "techdoku git")
 a = pg["/about"]
-chk(re.search(r">Haus 3D<.*>Planung<.*>Grundriss<.*>Wände<.*>Räume<.*>Katalog<.*>Materialien<.*>Aufbauten<.*>Bauteile<.*>Klassen<.*>Mengen<.*>Benutzerhandbuch<.*>Tech.Doku<.*>About<", a, re.S) is not None, "menu order")
+chk(re.search(r">Haus 3D<.*>Planung<.*>Grundriss<.*>Wände<.*>Räume<.*>Fotos<.*>Katalog<.*>Materialien<.*>Aufbauten<.*>Bauteile<.*>Klassen<.*>Mengen<.*>Benutzerhandbuch<.*>Tech.Doku<.*>About<", a, re.S) is not None, "menu order")
 chk(all("navtoggle" in pg[p] for p in pages[:-1]), "navtoggle")
 for f in ["three.module.js", "OrbitControls.js"]:
     s, ct, _ = get("/lib/" + f); chk(s == 200 and "text/javascript" in ct, f)

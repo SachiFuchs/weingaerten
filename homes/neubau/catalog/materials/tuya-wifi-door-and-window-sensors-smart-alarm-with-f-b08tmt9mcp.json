@@ -1,0 +1,31 @@
+{
+  "id": "tuya-wifi-door-and-window-sensors-smart-alarm-with-f-b08tmt9mcp",
+  "name": "Tuya WiFi Door and Window Sensors, Smart Alarm with Free Notification App",
+  "category": "Elektro/Elektronik",
+  "description": "Tuya WiFi Door and Window Sensors, Smart Alarm with Free Notification App Control, Home Security Alarm System, No Hub Required, Compatible with Alexa, Google Home (1 Pack)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Tuya WiFi Door and Window Sensors, Smart Alarm with Free Notification App",
+    "article_no": "B08TMT9MCP",
+    "url": "https://www.amazon.de/dp/B08TMT9MCP?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 14.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-13",
+        "source": "Auftragsbestätigung 304-2293451-6118755, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B08TMT9MCP_1.jpg"
+  ]
+}

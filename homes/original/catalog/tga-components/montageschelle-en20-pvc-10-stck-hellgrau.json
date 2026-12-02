@@ -1,0 +1,81 @@
+{
+  "id": "montageschelle-en20-pvc-10-stck-hellgrau",
+  "name": "Montageschelle EN20 PVC 10 Stck Hellgrau",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "other"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "ean-4007873967597_montageschelle-en20-pvc-10-stck-hellgrau"
+  ],
+  "properties": {
+    "weight": {
+      "value": 0.006,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5589536",
+      "raw": "Gewicht: 6 g"
+    },
+    "height": {
+      "value": 0.022,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5589536",
+      "raw": "Höhe: 2,2 cm"
+    },
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5589536",
+      "raw": "Breite: 2,0 cm"
+    },
+    "depth": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5589536",
+      "raw": "Tiefe: 6,4 cm"
+    }
+  },
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Montageschelle EN20 PVC 10 Stck Hellgrau",
+    "article_no": "5589536",
+    "ean": "4007873967597",
+    "url": "https://www.obi.de/p/5589536",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "6 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "2,2 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "2,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "6,4 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 3.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-15",
+        "source": "Kassenbon 2026-01-15, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "4007873967597_1.webp",
+    "4007873967597_2.webp"
+  ]
+}

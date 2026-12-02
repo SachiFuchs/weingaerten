@@ -1,0 +1,32 @@
+{
+  "id": "hama-computermaus-mit-kabel-maus-mit-3-tasten-fuer-p-b078t54clx",
+  "name": "Hama Computermaus mit Kabel (Maus mit 3 Tasten für PC, Laptop oder Notebook",
+  "category": "Elektro/Elektronik",
+  "description": "Hama Computermaus mit Kabel (Maus mit 3 Tasten für PC, Laptop oder Notebook, geeignet für Rechts- und Linkshänder, 1000 dpi, Betriebssysteme: Windows 11/10/8/7/Vista/XP, MAC OS 10.1 oder höher)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Hama Computermaus mit Kabel (Maus mit 3 Tasten für PC, Laptop oder Notebook",
+    "article_no": "B078T54CLX",
+    "url": "https://www.amazon.de/dp/B078T54CLX?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 6.22,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-11-17",
+        "source": "Auftragsbestätigung 304-3728460-9283542, Pos. 1, je Stk",
+        "document": "document:2023-11-17-amazon-304-3728460-9283542-hama-computermaus-mit-kabel-maus"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B078T54CLX_1.jpg"
+  ]
+}

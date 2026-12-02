@@ -10,10 +10,9 @@ sys.path.insert(0, os.path.join(PROJECT, "code"))
 
 
 def _resolve_home(value: str) -> str:
-    if value == "original":
-        return PROJECT
-    if value == "training":
-        return os.path.join(PROJECT, "tests", "training_home")
+    candidate = os.path.join(PROJECT, "homes", value)
+    if value in ("original", "training", "kauf") or os.path.isdir(candidate):
+        return candidate
     return os.path.abspath(value)
 
 
@@ -41,6 +40,7 @@ def main() -> int:
     p_imp.add_argument("id", help="Versions-ID (z. B. v001-...)")
     p_imp.add_argument("--no-backup", action="store_true")
     p_imp.add_argument("--confirm-original", action="store_true")
+    p_imp.add_argument("--display-name", default=None, help="Angezeigter Instanzname im Web-Header")
 
     p_chk = sub.add_parser("check", help="IFC-Version gegen aktive Instanz auf Vollständigkeit prüfen")
     p_chk.add_argument("id", help="Versions-ID")
@@ -56,8 +56,11 @@ def main() -> int:
     elif args.action == "list":
         res = _call("IFC_LIST")
     elif args.action == "import":
-        res = _call("IFC_IMPORT", id=args.id, create_backup=not args.no_backup,
-                    confirm_original=args.confirm_original)
+        kw = {"id": args.id, "create_backup": not args.no_backup,
+              "confirm_original": args.confirm_original}
+        if args.display_name is not None:
+            kw["display_name"] = args.display_name
+        res = _call("IFC_IMPORT", **kw)
     elif args.action == "check":
         res = _call("IFC_CHECK", id=args.id)
     else:

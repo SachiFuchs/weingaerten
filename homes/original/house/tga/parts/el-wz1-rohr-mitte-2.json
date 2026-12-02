@@ -1,0 +1,33 @@
+{
+  "id": "el-wz1-rohr-mitte-2",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    3.7975,
+    8.1,
+    2.4825
+  ],
+  "axes": {
+    "x": [
+      -1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "length": 1.655,
+  "connections": {
+    "a": "el-wz1-dose-decke-mitte-1.left2",
+    "b": "el-wz1-dose-decke-mitte-2.right2"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "M20-Hohlrohr unter Deckenbalken mit NYM-J 3×2,5 mm² von Decken-Dose Mitte-Ost zu Mitte-West"
+}

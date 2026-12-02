@@ -1,0 +1,32 @@
+{
+  "id": "wiha-spannungspruefer-volt-detector-beruehrungslos-e-b084hlg534",
+  "name": "Wiha Spannungsprüfer Volt Detector, berührungslos, einpolig 12 - 1.000 V AC I",
+  "category": "Elektro/Elektronik",
+  "description": "Wiha Spannungsprüfer Volt Detector, berührungslos, einpolig 12 - 1.000 V AC I Phasenprüfer mit optischem und akustischem Signal (43797)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Wiha Spannungsprüfer Volt Detector, berührungslos, einpolig 12 - 1.000 V AC I",
+    "article_no": "B084HLG534",
+    "url": "https://www.amazon.de/dp/B084HLG534?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 18.44,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-03-19",
+        "source": "Auftragsbestätigung 304-8961880-3140331, Pos. 1, je Stk",
+        "document": "document:2023-03-19-amazon-304-8961880-3140331-wiha-spannungspruefer-volt-detec"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B084HLG534_1.jpg"
+  ]
+}

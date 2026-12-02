@@ -1,0 +1,32 @@
+{
+  "id": "philips-hue-e27-led-lampe-4er-pack-b099nrqj9g",
+  "name": "Philips Hue E27 LED Lampe, 4er Pack",
+  "category": "Elektro/Elektronik",
+  "description": "Philips Hue E27 LED Lampe, 4er Pack",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Philips Hue E27 LED Lampe, 4er Pack",
+    "article_no": "B099NRQJ9G",
+    "url": "https://www.amazon.de/dp/B099NRQJ9G?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 39.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-10-10",
+        "source": "Auftragsbestätigung 028-9166826-8799563, Pos. 1, je Stk",
+        "document": "document:2026-10-10-amazon-028-9166826-8799563-philips-hue-e27-led-lampe-4er-pa"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B099NRQJ9G_1.jpg"
+  ]
+}

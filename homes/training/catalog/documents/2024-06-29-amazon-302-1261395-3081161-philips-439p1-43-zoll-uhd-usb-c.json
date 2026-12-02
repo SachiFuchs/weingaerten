@@ -1,0 +1,34 @@
+{
+  "id": "2024-06-29-amazon-302-1261395-3081161-philips-439p1-43-zoll-uhd-usb-c",
+  "name": "Amazon 302-1261395-3081161 – Philips 439P1 43 Zoll UHD USB-C Docking Monitor",
+  "doc_type": "order_confirmation",
+  "supplier": "company:amazon",
+  "date": "2024-06-29",
+  "number": "302-1261395-3081161",
+  "customer_number": null,
+  "category": "anschluss-elektrik-strom",
+  "object": "weingaerten-8",
+  "description": "Amazon.de-Bestellung 302-1261395-3081161 vom 2024-06-29 (Gesamtbetrag 602.80 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Philips 439P1 - 43 Zoll UHD USB-C Docking Monitor, HDR400, höhenverstellbar (3840x2160, 60 Hz, HDMI 2.0, DisplayPort, USB-C, RJ45, USB Hub) schwarz (Bruttopreis)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 602.8,
+      "total_price": 602.8,
+      "ref": "material:philips-439p1-43-zoll-uhd-usb-c-docking-monitor-hdr4-b098t32r9c"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 506.55,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 506.55,
+  "vat_rate": 19.0,
+  "vat_amount": 96.25,
+  "total_gross": 602.8,
+  "currency": "EUR",
+  "pdf": null
+}

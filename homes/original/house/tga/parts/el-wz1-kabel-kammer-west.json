@@ -1,0 +1,48 @@
+{
+  "id": "el-wz1-kabel-kammer-west",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7745,
+    6.42,
+    2.4825
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0625,
+      0.0
+    ],
+    [
+      -1.977,
+      0.0625,
+      0.0
+    ],
+    [
+      -1.977,
+      0.0625,
+      0.0425
+    ]
+  ],
+  "connections": {
+    "a": "el-wz1-dose-kammer.bot2",
+    "b": "el-wz1-dose-kammer-west.right2"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Verbindung NYM-J 3×2,5 mm² von der 1. Verteilerdose entlang der Kammer/Wohnzimmer-Wand zur vorderen 3er-Verteilerdose"
+}

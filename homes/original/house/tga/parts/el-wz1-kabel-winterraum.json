@@ -1,0 +1,43 @@
+{
+  "id": "el-wz1-kabel-winterraum",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7745,
+    9.5425,
+    2.525
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.387,
+      0.0
+    ],
+    [
+      -0.032,
+      0.387,
+      0.0
+    ]
+  ],
+  "connections": {
+    "a": "el-wz1-dose-wz-ost2.right2",
+    "b": "el-wz1-dose-winterraum.right2"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Verbindung NYM-J 3×2,5 mm² von der 5er-Verteilerdose im Wohnzimmer durch die Wand in den Winterraum zur gegenüberliegenden Verteilerdose"
+}

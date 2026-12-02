@@ -1,0 +1,27 @@
+{
+  "id": "fesche-wand-weicher-sand",
+  "name": "Fesche Wand – weicher Sand (beige)",
+  "category": "Farbe",
+  "description": "Mineralische Wandfarbe von Fesche Wand im Farbton weicher Sand (beige)",
+  "conductivity": null,
+  "values_source": "Farbcode und Muster aus Original-Farbmusterkarte von feschewand.de",
+  "photos": [
+    "fesche-wand-weicher-sand.jpg"
+  ],
+  "appearance": {
+    "color": "#E4E0D4",
+    "roughness": 0.85,
+    "hatch": "none",
+    "texture": {
+      "photo": "fesche-wand-weicher-sand.jpg",
+      "width": 0.5,
+      "height": 0.5
+    }
+  },
+  "product": {
+    "manufacturer": "company:fesche-farbe",
+    "model": "weicher Sand (beige)",
+    "article_no": "3000226",
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643313861"
+  }
+}

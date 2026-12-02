@@ -1,0 +1,25 @@
+{
+  "id": "door-balkon-schlafzimmer",
+  "name": "Balkontür Schlafzimmer 1,05 × 2,10 (Holz, einfach verglast)",
+  "ifc": {
+    "entity": "IfcDoor",
+    "predefined_type": "DOOR"
+  },
+  "description": "Alte Holztür, einfach verglast (Bestand bei Kauf Mai 2023)",
+  "class": "class:window",
+  "opening_capable": true,
+  "params": {
+    "width": 1.05,
+    "height": 2.1,
+    "depth": 0.085,
+    "frame_width": 0.07,
+    "sashes": 1,
+    "opening_1": "tilt_turn_right",
+    "glazing_type": "single",
+    "ug_value": 5.0
+  },
+  "materials": {
+    "frame": "material:spruce-wood",
+    "glazing": "material:glass"
+  }
+}

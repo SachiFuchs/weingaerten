@@ -6,7 +6,7 @@ import json
 import pathlib
 import sys
 
-HOME = pathlib.Path(__file__).resolve().parent.parent
+HOME = pathlib.Path(__file__).resolve().parent.parent / "homes" / "original"
 LABELS = HOME / "catalog" / "reference" / "labels-de.json"
 
 

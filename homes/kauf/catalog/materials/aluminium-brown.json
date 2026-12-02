@@ -1,0 +1,18 @@
+{
+  "id": "aluminium-brown",
+  "name": "Aluminium braun",
+  "category": "Metall",
+  "description": "Alublech braun 0,7 mm (Kaminverkleidung, Alu-Tafel)",
+  "conductivity": 160,
+  "density": 2700,
+  "fire_class": "A1",
+  "values_source": "Richtwert Aluminium (DIN EN ISO 10456)",
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "offers": []
+  }
+}

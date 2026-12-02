@@ -1,4 +1,4 @@
-"""Tables of /mengen for rooms (DIN 277), coverings (Beläge) and shafts (Schächte)."""
+"""Tables of /mengen for rooms (DIN 277) and coverings (Beläge)."""
 import logging
 from typing import Any, Dict, List
 
@@ -11,11 +11,10 @@ escape = HtmlTools.escape
 decimal = GermanFormat.decimal
 SURFACE_DE = {"floor": "Boden", "wall": "Wand"}
 SCOPE_DE = {"room": "ganzer Raum", "zone": "Teilfläche", "wall": "Wandfläche"}
-KIND_DE = {"floor": "Boden", "ceiling": "Decke"}
 
 
 class RoomTables:
-    """Renders the room, covering and shaft tables of the BOM."""
+    """Renders the room and covering tables of the BOM."""
 
     @staticmethod
     def rooms(rows_in: List[Dict[str, Any]]) -> str:
@@ -56,16 +55,3 @@ class RoomTables:
         return ('<h2>Beläge</h2><table><tr><th>Raum</th><th>Belag</th><th>Fläche</th><th>Bereich</th><th>Aufbau</th>'
                 '<th class=n>Dicke cm</th><th class=n>Fläche m²</th><th class=n>Länge m</th><th class=n>Volumen m³</th>'
                 '</tr>%s</table>' % rows)
-
-    @staticmethod
-    def shafts(rows_in: List[Dict[str, Any]]) -> str:
-        """Shafts with the cut floor and ceiling areas."""
-        rows = "".join('<tr><td>%s</td><td>%s – %s</td><td class=n>%s</td><td>%s</td><td class=n>%s</td><td>%s</td></tr>' % (
-            escape((s.get("name") or s["shaft"]) + (" (geschätzt)" if s["estimated"] else "")),
-            escape(s["from_storey"].replace("storey:", "")), escape(s["to_storey"].replace("storey:", "")),
-            decimal(s["area"]), escape(", ".join("%s %s %s m²" % (c["storey"], KIND_DE.get(c["kind"], c["kind"]),
-                                                                     decimal(c["area"])) for c in s["cuts"])),
-            decimal(s["cut_area"]), escape(", ".join(p.replace("tga-run:", "") for p in s["penetrations"])))
-            for s in rows_in)
-        return ('<h2>Schächte</h2><table><tr><th>Schacht</th><th>von – bis</th><th class=n>Querschnitt m²</th>'
-                '<th>geöffnet</th><th class=n>Summe m²</th><th>Leitungen</th></tr>%s</table>' % rows)

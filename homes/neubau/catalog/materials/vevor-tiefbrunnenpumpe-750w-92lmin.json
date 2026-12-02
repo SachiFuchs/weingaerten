@@ -1,0 +1,32 @@
+{
+  "id": "vevor-tiefbrunnenpumpe-750w-92lmin",
+  "name": "VEVOR 0,75 kW Tiefbrunnenpumpe (92 L/min, 6,7 bar)",
+  "category": "Trinkwasser",
+  "description": "VEVOR 0,75 KW Brunnenpumpe Tiefbrunnenpumpe 2850 U/min Sandwasser Schraubenpumpe, Brunnenpumpe mit 20 m Ablassseil, Maximaler Druck 6,7 bar (Débit: 92 L/min; Méthode de Commande: Eingebaut)",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "0,75 kW Tiefbrunnenpumpe 92 L/min (SPU 06316)",
+    "article_no": "4SDM3-10SJB000001V2",
+    "url": "https://www.vevor.de/tiefbrunnenpumpe-c_11104/0-75-kw-brunnenpumpe-tiefbrunnenpumpe-sandiges-wasser-inkl-schaltkasten-6-7-bar-p_010441156348",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 99.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-07-26",
+        "source": "Auftragsbestätigung 22072600914320167253, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#1F1F1F",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "photos": [
+    "4SDM3-10SJB000001V2_1.jpg"
+  ]
+}

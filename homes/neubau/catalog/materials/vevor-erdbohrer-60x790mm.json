@@ -1,0 +1,32 @@
+{
+  "id": "vevor-erdbohrer-60x790mm",
+  "name": "VEVOR Erdbohrer für Bohrmaschine Ø 60x790 mm",
+  "category": "Metall",
+  "description": "VEVOR Erdbohrer für Bohrmaschine, Ø 60x790 mm Gartenbohrer, kompatibel mit Bohrern mit 20 mm Innendurchmesser,Pfahlbohrer, Pfostenloch-Bohraufsätze für Gartenbagger und Zäune",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "Erdbohrer Ø 60x790 mm (SPU 14307)",
+    "article_no": "LXZZT1G60MM8HAAJJ001V0",
+    "url": "https://www.vevor.de/erdlochbohrer-c_10148/vevor-erdbohrer-pfahlbohrer-erdlochbohrer-gartenbohrer-fuer-bohrmaschine-6x79cm-p_010791706538",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 20.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-07",
+        "source": "Auftragsbestätigung 26060700914317577190, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "LXZZT1G60MM8HAAJJ001V0_1.jpg"
+  ]
+}

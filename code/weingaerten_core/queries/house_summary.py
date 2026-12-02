@@ -26,8 +26,7 @@ class HouseSummary:
                 "storeys": model["storeys_out"], "materials": self._materials(used_materials),
                 "assemblies": self._assemblies(used_assemblies), "components": self._components(used_components),
                 "waste_water": model.get("waste_water"), "water_supply": model.get("water_supply"),
-                "electrical": model.get("electrical"), "installation": model.get("installation"),
-                "shafts": model.get("shafts") or []}
+                "electrical": model.get("electrical"), "installation": model.get("installation")}
 
     def _bbox(self) -> Optional[List[float]]:
         points = [p for storey in self._model["storeys_out"] for wall in storey["walls"] for p in wall["footprint"]]

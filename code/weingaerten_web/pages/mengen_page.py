@@ -21,7 +21,7 @@ logger = logging.getLogger(__name__)
 TITLE, URL = "Mengen", "/mengen"
 COUNT_LABELS = [("Materialien", "materials"), ("Aufbauten", "assemblies"), ("Klassen", "classes"),
                 ("Bauteile", "components"), ("Firmen", "companies"), ("Geschosse", "storeys"), ("Wände", "walls"),
-                ("Öffnungen", "openings"), ("Räume", "rooms"), ("Beläge", "coverings"), ("Schächte", "shafts"),
+                ("Öffnungen", "openings"), ("Räume", "rooms"), ("Beläge", "coverings"),
                 ("Einbauteile", "parts")]
 STRUCTURE_KINDS = {"beam": "Unterzug", "post": "Stütze"}
 NUMBER = "<td class=n>%s</td>"
@@ -53,7 +53,7 @@ class MengenPage:
             body.append("<p>%s</p>" % escape(bom["error"]))
             return context.layout.render(TITLE, URL, "".join(body), valid, error_count)
         body += [self._materials(bom), self._walls(bom), self._components(bom), RoomTables.rooms(bom["rooms"])]
-        for key, fn in (("coverings", RoomTables.coverings), ("shafts", RoomTables.shafts),
+        for key, fn in (("coverings", RoomTables.coverings),
                         ("ceilings", self._ceilings), ("structure", self._structure),
                         ("outdoor_areas", self._outdoor_areas), ("roof_structure", self._roof_structure)):
             if bom.get(key):

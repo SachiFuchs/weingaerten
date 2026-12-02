@@ -41,7 +41,6 @@ class IfcExporter:
         arch = IfcArchExporter(writer, geom, oh_id, model.get("elements") or {}, mat_layers, materials)
         tga_exp = IfcTgaExporter(writer, geom, oh_id)
         arch.export_foundation(model.get("foundation"), building_id)
-        arch.export_shafts(model.get("shafts") or [], building_id)
         storey_ids = self._export_storeys(writer, oh_id, model, building_id, arch, tga_exp)
         tga_exp.export_house_tga(model, building_id, storey_ids)
         catalog_bundle = IfcCatalogCollector.collect(model, scope=catalog_scope)

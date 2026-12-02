@@ -7,6 +7,7 @@ from typing import Any, Dict, Optional
 from urllib.parse import parse_qs
 
 from ..constants import ID_RE, LARGE_BODY_ROUTES, LIBRARY_FILES, MAX_BODY_BYTES, MAX_IFC_BODY_BYTES, REDIRECTS
+from .house_photo_sender import HousePhotoSender
 from .photo_sender import PhotoSender
 from .post_request_reader import PostRequestReader
 
@@ -60,6 +61,11 @@ class RequestHandler(BaseHTTPRequestHandler):
                 photo = PhotoSender(application.settings.home()).read(path)
                 if photo is not None:
                     return self._send(200, photo[0], photo[1], {"Cache-Control": "max-age=3600"})
+                return self._send(404, application.pages.render_not_found())
+            if HousePhotoSender.handles(path):
+                hphoto = HousePhotoSender(application.photos).read(path)
+                if hphoto is not None:
+                    return self._send(200, hphoto[0], hphoto[1], {"Cache-Control": "max-age=3600"})
                 return self._send(404, application.pages.render_not_found())
             if path.startswith("/api/ifc/download/"):
                 return self._send_ifc_download(application, path[len("/api/ifc/download/"):])

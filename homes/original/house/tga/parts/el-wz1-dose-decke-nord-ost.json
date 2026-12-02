@@ -1,0 +1,30 @@
+{
+  "id": "el-wz1-dose-decke-nord-ost",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    3.0,
+    4.5,
+    2.5
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "connections": {
+    "left2": "el-wz1-rohr-nord-2.b"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Wohnzimmer 1 – Decken-Verteilerdose Nord-Ost (bei Treppenwand, unter den Deckenbalken)"
+}

@@ -1,0 +1,198 @@
+{
+  "id": "dichtungssortiment-fuer-geruchverschluss",
+  "name": "Dichtungssortiment für Geruchverschluss1 1/4\"",
+  "class": "tga-class:install-part",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "part_type": "drain"
+  },
+  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "imported_from": [
+    "hornbach-10257155_dichtungssortiment-fuer-geruchverschluss"
+  ],
+  "properties": {
+    "usage_area": {
+      "value": "Innen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Einsatzbereich: Innen"
+    },
+    "application": {
+      "value": "Siphon, Abläufe",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Anwendungsbereich: Siphon, Abläufe"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Material: Kunststoff"
+    },
+    "base_colour": {
+      "value": "Schwarz, Weiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Grundfarbe: Schwarz, Weiß"
+    },
+    "manufacturer_article_no": {
+      "value": "176405977",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Herstellerartikelnummer: 176405977"
+    },
+    "outer_diameter": {
+      "value": 0.039,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Durchmesser außen: 39 mm"
+    },
+    "inner_diameter": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Durchmesser innen: 30 mm"
+    },
+    "article_type": {
+      "value": "Dichtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Artikeltyp: Dichtung"
+    },
+    "design": {
+      "value": "Dichtungssatz, Keildichtung, Flachdichtung",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Ausführung: Dichtungssatz, Keildichtung, Flachdichtung"
+    },
+    "rooms": {
+      "value": "Badezimmer, Küche, Gäste-WC, Hauswirtschaftsraum, Keller",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Räume: Badezimmer, Küche, Gäste-WC, Hauswirtschaftsraum, Keller"
+    },
+    "suitable_for": {
+      "value": "Abwasser",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Geeignet für: Abwasser"
+    },
+    "content": {
+      "value": "6 Stück",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Inhalt: 6 Stück"
+    },
+    "scope_of_delivery": {
+      "value": "Flachdichtung 2x 30 x 39 x 2 mm, Kunststoffdichtung 2x 32 x 37 x 3 mm, Keildichtung 2x 1 1/4\" - 32 mm",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "Im Lieferumfang enthalten: Flachdichtung 2x 30 x 39 x 2 mm, Kunststoffdichtung 2x 32 x 37 x 3 mm, Keildichtung 2x 1 1/4\" - 32 mm"
+    },
+    "short_article_no": {
+      "value": "WSAK",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "AKN (Artikelkurznummer): WSAK"
+    },
+    "ean_codes": {
+      "value": "8711962031224",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+      "raw": "EAN: 8711962031224"
+    }
+  },
+  "product": {
+    "manufacturer": "company:koero",
+    "model": "Dichtungssortiment für Geruchverschluss1 1/4\"",
+    "article_no": "10257155",
+    "ean": "8711962031224",
+    "url": "https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Artikeltyp",
+          "value": "Dichtung"
+        },
+        {
+          "label": "Ausführung",
+          "value": "Dichtungssatz, Keildichtung, Flachdichtung"
+        },
+        {
+          "label": "Einsatzbereich",
+          "value": "Innen"
+        },
+        {
+          "label": "Anwendung",
+          "value": "Abdichten"
+        },
+        {
+          "label": "Anwendungsbereich",
+          "value": "Siphon, Abläufe"
+        },
+        {
+          "label": "Räume",
+          "value": "Badezimmer, Küche, Gäste-WC, Hauswirtschaftsraum, Keller"
+        },
+        {
+          "label": "Material",
+          "value": "Kunststoff"
+        },
+        {
+          "label": "Grundfarbe",
+          "value": "Schwarz, Weiß"
+        },
+        {
+          "label": "Geeignet für",
+          "value": "Abwasser"
+        },
+        {
+          "label": "Inhalt",
+          "value": "6 Stück"
+        },
+        {
+          "label": "Im Lieferumfang enthalten",
+          "value": "Flachdichtung 2x 30 x 39 x 2 mm, Kunststoffdichtung 2x 32 x 37 x 3 mm, Keildichtung 2x 1 1/4\" - 32 mm"
+        },
+        {
+          "label": "Herstellerartikelnummer",
+          "value": "176405977"
+        },
+        {
+          "label": "AKN (Artikelkurznummer)",
+          "value": "WSAK"
+        },
+        {
+          "label": "EAN",
+          "value": "8711962031224"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Durchmesser außen",
+          "value": "39 mm"
+        },
+        {
+          "label": "Durchmesser innen",
+          "value": "30 mm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Kassenbon 2025-10-18, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "photos": [
+    "hornbach-10257155_1.jpg",
+    "hornbach-10257155_2.jpg",
+    "hornbach-10257155_3.jpg"
+  ]
+}

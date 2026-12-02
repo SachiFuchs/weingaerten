@@ -1,0 +1,82 @@
+{
+  "id": "arcansas-glattblech-50-cm-x-100-cm-aluminium",
+  "name": "Arcansas Glattblech 50 cm x 100 cm Aluminium",
+  "category": "Baustoffe",
+  "description": "Arcansas Glattblech 50 cm x 100 cm Aluminium Aluminiumblech natur, leicht zu biegen und zu formen, ideal zum Heimwerken sowie für kleine Reparaturen. Das Produkt ist rostfrei und lackierbar.",
+  "conductivity": null,
+  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "imported_from": [
+    "ean-8013237154042_arcansas-glattblech-50-cm-x-100-cm-aluminium"
+  ],
+  "properties": {
+    "weight": {
+      "value": 1.98,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4497475",
+      "raw": "Gewicht: 1,98 kg"
+    },
+    "height": {
+      "value": 0.5,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4497475",
+      "raw": "Höhe: 50,0 cm"
+    },
+    "width": {
+      "value": 1.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4497475",
+      "raw": "Breite: 100,0 cm"
+    },
+    "depth": {
+      "value": 0.001,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4497475",
+      "raw": "Tiefe: 1 mm"
+    }
+  },
+  "product": {
+    "manufacturer": "company:arcansas-profili",
+    "model": "Arcansas Glattblech 50 cm x 100 cm Aluminium",
+    "article_no": "4497475",
+    "ean": "8013237154042",
+    "url": "https://www.obi.de/p/4497475",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "1,98 kg"
+        },
+        {
+          "label": "Höhe",
+          "value": "50,0 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "100,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "1 mm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 17.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-08-06",
+        "source": "Kassenbon 2022-08-06, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8013237154042_1.webp"
+  ]
+}

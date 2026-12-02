@@ -1,0 +1,31 @@
+{
+  "id": "nbhanyuan-lighting-led-aussenlampe-mit-bewegungsmeld-b07g7mjz7v",
+  "name": "NBHANYUAN Lighting® LED Außenlampe mit Bewegungsmelder und Dämmerungsschalter",
+  "category": "Elektro/Elektronik",
+  "description": "NBHANYUAN Lighting® LED Außenlampe mit Bewegungsmelder und Dämmerungsschalter Aussenwandleuchten Silber Edelstahl 3000K Warmweiß Licht 220-240V 1000LM 9.5W IP44 (mit PIR Sensor)",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "NBHANYUAN Lighting® LED Außenlampe mit Bewegungsmelder und Dämmerungsschalter",
+    "article_no": "B07G7MJZ7V",
+    "url": "https://www.amazon.de/dp/B07G7MJZ7V?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 41.3,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-02-22",
+        "source": "Auftragsbestätigung 304-1463189-8952301, Pos. 1, je Stk"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B07G7MJZ7V_1.jpg"
+  ]
+}

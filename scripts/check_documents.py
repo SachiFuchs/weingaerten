@@ -14,8 +14,9 @@ import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HOME = os.path.join(ROOT, "homes", "original")
 sys.path.insert(0, os.path.join(ROOT, "code"))
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = HOME
 import weingaerten_core as core  # noqa: E402
 
 failures = []
@@ -47,7 +48,7 @@ check(all(d.get("object") == "weingaerten-8" for d in docs.values()), "all docum
 check(all("supplier" in elements.get(d["supplier"], {}).get("roles", []) for d in docs.values()),
       "every supplier has role supplier")
 refs = [i["ref"] for d in docs.values() for i in d["items"] if i.get("ref")]
-tga_ids = {f[:-5] for f in os.listdir(os.path.join(ROOT, "catalog", "tga-components"))}
+tga_ids = {f[:-5] for f in os.listdir(os.path.join(HOME, "catalog", "tga-components"))}
 check(refs and all(r in elements or (r.startswith("tga-component:") and r[14:] in tga_ids) for r in refs),
       "%d item refs resolve" % len(refs))
 offers = [o["document"] for e in elements.values() for o in (e.get("product") or {}).get("offers") or []

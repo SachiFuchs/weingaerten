@@ -1,0 +1,12 @@
+{
+  "id": "covering-anstrich-helle-muschel",
+  "name": "Wandanstrich Fesche Wand – helle Muschel (beige-weiß)",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CLADDING" },
+  "category": "covering",
+  "din276": "345",
+  "description": "Innenanstrich mit mineralischer Wandfarbe Fesche Wand im Farbton helle Muschel (beige-weiß)",
+  "layer_order": "wall_out",
+  "layers": [
+    { "material": "material:fesche-wand-helle-muschel", "thickness": 0.001 }
+  ]
+}

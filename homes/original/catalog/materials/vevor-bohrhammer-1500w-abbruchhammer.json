@@ -1,0 +1,33 @@
+{
+  "id": "vevor-bohrhammer-1500w-abbruchhammer",
+  "name": "VEVOR Bohrhammer 1500 W Abbruchhammer 4-in-1 (32 mm, 7 J)",
+  "category": "Elektro/Elektronik",
+  "description": "VEVOR Bohrhammer, 1500 W Abbruchhammer 4 in 1 Bohrmaschinen, 32 mm Stemmhammer 7J Schlagbohrmaschinen, Max. 850 U/min Meißelhammer Schlaghammer, 6,5 A Akku Abbruchhammer Kit, 6,3 kg Bürstenloser",
+  "conductivity": null,
+  "values_source": "aus VEVOR-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:vevor",
+    "model": "Bohrhammer 1500 W 4-in-1 (SPU 07462)",
+    "article_no": "HOCELECTRICHADSQQV2",
+    "url": "https://www.vevor.de/hammer-bohrmaschine-c_11015/vevor-abbruchhammer-elektrischer-bohrhammer-1500w-kombihammer-stemmhammer-13a-p_010645133514",
+    "offers": [
+      {
+        "supplier": "company:vevor",
+        "price": 64.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2022-09-01",
+        "source": "Auftragsbestätigung 22090100914318495100, Pos. 1, je Stk",
+        "document": "document:2022-09-01-vevor-22090100914318495100-bohrhammer-1500w"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "HOCELECTRICHADSQQV2_1.jpg"
+  ]
+}

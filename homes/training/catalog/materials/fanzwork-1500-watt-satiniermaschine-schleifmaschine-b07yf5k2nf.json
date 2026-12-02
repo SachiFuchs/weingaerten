@@ -1,0 +1,32 @@
+{
+  "id": "fanzwork-1500-watt-satiniermaschine-schleifmaschine-b07yf5k2nf",
+  "name": "FANZWORK 1500 Watt Satiniermaschine Schleifmaschine Bürstenschleifgerät zur",
+  "category": "Metall",
+  "description": "FANZWORK 1500 Watt Satiniermaschine Schleifmaschine Bürstenschleifgerät zur Renovierung von Oberflächen aller Art, mit Staubsaugung-Anschluss, Drehzahlregelung, Messing & Nylon Bürste",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "FANZWORK 1500 Watt Satiniermaschine Schleifmaschine Bürstenschleifgerät zur",
+    "article_no": "B07YF5K2NF",
+    "url": "https://www.amazon.de/dp/B07YF5K2NF?ref=ppx_yo2ov_dt_b_fed_asin_title",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 139.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-06-23",
+        "source": "Auftragsbestätigung 304-5225380-9794743, Pos. 1, je Stk",
+        "document": "document:2023-06-23-amazon-304-5225380-9794743-fanzwork-1500-watt-satiniermasch"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#5C4033",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B07YF5K2NF_1.jpg"
+  ]
+}
