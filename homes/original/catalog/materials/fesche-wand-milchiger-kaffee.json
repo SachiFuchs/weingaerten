@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "milchiger Kaffee (beige-braun)",
     "article_no": "3000118",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642691269"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642691269",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

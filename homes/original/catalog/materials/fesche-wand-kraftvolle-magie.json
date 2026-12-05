@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "kraftvolle Magie (violett)",
     "article_no": "3000310",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642429125"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642429125",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

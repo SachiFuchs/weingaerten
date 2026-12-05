@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "blasse Morgenröte (hell-rosa)",
     "article_no": "3000116",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641642693"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641642693",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

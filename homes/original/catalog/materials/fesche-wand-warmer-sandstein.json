@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "warmer Sandstein (sandbeige)",
     "article_no": "3000327",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643281093"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643281093",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

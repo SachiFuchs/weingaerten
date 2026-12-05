@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "entspannte Ruhe (sattes blaugrau)",
     "article_no": "3000307",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641839301"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641839301",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

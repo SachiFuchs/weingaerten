@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "glatter Kiesel (hellgrau)",
     "article_no": "3000131",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642232517"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642232517",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

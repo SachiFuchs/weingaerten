@@ -50,6 +50,7 @@ class TgaKatalogPage:
                 '<span id="katcount" class="note"></span></div>'
                 '<div id="tgafilter" style="display:flex;gap:6px;flex-wrap:wrap;margin:4px 0">'
                 '<select id="tgafilter-kind"></select>'
+                '<label><input type="checkbox" id="tgafilter-mfr"> Hersteller vorhanden</label>'
                 '<label><input type="checkbox" id="tgafilter-issues"> nur mit Hinweisen</label></div>'
                 '<div id="katlist" tabindex="0"></div><div id="kattree" style="display:none;flex:1;overflow:auto;padding:4px 6px"></div></div>'
                 '<div id="katsplit" title="Breite ändern"></div>'

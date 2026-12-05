@@ -39,7 +39,7 @@ function errBox(card){let b=card.querySelector('.kerr');if(!b){b=h('div',{class:
 function showErrors(card,j){const b=errBox(card);b.appendChild(h('b',{text:'Nicht gespeichert'}));const ul=h('ul',{});(j.errors||[j.error]).forEach(t=>ul.appendChild(h('li',{text:t})));b.appendChild(ul)}
 const clean=o=>{const x=JSON.parse(JSON.stringify(o));delete x.file;delete x.ref;delete x.type;return x};
 const ROLE_DE={manufacturer:'Hersteller',supplier:'Lieferant'};
-const eur=(v,c)=>(+v).toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' '+((c||'EUR')==='EUR'?'€':c);
+const eur=(v,c)=>v==null?'–':(+v).toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' '+((c||'EUR')==='EUR'?'€':c);
 const offersOf=e=>((e.product||{}).offers||[]).filter(o=>typeof o.price==='number');
 const bestPrice=e=>{const o=offersOf(e);return o.length?o.reduce((a,b)=>b.price<a.price?b:a):null};
 const companies=role=>Object.keys(D.elements).filter(r=>r.startsWith('company:')&&(el(r).roles||[]).includes(role)).sort((a,b)=>(el(a).name||a).localeCompare(el(b).name||b));
@@ -52,7 +52,8 @@ function summary(ref,e){const s=h('div',{class:'katrow','data-ref':ref,
   h('span',{text:CAT[e.category]||e.category||''}),h('span',{text:cmf((e.layers||[]).reduce((a,l)=>a+(+l.thickness||0),0))}))}
  else if(PAGE==='material'){const sw=swatch((e.appearance||{}).color||'#ccc'),tu=matTexUrl(e);
   if(tu){sw.style.backgroundImage='url("'+tu+'")';sw.style.backgroundSize='cover'}
-  s.append(sw,h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),h('span',{text:'λ '+(e.conductivity==null?'–':num(e.conductivity))}),
+  s.append(sw,h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),e.existing?h('span',{class:'pill',text:'Bestand'}):'',
+   h('span',{text:'λ '+(e.conductivity==null?'–':num(e.conductivity))}),
    bestPrice(e)?h('span',{text:'ab '+eur(bestPrice(e).price,bestPrice(e).currency)}):'');}
  else if(PAGE==='component'){const p=e.params||{};s.append(frontSVG(geoOf(e),p,colorFn(e),48,36),h('b',{text:e.name||e.id}),h('span',{text:clsOf(e).name||e.class}),
   h('span',{text:p.width?cmv(p.width)+' × '+cmv(p.height)+' cm':''}),e.opening_capable?h('span',{class:'pill',text:'für Öffnungen'}):'',
@@ -115,8 +116,8 @@ function productForm(e,hint){
   if(!hasP.checked){delete o.product;return true}
   om.textContent='';const x={};['ean','url','details'].forEach(k=>{if(pr[k])x[k]=pr[k]});  // fields without input are kept
   if(manS.value)x.manufacturer=manS.value;if(modI.value.trim())x.model=modI.value.trim();if(artI.value.trim())x.article_no=artI.value.trim();
-  const ok=!pr.offers.some(q=>!(typeof q.price==='number'&&q.price>=0));if(!ok)om.textContent='Jedes Angebot braucht einen Preis ≥ 0';
-  x.offers=pr.offers.map(q=>{const y={supplier:q.supplier,price:q.price,currency:q.currency||'EUR'};['price_basis','date','source'].forEach(k=>{if(q[k])y[k]=q[k]});return y});o.product=x;return ok}}}
+  const ok=!pr.offers.some(q=>q.price!=null&&!(typeof q.price==='number'&&q.price>=0));if(!ok)om.textContent='Preis muss ≥ 0 sein (oder leer)';
+  x.offers=pr.offers.map(q=>{const y={supplier:q.supplier};if(q.price!=null){y.price=q.price;y.currency=q.currency||'EUR'}['price_basis','date','source','document'].forEach(k=>{if(q[k])y[k]=q[k]});return y});o.product=x;return ok}}}
 
 function tgaRow(ref){const t=(D.usage[ref]||[]).filter(u=>u.startsWith('tga-component:'));if(!t.length)return null;
  return ['TGA-Bauteil',h('span',{},...t.flatMap((u,i)=>[i?', ':'',h('a',{href:'/katalog/tga#'+encodeURIComponent(u),text:u.split(':')[1]})]),
@@ -130,7 +131,7 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
  else if(PAGE==='material'){const ap=e.appearance||{},tu=matTexUrl(e),tx=ap.texture;
   const pvStyle=tu?'width:60px;height:60px;border:1px solid #888;background:url("'+tu+'") center/cover':'width:60px;height:30px;border:1px solid #888;background:'+bgOf(ap);
   body.append(h('div',{style:pvStyle}),
-   kv([['Name',e.name],['Kategorie',e.category],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
+   kv([['Name',e.name],['Kategorie',e.category],['Bestand',e.existing?'ja (beim Kauf vorhanden)':'nein'],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
     ['Rohdichte',e.density==null?'–':num(e.density)+' kg/m³'],['Farbe',ap.color],['Rauheit',ap.roughness==null?'–':num(ap.roughness)],
     ['Schraffur',(EN.hatch.find(x=>x[0]===ap.hatch)||[0,ap.hatch])[1]],
     ...(tx?[['Textur',tx.photo+' ('+cmf(tx.width).replace(' cm','')+' × '+cmf(tx.height)+')']]:[]),
@@ -169,18 +170,19 @@ function edit(c,e,isNew){
  if(PAGE==='material'){const ap=e.appearance||{};
   const cats=[...new Set(Object.values(D.elements).filter(x=>x.type==='material').map(x=>x.category).filter(Boolean))];
   const dlId='dl-'+Math.random().toString(36).slice(2);const dl=h('datalist',{id:dlId},cats.map(x=>h('option',{value:x})));
-  const cat=inp(e.category,{list:dlId}),lam=inp(e.conductivity,{type:'number',step:'0.001',min:'0'}),den=inp(e.density,{type:'number',step:'1',min:'0'}),
+  const cat=inp(e.category,{list:dlId}),ex=h('input',{type:'checkbox'}),lam=inp(e.conductivity,{type:'number',step:'0.001',min:'0'}),den=inp(e.density,{type:'number',step:'1',min:'0'}),
    ro=inp(ap.roughness==null?0.9:ap.roughness,{type:'range',min:'0',max:'1',step:'0.05'}),
    rv=h('span',{text:num(ro.value)}),ha=sel(EN.hatch,ap.hatch||'none'),pv=h('div',{style:'width:60px;height:30px;border:1px solid #888'});
+  ex.checked=!!e.existing;
   let color=parseColor(ap.color)||'#CCCCCC';
   const upd=()=>{pv.style.background=bgOf({color,hatch:ha.value});rv.textContent=num(ro.value)};
   const cf=colorField(color,v=>{color=v;upd()}),hx=cf.text;ha.onchange=upd;ro.oninput=upd;upd();
-  form.append(dl,field('Kategorie',cat),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
+  form.append(dl,field('Kategorie',cat),field('Bestand',ex,'war beim Kauf bereits vorhanden'),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
    field('Farbe',cf.node),field('Rauheit',h('span',{style:'display:flex;gap:6px;align-items:center'},ro,rv)),
    field('Schraffur',h('span',{style:'display:flex;gap:10px;align-items:center'},ha,pv)));
   const prod=productForm(e,'Material als gekaufter Artikel mit Hersteller und Lieferanten');form.append(...prod.fields);
   collect=()=>{let ok=req(name)&req(cat)&msg(hx,parseColor(hx.value)?'':'Format #RRGGBB oder R, G, B');
-   const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
+   const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(ex.checked)o.existing=true;else delete o.existing;if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
    o.conductivity=lam.value===''?null:+lam.value;if(lam.value!==''&&!(+lam.value>0))ok=msg(lam,'Wert > 0')&&0;
    if(den.value==='')delete o.density;else{o.density=+den.value;if(!(o.density>0))ok=msg(den,'Wert > 0')&&0}
    o.appearance={color:parseColor(hx.value),roughness:+ro.value,hatch:ha.value};if(ap.texture)o.appearance.texture=ap.texture;if(!prod.collect(o))ok=0;return ok?o:null}}

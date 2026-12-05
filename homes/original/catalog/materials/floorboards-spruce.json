@@ -8,5 +8,10 @@
   "vapour_resistance": 50,
   "fire_class": "B2",
   "values_source": "Richtwert Nadelholz (DIN EN ISO 10456)",
-  "appearance": { "color": "#C9A46E", "roughness": 0.7, "hatch": "wood" }
+  "appearance": {
+    "color": "#C9A46E",
+    "roughness": 0.7,
+    "hatch": "wood"
+  },
+  "existing": true
 }

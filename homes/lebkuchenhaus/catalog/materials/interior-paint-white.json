@@ -1,0 +1,79 @@
+{
+  "id": "interior-paint-white",
+  "name": "Innenfarbe weiß",
+  "category": "Farbe",
+  "description": "Dispersionsfarbe innen, weiß; OBI-Einkauf Alpina Wandfarbe DIN EN Innenfarbe Weiß matt 12 l",
+  "conductivity": null,
+  "values_source": "Beschichtung, bauphysikalisch vernachlässigbar",
+  "appearance": {
+    "color": "#FFFFFF",
+    "roughness": 0.7,
+    "hatch": "none"
+  },
+  "imported_from": [
+    "ean-4001244791934_alpina-wandfarbe-din-en-innenfarbe-weiss-matt-12-l"
+  ],
+  "properties": {
+    "weight": {
+      "value": 19.5,
+      "unit": "kg",
+      "source": "shop:ean-4001244791934_alpina-wandfarbe-din-en-innenfarbe-weiss-matt-12-l",
+      "raw": "Gewicht: 19,5 kg"
+    },
+    "height": {
+      "value": 0.267,
+      "unit": "m",
+      "source": "shop:ean-4001244791934_alpina-wandfarbe-din-en-innenfarbe-weiss-matt-12-l",
+      "raw": "Höhe: 26,7 cm"
+    },
+    "width": {
+      "value": 0.363,
+      "unit": "m",
+      "source": "shop:ean-4001244791934_alpina-wandfarbe-din-en-innenfarbe-weiss-matt-12-l",
+      "raw": "Breite: 36,3 cm"
+    },
+    "depth": {
+      "value": 0.252,
+      "unit": "m",
+      "source": "shop:ean-4001244791934_alpina-wandfarbe-din-en-innenfarbe-weiss-matt-12-l",
+      "raw": "Tiefe: 25,2 cm"
+    }
+  },
+  "product": {
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 39.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-08-17",
+        "source": "Kassenbon 2024-08-17, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
+      }
+    ],
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "19,5 kg"
+        },
+        {
+          "label": "Höhe",
+          "value": "26,7 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "36,3 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "25,2 cm"
+        }
+      ]
+    }
+  },
+  "photos": [
+    "4001244791934_1.webp",
+    "4001244791934_2.webp",
+    "4001244791934_3.webp"
+  ]
+}

@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "zarter Lavendel (heller lavendel)",
     "article_no": "3000233",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643444933"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643444933",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

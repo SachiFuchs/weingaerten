@@ -37,6 +37,7 @@
     "photos": { "type": "array", "items": { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]*\\.(jpg|jpeg|png|webp)$" } },
     "name":         { "type": "string", "minLength": 1 },
     "category":     { "type": "string", "minLength": 1 },
+    "existing":     { "type": "boolean", "description": "Bestand – Material war beim Kauf bereits vorhanden" },
     "description":  { "type": "string" },
     "conductivity": { "type": ["number", "null"], "exclusiveMinimum": 0, "description": "Wärmeleitfähigkeit λ in W/(m·K); vorerst null" },
     "density":      { "type": ["number", "null"], "exclusiveMinimum": 0, "description": "Rohdichte ρ in kg/m³" },
@@ -71,11 +72,11 @@
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["supplier", "price"],
+            "required": ["supplier"],
             "additionalProperties": false,
             "properties": {
               "supplier":    { "type": "string", "pattern": "^company:[a-z0-9]+(-[a-z0-9]+)*$" },
-              "price":       { "type": "number", "minimum": 0, "description": "Preis je Verkaufseinheit (Gebinde, Stück)" },
+              "price":       { "type": ["number", "null"], "minimum": 0, "description": "Preis je Verkaufseinheit (Gebinde, Stück)" },
               "currency":    { "type": "string", "default": "EUR" },
               "price_basis": { "enum": ["net", "gross"], "description": "fehlt = nicht angegeben" },
               "date":        { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },

@@ -17,9 +17,10 @@ from .tga_tree import TgaTree
 logger = logging.getLogger(__name__)
 
 COLORS = {"waste_water": "#9AA0A6", "waste_water_kg": "#C0602A", "cold_water": "#1B7F3B", "hot_water": "#8BC34A",
-          "circulation": "#4CAF7A", "conduit": "#C9CDD2", "box": "#9EA3A8", "insert": "#F4F4F0", "cable": "#5F6368"}
+          "circulation": "#4CAF7A", "conduit": "#C9CDD2", "box": "#9EA3A8", "insert": "#F4F4F0", "cable": "#5F6368",
+          "panel": "#C9B48A", "heating_supply": "#FF7A00", "heating_return": "#1E88E5", "heating_fitting": "#C8A14B"}
 CABLE_MAX_LENGTH = 50.0
-TRADE_NAMES = {"electrical": "Elektro", "waste_water": "Abwasser", "water_supply": "Zuwasser"}
+TRADE_NAMES = {"electrical": "Elektro", "waste_water": "Abwasser", "water_supply": "Zuwasser", "heating": "Heizung"}
 SURFACE_BOX_GROUP = "Aufputzdose"
 FLUSH_BOX_GROUP = "Unterputzdose"
 MOUNTINGS = ("flush", "hollow_wall", "surface")
@@ -218,6 +219,13 @@ class PartBuilder:
         if install.get("trade") == "waste_water":
             line = (element.get("params") or {}).get("system_line") or (element.get("connection") or {}).get("line")
             return COLORS["waste_water_kg"] if line == "kg" else COLORS["waste_water"]
+        if install.get("trade") == "heating":
+            if install.get("shape") == "panel":
+                return COLORS["panel"]
+            if install.get("shape") == "fitting":
+                return COLORS["heating_fitting"]
+            medium = (part or {}).get("medium") or (element.get("params") or {}).get("medium") or "heating_supply"
+            return COLORS.get(medium, COLORS["heating_supply"])
         medium = (part or {}).get("medium") or (element.get("params") or {}).get("medium") or "cold_water"
         return COLORS.get(medium, COLORS["cold_water"])
 

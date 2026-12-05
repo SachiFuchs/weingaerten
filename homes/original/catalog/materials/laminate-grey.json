@@ -7,5 +7,10 @@
   "density": 900,
   "fire_class": "B2",
   "values_source": "Richtwert HDF/Laminat",
-  "appearance": { "color": "#9A9A96", "roughness": 0.5, "hatch": "none" }
+  "appearance": {
+    "color": "#9A9A96",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "existing": true
 }

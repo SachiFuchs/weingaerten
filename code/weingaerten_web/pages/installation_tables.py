@@ -9,7 +9,7 @@ logger = logging.getLogger(__name__)
 
 escape = HtmlTools.escape
 decimal = GermanFormat.decimal
-TRADE_NAMES = {"electrical": "Elektro", "waste_water": "Abwasser", "water_supply": "Zuwasser"}
+TRADE_NAMES = {"electrical": "Elektro", "waste_water": "Abwasser", "water_supply": "Zuwasser", "heating": "Heizung"}
 DIRECTION_NAMES = {"vertical": "senkrecht", "horizontal": "waagerecht", "oblique": "schräg", "hole": "Loch"}
 EST = " (geschätzt)"
 

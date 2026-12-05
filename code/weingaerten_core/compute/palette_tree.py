@@ -4,7 +4,7 @@ from typing import Any, Dict, List
 LINE_NAMES = {"ht": "HT", "kg": "KG", "ppr": "PPR", "alu_composite": "Alu-Verbund"}
 # fixed nodes shown even without parts (placeholders)
 ROOTS = [["Abwasser"], ["Zuwasser"], ["Zuwasser", "Endteile"], ["Elektro", "Rohre"], ["Elektro", "Leitungen"],
-         ["Elektro", "Verteiler"], ["Elektro", "Endgeräte"]]
+         ["Elektro", "Verteiler"], ["Elektro", "Endgeräte"], ["Heizung"], ["Heizung", "Wandheizung"]]
 WATER_END_GROUPS = ("Armaturen", "Hähne", "Schläuche", "Endteile")
 TERMINAL_GROUPS = ("Steckdosen", "Schalter", "Fassungen", "Leuchten")
 
@@ -27,6 +27,10 @@ class PaletteTree:
             return PaletteTree._sizes(["Zuwasser"], install, group, split=True)
         if trade == "electrical":
             return [PaletteTree._electrical(element, install, group)]
+        if trade == "heating":
+            if install.get("shape") == "panel":
+                return [["Heizung", "Wandheizung", group]]
+            return PaletteTree._sizes(["Heizung"], install, group, split=True)
         return [[trade or "Sonstiges", group]]
 
     @staticmethod

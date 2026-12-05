@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "würziger Salbei (warmes grau)",
     "article_no": "3000204",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643412165"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643412165",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

@@ -212,11 +212,19 @@ function supMatch(it){
  return it.sups.length?it.sups.some(r=>matchText((el(r).name||r)+' '+r,q)):matchText('ohne Lieferant',q);
 }
 
-// Build sorted category suggestion options with counts across materials matching the supplier filter.
+// Check whether a material matches the current Bestand (existing) filter.
+function existingMatch(it){
+ const v=state.existing.value;
+ if(v==='yes')return !!it.existing;
+ if(v==='no')return !it.existing;
+ return true;
+}
+
+// Build sorted category suggestion options with counts across materials matching the supplier and Bestand filters.
 function catOptions(){
  const counts=new Map();let total=0,none=0;
  Object.values(state.info).forEach(it=>{
-  if(!supMatch(it))return;
+  if(!supMatch(it)||!existingMatch(it))return;
   total++;
   if(!it.cat)none++;
   else counts.set(it.cat,(counts.get(it.cat)||0)+1);
@@ -229,11 +237,11 @@ function catOptions(){
  return {total,items};
 }
 
-// Build sorted supplier suggestion options with counts across materials matching the category filter.
+// Build sorted supplier suggestion options with counts across materials matching the category and Bestand filters.
 function supOptions(){
  const counts=new Map();let total=0,none=0;
  Object.values(state.info).forEach(it=>{
-  if(!catMatch(it))return;
+  if(!catMatch(it)||!existingMatch(it))return;
   total++;
   if(!it.sups.length)none++;
   else it.sups.forEach(s=>counts.set(s,(counts.get(s)||0)+1));
@@ -248,27 +256,32 @@ function supOptions(){
  return {total,items};
 }
 
-// Create and append the category and supplier combobox filters into the catalog toolbar.
+// Create and append the category, supplier, and Bestand filters into the catalog toolbar.
 function filters(tool,apply){
  const info={};
  Object.keys(D.elements).forEach(r=>{
   if(!r.startsWith('material:'))return;
   const e=el(r);
-  info[r]={cat:e.category||'',sups:suppliersOf(r,e)};
+  info[r]={cat:e.category||'',sups:suppliersOf(r,e),existing:!!e.existing};
  });
- state={info,cat:null,sup:null};
+ state={info,cat:null,sup:null,existing:null};
  state.cat=comboBox({id:'matfilter-category',placeholder:'Alle Kategorien',title:'Kategorie filtern',
   allLabel:'Alle Kategorien',getOptions:catOptions,onChange:apply});
  state.sup=comboBox({id:'matfilter-supplier',placeholder:'Alle Lieferanten',title:'Lieferant filtern',
   allLabel:'Alle Lieferanten',getOptions:supOptions,onChange:apply});
- tool.appendChild(h('div',{id:'matfilter',class:'katfilters'},state.cat.wrap,state.sup.wrap));
+ const exSel=sel([['','Bestand: Alle'],['yes','Nur Bestand'],['no','Kein Bestand']],'');
+ exSel.id='matfilter-existing';
+ exSel.title='Bestand filtern';
+ exSel.onchange=apply;
+ state.existing=exSel;
+ tool.appendChild(h('div',{id:'matfilter',class:'katfilters'},state.cat.wrap,state.sup.wrap,exSel));
 }
 
-// Return true if the given list row passes the active material category and supplier filters.
+// Return true if the given list row passes the active material category, supplier, and Bestand filters.
 function pass(row){
  if(!state)return true;
  const it=state.info[row.dataset.ref];
- return !it||(catMatch(it)&&supMatch(it));
+ return !it||(catMatch(it)&&supMatch(it)&&existingMatch(it));
 }
 
 return {filters,pass,suppliersOf}})();

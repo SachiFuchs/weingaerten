@@ -30,5 +30,13 @@
         "flow": "out"
       }
     ]
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "in"
+    ]
   }
 }

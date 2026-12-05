@@ -1,0 +1,19 @@
+{
+  "id": "facade-gingerbread-yellow",
+  "name": "Lebkuchen-Fachwerkfassade Sonnengelb (OG)",
+  "category": "Farbe",
+  "description": "Sonnengelbe Außenwand mit türkisgrünem Fachwerk, Lebkuchenmännchen, Herzen und Keksen für das Obergeschoss",
+  "appearance": {
+    "color": "#FDE047",
+    "roughness": 0.75,
+    "hatch": "plaster",
+    "texture": {
+      "photo": "facade_gingerbread_yellow.png",
+      "width": 3.0,
+      "height": 1.5
+    }
+  },
+  "photos": [
+    "facade_gingerbread_yellow.png"
+  ]
+}

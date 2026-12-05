@@ -1,0 +1,81 @@
+{
+  "id": "window",
+  "name": "Fenster",
+  "ifc": {
+    "entity": "IfcWindow",
+    "predefined_type": "WINDOW"
+  },
+  "description": "Buntes Fenster mit Rahmen, Verglasung und 1–2 Flügeln",
+  "geometry": "window",
+  "opening_capable": true,
+  "parameters": [
+    {
+      "key": "width",
+      "name": "Breite",
+      "type": "length",
+      "default": 1.1,
+      "min": 0.3,
+      "max": 4.0,
+      "required": true
+    },
+    {
+      "key": "height",
+      "name": "Höhe",
+      "type": "length",
+      "default": 1.1,
+      "min": 0.3,
+      "max": 3.0,
+      "required": true
+    },
+    {
+      "key": "depth",
+      "name": "Tiefe",
+      "type": "length",
+      "default": 0.08,
+      "min": 0.04,
+      "max": 0.3,
+      "required": true
+    },
+    {
+      "key": "frame_width",
+      "name": "Rahmenbreite",
+      "type": "length",
+      "default": 0.07,
+      "min": 0.03,
+      "max": 0.2,
+      "required": true
+    },
+    {
+      "key": "sashes",
+      "name": "Anzahl Flügel",
+      "type": "choice",
+      "default": 2,
+      "options": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "required": true
+    },
+    {
+      "key": "glazing_bars",
+      "name": "Sprossen",
+      "type": "bool",
+      "default": true,
+      "required": false
+    }
+  ],
+  "material_roles": [
+    {
+      "key": "frame",
+      "name": "Rahmen",
+      "default": "material:wood-coral-red"
+    },
+    {
+      "key": "glazing",
+      "name": "Verglasung",
+      "default": "material:glass-clear"
+    }
+  ]
+}

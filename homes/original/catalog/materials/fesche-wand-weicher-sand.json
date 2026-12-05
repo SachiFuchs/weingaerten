@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "weicher Sand (beige)",
     "article_no": "3000226",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643313861"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643313861",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

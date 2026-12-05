@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "bewegter See (gedämpftes grün)",
     "article_no": "3000230",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641609925"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641609925",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

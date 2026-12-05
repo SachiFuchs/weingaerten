@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "leichte Daune (zartes umbra-weiß)",
     "article_no": "3000126",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642527429"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642527429",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

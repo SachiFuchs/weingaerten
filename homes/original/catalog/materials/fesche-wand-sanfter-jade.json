@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "sanfter Jade (warmes hellgrün)",
     "article_no": "3000136",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642953413"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642953413",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

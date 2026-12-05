@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "voller Klang (kräftiges altrosé)",
     "article_no": "3000316",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643248325"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643248325",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

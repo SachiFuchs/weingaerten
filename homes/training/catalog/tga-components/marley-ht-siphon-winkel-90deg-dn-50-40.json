@@ -76,5 +76,33 @@
   },
   "photos": [
     "4006395642838_1.webp"
-  ]
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "ht",
+    "ends": [
+      {
+        "id": "a",
+        "line": "other",
+        "dn": 40,
+        "gender": "socket",
+        "flow": "in"
+      },
+      {
+        "id": "b",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ],
+    "note": "Eingang DN 40 von Toilette/Sanitär, Ausgang DN 50 in HT-Leitung"
+  }
 }

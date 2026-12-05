@@ -1,0 +1,12 @@
+{
+  "id": "covering-anstrich-endlose-weite",
+  "name": "Wandanstrich Fesche Wand – endlose Weite (himmelblau)",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CLADDING" },
+  "category": "covering",
+  "din276": "345",
+  "description": "Innenanstrich mit mineralischer Wandfarbe Fesche Wand im Farbton endlose Weite (himmelblau)",
+  "layer_order": "wall_out",
+  "layers": [
+    { "material": "material:fesche-wand-endlose-weite", "thickness": 0.001 }
+  ]
+}

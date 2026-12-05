@@ -2,7 +2,7 @@
 import logging
 from typing import Callable, Dict, Optional
 
-from ..constants import ADMIN_URLS, MENU, PLANUNG_URLS
+from ..constants import ADMIN_URLS, AUSWERTUNGEN_URLS, MENU, PLANUNG_URLS
 from ..static_assets import StaticAssets
 from .html_tools import HtmlTools
 
@@ -60,6 +60,9 @@ class PageLayout:
             # the group heading is highlighted while one of its sub pages is open
             classes.append("grp")
         elif url == "/katalog" and active.startswith("/katalog/"):
+            # the group heading is highlighted while one of its sub pages is open
+            classes.append("grp")
+        elif url == "/auswertungen" and active in AUSWERTUNGEN_URLS:
             # the group heading is highlighted while one of its sub pages is open
             classes.append("grp")
         elif url == "/administration" and active in ADMIN_URLS:

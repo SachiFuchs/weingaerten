@@ -1,0 +1,11 @@
+{
+  "id": "wood-gingerbread-brown",
+  "name": "Holz Lebkuchenbraun",
+  "category": "Holz",
+  "description": "Warmes, dunkelbraunes Holz für die Eingangstür im Erdgeschoss",
+  "appearance": {
+    "color": "#6D4C41",
+    "roughness": 0.6,
+    "hatch": "wood"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "window-blue",
+  "name": "Fenster OG (Blauer Rahmen)",
+  "class": "class:window",
+  "opening_capable": true,
+  "description": "Zweiflügeliges Fenster mit königsblauem Rahmen für das Obergeschoss",
+  "params": {
+    "width": 1.0,
+    "height": 0.9,
+    "depth": 0.08,
+    "frame_width": 0.07,
+    "sashes": 2,
+    "glazing_bars": true
+  },
+  "materials": {
+    "frame": "material:wood-royal-blue",
+    "glazing": "material:glass-clear"
+  }
+}

@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "geheimnisvolle Mystik (lila)",
     "article_no": "3000333",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642134213"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642134213",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

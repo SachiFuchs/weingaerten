@@ -115,7 +115,7 @@ const portText=q=>(q.label?q.label+': ':'')+(q.line==='power'?'Kabel '+q.dn+'-ad
     for(let i=0;i<P.length-1;i++){const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||p2;
      for(let k=0;k<12;k++){const t=k/12,t2=t*t,t3=t2*t,c=j=>0.5*(2*p1[j]+(-p0[j]+p2[j])*t+(2*p0[j]-5*p1[j]+4*p2[j]-p3[j])*t2+(-p0[j]+3*p1[j]-3*p2[j]+p3[j])*t3);q.push(W(c(0),c(1)))}}
     q.push(W(P[P.length-1][0],P[P.length-1][1]));
-    g.appendChild(sv('polyline',{points:q.map(c=>c[0].toFixed(1)+','+c[1].toFixed(1)).join(' '),fill:'none',stroke,'stroke-width':isCur?2.5:1.5,'stroke-linecap':'round'}))}
+    g.appendChild(sv('polyline',{points:q.map(c=>c[0].toFixed(1)+','+c[1].toFixed(1)).join(' '),fill:'none',stroke,'stroke-width':Math.max(isCur?2.5:1.5,(s.width||0)*S),'stroke-linecap':'round'}))}
    else{const c=W(s.x,s.y),t=sv('text',{x:c[0],y:c[1],'font-size':Math.max(6,ln(c,W(s.x,s.y+(s.size||0.01)))),fill:stroke,'text-anchor':'middle','dominant-baseline':'middle','pointer-events':'none'});t.textContent=s.text||'';g.appendChild(t)}})}
  function drawPart(w,f,p,ghost){const g=sv('g',{'data-part':p.id,style:ghost?'pointer-events:none;opacity:.45':(on?'cursor:move':'cursor:pointer')});
   const isCur=cur===p.id,r=Math.max(2,(p.outer_diameter||0.02)*S);const deep=pt=>P2(w,f,pt)[2]<0;

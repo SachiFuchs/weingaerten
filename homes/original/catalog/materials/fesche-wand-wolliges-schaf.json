@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "wolliges Schaf (warmes beige)",
     "article_no": "3000227",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643379397"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643379397",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

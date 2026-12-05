@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "sommerlicher Wald (grün)",
     "article_no": "3000330",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643051717"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643051717",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 // Documents (invoices, quotes) on the catalog pages: list row, filters, read-only detail and the `Belege` section
 // of companies, materials and components. Uses the helpers of katalog.js (h, el, link, kv, table, eur, D).
 const KatDocs={
- TYPE_DE:{invoice:'Rechnung',quote:'Angebot',order_confirmation:'Auftragsbestätigung',credit_note:'Gutschrift',plan:'Plan'},
+ TYPE_DE:{invoice:'Rechnung',quote:'Angebot',order_confirmation:'Auftragsbestätigung',credit_note:'Gutschrift',plan:'Plan',datasheet:'Datenblatt'},
  CAT_DE:{'anschluss-elektrik-strom':'Anschluss Elektrik/Strom','dachdecker-aussenwaende':'Dachdecker/Außenwände',
   'garten-baustoffe':'Garten/Baustoffe','heizung-kamin':'Heizung/Kamin','innenausbau':'Innenausbau',
   'tueren-fenster-rollladen':'Türen/Fenster/Rollladen','wasser-abwasser':'Wasser/Abwasser'},

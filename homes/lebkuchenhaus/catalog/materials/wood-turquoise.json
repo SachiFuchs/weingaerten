@@ -1,0 +1,11 @@
+{
+  "id": "wood-turquoise",
+  "name": "Holz Türkisgrün",
+  "category": "Holz",
+  "description": "Türkisgrün gestrichenes Holz für Dachstuhl, Sparren und Dachüberstand",
+  "appearance": {
+    "color": "#26A69A",
+    "roughness": 0.65,
+    "hatch": "wood"
+  }
+}

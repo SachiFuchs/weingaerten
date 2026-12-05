@@ -1,0 +1,11 @@
+{
+  "id": "wood-coral-red",
+  "name": "Holz Korallenrot",
+  "category": "Holz",
+  "description": "Korallenrotes Holz für die Giebeltür im Obergeschoss und die Fensterrahmen im Erdgeschoss",
+  "appearance": {
+    "color": "#D32F2F",
+    "roughness": 0.55,
+    "hatch": "wood"
+  }
+}

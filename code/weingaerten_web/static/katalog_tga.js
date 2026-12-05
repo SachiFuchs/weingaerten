@@ -21,6 +21,17 @@ const isClass=r=>r.startsWith('tga-class:');
 const isTree=r=>r.startsWith('tga-tree:');
 const clsOf=e=>el(e.class);
 const kindOf=r=>isClass(r)?'class':isTree(r)?'tree':(clsOf(el(r)).kind||'');
+const CATS=[['abwasser','Abwasserseite'],['frischwasser','Frischwasser'],['elektro','Elektroinstallation'],['heizung','Heizungstechnik']];
+const CAT_LABEL=Object.fromEntries(CATS);
+function catOf(r){if(isClass(r))return 'class';if(isTree(r))return 'tree';
+ const e=el(r),din=String(e.din276||''),sys=String(e.system_type||'').toLowerCase(),
+  line=(e.connection||{}).line||(e.params||{}).system_line||'';
+ if(din==='411'||sys.includes('abwasser')||line==='ht'||line==='kg')return 'abwasser';
+ if(din==='412'||sys.includes('trinkwasser')||sys.includes('frischwasser')||sys.includes('sanit')||line==='ppr')return 'frischwasser';
+ if(din==='440'||din==='450'||sys.includes('strom')||sys.includes('elektro')||sys.includes('beleucht')||sys.includes('fernmelde')||sys.includes('hausanschluss')||line==='power'||e.class==='tga-class:cable')return 'elektro';
+ if(din==='420'||din==='430'||sys.includes('heiz')||sys.includes('abgas')||sys.includes('lüft')||line==='alu_composite'||e.class==='tga-class:wall-heating-panel'||e.class==='tga-class:duct')return 'heizung';
+ return ''}
+const mfrOf=e=>((e.material_product||{}).manufacturer||(e.product||{}).manufacturer||'');
 const issuesOf=r=>D.issues.filter(i=>i.where===r||i.where.endsWith('/'+r.split(':')[1]+'.json'));
 const ptype=e=>{const p=e.params||{};return p.part_type||p.terminal_type||p.fitting_type||''};
 // parameter values for display: name from the class, choice value translated, lengths in cm, bool ja/nein
@@ -41,10 +52,10 @@ function endsText(c){const ends=(c&&c.ends)||[];if(!ends.length)return '';
 function condCell(list){return h('span',{},...list.map(c=>h('span',{style:'margin-right:8px;white-space:nowrap'},swatch(c.color||'#fff'),' '+c.role)))}
 
 // --- list ---------------------------------------------------------------------------------------------------------
-function row(ref){const e=el(ref),c=e.connection||{},n=issuesOf(ref).length,k=kindOf(ref);
- const s=h('div',{class:'katrow','data-ref':ref,'data-kind':isClass(ref)?'class':isTree(ref)?'tree':e.class,'data-issues':String(n),
+function row(ref){const e=el(ref),c=e.connection||{},n=issuesOf(ref).length,k=kindOf(ref),cat=catOf(ref),mfr=mfrOf(e);
+ const s=h('div',{class:'katrow','data-ref':ref,'data-kind':cat,'data-issues':String(n),'data-mfr':mfr?'1':'0',
   'data-abstract':e.abstract?'1':'0','data-assembly':e.assembly?'1':'0',
-  'data-search':((e.name||'')+' '+e.id+' '+(e.class||'')+' '+ptype(e)+' '+L(PTYPES,ptype(e))+' '+(c.line||'')+(e.abstract?' abstrakt veraltet':'')+(e.assembly?' baugruppe':'')).toLowerCase()});
+  'data-search':((e.name||'')+' '+e.id+' '+(e.class||'')+' '+(CAT_LABEL[cat]||'')+' '+(mfr?nameOf(mfr):'')+' '+ptype(e)+' '+L(PTYPES,ptype(e))+' '+(c.line||'')+(e.abstract?' abstrakt veraltet':'')+(e.assembly?' baugruppe':'')).toLowerCase()});
  s.append(h('span',{class:'pill',text:k==='class'?'Klasse':k==='tree'?'Baum':(KIND[k]||k)}),h('b',{text:e.name||e.id}));
  if(e.abstract)s.append(h('span',{class:'pill',style:'background:#EEEEEE;color:#777',title:'abstrakte Objekte werden nicht mehr angeboten',text:'veraltet (abstrakt)'}));
  if(e.assembly)s.append(h('span',{class:'pill',style:'background:#E3F2FD',text:'Baugruppe'}));
@@ -63,8 +74,8 @@ const rank=r=>isTree(r)?0:isClass(r)?1:2;
 function fillList(){list.textContent='';Object.keys(E).sort((a,b)=>(rank(a)-rank(b))||nameOf(a).localeCompare(nameOf(b)))
  .forEach(r=>list.appendChild(row(r)));applyFilter()}
 function applyFilter(){const q=document.getElementById('katsearch').value.trim().toLowerCase(),kind=document.getElementById('tgafilter-kind').value,
- only=document.getElementById('tgafilter-issues').checked,rows=[...list.querySelectorAll('.katrow')];let n=0;
- rows.forEach(c=>{const on=(!q||c.dataset.search.includes(q))&&(!kind||c.dataset.kind===kind||(kind==='abstract'&&c.dataset.abstract==='1')||(kind==='assembly'&&c.dataset.assembly==='1'))&&(!only||c.dataset.issues!=='0');
+ onlyMfr=document.getElementById('tgafilter-mfr').checked,only=document.getElementById('tgafilter-issues').checked,rows=[...list.querySelectorAll('.katrow')];let n=0;
+ rows.forEach(c=>{const on=(!q||c.dataset.search.includes(q))&&(!kind||c.dataset.kind===kind||(kind==='abstract'&&c.dataset.abstract==='1')||(kind==='assembly'&&c.dataset.assembly==='1'))&&(!onlyMfr||c.dataset.mfr==='1')&&(!only||c.dataset.issues!=='0');
   c.style.display=on?'':'none';if(on)n++});
  document.getElementById('katcount').textContent=(n<rows.length?n+' von ':'')+rows.length+' Einträge'}
 function mark(){list.querySelectorAll('.katrow').forEach(r=>r.classList.toggle('on',r.dataset.ref===curRef))}
@@ -105,7 +116,7 @@ function view(card,ref){const e=el(ref),body=card.querySelector('.kbody');
  else if(isClass(ref)){body.append(kv([['Art',KIND[e.kind]||e.kind],['Beschreibung',e.description],['Parameter',(e.parameters||[]).map(p=>p.name).join(', ')],['Datei',e.file]]),
   h('h4',{text:'Verbindungsregeln'}),rulesView(e.connection_rules));
   const comps=Object.keys(E).filter(r=>el(r).class===ref);body.append(h('p',{class:'note',text:comps.length+' Bauteile dieser Klasse'}))}
- else{body.append(kv([['Klasse',link(e.class)],['KG',e.din276],['System',e.system_type],
+ else{body.append(kv([['Kategorie',CAT_LABEL[catOf(ref)]||'–'],['Klasse',link(e.class)],['KG',e.din276],['System',e.system_type],
   ['Parameter',paramsText(e)],
   e.catalog_material?['Material',link(e.catalog_material)]:null,e.estimated?['geschätzt','ja']:null,['Hinweis',e.note],['Datei',e.file]]),
   ...(e.assembly?[]:connView(ref,e)),...KatTgaTree.compView(ref,e));
@@ -241,8 +252,8 @@ function edit(card,ref,e,isNew){editing={dirty:isNew};const body=card.querySelec
 KatLayout.init('tga');
 KatTgaTree.init({E,D,nameOf,link,kv,table,bind,dirty,checks,L});
 const kindSel=document.getElementById('tgafilter-kind');
-[['','Alle'],['tree','Bäume'],['assembly','Baugruppen'],['class','Klassen']].concat(Object.keys(E).filter(isClass).map(r=>[r,nameOf(r)])).concat([['abstract','veraltet (abstrakt)']]).forEach(([k,l])=>kindSel.appendChild(h('option',{value:k,text:l})));
-kindSel.onchange=applyFilter;document.getElementById('tgafilter-issues').onchange=applyFilter;
+[['','Alle']].concat(CATS).concat([['tree','Bäume'],['assembly','Baugruppen'],['class','Klassen'],['abstract','veraltet (abstrakt)']]).forEach(([k,l])=>kindSel.appendChild(h('option',{value:k,text:l})));
+kindSel.onchange=applyFilter;document.getElementById('tgafilter-mfr').onchange=applyFilter;document.getElementById('tgafilter-issues').onchange=applyFilter;
 document.getElementById('katsearch').oninput=applyFilter;
 document.getElementById('katnew').onclick=()=>{if(editing&&editing.dirty&&!confirm('Änderungen verwerfen?'))return;
  curRef=null;mark();const tpl={id:'',name:'',class:'tga-class:install-part',din276:'440',system_type:'Stromkreis',params:{part_type:'clamp'},

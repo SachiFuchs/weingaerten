@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "heller Stein (warmes hellgrau)",
     "article_no": "3000104",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642363589"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642363589",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

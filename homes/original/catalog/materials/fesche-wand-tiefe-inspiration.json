@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "tiefe Inspiration (kühles grau)",
     "article_no": "3000207",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643117253"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643117253",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

@@ -1,0 +1,19 @@
+{
+  "id": "door-wood-brown",
+  "name": "Holztür EG (Lebkuchenbraun)",
+  "class": "class:door",
+  "opening_capable": true,
+  "description": "Kindgerechte braune Holztür für das Erdgeschoss",
+  "params": {
+    "width": 0.85,
+    "height": 1.55,
+    "depth": 0.08,
+    "frame_width": 0.07,
+    "swing": "left",
+    "leaf_type": "solid"
+  },
+  "materials": {
+    "frame": "material:wood-gingerbread-brown",
+    "leaf": "material:wood-gingerbread-brown"
+  }
+}

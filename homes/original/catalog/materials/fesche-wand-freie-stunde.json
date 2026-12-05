@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "freie Stunde (blau)",
     "article_no": "3000329",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642035909"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642035909",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

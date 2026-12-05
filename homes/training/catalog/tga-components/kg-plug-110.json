@@ -22,5 +22,13 @@
         "flow": "none"
       }
     ]
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "in"
+    ]
   }
 }

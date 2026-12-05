@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "duftende Melone (helles apricot)",
     "article_no": "3000223",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641740997"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641740997",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

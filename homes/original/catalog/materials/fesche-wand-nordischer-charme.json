@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "nordischer Charme (ziegelrot)",
     "article_no": "3000328",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642789573"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642789573",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

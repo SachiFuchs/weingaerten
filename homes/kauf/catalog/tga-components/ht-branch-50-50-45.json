@@ -100,7 +100,8 @@
   },
   "placement": {
     "hosts": [
-      "wall"
+      "wall",
+      "floor"
     ],
     "modes": [
       "in",

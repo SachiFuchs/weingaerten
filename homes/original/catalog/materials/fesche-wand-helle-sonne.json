@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "helle Sonne (helles gelb)",
     "article_no": "3000221",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642330821"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642330821",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

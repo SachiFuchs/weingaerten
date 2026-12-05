@@ -1,0 +1,19 @@
+{
+  "id": "roof-tiles-colorful",
+  "name": "Bunte Lebkuchen-Dachziegel",
+  "category": "Dacheindeckung",
+  "description": "Bunte Dachziegel in Rot, Orange, Gelb und Cremeweiß für das Märchenhaus-Dach",
+  "appearance": {
+    "color": "#D84315",
+    "roughness": 0.65,
+    "hatch": "none",
+    "texture": {
+      "photo": "roof_tiles_colorful.png",
+      "width": 3.4,
+      "height": 2.6
+    }
+  },
+  "photos": [
+    "roof_tiles_colorful.png"
+  ]
+}

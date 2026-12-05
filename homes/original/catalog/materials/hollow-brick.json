@@ -8,5 +8,10 @@
   "vapour_resistance": 5,
   "fire_class": "A1",
   "values_source": "Richtwert Hochlochziegel; genaues Produkt unbekannt",
-  "appearance": { "color": "#B5562F", "roughness": 0.95, "hatch": "masonry" }
+  "appearance": {
+    "color": "#B5562F",
+    "roughness": 0.95,
+    "hatch": "masonry"
+  },
+  "existing": true
 }

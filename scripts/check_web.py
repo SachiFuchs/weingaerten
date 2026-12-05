@@ -27,13 +27,13 @@ def chk(c, m):
     if not c: fails.append(m)
 class NoRedir(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k): return None
-for src, dst in (("/", "/haus3d"), ("/planung", "/grundriss"), ("/katalog", "/katalog/materialien"), ("/doku", "/handbuch")):
+for src, dst in (("/", "/haus3d"), ("/doku", "/handbuch")):
     try:
         urllib.request.build_opener(NoRedir).open(B + src, timeout=5); chk(False, src + " no redirect")
     except urllib.error.HTTPError as e:
         chk(e.code == 302 and e.headers.get("Location") == dst, src + " redirect")
-pages = ["/haus3d", "/grundriss", "/waende", "/fotos", "/katalog/materialien", "/katalog/aufbauten", "/katalog/bauteile", "/katalog/klassen",
-         "/mengen", "/handbuch", "/techdoku", "/about", "/favicon.svg", "/katalog/dokumente"]
+pages = ["/haus3d", "/planung", "/grundriss", "/waende", "/fotos", "/katalog", "/katalog/materialien", "/katalog/aufbauten", "/katalog/bauteile", "/katalog/klassen",
+         "/auswertungen", "/mengen", "/handbuch", "/techdoku", "/about", "/favicon.svg", "/katalog/dokumente"]
 pg = {}
 for p in pages:
     s, ct, t = get(p); pg[p] = t; chk(s == 200, p + " %s" % s)

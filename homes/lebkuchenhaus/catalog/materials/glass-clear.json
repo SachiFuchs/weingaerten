@@ -1,0 +1,11 @@
+{
+  "id": "glass-clear",
+  "name": "Fensterglas klar",
+  "category": "Glas",
+  "description": "Einfaches klares Fensterglas für das Märchenhaus",
+  "appearance": {
+    "color": "#B3E5FC",
+    "roughness": 0.1,
+    "hatch": "none"
+  }
+}

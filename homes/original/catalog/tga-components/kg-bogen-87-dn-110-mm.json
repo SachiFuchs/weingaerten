@@ -42,12 +42,10 @@
   },
   "placement": {
     "hosts": [
-      "wall",
       "floor"
     ],
     "modes": [
-      "in",
-      "on"
+      "in"
     ]
   }
 }

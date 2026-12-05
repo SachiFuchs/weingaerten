@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "unbeschwerter Sommer (gelb)",
     "article_no": "3000321",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643150021"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643150021",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

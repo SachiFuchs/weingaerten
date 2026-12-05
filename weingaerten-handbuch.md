@@ -24,6 +24,37 @@ Die Anwendung läuft nur auf dem eigenen Rechner; andere Rechner im Netz können
 - Ungespeicherte Änderungen: beim Verlassen der Seite oder beim Wechsel des Elements fragt die Anwendung „Änderungen verwerfen?“.
 - Änderungen an den Daten sind beim nächsten Seitenaufruf sichtbar, ein Neustart ist nicht nötig.
 
+## Produktbeschreibung und Einordnung
+
+*Optionales Hintergrundkapitel zur Einordnung der Anwendung – für die reine Bedienung direkt mit **Haus 3D** fortfahren.*
+
+### Gegenstand und Leistungsumfang
+
+Die Anwendung bildet ein privates Einfamilienhaus als **digitalen Zwilling** auf Python-Basis ab (lokal, ohne Abhängigkeit von Smart-Home-Laufzeitsystemen). Sie führt in einem gemeinsamen Modell zusammen:
+
+- **Gebäudestruktur und 3D-Modell:** Geschosse, Räume, Wände mit Schichtaufbauten, Decken, Dach, Öffnungen (Fenster, Türen) und Schächte.
+- **Technische Gebäudeausrüstung (TGA):** Leitungen, Formteile, Verteiler und Endgeräte für Abwasser, Zuwasser, Elektro, Fußboden- und Wandheizung inklusive räumlicher Verläufe, Anschlüsse, Schlitze und Durchbrüche.
+- **Katalog und Belege:** Materialien, Aufbauten, Bauteile, Hersteller/Lieferanten sowie zugeordnete Dokumente (Rechnungen, Angebote) und Fotos.
+- **Auswertung und Austausch:** deterministische Mengen-, Flächen- und Kostenermittlung, regelbasierte Modellprüfung sowie Anbindung an den offenen **IFC-Standard** (Import/Export).
+
+### Abgrenzung zu anderen Produktklassen
+
+Die Anwendung liegt zwischen drei sonst getrennten Softwarebereichen – **BIM** (technische Gebäudemodellierung), **Bestands-/Belegdokumentation** und **3D-Visualisierung**:
+
+| Bereich | Beispiele | Einordnung im Vergleich |
+|---|---|---|
+| **Profi-BIM- und TGA-Planung** | Revit + Tandem, Allplan, Archicad, Viptool, Linear | Vollständige Planungs- und Berechnungsfunktionen für Großprojekte; hoher Einarbeitungs- und Lizenzaufwand. |
+| **Consumer- und Bauherren-Apps** | Sweet Home 3D, magicplan, Capmo, BauMaster | Schnelle Grundrisse oder reine Bautagebuch-/Belegablage; ohne tiefgehende Schicht-, TGA- und Bauteil-Verknüpfung. |
+| **Open-Source-Einzelwerkzeuge** | IfcOpenShell, Bonsai (Blender), FreeCAD | Leistungsfähige Einzelbausteine auf IFC-Basis, jedoch ohne integrierte Katalog-, Beleg- und Hausverwaltungslogik. |
+
+Die Anwendung konzentriert sich auf die technische und dokumentarische Abbildung eines einzelnen Wohnhauses mit exakter Bauteil-, Schicht-, Leitungs- und Belegzuordnung.
+
+### Aufbau und Arbeitsprinzip
+
+- **Zwei Schichten:** Eine stabile **räumlich-geometrische Schicht** (Geschosse, Räume, Bauteile, TGA-Pfade mit festen IDs) dient als Anker; daran hängen **erweiterbare Sach- und Wissensdaten** (Materialkennwerte, Produkteigenschaften, Belege, Fotos), die mit dem Bestand wachsen können, ohne dass jede denkbare Hauseigenschaft vorab als festes Formular existieren muss.
+- **Trennung von KI-Unterstützung und exakter Berechnung:** Sprach- und Vision-Modelle unterstützen beim Auslesen unstrukturierter Quellen (z. B. PDF-Rechnungen, Grundrisse, Fotos) und bei der Zuordnung; Geometrie, Mengen, Kosten und Validierung laufen deterministisch im Code – nachvollziehbar bis zum einzelnen Bauteil und Beleg.
+- **Pflege- und Prüfanteil:** Erstaufbau (Grundmodell, Altbelege) und laufende Aktualisierung bei Umbauten erfordern fachliche Prüfung durch den Nutzer (*Human-in-the-Loop*). Automatisierte bzw. KI-gestützte Erfassung reduziert die manuelle Eingabe auf Kontrolle und Freigabe.
+
 ## Haus 3D
 
 Das ganze Haus als 3D-Modell mit allen Schichten, Öffnungen, Decken, Dach und Technik.

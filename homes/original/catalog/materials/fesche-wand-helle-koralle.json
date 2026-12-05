@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "helle Koralle (helles terracotta)",
     "article_no": "3000332",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642265285"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642265285",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

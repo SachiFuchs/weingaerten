@@ -377,7 +377,7 @@
           1.338,
           0.328,
           1.902,
-          1.78
+          1.76
         ],
         "pattern": "spiral",
         "spacing": 0.15,
@@ -1010,11 +1010,11 @@
         ],
         [
           3.24,
-          2.108
+          2.088
         ],
         [
           1.338,
-          2.108
+          2.088
         ]
       ],
       "estimated": true,
@@ -1026,6 +1026,45 @@
           "assembly": "assembly:covering-fliese-boden",
           "area": "room",
           "name": "Bodenfliese Leeds Blue 33 × 33"
+        },
+        {
+          "id": "anstrich-flur-nord",
+          "surface": "wall",
+          "assembly": "assembly:covering-anstrich-helle-muschel",
+          "walls": [
+            {
+              "wall": "w-north"
+            }
+          ],
+          "name": "Innenfarbe Fesche Wand – helle Muschel (beige-weiß)"
+        },
+        {
+          "id": "anstrich-flur-blau",
+          "surface": "wall",
+          "assembly": "assembly:covering-anstrich-endlose-weite",
+          "walls": [
+            {
+              "wall": "iw-flur-bad"
+            },
+            {
+              "wall": "iw-alt-nord-west"
+            }
+          ],
+          "name": "Innenfarbe Fesche Wand – endlose Weite (himmelblau)"
+        },
+        {
+          "id": "anstrich-flur-gang",
+          "surface": "wall",
+          "assembly": "assembly:covering-anstrich-helle-sonne",
+          "walls": [
+            {
+              "wall": "iw-treppe-ost"
+            },
+            {
+              "wall": "iw-gang-kueche"
+            }
+          ],
+          "name": "Innenfarbe Fesche Wand – helle Sonne (helles gelb)"
         }
       ]
     },
@@ -1229,7 +1268,7 @@
         {
           "id": "anstrich-wohnzimmer-kueche-kammer",
           "surface": "wall",
-          "assembly": "assembly:covering-anstrich-weite-steppe",
+          "assembly": "assembly:covering-anstrich-helle-sonne",
           "walls": [
             {
               "wall": "iw-gang-kueche"
@@ -1238,7 +1277,7 @@
               "wall": "iw-kammer-wz"
             }
           ],
-          "name": "Innenfarbe Fesche Wand – weite Steppe (umbra-beige)"
+          "name": "Innenfarbe Fesche Wand – helle Sonne (helles gelb)"
         }
       ]
     },

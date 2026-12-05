@@ -1,0 +1,11 @@
+{
+  "id": "wood-royal-blue",
+  "name": "Holz Königsblau",
+  "category": "Holz",
+  "description": "Kräftig blau gestrichenes Holz für die Fensterrahmen im Obergeschoss",
+  "appearance": {
+    "color": "#3949AB",
+    "roughness": 0.55,
+    "hatch": "wood"
+  }
+}

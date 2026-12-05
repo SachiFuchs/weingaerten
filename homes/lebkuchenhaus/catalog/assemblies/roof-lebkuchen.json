@@ -1,0 +1,26 @@
+{
+  "id": "roof-lebkuchen",
+  "name": "Buntes Lebkuchen-Satteldach",
+  "ifc": {
+    "entity": "IfcSlab",
+    "predefined_type": "ROOF"
+  },
+  "category": "roof",
+  "din276": "360",
+  "description": "Einfacher Dachaufbau für das Lebkuchenhaus: bunte Dachziegel auf türkisgrüner Holzschalung",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:roof-tiles-colorful",
+      "thickness": 0.03
+    },
+    {
+      "material": "material:wood-turquoise",
+      "thickness": 0.05
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

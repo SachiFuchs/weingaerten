@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "frische Minze (kühles grün)",
     "article_no": "3000236",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642068677"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642068677",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

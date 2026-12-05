@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "Naturweiß",
     "article_no": "3000000",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642756805"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642756805",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

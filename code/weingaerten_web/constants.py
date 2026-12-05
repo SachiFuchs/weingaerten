@@ -13,6 +13,7 @@ ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CATALOG_TYPES = ("material", "assembly", "class", "component", "company", "document")
 
 PLANUNG_URLS = ("/grundriss", "/waende", "/raeume", "/fotos")
+AUSWERTUNGEN_URLS = ("/mengen",)
 ADMIN_URLS = ("/homes", "/ifc")
 
 # (label, url, is sub entry)
@@ -24,7 +25,8 @@ MENU = [("Haus 3D", "/haus3d", 0),
         ("Bauteile", "/katalog/bauteile", 1),
         ("Klassen", "/katalog/klassen", 1), ("Firmen", "/katalog/firmen", 1),
         ("Dokumente", "/katalog/dokumente", 1), ("TGA", "/katalog/tga", 1),
-        ("Mengen", "/mengen", 0),
+        ("Auswertungen", "/auswertungen", 0),
+        ("Mengen", "/mengen", 1),
         ("Administration", "/administration", 0),
         ("Homes", "/homes", 1),
         ("Export/Import", "/ifc", 1),
@@ -36,7 +38,7 @@ CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufb
                  "firmen": ("company", "Firmen", "+ Firma"),
                  "dokumente": ("document", "Dokumente", "")}  # documents are read-only: no "new" button
 
-REDIRECTS = {"/": "/haus3d", "/planung": "/grundriss", "/katalog": "/katalog/materialien", "/administration": "/homes", "/doku": "/handbuch"}
+REDIRECTS = {"/": "/haus3d", "/administration": "/homes", "/doku": "/handbuch"}
 
 HOME_API_ROUTES = ("/api/homes/list", "/api/homes/switch", "/api/homes/rename",
                    "/api/homes/clone", "/api/homes/create", "/api/homes/delete")

@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "sommerlicher Morgen (zartes hellblau)",
     "article_no": "3000129",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643018949"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464643018949",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

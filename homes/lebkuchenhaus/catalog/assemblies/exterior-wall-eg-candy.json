@@ -1,0 +1,30 @@
+{
+  "id": "exterior-wall-eg-candy",
+  "name": "Außenwand EG Bonbon-Fassade (Pastell-Rosa)",
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
+  "category": "exterior_wall",
+  "din276": "330",
+  "description": "Einfache Außenwand für das Erdgeschoss des Lebkuchenhauses mit pastell-rosa Bonbon-Fassade",
+  "layer_order": "outside_in",
+  "layers": [
+    {
+      "material": "material:facade-candy-pink",
+      "thickness": 0.02
+    },
+    {
+      "material": "material:hollow-brick",
+      "thickness": 0.24
+    },
+    {
+      "material": "material:interior-paint-white",
+      "thickness": 0.01
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

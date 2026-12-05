@@ -1,6 +1,7 @@
 """Page /mengen: validation result and the bill of materials."""
 import logging
 from typing import Any, Dict, List
+from urllib.parse import quote
 
 from ..rendering.german_format import GermanFormat
 from ..rendering.html_tools import HtmlTools
@@ -51,6 +52,7 @@ class MengenPage:
         valid, error_count = validation.get("ok", True), len(validation.get("errors", []))
         if "error" in bom:
             body.append("<p>%s</p>" % escape(bom["error"]))
+            body.append(self._focus3d_script())
             return context.layout.render(TITLE, URL, "".join(body), valid, error_count)
         body += [self._materials(bom), self._walls(bom), self._components(bom), RoomTables.rooms(bom["rooms"])]
         for key, fn in (("coverings", RoomTables.coverings),
@@ -72,12 +74,49 @@ class MengenPage:
             if bom.get(key):
                 body.append(fn(bom[key], bom["totals"]))
         body.append(self._totals(bom["totals"]))
+        body.append(self._focus3d_script())
         return context.layout.render(TITLE, URL, "".join(body), valid, error_count)
 
     @staticmethod
-    def _issue_rows(issues: List[Dict[str, Any]]) -> str:
-        return "".join("<tr><td><code>%s</code></td><td>%s</td></tr>" % (escape(x["where"]), escape(x["message"]))
-                       for x in issues)
+    def _focus3d_script() -> str:
+        """When embedded in the /haus3d detail panel, focus 3D elements via postMessage and sync row highlighting."""
+        return ('<script>(function(){if(window.parent===window)return;'
+                'let activeRows=[];'
+                'function clearRows(){activeRows.forEach(function(tr){tr.style.background="";tr.style.outline=""});activeRows=[]}'
+                'function markRows(rows,scroll){clearRows();activeRows=rows.filter(Boolean);'
+                'activeRows.forEach(function(tr){tr.style.background="#FFE0B2";tr.style.outline="2px solid #FF6D00"});'
+                'if(scroll&&activeRows[0])activeRows[0].scrollIntoView({block:"center",behavior:"smooth"})}'
+                'function markWhere(where,scroll){'
+                'const rows=[];document.querySelectorAll("a[data-focus3d]").forEach(function(a){'
+                'if(a.dataset.focus3d===where){const tr=a.closest("tr");if(tr&&rows.indexOf(tr)<0)rows.push(tr)}});'
+                'markRows(rows,scroll)}'
+                'document.addEventListener("click",function(e){'
+                'const a=e.target&&e.target.closest&&e.target.closest("a[data-focus3d]");if(!a)return;'
+                'e.preventDefault();'
+                'const tr=a.closest("tr");'
+                'window.parent.postMessage({type:"haus3d-focus",where:a.dataset.focus3d,fromMengen:true},location.origin);'
+                'if(tr)markRows([tr],false)});'
+                'addEventListener("message",function(e){'
+                'if(e.origin!==location.origin||!e.data||typeof e.data!=="object")return;'
+                'if(e.data.type==="mengen-highlight"&&typeof e.data.where==="string")markWhere(e.data.where,true);'
+                'else if(e.data.type==="mengen-clear-focus")clearRows()});'
+                'addEventListener("keydown",function(e){if(e.key==="Escape"){'
+                'clearRows();window.parent.postMessage({type:"haus3d-clear-focus"},location.origin)}});'
+                'if(location.hash.startsWith("#focus="))markWhere(decodeURIComponent(location.hash.slice(7)),true)})();</script>')
+
+    @staticmethod
+    def _haus3d_link(where: str) -> str:
+        """Return a link to focus the element in /haus3d if `where` points to a 3D model element."""
+        if (where.startswith(("storey:", "tga-part:", "tga-run:", "tga-terminal:"))
+                or where == "house.foundation" or where.startswith("house.foundation.")):
+            return '<a href="/haus3d#focus=%s" data-focus3d="%s" title="In Haus 3D anzeigen und markieren">in 3D zeigen</a>' % (
+                quote(where, safe=""), escape(where))
+        return ""
+
+    @classmethod
+    def _issue_rows(cls, issues: List[Dict[str, Any]]) -> str:
+        return "".join('<tr><td><code>%s</code></td><td>%s</td><td style="white-space:nowrap">%s</td></tr>' % (
+            escape(x["where"]), escape(x["message"]), cls._haus3d_link(x["where"])) for x in issues)
 
     def _validation(self, validation: Dict[str, Any]) -> List[str]:
         counts = validation.get("counts", {})
@@ -85,10 +124,10 @@ class MengenPage:
         if validation.get("ok"):
             parts = ['<p class="ok"><b>Modell gültig</b> – %s</p>' % escape(summary)]
         else:
-            parts = ['<div class="bad"><b>Modell ungültig</b> – %s<table><tr><th>Ort</th><th>Meldung</th></tr>%s</table></div>'
+            parts = ['<div class="bad"><b>Modell ungültig</b> – %s<table><tr><th>Ort</th><th>Meldung</th><th>3D</th></tr>%s</table></div>'
                      % (escape(summary), self._issue_rows(validation.get("errors", [])))]
         if validation.get("warnings"):
-            parts.append('<h3>Warnungen</h3><table class="warn"><tr><th>Ort</th><th>Meldung</th></tr>%s</table>'
+            parts.append('<h3>Warnungen</h3><table class="warn"><tr><th>Ort</th><th>Meldung</th><th>3D</th></tr>%s</table>'
                          % self._issue_rows(validation["warnings"]))
         return parts
 

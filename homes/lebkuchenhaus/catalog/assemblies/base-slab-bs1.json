@@ -1,0 +1,22 @@
+{
+  "id": "base-slab-bs1",
+  "name": "Bodenplatte / Grüner Sockel",
+  "ifc": {
+    "entity": "IfcSlab",
+    "predefined_type": "BASESLAB"
+  },
+  "category": "base_slab",
+  "din276": "320",
+  "description": "Einfache Bodenplatte mit grünem Märchenhaus-Sockel",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:plinth-green",
+      "thickness": 0.25
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

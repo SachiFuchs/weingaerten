@@ -1,0 +1,15 @@
+{
+  "id": "lebkuchenhaus",
+  "name": "Märchenhaus",
+  "foundation": {
+    "assembly": "assembly:base-slab-bs1",
+    "follow": "outline",
+    "overhang": 0,
+    "top": 0.0
+  },
+  "storeys": [
+    "storey:ground",
+    "storey:upper"
+  ],
+  "description": "Lebkuchenhaus für Matilda"
+}

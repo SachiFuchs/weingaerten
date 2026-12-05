@@ -13,6 +13,7 @@ from ..pages.katalog_page import KatalogPage
 from ..pages.mengen_page import MengenPage
 from ..pages.doc_tree_page import DocTreePage
 from ..pages.raeume_page import RaeumePage
+from ..pages.section_overview_page import SectionOverviewPage
 from ..pages.tga_katalog_page import TgaKatalogPage
 from ..pages.waende_page import WaendePage
 from .page_context import PageContext
@@ -24,6 +25,25 @@ STOREY_PAGES = ("/grundriss", "/waende", "/raeume")
 # pages with a document tree, node chosen by `?node=<id>`
 DOC_PAGES = ("/handbuch", "/techdoku")
 
+PLANUNG_OVERVIEW_ITEMS = (
+    ("Grundriss", "/grundriss", "2D-Geschossgrundrisse mit Schnittebenen, Bemaßungen, Öffnungen und TGA-Darstellung."),
+    ("Wände", "/waende", "Wandansichten, Schichtenaufbauten, Öffnungen, Bekleidungen und wandgebundene Installationen."),
+    ("Räume", "/raeume", "Raumübersicht je Geschoss mit Flächen, Oberflächen, Boden- und Deckenaufbauten."),
+    ("Fotos", "/fotos", "Reale Haus- und Renovierungsfotos mit Raumzuordnung und 3D-Kameraperspektiven."),
+)
+KATALOG_OVERVIEW_ITEMS = (
+    ("Materialien", "/katalog/materialien", "Baustoffe und Produkte mit Eigenschaften, Preisen und Herstellerbezug."),
+    ("Aufbauten", "/katalog/aufbauten", "Mehrschichtige Wand-, Boden-, Decken- und Dachaufbauten aus Materialien."),
+    ("Bauteile", "/katalog/bauteile", "Wiederverwendbare Bauteile wie Fenster, Türen, Treppen und Geländer."),
+    ("Klassen", "/katalog/klassen", "Klassifizierung und Gruppierung von Katalogelementen."),
+    ("Firmen", "/katalog/firmen", "Hersteller, Lieferanten und Handwerksbetriebe."),
+    ("Dokumente", "/katalog/dokumente", "Erfasste Rechnungen, Angebote, Belege und Pläne."),
+    ("TGA", "/katalog/tga", "Technische Gebäudeausrüstung (Elektro, Wasser, Abwasser, Heizung) inkl. Klassen und Bauteile."),
+)
+AUSWERTUNGEN_OVERVIEW_ITEMS = (
+    ("Mengen", "/mengen", "Mengen- und Stücklisten (BOM), Flächen- und Volumenauswertungen sowie Modellvalidierung."),
+)
+
 
 class PageRegistry:
     """All GET pages of the server."""
@@ -33,13 +53,31 @@ class PageRegistry:
             context: shared page services.
         """
         self._context = context
-        self._pages = {"/haus3d": Haus3dPage(context), "/grundriss": GrundrissPage(context),
-                       "/waende": WaendePage(context), "/raeume": RaeumePage(context), "/fotos": FotosPage(context),
-                       "/mengen": MengenPage(context),
-                       "/homes": HomesPage(context), "/ifc": IfcPage(context),
-                       "/handbuch": DocTreePage(context, "/handbuch", "Benutzerhandbuch", "weingaerten-handbuch.md"),
-                       "/techdoku": DocTreePage(context, "/techdoku", "Tech.Doku", "weingaerten-techdoku.md"),
-                       "/about": AboutPage(context), "/katalog/tga": TgaKatalogPage(context)}
+        self._pages = {
+            "/haus3d": Haus3dPage(context),
+            "/planung": SectionOverviewPage(
+                context, "Planung", "/planung",
+                "Übersicht über die Planungsansichten des Gebäudes – von 2D-Grundrissen über Wände und Räume bis zur Fotodokumentation.",
+                PLANUNG_OVERVIEW_ITEMS,
+            ),
+            "/grundriss": GrundrissPage(context),
+            "/waende": WaendePage(context), "/raeume": RaeumePage(context), "/fotos": FotosPage(context),
+            "/katalog": SectionOverviewPage(
+                context, "Katalog", "/katalog",
+                "Zentrale Stammdaten und Bauelemente für das Gebäudemodell – Materialien, Aufbauten, Bauteile, Klassen, Firmen, Dokumente und TGA.",
+                KATALOG_OVERVIEW_ITEMS,
+            ),
+            "/auswertungen": SectionOverviewPage(
+                context, "Auswertungen", "/auswertungen",
+                "Auswertungen und Zusammenstellungen auf Basis des aktuellen Gebäudemodells.",
+                AUSWERTUNGEN_OVERVIEW_ITEMS,
+            ),
+            "/mengen": MengenPage(context),
+            "/homes": HomesPage(context), "/ifc": IfcPage(context),
+            "/handbuch": DocTreePage(context, "/handbuch", "Benutzerhandbuch", "weingaerten-handbuch.md"),
+            "/techdoku": DocTreePage(context, "/techdoku", "Tech.Doku", "weingaerten-techdoku.md"),
+            "/about": AboutPage(context), "/katalog/tga": TgaKatalogPage(context),
+        }
         for slug in CATALOG_PAGES:
             self._pages["/katalog/" + slug] = KatalogPage(context, slug)
 

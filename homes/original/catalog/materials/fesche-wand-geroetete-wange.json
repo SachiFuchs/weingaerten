@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "gerötete Wange (helles ockerrot)",
     "article_no": "3000228",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642199749"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642199749",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

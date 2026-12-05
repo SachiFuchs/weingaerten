@@ -1,0 +1,103 @@
+{
+  "id": "ground",
+  "name": "Erdgeschoss",
+  "elevation": 0.0,
+  "height": 1.8,
+  "walls": [
+    {
+      "id": "w-north",
+      "name": "Außenwand Nord (Front)",
+      "assembly": "assembly:exterior-wall-eg-candy",
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        6.0,
+        0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "win-eg-1",
+          "component": "component:window-red",
+          "offset": 1.25,
+          "sill": 0.45
+        },
+        {
+          "id": "win-eg-2",
+          "component": "component:window-red",
+          "offset": 3.65,
+          "sill": 0.45
+        }
+      ]
+    },
+    {
+      "id": "w-east",
+      "name": "Außenwand Ost (Giebelseite)",
+      "assembly": "assembly:exterior-wall-eg-candy",
+      "start": [
+        6.0,
+        0
+      ],
+      "end": [
+        6.0,
+        4.0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left"
+    },
+    {
+      "id": "w-south",
+      "name": "Außenwand Süd (Eingang)",
+      "assembly": "assembly:exterior-wall-eg-candy",
+      "start": [
+        6.0,
+        4.0
+      ],
+      "end": [
+        0,
+        4.0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "door-eg-1",
+          "component": "component:door-wood-brown",
+          "offset": 2.575,
+          "sill": 0.0
+        }
+      ]
+    },
+    {
+      "id": "w-west",
+      "name": "Außenwand West (Giebelseite)",
+      "assembly": "assembly:exterior-wall-eg-candy",
+      "start": [
+        0,
+        4.0
+      ],
+      "end": [
+        0,
+        0
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left"
+    }
+  ],
+  "rooms": []
+}

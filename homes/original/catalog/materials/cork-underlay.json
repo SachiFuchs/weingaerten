@@ -8,5 +8,10 @@
   "vapour_resistance": 10,
   "fire_class": "B2",
   "values_source": "Richtwert Kork (DIN EN ISO 10456)",
-  "appearance": { "color": "#B98A5A", "roughness": 0.9, "hatch": "insulation" }
+  "appearance": {
+    "color": "#B98A5A",
+    "roughness": 0.9,
+    "hatch": "insulation"
+  },
+  "existing": true
 }

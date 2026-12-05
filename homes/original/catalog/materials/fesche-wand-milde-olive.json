@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "milde Olive (graugrün)",
     "article_no": "3000234",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642724037"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464642724037",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

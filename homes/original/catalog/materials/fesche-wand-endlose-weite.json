@@ -22,6 +22,11 @@
     "manufacturer": "company:fesche-farbe",
     "model": "endlose Weite (himmelblau)",
     "article_no": "3000229",
-    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641806533"
+    "url": "https://feschewand.de/collections/wandfarben/products/farbkarte-farb-muster?variant=43464641806533",
+    "offers": [
+      {
+        "supplier": "company:fesche-farbe"
+      }
+    ]
   }
 }

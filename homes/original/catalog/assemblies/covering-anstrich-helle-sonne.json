@@ -1,0 +1,12 @@
+{
+  "id": "covering-anstrich-helle-sonne",
+  "name": "Wandanstrich Fesche Wand – helle Sonne (helles gelb)",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CLADDING" },
+  "category": "covering",
+  "din276": "345",
+  "description": "Innenanstrich mit mineralischer Wandfarbe Fesche Wand im Farbton helle Sonne (helles gelb)",
+  "layer_order": "wall_out",
+  "layers": [
+    { "material": "material:fesche-wand-helle-sonne", "thickness": 0.001 }
+  ]
+}

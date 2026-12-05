@@ -169,6 +169,11 @@
     "water_addition": {"label": "Wasserzugabe", "type": "number", "unit": "l/kg", "aliases": ["Wasserzugabe"]},
     "yield_volume": {"label": "Ergiebigkeit", "type": "number", "unit": "l/kg", "aliases": ["Ergiebigkeit"]},
     "coverage_per_kg": {"label": "Reichweite je kg", "type": "number", "unit": "m²/kg", "aliases": ["Reichweite (ca.)"]},
-    "conductor_cross_section": {"label": "Leiterquerschnitt", "type": "number", "unit": "mm²", "aliases": ["Leiterquerschnitt"]}
+    "conductor_cross_section": {"label": "Leiterquerschnitt", "type": "number", "unit": "mm²", "aliases": ["Leiterquerschnitt"]},
+    "area": {"label": "Fläche", "type": "number", "unit": "m²", "aliases": ["Fläche"]},
+    "pipe_length": {"label": "Rohrlänge", "type": "number", "unit": "m", "aliases": ["Rohrlänge"]},
+    "water_volume": {"label": "Wasservolumen", "type": "number", "unit": "l", "aliases": ["Wasservolumen"]},
+    "pipe_spacing": {"label": "Rohrabstand", "type": "number", "unit": "m", "aliases": ["Rohrabstand", "lichter Rohrabstand"]},
+    "vapour_resistance": {"label": "Wasserdampfdiffusionswiderstand µ", "type": "number", "unit": null, "aliases": ["Wasserdampfdiffusionswiderstand", "µ ges"]}
   }
 }

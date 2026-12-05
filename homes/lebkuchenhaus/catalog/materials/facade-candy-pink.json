@@ -1,0 +1,19 @@
+{
+  "id": "facade-candy-pink",
+  "name": "Bonbon-Fassade Pastell-Rosa (EG)",
+  "category": "Farbe",
+  "description": "Pastell-rosa Außenwand mit bunten Bonbons/Smarties für das Erdgeschoss",
+  "appearance": {
+    "color": "#F4E2EC",
+    "roughness": 0.75,
+    "hatch": "plaster",
+    "texture": {
+      "photo": "facade_candy_pink.png",
+      "width": 1.8,
+      "height": 1.8
+    }
+  },
+  "photos": [
+    "facade_candy_pink.png"
+  ]
+}
