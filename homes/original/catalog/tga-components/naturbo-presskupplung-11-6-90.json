@@ -9,7 +9,8 @@
     "system_line": "alu_composite",
     "connection_method": "press",
     "dn": 11.6,
-    "angle": 90
+    "angle": 90,
+    "z_length": 0.022
   },
   "note": "aus Beleg (catalog/documents); Pressfitting für naturbo Wandheizung",
   "product": {
@@ -25,7 +26,8 @@
         "source": "Rechnung 13202600675, Pos. 18, je Stk",
         "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
       }
-    ]
+    ],
+    "article_no": "9201-15"
   },
   "connection": {
     "line": "alu_composite",
@@ -41,5 +43,132 @@
         "gender": "socket"
       }
     ]
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Presskupplungen",
+    "shape": "fitting",
+    "outer_diameter": 0.0116,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.022,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 11.6,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Pressmuffe 11.6 mm"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0.022,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 11.6,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Pressmuffe 11.6 mm"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.018,
+          "h": 0.018,
+          "stroke": "#795548",
+          "fill": "#C8A14B"
+        },
+        {
+          "kind": "rect",
+          "x": -0.015,
+          "y": 0,
+          "w": 0.0158,
+          "h": 0.016,
+          "stroke": "#455A64",
+          "fill": "#CFD8DC"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.015,
+          "w": 0.016,
+          "h": 0.0158,
+          "stroke": "#455A64",
+          "fill": "#CFD8DC"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0075,
+          "y": 0,
+          "w": 0.003,
+          "h": 0.018,
+          "stroke": "#263238",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.0075,
+          "w": 0.018,
+          "h": 0.003,
+          "stroke": "#263238",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "circle",
+          "x": -0.0114,
+          "y": 0,
+          "r": 0.0022,
+          "stroke": "#263238",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0.0114,
+          "r": 0.0022,
+          "stroke": "#263238",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "x": 0.0144,
+          "y": -0.0144,
+          "text": "90° 11,6",
+          "size": 0.008,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

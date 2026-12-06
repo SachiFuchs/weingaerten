@@ -1,0 +1,17 @@
+{
+  "id": "dielen-nadelholz-bestand-geoelt",
+  "name": "Dielen Nadelholz, abgeschliffen & geölt (Bestand)",
+  "category": "Holz",
+  "description": "Bestehender Nadelholz-Dielenboden im Schlafzimmer DG, abgeschliffen und mit Remmers eco Hartwachsöl farblos eingelassen (Foto 20240916_115142.jpg)",
+  "conductivity": 0.13,
+  "density": 450,
+  "vapour_resistance": 50,
+  "fire_class": "B2",
+  "values_source": "Richtwert Nadelholz (DIN EN ISO 10456)",
+  "appearance": {
+    "color": "#C89B54",
+    "roughness": 0.5,
+    "hatch": "wood"
+  },
+  "existing": true
+}

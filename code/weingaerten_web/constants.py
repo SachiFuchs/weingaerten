@@ -42,7 +42,8 @@ REDIRECTS = {"/": "/haus3d", "/administration": "/homes", "/doku": "/handbuch"}
 
 HOME_API_ROUTES = ("/api/homes/list", "/api/homes/switch", "/api/homes/rename",
                    "/api/homes/clone", "/api/homes/create", "/api/homes/delete")
-VIEWPOINT_API_ROUTES = ("/api/viewpoints/list", "/api/viewpoints/save", "/api/viewpoints/delete")
+VIEWPOINT_API_ROUTES = ("/api/viewpoints/list", "/api/viewpoints/save",
+                        "/api/viewpoints/delete", "/api/viewpoints/set_default")
 PHOTO_API_ROUTES = ("/api/photos/list", "/api/photos/upload", "/api/photos/update",
                     "/api/photos/camera", "/api/photos/thumb", "/api/photos/delete")
 

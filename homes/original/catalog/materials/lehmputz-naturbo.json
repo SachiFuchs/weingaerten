@@ -2,9 +2,17 @@
   "id": "lehmputz-naturbo",
   "name": "Lehmputz 3 mm",
   "category": "Putz",
-  "description": "Lehmputz auf den Holzfaserplatten, ca. 3 mm",
-  "conductivity": null,
-  "values_source": "geschätzt; dünne Putzschicht",
+  "description": "Lehmputzschicht mit Glasgewebe zur Armierung (10 mm auf Vorderseite der naturbo Klima-Dämmplatte bzw. 3 mm auf Holzfaserplatten)",
+  "conductivity": 1.1,
+  "values_source": "Datenblatt naturbo Klima-Dämmplatte (20.02.2026): Lehmputz Vorderseite 10 mm, λ = 1,1 W/(m·K)",
+  "properties": {
+    "thermal_conductivity": {
+      "value": 1.1,
+      "unit": "W/(m·K)",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Lehmputz Vorderseite 10 mm: λ = 1,1 W/(m•K)"
+    }
+  },
   "appearance": {
     "color": "#B89A74",
     "roughness": 0.9,

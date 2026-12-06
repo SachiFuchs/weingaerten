@@ -23,7 +23,8 @@
         "source": "Rechnung 13202600675, Pos. 16, je m",
         "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
       }
-    ]
+    ],
+    "article_no": "9200-10"
   },
   "connection": {
     "line": "alu_composite",
@@ -39,5 +40,71 @@
         "gender": "spigot"
       }
     ]
+  },
+  "cut": {
+    "max_length": 25.0,
+    "default_length": 1.0
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.0116,
+    "stretch": {
+      "max_length": 25.0,
+      "default_length": 1.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 11.6,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Rohrende a"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "at_length": true,
+        "line": "alu_composite",
+        "dn": 11.6,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Rohrende b"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe"
+    }
   }
 }

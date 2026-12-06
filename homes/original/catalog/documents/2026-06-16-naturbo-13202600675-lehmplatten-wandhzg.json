@@ -37,7 +37,7 @@
       "unit": "Platte",
       "unit_price": 78.62,
       "total_price": 550.34,
-      "ref": "material:naturbo-klima-daemmplatte"
+      "ref": "tga-component:naturbo-klima-platte-d"
     },
     {
       "position": "4",
@@ -46,7 +46,7 @@
       "unit": "Platte",
       "unit_price": 78.62,
       "total_price": 157.24,
-      "ref": "material:naturbo-klima-daemmplatte"
+      "ref": "tga-component:naturbo-klima-platte-e"
     },
     {
       "position": "5",
@@ -55,7 +55,7 @@
       "unit": "Platte",
       "unit_price": 78.62,
       "total_price": 78.62,
-      "ref": "material:naturbo-klima-daemmplatte"
+      "ref": "tga-component:naturbo-klima-platte-f"
     },
     {
       "position": "6",
@@ -64,7 +64,7 @@
       "unit": "Platte",
       "unit_price": 93.59,
       "total_price": 280.77,
-      "ref": "material:naturbo-klima-daemmplatte"
+      "ref": "tga-component:naturbo-klima-platte-g"
     },
     {
       "position": "7",
@@ -73,7 +73,7 @@
       "unit": "Platte",
       "unit_price": 93.59,
       "total_price": 748.72,
-      "ref": "material:naturbo-klima-daemmplatte"
+      "ref": "tga-component:naturbo-klima-platte-i"
     },
     {
       "position": "8",
@@ -82,7 +82,7 @@
       "unit": "Platte",
       "unit_price": 63.64,
       "total_price": 509.12,
-      "ref": "material:naturbo-klima-daemmplatte"
+      "ref": "tga-component:naturbo-klima-platte-k"
     },
     {
       "position": "9",
@@ -91,7 +91,7 @@
       "unit": "Platte",
       "unit_price": 63.64,
       "total_price": 190.92,
-      "ref": "material:naturbo-klima-daemmplatte"
+      "ref": "tga-component:naturbo-klima-platte-l"
     },
     {
       "position": "10",
@@ -205,7 +205,8 @@
       "unit": "Stk",
       "unit_price": 0.0,
       "total_price": 0.0,
-      "unit_raw": "Stück"
+      "unit_raw": "Stück",
+      "ref": "tga-component:naturbo-pressfenster-einleger"
     },
     {
       "position": "22",
@@ -214,7 +215,8 @@
       "unit": "Stk",
       "unit_price": 19.0,
       "total_price": 19.0,
-      "unit_raw": "Stück"
+      "unit_raw": "Stück",
+      "ref": "tga-component:naturbo-innenkalibrierer"
     },
     {
       "position": "23",
@@ -239,6 +241,8 @@
   "source_sha256": "eeca58799f51ddf9e53b8ee74a0a02860d5e3796d171e6fb31148e4f69d1612c",
   "original_filename": "2026-06-19 Naturbo - Lehmputz Rechnung -13202600675.pdf",
   "related": [
-    "document:2026-03-25-naturbo-s03806-angebot-lehm-wandheizung"
+    "document:2026-03-25-naturbo-s03806-angebot-lehm-wandheizung",
+    "document:2026-05-08-naturbo-s03806-verlegeskizze-wandheizung-dg",
+    "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte"
   ]
 }

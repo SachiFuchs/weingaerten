@@ -1,40 +1,271 @@
 {
   "id": "naturbo-klima-platte-l",
   "name": "Naturbo Klima-Dämmplatte Typ L",
+  "description": "Dampfdiffusionsoffene Innendämmplatte (70 mm, ehem. naturbo therm 70) mit integriertem 11,6-mm-Mehrschichtverbundrohr (4 Lagen, 4.8 m Rohr). Aufbau: 60 mm Holzweichfaserplatte (DIN EN 13171) + 10 mm Lehmputz mit Glasgewebe.",
   "class": "tga-class:wall-heating-panel",
   "din276": "420",
   "system_type": "Wandheizung",
-  "catalog_material": "material:naturbo-klima-daemmplatte",
-  "material_offer": 2,
+  "materials": {
+    "board": "material:holzfaserplatte-naturbo",
+    "plaster": "material:lehmputz-naturbo"
+  },
   "params": {
     "panel_type": "L",
     "width": 1.25,
     "height": 0.425,
-    "thickness": 0.06,
+    "thickness": 0.07,
     "pipe_direction": "horizontal",
-    "pipe_spacing": 0.1,
-    "pipe_length": 5.42,
-    "port_corner": "right",
+    "pipe_spacing": 0.1083,
+    "pipe_length": 4.8,
+    "port_corner": "left",
     "pipe_runs": 4,
-    "port_exits": "side_bottom_180"
+    "port_exits": "top_bottom"
   },
-  "estimated": true,
-  "note": "Maße/Rohrverlauf/Anschlussseite aus Verlegeskizze 260508_01DG_B; Rohrabstand und Rohrlänge geschätzt; Preis Rechnung 13202600675 Pos. 9",
+  "properties": {
+    "area": {
+      "value": 0.53,
+      "unit": "m²",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ L: Fläche 0.53 m²"
+    },
+    "weight": {
+      "value": 16.2,
+      "unit": "kg",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ L: Gewicht 16.2 kg"
+    },
+    "pipe_length": {
+      "value": 4.8,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ L: Rohrlänge 4.8 m"
+    },
+    "water_volume": {
+      "value": 0.28,
+      "unit": "l",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ L: Wasservolumen 0.28 l"
+    },
+    "thickness": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "60 mm Holzweichfaser + 10 mm Lehmputz = 70 mm"
+    },
+    "density": {
+      "value": 438,
+      "unit": "kg/m³",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Dichte: 438 kg/m³ (Durchschnitt)"
+    },
+    "weight_per_area": {
+      "value": 30.6,
+      "unit": "kg/m²",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Gewicht pro m²: 30,6 kg/m²"
+    },
+    "vapour_resistance": {
+      "value": 7,
+      "unit": null,
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Wasserdampfdiffusionswiderstand: µ ges < 7"
+    },
+    "pipe_spacing": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "lichter Rohrabstand 90 mm"
+    }
+  },
+  "note": "Maße/Kennwerte aus Datenblatt Klima-Dämmplatte (20.02.2026), Rohrführung & Anschlüsse aus Verlegeskizze DG (08.05.2026_B_); Anschlüsse 5 cm vom Eck, 1,8 cm im Pressfenster eingerückt (4 mm Klebelehm-Fuge mit 11,6-mm-Presskupplung); Rechnung 13202600675 Pos. 9",
+  "product": {
+    "manufacturer": "company:naturbo",
+    "model": "Klima-Dämmplatte Typ L (1250×425×70 mm)",
+    "article_no": "1002-81",
+    "offers": [
+      {
+        "supplier": "company:naturbo",
+        "price": 63.64,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2026-06-16",
+        "source": "Rechnung 13202600675, Pos. 9, je Platte",
+        "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
+      }
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
   "connection": {
     "line": "alu_composite",
     "ends": [
       {
-        "id": "supply",
+        "id": "a",
         "dn": 11.6,
-        "gender": "spigot",
-        "flow": "in"
+        "gender": "spigot"
       },
       {
-        "id": "return",
+        "id": "b",
         "dn": 11.6,
-        "gender": "spigot",
-        "flow": "out"
+        "gender": "spigot"
       }
     ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Klimaplatten",
+    "shape": "panel",
+    "size": [
+      1.25,
+      0.425,
+      0.07
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.575,
+          0.1945,
+          0.06
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 11.6,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Anschluss oben links"
+      },
+      {
+        "id": "b",
+        "pos": [
+          -0.575,
+          -0.1945,
+          0.06
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 11.6,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Anschluss unten links"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1.25,
+          "h": 0.425,
+          "stroke": "#6D4C41",
+          "fill": "#C9B48A"
+        },
+        {
+          "kind": "rect",
+          "x": -0.575,
+          "y": 0.1875,
+          "w": 0.06,
+          "h": 0.05,
+          "stroke": "#8D6E63",
+          "fill": "#EFEBE9"
+        },
+        {
+          "kind": "rect",
+          "x": -0.575,
+          "y": -0.1875,
+          "w": 0.06,
+          "h": 0.05,
+          "stroke": "#8D6E63",
+          "fill": "#EFEBE9"
+        },
+        {
+          "kind": "cable",
+          "from": "a",
+          "to": "b",
+          "points": [
+            [
+              -0.575,
+              0.1625
+            ],
+            [
+              0.54,
+              0.1625
+            ],
+            [
+              0.575,
+              0.1083
+            ],
+            [
+              0.54,
+              0.0542
+            ],
+            [
+              -0.54,
+              0.0542
+            ],
+            [
+              -0.575,
+              -0.0
+            ],
+            [
+              -0.54,
+              -0.0542
+            ],
+            [
+              0.54,
+              -0.0542
+            ],
+            [
+              0.575,
+              -0.1083
+            ],
+            [
+              0.54,
+              -0.1625
+            ],
+            [
+              -0.575,
+              -0.1625
+            ]
+          ],
+          "ends": [
+            [
+              -0.575,
+              0.1945
+            ],
+            [
+              -0.575,
+              -0.1945
+            ]
+          ],
+          "width": 0.0116,
+          "stroke": "#D84315"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "text": "L",
+          "size": 0.14,
+          "stroke": "#2E7D32"
+        }
+      ]
+    }
   }
 }

@@ -2,9 +2,29 @@
   "id": "holzfaserplatte-naturbo",
   "name": "Holzfaserplatte 6 cm",
   "category": "Dämmstoff",
-  "description": "Holzfaser-Dämmplatte für die Innendämmung, 60 mm, verklebt mit Lehmkleber, Oberfläche putzbar",
-  "conductivity": 0.042,
-  "values_source": "geschätzt (typischer Wert Holzfaser-Innendämmplatte), Herstellerangabe fehlt",
+  "description": "Holzweichfaserplatte (DIN EN 13171) 60 mm als Träger-/Dämmplatte der naturbo Klima-Dämmplatte und Innendämmung, verklebt mit Lehmkleber (naturbo Haftfix)",
+  "conductivity": 0.041,
+  "values_source": "Datenblatt naturbo Klima-Dämmplatte (20.02.2026): λ_Bemessungswert = 0,041 W/(m·K), DIN EN 13171",
+  "properties": {
+    "thermal_conductivity": {
+      "value": 0.041,
+      "unit": "W/(m·K)",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Holzweichfaserplatte 60 mm: λBemessungswert = 0,041 W/(m•K)"
+    },
+    "thickness": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "60 mm Holzweichfaserplatte (DIN EN 13171)"
+    },
+    "standard": {
+      "value": "DIN EN 13171",
+      "unit": null,
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "60 mm Holzweichfaserplatte (DIN EN 13171)"
+    }
+  },
   "appearance": {
     "color": "#C8A26B",
     "roughness": 0.95,

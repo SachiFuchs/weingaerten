@@ -49,20 +49,26 @@ WIDE_MAIN = ('<style>main{max-width:none;padding:0}'
              '#hud3d .arr.hi .shaft{stroke:#D84315;fill:none}#hud3d .arr.hi .head{stroke:#D84315;fill:#FF5722}'
              '#hud3d .arr.hi text{fill:#B71C1C;font-weight:700}'
              '#hud3d .wheel.hi{fill:#1C69D4;stroke:#0B3D91;stroke-width:1.8;filter:drop-shadow(0 0 2.5px rgba(28,105,212,.8))}'
+             '#hud3d .head3d{transition:transform .12s ease}#hud3d .face3d{transition:transform .08s ease}'
+             '#star3d{position:absolute;left:0;top:0;transform:translate(-50%,-50%);pointer-events:none;z-index:5;'
+             'font-size:30px;line-height:1;color:#FFC400;text-shadow:0 0 2px #000,0 0 6px rgba(0,0,0,.55);'
+             'opacity:0;transition:opacity .12s ease}#star3d.on{opacity:1}'
              '#copytoast3d{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);pointer-events:none;z-index:6;'
              'background:rgba(15,23,42,.88);color:#fff;font-size:13px;padding:6px 12px;border-radius:6px;'
              'box-shadow:0 2px 8px rgba(0,0,0,.22);opacity:0;transition:opacity .15s ease;white-space:nowrap}'
              '#copytoast3d.on{opacity:1}'
              '#tip.live{pointer-events:auto}.tiplinks a{display:inline-block;margin:4px 8px 0 0;color:#1C69D4;cursor:pointer}</style>')
 # user guide of the 3D view (expandable box right of the legend)
-GUIDE_ROWS = (("Linke Maustaste ziehen", "bewegen (rechts / links / hoch / runter)"),
-              ("Mausrad (oder links + Rad)", "vorwärts / rückwärts in Blickrichtung (0,5 m je Raste)"),
-              ("Rechte Maustaste ziehen", "umschauen: Kopf drehen (rechts / links / hoch / runter)"),
-              ("Rechte Maustaste Doppelklick", "Horizont gerade stellen (Blick waagerecht)"),
-              ("Rechte Maustaste + Mausrad", "Ansicht zoomen (+ / −, optischer Zoom)"),
-              ("Beide Maustasten ziehen", "um das Haus / den Fokuspunkt drehen (rechts / links / hoch / runter)"),
-              ("Pos1 / R", "Kamera und Zoom auf Standardansicht zurücksetzen"),
-              ("Standort (Speichern / Dropdown / Löschen)", "Aktuellen Standort (Ort, Blickrichtung, Zoom) benannt im aktiven HOME speichern, anspringen oder löschen"),
+GUIDE_ROWS = (("Rechte Maustaste ziehen", "bewegen: vor / zurück (Maus vor / zurück) und rechts / links"),
+              ("Rechte Maustaste + Mausrad", "runter / hoch (0,25 m je Raste)"),
+              ("Linke Maustaste ziehen", "umschauen: Blick rechts / links drehen, Maus vor = Blick runter, zurück = rauf"),
+              ("Linke Maustaste + Mausrad", "Kopf links / rechts neigen"),
+              ("Beide Maustasten ziehen", "auf dem Radius um den Mittelpunkt ★ kreisen (markiertes Objekt, sonst Bildmitte)"),
+              ("Mausrad", "Ansicht zoomen (+ / −, optischer Zoom)"),
+              ("Doppelklick links", "Horizont gerade stellen (sofern das Objekt keine eigene Doppelklick-Aktion hat)"),
+              ("Doppelklick rechts", "Augenhöhe 1,60 m über dem Boden des aktuellen Geschosses"),
+              ("Pos1 / R", "Kamera und Zoom auf gespeicherte Standardansicht (sonst Gesamtansicht) zurücksetzen"),
+              ("Standort (Speichern / Als Standard / Dropdown / Löschen)", "Aktuellen Standort (Ort, Blickrichtung, Zoom) benannt oder als Standard-/Initialansicht im aktiven HOME speichern, anspringen oder löschen"),
               ("Maus über Objekt", "Hinweisfeld; kurz stehen lassen = Feld friert ein, Links klickbar"),
               ("Strg+C über Material", "kopiert den eindeutigen Materialnamen in die Zwischenablage"),
               ("Link im Hinweisfeld", "öffnet das Objekt im Detailfenster rechts"),
@@ -92,7 +98,7 @@ class Haus3dPage:
         house = context.house_or_none()
         if house is None:
             return context.core_missing_page(TITLE, URL, TITLE)
-        body = ['<div id="row3d"><div id="view3d"><h1>Haus 3D</h1><p class="sub">Maus: bewegen (links ziehen / Rad), umschauen &amp; zoomen (rechts ziehen / rechts + Rad), ums Haus drehen (beide Tasten ziehen) – '
+        body = ['<div id="row3d"><div id="view3d"><h1>Haus 3D</h1><p class="sub">Maus: bewegen (rechts ziehen, rechts + Rad = hoch / runter), umschauen (links ziehen, links + Rad = Kopf neigen), umkreisen (beide Tasten), zoomen (Rad) – '
                 'Höhe der Ansicht: Ecke unten rechts ziehen</p>',
                 '<div>%s%s%s%s</div>' % (self._storey_fieldset(house), self._technik_fieldset(house),
                                           self._details_fieldset(), self._standort_fieldset())]
@@ -113,6 +119,7 @@ class Haus3dPage:
                     'srcdoc="&lt;p style=&quot;font-family:sans-serif;color:#666;padding:1rem&quot;&gt;Objekt anklicken&lt;/p&gt;">'
                     '</iframe></div><div id="photopane3d" class="panel-pane"></div></div></div>')
         viewpoints = context.viewpoints.list_viewpoints() if context.viewpoints is not None else []
+        default_viewpoint = context.viewpoints.get_default() if context.viewpoints is not None else None
         photos = context.photos.list_photos() if context.photos is not None else []
         photo_refs = PhotoRefCollector.collect(context, house)
         body.append('<dialog id="standort-dlg"><form method="dialog" id="standort-form">'
@@ -125,6 +132,7 @@ class Haus3dPage:
                     '</div></form></dialog>')
         body.append('<script type="application/json" id="house">%s</script>' % HtmlTools.embed_json(house))
         body.append('<script type="application/json" id="viewpoints">%s</script>' % HtmlTools.embed_json(viewpoints))
+        body.append('<script type="application/json" id="defaultviewpoint">%s</script>' % HtmlTools.embed_json(default_viewpoint))
         body.append('<script type="application/json" id="housephotos">%s</script>' % HtmlTools.embed_json(photos))
         body.append('<script type="application/json" id="housephotorefs">%s</script>' % HtmlTools.embed_json(photo_refs))
         body.append('<script>%s</script>' % context.assets.text("tip.js"))
@@ -201,6 +209,7 @@ class Haus3dPage:
                 '<select id="standort3d" title="Gespeicherten Standort im aktiven HOME anspringen">'
                 '<option value="">– Standort wählen –</option></select>'
                 '<button type="button" id="savestandort3d" title="Aktuellen Standort (Ort, Richtung, Zoom) unter einem Namen speichern">Speichern…</button>'
+                '<button type="button" id="setstdstandort3d" title="Aktuelle Kameraposition als Standard- / Initialansicht im aktiven HOME speichern">Als Standard</button>'
                 '<button type="button" id="delstandort3d" title="Ausgewählten Standort löschen" disabled>Löschen</button></fieldset>')
 
     @staticmethod

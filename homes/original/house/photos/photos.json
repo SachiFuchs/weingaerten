@@ -4651,19 +4651,38 @@
       },
       "camera": {
         "pos": [
-          3.62,
-          1.58,
-          4.75
+          4.2422,
+          1.0409,
+          8.971
         ],
         "focus": [
-          1.8,
-          1.35,
-          9.2
+          -15.8669,
+          0.3604,
+          -5.9097
         ],
-        "zoom": 0.8,
-        "source": "ai",
-        "confidence": 0.93,
-        "note": "Wohnzimmer: Blick aus dem Flurdurchgang nach Süd-Südwest zwischen Kachelofen (links) und iw-treppe-ost (rechts) auf Terrassentür, Terrassenfenster und Westfenster o-wz-west"
+        "zoom": 1.0,
+        "source": "manual",
+        "confidence": null,
+        "note": "Standort: Wohnzimmer",
+        "layers": {
+          "storeys": {
+            "ground": true,
+            "upper": true,
+            "basement": false
+          },
+          "decke": true,
+          "dachstuhl": true,
+          "dach": true,
+          "daemmung": true,
+          "belag": true,
+          "transp": false,
+          "technik": {
+            "heizung": true,
+            "abwasser": true,
+            "zuwasser": true,
+            "elektrik": true
+          }
+        }
       }
     },
     {

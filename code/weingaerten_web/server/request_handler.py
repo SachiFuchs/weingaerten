@@ -14,6 +14,7 @@ from .post_request_reader import PostRequestReader
 logger = logging.getLogger(__name__)
 
 HTML = "text/html; charset=utf-8"
+_CLIENT_DISCONNECT_ERRORS = (BrokenPipeError, ConnectionResetError, ConnectionAbortedError)
 
 
 def _loggable(text: str) -> str:
@@ -72,9 +73,14 @@ class RequestHandler(BaseHTTPRequestHandler):
             if application.pages.has(path):
                 return self._send(200, application.pages.render(path, self._query(query_text)))
             self._send(404, application.pages.render_not_found())
+        except _CLIENT_DISCONNECT_ERRORS:
+            logger.debug("GET %s client disconnected", _loggable(path))
         except Exception:
             logger.exception("GET %s failed", _loggable(path))
-            self._send(500, "internal error", "text/plain; charset=utf-8")
+            try:
+                self._send(500, "internal error", "text/plain; charset=utf-8")
+            except _CLIENT_DISCONNECT_ERRORS:
+                pass
 
     @staticmethod
     def _query(text: str) -> Dict[str, str]:
@@ -113,6 +119,11 @@ class RequestHandler(BaseHTTPRequestHandler):
             if rejection is not None:
                 return self._send_json(*rejection)
             self._send_json(*application.api.answer(path, request))
+        except _CLIENT_DISCONNECT_ERRORS:
+            logger.debug("POST %s client disconnected", _loggable(path))
         except Exception:
             logger.exception("POST %s failed", _loggable(path))
-            self._send_json(500, {"error": "internal error"})
+            try:
+                self._send_json(500, {"error": "internal error"})
+            except _CLIENT_DISCONNECT_ERRORS:
+                pass

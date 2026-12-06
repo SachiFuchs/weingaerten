@@ -1,14 +1,14 @@
 {
   "id": "interior-lining-wandheizung-naturbo",
-  "name": "Lehm-Wandheizung naturbo Klima 6 cm",
+  "name": "Lehm-Wandheizung naturbo Klima 7 cm",
   "ifc": { "entity": "IfcCovering", "predefined_type": "INSULATION" },
   "category": "interior_lining",
   "din276": "345",
-  "description": "Wandheizung auf Wandbereichen (naturbo): Haftfix 3 mm, Klima-Dämmplatte 6 cm mit Alu-Verbundrohr 11,6 (Heizebene), Armierungsgewebe, Lehm-Finishputz weiß 3 mm; Schichten von der Wand zum Raum. Plattenraster und Heizkreise in storey.wall_heating",
+  "description": "Wandheizung auf Wandbereichen (naturbo): Haftfix 3 mm, Klima-Dämmplatte 70 mm (60 mm Holzweichfaser + 10 mm Lehmputz mit Alu-Verbundrohr 11,6 mm), Armierungsgewebe, Lehm-Finishputz weiß 3 mm; Schichten von der Wand zum Raum.",
   "layer_order": "wall_out",
   "layers": [
     { "material": "material:naturbo-haftfix", "thickness": 0.003 },
-    { "material": "material:naturbo-klima-daemmplatte", "thickness": 0.06, "heated": true },
+    { "material": "material:naturbo-klima-daemmplatte", "thickness": 0.07, "heated": true },
     { "material": "material:naturbo-fugenarmierungsgewebe", "thickness": 0.001 },
     { "material": "material:naturbo-lehm-finishputz-weiss", "thickness": 0.003 }
   ],

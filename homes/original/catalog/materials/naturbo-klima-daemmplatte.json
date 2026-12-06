@@ -1,13 +1,47 @@
 {
   "id": "naturbo-klima-daemmplatte",
-  "name": "Naturbo Klima-Dämmplatte (Wandheizung)",
+  "name": "Naturbo Klima-Dämmplatte 70 mm (Wandheizung)",
   "category": "Dämmung",
-  "description": "Dämmplatte mit Rohrführung für Lehm-Wandheizung, Typen D–L",
-  "conductivity": null,
-  "values_source": "aus Beleg; Kennwerte sonst offen",
+  "description": "Dampfdiffusionsoffene Innendämmplatte (70 mm, ehem. naturbo therm 70): 60 mm Holzweichfaserplatte (DIN EN 13171, λ = 0,041) + 10 mm Lehmputz mit Glasgewebe (λ = 1,1) und integriertem 11,6-mm-Mehrschichtverbundrohr. Konkrete Plattentypen D–L mit Einzelpreisen siehe TGA-Katalog (tga-component:naturbo-klima-platte-*).",
+  "conductivity": 0.041,
+  "density": 438,
+  "vapour_resistance": 7,
+  "values_source": "Datenblatt naturbo Klima-Dämmplatte (Stand 20.02.2026)",
+  "properties": {
+    "thickness": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Aufbau: 60 mm Holzweichfaserplatte + 10 mm Lehmputz = 70 mm"
+    },
+    "density": {
+      "value": 438,
+      "unit": "kg/m³",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Dichte: 438 kg/m³ (Durchschnitt)"
+    },
+    "weight_per_area": {
+      "value": 30.6,
+      "unit": "kg/m²",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Gewicht pro m²: 30,6 kg/m²"
+    },
+    "vapour_resistance": {
+      "value": 7,
+      "unit": null,
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Wasserdampfdiffusionswiderstand: µ ges < 7"
+    },
+    "pipe_spacing": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "lichter Rohrabstand 90 mm"
+    }
+  },
   "product": {
     "manufacturer": "company:naturbo",
-    "model": "Naturbo Klima-Dämmplatte (Wandheizung)",
+    "model": "Klima-Dämmplatte (ehem. naturbo therm 70)",
     "offers": [
       {
         "supplier": "company:naturbo",
@@ -15,7 +49,7 @@
         "currency": "EUR",
         "price_basis": "net",
         "date": "2026-06-16",
-        "source": "Rechnung 13202600675, Pos. 3, je Platte",
+        "source": "Rechnung 13202600675, Pos. 3–5 (Typ D/E/F, 625×1050×70 mm), je Platte",
         "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
       },
       {
@@ -24,7 +58,7 @@
         "currency": "EUR",
         "price_basis": "net",
         "date": "2026-06-16",
-        "source": "Rechnung 13202600675, Pos. 6, je Platte",
+        "source": "Rechnung 13202600675, Pos. 6–7 (Typ G/I, 1250×625×70 mm), je Platte",
         "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
       },
       {
@@ -33,7 +67,7 @@
         "currency": "EUR",
         "price_basis": "net",
         "date": "2026-06-16",
-        "source": "Rechnung 13202600675, Pos. 8, je Platte",
+        "source": "Rechnung 13202600675, Pos. 8–9 (Typ K/L, 1250×425×70 mm), je Platte",
         "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
       }
     ]

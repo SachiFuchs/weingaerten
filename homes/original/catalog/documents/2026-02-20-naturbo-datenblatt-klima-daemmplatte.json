@@ -1,0 +1,30 @@
+{
+  "id": "2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+  "name": "Naturbo – Datenblatt Klima-Dämmplatte (ehem. therm 70)",
+  "doc_type": "datasheet",
+  "supplier": "company:naturbo",
+  "date": "2026-02-20",
+  "number": "1002-53..84",
+  "customer_number": null,
+  "category": "heizung-kamin",
+  "object": "weingaerten-8",
+  "project": "Produktdokumentation naturbo Lehmputz-Trockenbausystem (Stand 20.02.2026, 3 Seiten)",
+  "description": "Technisches Datenblatt naturbo Klima-Dämmplatte (ehemals naturbo therm 70), Artikel-Nummern 1002-53, 1002-54, 1002-55, 1002-64, 1002-65, 1002-70 bis 1002-84. Aufbau: 60 mm Holzweichfaserplatte (DIN EN 13171, λ_Bemessungswert = 0,041 W/(m·K)), 10 mm Lehmputz auf Vorderseite mit Glasgewebe zur Armierung (λ = 1,1 W/(m·K)), Mehrschichtverbundrohr 11,6 mm komplett in der Lehmputzschicht eingelassen (~97 % mit Lehmputz umgeben). Kantenausbildung: Flachkante umlaufend, Pressfenster für Heizungsanschluss. Gesamtdicke 70 mm, Gewicht 30,6 kg/m², Durchschnittsdichte 438 kg/m³, µ ges < 7, Lehmauftrag 12 mm im Gesamtsystem, lichter Rohrabstand 90 mm (UP-Dosen bis 68 mm zwischen waagerechten Rohren möglich). Heizkreise in Reihe bis < 67 m Gesamtrohrlänge (max. 10 Platten), Zuleitung 16 × 2 mm, Umwälzpumpe mind. 2,5 m Förderhöhe, 1,0–2,0 l/min je Heizkreis. Typen: D/E/F (625×1050×70 mm, 0,65 m², 19,9 kg, 5,8 m Rohr, 0,34 l), A/B/C/G/H/I/W (625×1250×70 mm, 0,78 m², 23,9 kg, 7,0 m Rohr, 0,41 l), J/K/L (425×1250×70 mm, 0,53 m², 16,2 kg, 4,8 m Rohr, 0,28 l). Verklebung auf mineralischen Untergründen mit naturbo Haftfix im Butterfly-Verfahren.",
+  "prices_are_net": true,
+  "items": [],
+  "subtotal_net": null,
+  "discount_net": null,
+  "shipping_net": null,
+  "total_net": null,
+  "vat_rate": null,
+  "vat_amount": null,
+  "total_gross": null,
+  "currency": "EUR",
+  "pdf": null,
+  "original_filename": "Datenblatt_naturbo_Klima-Daemmplatte.pdf",
+  "related": [
+    "document:2026-05-08-naturbo-s03806-verlegeskizze-wandheizung-dg",
+    "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg",
+    "document:2026-02-20-naturbo-datenblatt-klima-trockenbauplatte"
+  ]
+}

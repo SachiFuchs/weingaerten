@@ -41,6 +41,9 @@ const camera=new THREE.PerspectiveCamera(45,1,0.05,500);
 const homeTarget=new THREE.Vector3(cx,st.elevation+st.height/2,cz);
 const dist=span*1.6+4;const pol=35*Math.PI/180;
 const homePos=new THREE.Vector3(cx+dist*Math.sin(pol)*0.7071,homeTarget.y+dist*Math.cos(pol),cz+dist*Math.sin(pol)*0.7071);
+let defaultViewpoint=null;
+try{const dvEl=document.getElementById('defaultviewpoint');const dv=dvEl?JSON.parse(dvEl.textContent||'null'):null;
+ if(dv&&Array.isArray(dv.pos)&&dv.pos.length===3&&Array.isArray(dv.focus)&&dv.focus.length===3)defaultViewpoint=dv}catch(_){defaultViewpoint=null}
 camera.rotation.order='YXZ';
 const v=new THREE.Vector3();
 let viewW=0,viewH=0,rafId=0,dragging=false;
@@ -50,7 +53,8 @@ function updateLabels(){if(!beschr.checked||!viewW||!viewH)return;
   if(vis){r._label.style.left=((v.x+1)/2*viewW)+'px';r._label.style.top=((1-v.y)/2*viewH)+'px'}})}
 function renderFrame(){rafId=0;renderer.render(scene,camera);updateLabels()}
 function requestRender(){if(!rafId)rafId=requestAnimationFrame(renderFrame)}
-// Bottom-right mouse-action HUD symbol: shows active button mode and highlights moved direction/wheel
+// Bottom-right mouse-action HUD symbol (display only): shows the active button mode, turns/tilts the head and highlights the moved direction/wheel
+// modes: 1 = left (look around, wheel = tilt head), 2 = right (move, wheel = down/up), 3 = both (orbit around the ★ pivot), 'z' = wheel only (zoom)
 function createMouseHud(container){
  const NS='http://www.w3.org/2000/svg';
  const se=(tag,attrs,parent)=>{const el=document.createElementNS(NS,tag);
@@ -67,52 +71,70 @@ function createMouseHud(container){
   se('circle',{cx:cx+2.2*s,cy:cy-12*s,r:0.9*s,fill:'#fff'},p);
   se('path',{d:`M ${cx-2.4*s},${cy-9.2*s} Q ${cx},${cy-7.2*s} ${cx+2.4*s},${cy-9.2*s}`,fill:'none',stroke:'#fff','stroke-width':'0.9','stroke-linecap':'round'},p);
   se('path',{d:`M ${cx-9.5*s},${cy+10*s} L ${cx-9.5*s},${cy+1*s} Q ${cx-9.5*s},${cy-4*s} ${cx},${cy-4*s} Q ${cx+9.5*s},${cy-4*s} ${cx+9.5*s},${cy+1*s} L ${cx+9.5*s},${cy+10*s} Z`,fill:'#4472C4',stroke:'#2B4C8C','stroke-width':'1.2'},p)};
+ const head=(g,x2,y2,ux,uy,hl,hw,col)=>{const bx=x2-ux*hl,by=y2-uy*hl;
+  se('polygon',{class:'head',points:`${x2},${y2} ${bx-uy*hw},${by+ux*hw} ${bx+uy*hw},${by-ux*hw}`,fill:col,stroke:col,'stroke-width':'0.6'},g);return [bx,by]};
  const arrow=(p,dir,x1,y1,x2,y2,w=2.8,col='#ED7D31')=>{
   const g=se('g',{class:'arr','data-dir':dir},p);
-  const dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len,hl=6.5,hw=4.2;
-  const bx=x2-ux*hl,by=y2-uy*hl;
+  const dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy)||1;
+  const [bx,by]=head(g,x2,y2,dx/len,dy/len,6.5,4.2,col);
   se('line',{class:'shaft',x1,y1,x2:bx,y2:by,stroke:col,'stroke-width':w,'stroke-linecap':'round'},g);
-  se('polygon',{class:'head',points:`${x2},${y2} ${bx-uy*hw},${by+ux*hw} ${bx+uy*hw},${by-ux*hw}`,fill:col,stroke:col,'stroke-width':'0.6'},g);
+  return g};
+ // quadratic curved arrow; the head follows the tangent at the end point
+ const qarrow=(p,dir,x1,y1,qx,qy,x2,y2,col='#E5A800')=>{
+  const g=se('g',{class:'arr','data-dir':dir},p);
+  se('path',{class:'shaft',d:`M ${x1},${y1} Q ${qx},${qy} ${x2},${y2}`,fill:'none',stroke:col,'stroke-width':'2.6','stroke-linecap':'round'},g);
+  const tx=x2-qx,ty=y2-qy,tl=Math.hypot(tx,ty)||1;head(g,x2,y2,tx/tl,ty/tl,6,3.8,col);
   return g};
  const curved=(p,dir,d,tx,ty,ux,uy,col='#E5A800')=>{
-  const g=se('g',{class:'arr','data-dir':dir},p);const hl=6,hw=3.8,bx=tx-ux*hl,by=ty-uy*hl;
+  const g=se('g',{class:'arr','data-dir':dir},p);
   se('path',{class:'shaft',d,fill:'none',stroke:col,'stroke-width':'2.6','stroke-linecap':'round'},g);
-  se('polygon',{class:'head',points:`${tx},${ty} ${bx-uy*hw},${by+ux*hw} ${bx+uy*hw},${by-ux*hw}`,fill:col,stroke:col,'stroke-width':'0.6'},g);
-  return g};
- const g1=se('g',{},svg);person(g1,55,86,1);
- arrow(g1,'up',55,65,55,49);arrow(g1,'down',55,101,55,121);
- arrow(g1,'left',41,86,19,86);arrow(g1,'right',69,86,91,86);
- arrow(g1,'fwd',62,80,84,58);arrow(g1,'back',48,92,26,114);
- const g2=se('g',{},svg);person(g2,55,92,1);
- curved(g2,'left','M 44,91 C 22,89 22,77 40,75',40,75,0.85,-0.3);
- curved(g2,'right','M 66,91 C 88,89 88,77 70,75',70,75,-0.85,-0.3);
- curved(g2,'up','M 46,72 C 42,60 44,51 52,48',52,48,0.85,-0.5);
- curved(g2,'down','M 58,48 C 66,51 68,60 64,70',64,70,-0.35,0.94);
- const zi=arrow(g2,'zoom-in',73,68,93,49,3.8,'#E5A800');
- se('text',{x:92,y:66,'font-size':'13','font-weight':'bold',fill:'#C68A00'},zi).textContent='+';
- const zo=arrow(g2,'zoom-out',37,68,17,49,3.8,'#E5A800');
- se('text',{x:10,y:66,'font-size':'13','font-weight':'bold',fill:'#C68A00'},zo).textContent='−';
- const g3=se('g',{},svg);person(g3,55,102,0.85);
- se('rect',{x:61,y:60,width:3.5,height:6,fill:'#1e293b'},g3);
- se('rect',{x:46,y:70,width:18,height:12,fill:'#1e293b'},g3);
- se('path',{d:'M 42,71 L 55,59 L 68,71',fill:'none',stroke:'#1e293b','stroke-width':'3','stroke-linecap':'round','stroke-linejoin':'round'},g3);
- se('rect',{x:53,y:75,width:4,height:7,fill:'#fff'},g3);
- se('rect',{x:48,y:73,width:2.5,height:2.5,fill:'#fff'},g3);
- se('rect',{x:59.5,y:73,width:2.5,height:2.5,fill:'#fff'},g3);
- curved(g3,'left','M 36,105 C 12,102 12,68 35,66',35,66,0.95,-0.15);
- curved(g3,'right','M 74,105 C 98,102 98,68 75,66',75,66,-0.95,-0.15);
- curved(g3,'up','M 43,63 C 41,50 47,44 55,44',55,44,1,0);
- curved(g3,'down','M 58,44 C 66,44 71,51 69,62',69,62,-0.2,0.98);
- const layers={1:g1,w:g1,2:g2,3:g3};
- const labelsText={1:'Bewegen',w:'Vor / Zurück',2:'Umschauen / Zoom',3:'Ums Haus drehen'};
- let curLayer=g1,hiTimer=0,hideTimer=0;
+  head(g,tx,ty,ux,uy,6,3.8,col);return g};
+ const WHEEL_COL='#8E44AD';
+ // 1: look around: front view of the head (turns with the view, tilts with the roll angle)
+ const gL=se('g',{},svg);
+ se('line',{x1:26,y1:92,x2:84,y2:92,stroke:'#94a3b8','stroke-width':'1','stroke-dasharray':'2 2'},gL);
+ const headG=se('g',{class:'head3d'},gL);
+ se('ellipse',{cx:41.6,cy:92,rx:2.2,ry:3.6,fill:'#4472C4',stroke:'#2B4C8C','stroke-width':'1'},headG);
+ se('ellipse',{cx:68.4,cy:92,rx:2.2,ry:3.6,fill:'#4472C4',stroke:'#2B4C8C','stroke-width':'1'},headG);
+ se('circle',{cx:55,cy:92,r:13,fill:'#4472C4',stroke:'#2B4C8C','stroke-width':'1.4'},headG);
+ const face=se('g',{class:'face3d'},headG);
+ [50.5,59.5].forEach(x=>{se('circle',{cx:x,cy:89,r:2.4,fill:'#fff'},face);se('circle',{cx:x,cy:89,r:1.1,fill:'#1e293b'},face)});
+ se('path',{d:'M 55,90.5 L 53.8,95 L 56.2,95',fill:'none',stroke:'#fff','stroke-width':'1','stroke-linecap':'round','stroke-linejoin':'round'},face);
+ se('path',{d:'M 51,98.8 Q 55,101.4 59,98.8',fill:'none',stroke:'#fff','stroke-width':'1','stroke-linecap':'round'},face);
+ qarrow(gL,'left',41,104,28,107,16,98);qarrow(gL,'right',69,104,82,107,94,98);
+ arrow(gL,'up',55,77,55,56,2.8,'#E5A800');arrow(gL,'down',55,107,55,126,2.8,'#E5A800');
+ qarrow(gL,'roll-l',49,73,36,72,33,86,WHEEL_COL);qarrow(gL,'roll-r',61,73,74,72,77,86,WHEEL_COL);
+ // 2: move: person with floor arrows (forward/back/left/right) and wheel arrows (up/down)
+ const gM=se('g',{},svg);person(gM,55,86,1);
+ arrow(gM,'up',55,65,55,49,2.8,WHEEL_COL);arrow(gM,'down',55,101,55,121,2.8,WHEEL_COL);
+ arrow(gM,'left',41,86,19,86);arrow(gM,'right',69,86,91,86);
+ arrow(gM,'fwd',62,80,84,58);arrow(gM,'back',48,92,26,114);
+ // 3: orbit around the pivot (★) on a constant radius
+ const gO=se('g',{},svg);person(gO,55,112,0.6);
+ se('rect',{x:61,y:60,width:3.5,height:6,fill:'#1e293b'},gO);
+ se('rect',{x:46,y:70,width:18,height:14,fill:'#1e293b'},gO);
+ se('path',{d:'M 42,71 L 55,59 L 68,71',fill:'none',stroke:'#1e293b','stroke-width':'3','stroke-linecap':'round','stroke-linejoin':'round'},gO);
+ se('text',{x:55,y:82,'text-anchor':'middle','font-size':'13',fill:'#FFC400',stroke:'#7a5a00','stroke-width':'0.5'},gO).textContent='★';
+ curved(gO,'left','M 36,105 C 12,102 12,68 35,66',35,66,0.95,-0.15);
+ curved(gO,'right','M 74,105 C 98,102 98,68 75,66',75,66,-0.95,-0.15);
+ curved(gO,'up','M 43,63 C 41,50 47,44 55,44',55,44,1,0);
+ curved(gO,'down','M 58,44 C 66,44 71,51 69,62',69,62,-0.2,0.98);
+ // z: wheel without button: optical zoom
+ const gZ=se('g',{},svg);person(gZ,55,96,1);
+ const zi=arrow(gZ,'zoom-in',73,72,93,53,3.8,'#E5A800');
+ se('text',{x:92,y:70,'font-size':'13','font-weight':'bold',fill:'#C68A00'},zi).textContent='+';
+ const zo=arrow(gZ,'zoom-out',37,72,17,53,3.8,'#E5A800');
+ se('text',{x:10,y:70,'font-size':'13','font-weight':'bold',fill:'#C68A00'},zo).textContent='−';
+ const layers={1:gL,2:gM,3:gO,z:gZ};
+ const labelsText={1:'Umschauen',2:'Bewegen',3:'Umkreisen ★',z:'Zoom'};
+ let curLayer=gL,hiTimer=0,hideTimer=0,faceTimer=0;
  const clearHi=()=>{svg.querySelectorAll('.arr.hi').forEach(x=>x.classList.remove('hi'));wheelEl.classList.remove('hi')};
  function show(mode){
   clearTimeout(hideTimer);hideTimer=0;
   btnL.setAttribute('fill',(mode===1||mode===3)?'#3a3a3a':'#ffffff');
   btnR.setAttribute('fill',(mode===2||mode===3)?'#3a3a3a':'#ffffff');
   Object.values(layers).forEach(g=>g.style.display='none');
-  curLayer=layers[mode]||g1;curLayer.style.display='';
+  curLayer=layers[mode]||gL;curLayer.style.display='';
   lbl.textContent=labelsText[mode]||'';
   root.classList.add('on')}
  function pulse(dirs,useWheel,autoHideMs){
@@ -121,119 +143,159 @@ function createMouseHud(container){
   if(useWheel)wheelEl.classList.add('hi');
   hiTimer=setTimeout(clearHi,useWheel?260:180);
   if(autoHideMs)hideTimer=setTimeout(hide,autoHideMs)}
+ // head tilt = current roll angle (positive roll = head tilted to the left)
+ function setRoll(r){headG.setAttribute('transform','rotate('+(-r*180/Math.PI).toFixed(1)+' 55 92)')}
+ // eyes/nose shift briefly in the direction the view turns (right/down = +x/+y)
+ function look(dx,dy){const c=v=>Math.max(-3,Math.min(3,v));
+  face.setAttribute('transform','translate('+c(dx*0.5).toFixed(1)+' '+c(dy*0.5).toFixed(1)+')');
+  clearTimeout(faceTimer);faceTimer=setTimeout(()=>face.removeAttribute('transform'),220)}
  function hide(){clearTimeout(hiTimer);clearTimeout(hideTimer);hiTimer=0;hideTimer=0;clearHi();root.classList.remove('on')}
  hide();
- return {show,pulse,hide}}
-// Custom 3-mode camera controller:
-// - Left button (1): move right/left/up/down, wheel = walk forward/backward (0.5 m)
-// - Right button (2): head turn (yaw/pitch) from current position, wheel = optical zoom (+ / -), double-click = level horizon (pitch = 0)
-// - Left + Right (3): orbit around dynamic focus point, wheel = none
-// - No button + wheel: walk forward/backward (0.5 m)
+ return {show,pulse,hide,setRoll,look}}
+// Custom camera controller:
+// - Right button (2): move forward/back (mouse forward/back, horizontal) and right/left; wheel forward/back = down/up
+// - Left button (1): look around: mouse right/left = turn right/left, mouse forward/back = look down/up; wheel forward/back = tilt head left/right
+// - Left + Right (3): orbit on a constant radius around the pivot (centre of the marked room/part, else the model point in the screen centre), shown as ★
+// - Left double-click: level the horizon (pitch = roll = 0) if the clicked object has no own double-click action
+// - Right double-click: eye height 1.60 m above the floor of the storey the camera is in
+// - No button + wheel: optical zoom (+ / -)
 function createCameraController(cam,el){
  const hud=createMouseHud(box);
- const LOOK_SPEED=0.005,ORBIT_SPEED=0.006,WALK_STEP=0.5,ZOOM_STEP=1.1,MIN_ZOOM=0.5,MAX_ZOOM=8.0;
- const MAX_PITCH=85*Math.PI/180,MIN_PHI=5*Math.PI/180;
- const focus=homeTarget.clone();
- let yaw=0,pitch=0,orbitDist=dist;
+ const star=document.createElement('div');star.id='star3d';star.setAttribute('aria-hidden','true');star.textContent='★';box.appendChild(star);
+ const LOOK_SPEED=0.005,ORBIT_SPEED=0.006,LIFT_STEP=0.25,ROLL_STEP=3*Math.PI/180,MAX_ROLL=60*Math.PI/180,EYE_HEIGHT=1.6;
+ const ZOOM_STEP=1.1,MIN_ZOOM=0.5,MAX_ZOOM=8.0;
+ const MAX_PITCH=85*Math.PI/180,MIN_PHI=5*Math.PI/180,UP=new THREE.Vector3(0,1,0);
+ const focus=homeTarget.clone(),pivot=new THREE.Vector3();
+ let yaw=0,pitch=0,roll=0,orbitDist=dist,pivotProvider=null;
  let btnMask=0,activeMode=0,lastPos=null,chordLock=false;
  let rightDown=null,lastRightClick=null;
- const syncOrientation=()=>cam.rotation.set(pitch,yaw,0,'YXZ');
- const updateFocusFromView=()=>{const dir=new THREE.Vector3();cam.getWorldDirection(dir);focus.copy(cam.position).addScaledVector(dir,orbitDist)};
- function levelHorizon(){pitch=0;syncOrientation();updateFocusFromView();requestRender()}
+ const syncOrientation=()=>{cam.rotation.set(pitch,yaw,roll,'YXZ');hud.setRoll(roll)};
+ const viewDir=()=>{const d=new THREE.Vector3();cam.getWorldDirection(d);return d};
+ const updateFocusFromView=()=>{focus.copy(cam.position).addScaledVector(viewDir(),orbitDist)};
+ function levelHorizon(){pitch=0;roll=0;syncOrientation();updateFocusFromView();requestRender()}
+ // the storey the camera is in = the highest storey whose floor (elevation) is not above the camera
+ function eyeLevel(){
+  const sts=ALL.filter(s=>typeof s.elevation==='number').sort((a,b)=>a.elevation-b.elevation);if(!sts.length)return;
+  const s=sts.filter(x=>x.elevation<=cam.position.y+0.05).pop()||sts[0];
+  const dy=s.elevation+EYE_HEIGHT-cam.position.y;cam.position.y+=dy;focus.y+=dy;requestRender();
+  showCopyToast('Augenhöhe 1,60 m über Boden '+(s.name||s.id))}
  function aimAt(pos,tgt){
   cam.position.copy(pos);focus.copy(tgt);
   orbitDist=Math.max(0.5,tgt.distanceTo(pos));
   const dir=tgt.clone().sub(pos).normalize();
   pitch=THREE.MathUtils.clamp(Math.asin(THREE.MathUtils.clamp(dir.y,-1,1)),-MAX_PITCH,MAX_PITCH);
-  yaw=Math.atan2(-dir.x,-dir.z);syncOrientation();requestRender()}
+  yaw=Math.atan2(-dir.x,-dir.z);roll=0;syncOrientation();requestRender()}
  function setView(posArr,focusArr,zoomVal){
   cam.zoom=THREE.MathUtils.clamp(Number(zoomVal)||1,MIN_ZOOM,MAX_ZOOM);
   cam.updateProjectionMatrix();
   aimAt(new THREE.Vector3(posArr[0],posArr[1],posArr[2]),new THREE.Vector3(focusArr[0],focusArr[1],focusArr[2]))}
  function getView(){return {pos:[cam.position.x,cam.position.y,cam.position.z],focus:[focus.x,focus.y,focus.z],zoom:cam.zoom}}
- function resetView(){cam.zoom=1;cam.updateProjectionMatrix();aimAt(homePos,homeTarget)}
- const clearDrag=()=>{btnMask=0;activeMode=0;chordLock=false;lastPos=null;dragging=false;hud.hide()};
+ function resetView(){
+  if(defaultViewpoint){setView(defaultViewpoint.pos,defaultViewpoint.focus,defaultViewpoint.zoom);return}
+  cam.zoom=1;cam.updateProjectionMatrix();aimAt(homePos,homeTarget)}
+ function setPivotProvider(fn){pivotProvider=typeof fn==='function'?fn:null}
+ // ★ marker: DOM overlay at the projected pivot
+ function placeStar(){cam.updateMatrixWorld();const p=pivot.clone().project(cam);
+  const vis=p.z<1&&Math.abs(p.x)<=1.1&&Math.abs(p.y)<=1.1;
+  star.style.left=((p.x+1)/2*viewW)+'px';star.style.top=((1-p.y)/2*viewH)+'px';star.classList.toggle('on',vis)}
+ function startOrbit(){
+  let p=null;try{p=pivotProvider&&pivotProvider()}catch(_){p=null}
+  if(p)pivot.copy(p);else pivot.copy(cam.position).addScaledVector(viewDir(),orbitDist);
+  orbitDist=Math.max(0.5,cam.position.distanceTo(pivot));placeStar()}
+ const stopOrbit=()=>star.classList.remove('on');
+ function setMode(m){if(m===activeMode)return;if(activeMode===3)stopOrbit();activeMode=m;if(m===3)startOrbit()}
+ // turntable: camera position AND view direction rotate together around the pivot (no jump if the pivot is off-centre)
+ function orbitStep(dx,dy){
+  const off=cam.position.clone().sub(pivot);
+  const a=dx*ORBIT_SPEED;off.applyAxisAngle(UP,a);yaw+=a;
+  const b=dy*ORBIT_SPEED;
+  if(b){
+   const R=new THREE.Vector3(Math.cos(yaw),0,-Math.sin(yaw));const o2=off.clone().applyAxisAngle(R,b);
+   const phiOf=o=>Math.acos(THREE.MathUtils.clamp(o.y/(o.length()||1),-1,1));
+   const phi0=phiOf(off),phi=phiOf(o2),p2=pitch+b;
+   const baseMaxPhi=(typeof below!=='undefined'&&below.some(st=>shown(st.id))?175:85)*Math.PI/180;
+   if(phi>=Math.min(MIN_PHI,phi0)&&phi<=Math.max(baseMaxPhi,phi0)&&Math.abs(p2)<=MAX_PITCH){off.copy(o2);pitch=p2}}
+  cam.position.copy(pivot).add(off);syncOrientation();updateFocusFromView();placeStar();requestRender()}
+ const clearDrag=()=>{if(activeMode===3)stopOrbit();btnMask=0;activeMode=0;chordLock=false;lastPos=null;dragging=false;hud.hide()};
  el.addEventListener('contextmenu',e=>e.preventDefault());
  el.addEventListener('pointerdown',e=>{
   const mask=(typeof e.buttons==='number'&&e.buttons)?(e.buttons&3):(e.button===0?1:(e.button===2?2:0));
   if(!mask)return;
   if(e.button===2&&mask===2){
    if(lastRightClick&&(e.timeStamp-lastRightClick.t)<=400&&Math.hypot(e.clientX-lastRightClick.x,e.clientY-lastRightClick.y)<=12){
-    lastRightClick=null;rightDown=null;levelHorizon()}
+    lastRightClick=null;rightDown=null;eyeLevel()}
    else rightDown={x:e.clientX,y:e.clientY,moved:false}}
   else{rightDown=null;lastRightClick=null}
-  btnMask=mask;activeMode=mask;chordLock=false;lastPos=[e.clientX,e.clientY];dragging=true;hud.show(mask);
+  btnMask=mask;chordLock=false;lastPos=[e.clientX,e.clientY];dragging=true;setMode(mask);hud.show(mask);
   try{el.setPointerCapture(e.pointerId)}catch(_){}});
  el.addEventListener('mousedown',e=>{
   const mask=(typeof e.buttons==='number')?(e.buttons&3):btnMask;
   btnMask=mask;
-  if(mask===3){rightDown=null;lastRightClick=null;activeMode=3;chordLock=false;lastPos=[e.clientX,e.clientY];dragging=true;hud.show(3)}});
+  if(mask===3){rightDown=null;lastRightClick=null;chordLock=false;lastPos=[e.clientX,e.clientY];dragging=true;setMode(3);hud.show(3)}});
  addEventListener('mouseup',e=>{
   const next=(typeof e.buttons==='number')?(e.buttons&3):0;
   if(activeMode===3&&(next===1||next===2)){chordLock=true;lastPos=[e.clientX,e.clientY];hud.pulse([],false)}
   btnMask=next;
-  if(next===0)clearDrag();else{activeMode=next;hud.show(next)}});
+  if(next===0)clearDrag();else{setMode(next);hud.show(next)}});
  el.addEventListener('pointermove',e=>{
   const b=(typeof e.buttons==='number')?(e.buttons&3):btnMask;
   if(!b){if(dragging||btnMask)clearDrag();return}
   if(b!==btnMask){
    if(activeMode===3&&(b===1||b===2))chordLock=true;
    else if(b===3)chordLock=false;
-   btnMask=b;activeMode=b;lastPos=[e.clientX,e.clientY];dragging=true;hud.show(b);return}
+   btnMask=b;setMode(b);lastPos=[e.clientX,e.clientY];dragging=true;hud.show(b);return}
   if(chordLock){lastPos=[e.clientX,e.clientY];return}
   if(!lastPos){lastPos=[e.clientX,e.clientY];return}
   const dx=e.clientX-lastPos[0],dy=e.clientY-lastPos[1];lastPos=[e.clientX,e.clientY];
   if(!dx&&!dy)return;
   if(rightDown&&Math.hypot(e.clientX-rightDown.x,e.clientY-rightDown.y)>6)rightDown.moved=true;
   dragging=true;
-  const dirs=[];
-  if(Math.abs(dx)>=1&&Math.abs(dx)>=Math.abs(dy)*0.4)dirs.push(dx>0?'right':'left');
-  if(Math.abs(dy)>=1&&Math.abs(dy)>=Math.abs(dx)*0.4)dirs.push(dy<0?'up':'down');
-  if(dirs.length)hud.pulse(dirs,false);
-  if(b===1){
+  const sx=Math.abs(dx)>=1&&Math.abs(dx)>=Math.abs(dy)*0.4?(dx>0?1:-1):0;
+  const sy=Math.abs(dy)>=1&&Math.abs(dy)>=Math.abs(dx)*0.4?(dy<0?-1:1):0;
+  const dirs=[];if(sx)dirs.push(sx>0?'right':'left');
+  if(b===2){
+   if(sy)dirs.push(sy<0?'fwd':'back');
    const d=THREE.MathUtils.clamp(orbitDist,2,40);
    const movePerPx=(2*d*Math.tan(cam.fov*Math.PI/360))/(Math.max(viewH,1)*cam.zoom);
-   const rx=Math.cos(yaw),rz=-Math.sin(yaw);
-   const mv=new THREE.Vector3(rx*dx*movePerPx,-dy*movePerPx,rz*dx*movePerPx);
+   const fx=-Math.sin(yaw),fz=-Math.cos(yaw),rx=Math.cos(yaw),rz=-Math.sin(yaw);
+   const mv=new THREE.Vector3((rx*dx-fx*dy)*movePerPx,0,(rz*dx-fz*dy)*movePerPx);
    cam.position.add(mv);focus.add(mv);requestRender()}
-  else if(b===2){
+  else if(b===1){
+   if(sy)dirs.push(sy<0?'down':'up');
    const sp=LOOK_SPEED/cam.zoom;
-   yaw-=dx*sp;pitch=THREE.MathUtils.clamp(pitch-dy*sp,-MAX_PITCH,MAX_PITCH);
-   syncOrientation();updateFocusFromView();requestRender()}
+   yaw-=dx*sp;pitch=THREE.MathUtils.clamp(pitch+dy*sp,-MAX_PITCH,MAX_PITCH);
+   hud.look(dx,-dy);syncOrientation();updateFocusFromView();requestRender()}
   else if(b===3){
-   const off=cam.position.clone().sub(focus);const s=new THREE.Spherical().setFromVector3(off);
-   s.radius=Math.max(0.5,s.radius);orbitDist=s.radius;s.theta+=dx*ORBIT_SPEED;
-   const baseMaxPhi=(typeof below!=='undefined'&&below.some(st=>shown(st.id))?175:85)*Math.PI/180;
-   s.phi=THREE.MathUtils.clamp(s.phi+dy*ORBIT_SPEED,MIN_PHI,Math.max(baseMaxPhi,s.phi));
-   off.setFromSpherical(s);cam.position.copy(focus).add(off);
-   const dir=focus.clone().sub(cam.position).normalize();
-   pitch=THREE.MathUtils.clamp(Math.asin(THREE.MathUtils.clamp(dir.y,-1,1)),-MAX_PITCH,MAX_PITCH);
-   yaw=Math.atan2(-dir.x,-dir.z);syncOrientation();requestRender()}});
+   if(sy)dirs.push(sy<0?'up':'down');
+   orbitStep(dx,dy)}
+  if(dirs.length)hud.pulse(dirs,false)});
  const endPointer=e=>{
   const next=(typeof e.buttons==='number'&&e.type==='pointerup')?(e.buttons&3):0;
   if(e.type==='pointerup'&&e.button===2&&next===0&&rightDown&&!rightDown.moved&&activeMode===2&&!chordLock){
    lastRightClick={t:e.timeStamp,x:e.clientX,y:e.clientY}}
   if(next===0){rightDown=null;clearDrag();try{el.releasePointerCapture(e.pointerId)}catch(_){}}
-  else{rightDown=null;if(activeMode===3&&(next===1||next===2)){chordLock=true;hud.pulse([],false)}btnMask=next;activeMode=next;lastPos=[e.clientX,e.clientY];hud.show(next)}};
+  else{rightDown=null;if(activeMode===3&&(next===1||next===2)){chordLock=true;hud.pulse([],false)}btnMask=next;setMode(next);lastPos=[e.clientX,e.clientY];hud.show(next)}};
  el.addEventListener('pointerup',endPointer);
  el.addEventListener('pointercancel',endPointer);
  addEventListener('blur',()=>{rightDown=null;lastRightClick=null;clearDrag()});
  el.addEventListener('wheel',e=>{
   e.preventDefault();if(!e.deltaY)return;
   const b=((typeof e.buttons==='number')?(e.buttons&3):0)||btnMask;
+  const fwd=e.deltaY<0;
   if(b===3)return;
   if(b===2){
    rightDown=null;lastRightClick=null;
-   hud.show(2);hud.pulse([e.deltaY<0?'zoom-in':'zoom-out'],true);
-   const f=e.deltaY<0?ZOOM_STEP:1/ZOOM_STEP;
-   cam.zoom=THREE.MathUtils.clamp(cam.zoom*f,MIN_ZOOM,MAX_ZOOM);
-   cam.updateProjectionMatrix();requestRender();return}
-  if(b===1){hud.show(1);hud.pulse([e.deltaY<0?'fwd':'back'],true)}
-  else{hud.show('w');hud.pulse([e.deltaY<0?'fwd':'back'],true,500)}
-  const dir=new THREE.Vector3();cam.getWorldDirection(dir);
-  const mv=dir.multiplyScalar(e.deltaY<0?WALK_STEP:-WALK_STEP);
-  cam.position.add(mv);focus.add(mv);requestRender()},{passive:false});
- return {aimAt,resetView,getView,setView,levelHorizon}}
+   hud.show(2);hud.pulse([fwd?'down':'up'],true);
+   const dy=fwd?-LIFT_STEP:LIFT_STEP;cam.position.y+=dy;focus.y+=dy;requestRender();return}
+  if(b===1){
+   hud.show(1);hud.pulse([fwd?'roll-l':'roll-r'],true);
+   roll=THREE.MathUtils.clamp(roll+(fwd?ROLL_STEP:-ROLL_STEP),-MAX_ROLL,MAX_ROLL);
+   syncOrientation();requestRender();return}
+  hud.show('z');hud.pulse([fwd?'zoom-in':'zoom-out'],true,500);
+  const f=fwd?ZOOM_STEP:1/ZOOM_STEP;
+  cam.zoom=THREE.MathUtils.clamp(cam.zoom*f,MIN_ZOOM,MAX_ZOOM);
+  cam.updateProjectionMatrix();requestRender()},{passive:false});
+ return {aimAt,resetView,getView,setView,levelHorizon,eyeLevel,setPivotProvider}}
 const camCtrl=createCameraController(camera,renderer.domElement);
 scene.add(new THREE.HemisphereLight('#FFFFFF','#B9C4AE',0.9));
 const sun=new THREE.DirectionalLight('#FFFFFF',1.4);
@@ -388,7 +450,7 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hoveredMat=
   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'lining',p};wallGroup.add(m);pick.push(m);
   if(p.layer===p._lin.layers.length-1)wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
- buildFloors(op);buildHeating();if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water')}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply')}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical')}if(whz&&whz.checked)WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);
+ buildFloors(op);buildHeating();if(heizOn())Parts3d.build(THREE,wallGroup,pick,H.installation,'heating');if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water')}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply')}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical')}if(whz&&whz.checked)WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);
  Railing3d.build(THREE,wallGroup,pick,ALL,prism,shown,{col,mname,transparent:op});
  Room3d.build(THREE,wallGroup,pick,H,prism,shown,{col,rough,texOf,transparent:op,coverings:!!(belag&&belag.checked)});
  Photos3d.build(THREE,wallGroup,pick,housePhotos,activePhotoId,!!(photoMarker&&photoMarker.checked));
@@ -416,9 +478,9 @@ function buildHeating(){if(!heizOn())return;HEAT.forEach(x=>{
  m.castShadow=true;m.userData={kind:'manifold',x};wallGroup.add(m);pick.push(m)})}
 buildWalls();
 // Named 3D viewpoints ("Standorte") bound to the active HOME
-const vpSel=document.getElementById('standort3d'),vpSaveBtn=document.getElementById('savestandort3d'),vpDelBtn=document.getElementById('delstandort3d');
+const vpSel=document.getElementById('standort3d'),vpSaveBtn=document.getElementById('savestandort3d'),vpStdBtn=document.getElementById('setstdstandort3d'),vpDelBtn=document.getElementById('delstandort3d');
 const vpDlg=document.getElementById('standort-dlg'),vpForm=document.getElementById('standort-form'),vpInput=document.getElementById('standort-name'),vpErr=document.getElementById('standort-err'),vpCancel=document.getElementById('standort-cancel');
-let viewpoints=[],vpSaveTimer=0;
+let viewpoints=[],vpSaveTimer=0,vpStdTimer=0;
 try{const vpEl=document.getElementById('viewpoints');viewpoints=vpEl?JSON.parse(vpEl.textContent||'[]'):[]}catch(_){viewpoints=[]}
 function renderStandorte(selectId){
  if(!vpSel)return;
@@ -464,6 +526,16 @@ if(vpForm)vpForm.onsubmit=async e=>{
   if(vpSaveBtn){clearTimeout(vpSaveTimer);vpSaveBtn.classList.add('saved');vpSaveBtn.textContent='Gespeichert \u2713';
    vpSaveTimer=setTimeout(()=>{vpSaveBtn.textContent='Speichern\u2026';vpSaveBtn.classList.remove('saved')},1500)}
  }catch(err){if(vpErr)vpErr.textContent=err.message||'Speichern fehlgeschlagen.'}
+};
+if(vpStdBtn)vpStdBtn.onclick=async()=>{
+ const v=camCtrl.getView();
+ try{
+  const res=await postViewpointApi('/api/viewpoints/set_default',{pos:v.pos,focus:v.focus,zoom:v.zoom});
+  defaultViewpoint=res.default||v;
+  clearTimeout(vpStdTimer);vpStdBtn.classList.add('saved');vpStdBtn.textContent='Standard \u2713';
+  vpStdTimer=setTimeout(()=>{vpStdBtn.textContent='Als Standard';vpStdBtn.classList.remove('saved')},1500);
+  showCopyToast('Aktuelle Position als Standard gespeichert');
+ }catch(err){alert(err.message||'Speichern als Standard fehlgeschlagen.')}
 };
 if(vpDelBtn&&vpSel)vpDelBtn.onclick=async()=>{
  const vp=viewpoints.find(v=>v.id===vpSel.value);
@@ -581,7 +653,15 @@ renderer.domElement.addEventListener('dblclick',e=>{const r=renderer.domElement.
  mouse.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mouse,camera);
  const hit=ray.intersectObjects(pick,false).find(h=>h.object.visible);
  if(hit&&hit.object.userData.kind==='photo_cam'&&typeof PhotoPanel3d!=='undefined'){PhotoPanel3d.showPhotoDetail(hit.object.userData.photo.id,true);return}
- if(hit&&hit.object.userData.kind==='part'&&hit.object.userData.o.component)location.href='/katalog/bauteile#'+encodeURIComponent(hit.object.userData.o.component)});
+ if(hit&&hit.object.userData.kind==='part'&&hit.object.userData.o.component){location.href='/katalog/bauteile#'+encodeURIComponent(hit.object.userData.o.component);return}
+ // no own double-click action on the object: level the horizon
+ camCtrl.levelHorizon()});
+// orbit pivot (both buttons): centre of the marked room/part, else the visible model point in the screen centre (null = in front of the camera)
+camCtrl.setPivotProvider(()=>{
+ if(focusHelper&&focusHelper.box&&!focusHelper.box.isEmpty())return focusHelper.box.getCenter(new THREE.Vector3());
+ mouse.set(0,0);ray.setFromCamera(mouse,camera);
+ const hit=ray.intersectObjects(pick,false).find(h=>h.object.visible);
+ return hit?hit.point.clone():null});
 let clickStart=null;
 renderer.domElement.addEventListener('pointerdown',e=>{clickStart=e.button===0?[e.clientX,e.clientY]:null});
 renderer.domElement.addEventListener('pointerup',e=>{if(!clickStart||e.button!==0)return;

@@ -1,0 +1,30 @@
+{
+  "id": "2026-05-08-naturbo-s03806-verlegeskizze-wandheizung-dg",
+  "name": "Naturbo S03806 – Verlegeskizze Wandheizung DG (08.05.2026_B)",
+  "doc_type": "plan",
+  "supplier": "company:naturbo",
+  "date": "2026-05-08",
+  "number": "S03806 / 08.05.2026_B_",
+  "customer_number": "15903",
+  "category": "heizung-kamin",
+  "object": "weingaerten-8",
+  "project": "BV: 01DG_Wandheizung _Göppingen S03806, Name: Suri Bernas",
+  "description": "Vorschlag Verlegeskizze (11 Seiten, Stand 08.05.2026_B_) von naturbo für die Lehm-Wandheizung im Dachgeschoss (Weingärten 8, Göppingen) mit 70-mm-Klima-Dämmplatten [Klima70] der Typen D, E, F, G, I, K und L. Enthält: Übersicht DG (S. 1), Schlafzimmer-Übersicht 1:40 (S. 2) sowie Wandansichten 01_DG_Schlafzimmer - 01 DA Wand (S. 3, HK 01 mit L/G/K/I und HK 02 mit E/F/D gedreht), 02 DA Wand Kniestock West (S. 4, HK 01 mit 2× D/K/I), 03 DA Wand Kniestock Ost (S. 5, HK 02 mit 2× D/K/I), Bad-Übersicht 1:30 (S. 6) sowie 02_DG_Bad - 04 DA Wand (S. 7, HK 03 mit D/K/I) und 05 DA Wand (S. 8, HK 03 mit L/G/K/I), Treppenzimmer-Übersicht 1:30 (S. 9) sowie 03_DG_Treppenzimmer - 07 DA Wand (S. 10, HK 04 mit L/G/K/I) und 08 DA Wand (S. 11, HK 04 mit D/E). Anschlüsse der Platten liegen jeweils 5 cm vom Platteneck im Pressfenster und werden über gerade 11,6-mm-Presskupplungen verbunden; 6 cm Sockelstreifen unten für Anbindung.",
+  "prices_are_net": true,
+  "items": [],
+  "subtotal_net": null,
+  "discount_net": null,
+  "shipping_net": null,
+  "total_net": null,
+  "vat_rate": null,
+  "vat_amount": null,
+  "total_gross": null,
+  "currency": "EUR",
+  "pdf": null,
+  "original_filename": "01DG_Wandheizung_Goeppingen_S03806_08.05.2026_B.pdf",
+  "related": [
+    "document:2026-03-25-naturbo-s03806-angebot-lehm-wandheizung",
+    "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg",
+    "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte"
+  ]
+}

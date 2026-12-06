@@ -91,7 +91,8 @@
       "type": "choice",
       "options": [
         "side_bottom",
-        "side_bottom_180"
+        "side_bottom_180",
+        "top_bottom"
       ],
       "required": false
     }
@@ -99,7 +100,13 @@
   "material_roles": [
     {
       "key": "board",
-      "name": "Platte"
+      "name": "Holzweichfaserplatte (60 mm)",
+      "default": "material:holzfaserplatte-naturbo"
+    },
+    {
+      "key": "plaster",
+      "name": "Lehmputzschicht (10 mm mit Glasgewebe)",
+      "default": "material:lehmputz-naturbo"
     }
   ],
   "connection_rules": [

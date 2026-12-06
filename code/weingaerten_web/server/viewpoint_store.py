@@ -20,20 +20,28 @@ def _is_vec3(value: Any) -> bool:
             and all(isinstance(n, (int, float)) and not isinstance(n, bool) and math.isfinite(n) for n in value))
 
 
-def _valid_viewpoint(entry: Any) -> Optional[Dict[str, Any]]:
+def _valid_camera(entry: Any) -> Optional[Dict[str, Any]]:
     if not isinstance(entry, dict):
         return None
-    vp_id = str(entry.get("id") or "").strip()
-    name = str(entry.get("name") or "").strip()
     pos, focus, zoom = entry.get("pos"), entry.get("focus"), entry.get("zoom")
-    if not vp_id or not name or not _is_vec3(pos) or not _is_vec3(focus):
+    if not _is_vec3(pos) or not _is_vec3(focus):
         return None
     if math.dist(pos, focus) <= 1e-4:
         return None
     if not isinstance(zoom, (int, float)) or isinstance(zoom, bool) or not math.isfinite(zoom) or zoom <= 0:
         return None
-    return {"id": vp_id, "name": name[:MAX_NAME_LENGTH],
-            "pos": [float(c) for c in pos], "focus": [float(c) for c in focus], "zoom": float(zoom)}
+    return {"pos": [float(c) for c in pos], "focus": [float(c) for c in focus], "zoom": float(zoom)}
+
+
+def _valid_viewpoint(entry: Any) -> Optional[Dict[str, Any]]:
+    cam = _valid_camera(entry)
+    if cam is None:
+        return None
+    vp_id = str(entry.get("id") or "").strip()
+    name = str(entry.get("name") or "").strip()
+    if not vp_id or not name:
+        return None
+    return {"id": vp_id, "name": name[:MAX_NAME_LENGTH], **cam}
 
 
 class ViewpointStore:
@@ -49,17 +57,41 @@ class ViewpointStore:
     def handle_api(self, path: str, request: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
         """Dispatch one `POST /api/viewpoints/*` request and return `(http_status, json_body)`."""
         if path == "/api/viewpoints/list":
-            return 200, {"viewpoints": self.list_viewpoints()}
+            with self._lock:
+                items, default_vp = self._read_unlocked()
+            return 200, {"viewpoints": items, "default": default_vp}
         if path == "/api/viewpoints/save":
             return self.save_viewpoint(request)
         if path == "/api/viewpoints/delete":
             return self.delete_viewpoint(str(request.get("id") or "").strip())
+        if path == "/api/viewpoints/set_default":
+            return self.set_default(request)
         return 404, {"error": "not found"}
 
     def list_viewpoints(self) -> List[Dict[str, Any]]:
         """Return all valid viewpoints of the active HOME."""
         with self._lock:
-            return self._read_unlocked()
+            items, _ = self._read_unlocked()
+            return items
+
+    def get_default(self) -> Optional[Dict[str, Any]]:
+        """Return the saved default/initial camera viewpoint of the active HOME, or None."""
+        with self._lock:
+            _, default_vp = self._read_unlocked()
+            return default_vp
+
+    def set_default(self, request: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
+        """Save the current camera view as the default/initial viewpoint of the active HOME."""
+        pos, focus, zoom = request.get("pos"), request.get("focus"), request.get("zoom")
+        if not _is_vec3(pos) or not _is_vec3(focus) or math.dist(pos, focus) <= 1e-4:
+            return 400, {"error": "Ungültige Kameraposition oder Blickrichtung."}
+        if not isinstance(zoom, (int, float)) or isinstance(zoom, bool) or not math.isfinite(zoom) or zoom <= 0:
+            return 400, {"error": "Ungültiger Zoom-Wert."}
+        default_vp = {"pos": [float(c) for c in pos], "focus": [float(c) for c in focus], "zoom": float(zoom)}
+        with self._lock:
+            items, _ = self._read_unlocked()
+            self._write_unlocked(items, default_vp)
+            return 200, {"ok": True, "default": default_vp}
 
     def save_viewpoint(self, request: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
         """Create a new viewpoint or overwrite an existing one with the same name."""
@@ -74,7 +106,7 @@ class ViewpointStore:
         if not isinstance(zoom, (int, float)) or isinstance(zoom, bool) or not math.isfinite(zoom) or zoom <= 0:
             return 400, {"error": "Ungültiger Zoom-Wert."}
         with self._lock:
-            items = self._read_unlocked()
+            items, default_vp = self._read_unlocked()
             existing = next((v for v in items if v["name"].casefold() == name.casefold()), None)
             vp_id = existing["id"] if existing else uuid.uuid4().hex[:10]
             saved = {"id": vp_id, "name": name,
@@ -83,7 +115,7 @@ class ViewpointStore:
                 items = [saved if v["id"] == vp_id else v for v in items]
             else:
                 items.append(saved)
-            self._write_unlocked(items)
+            self._write_unlocked(items, default_vp)
             return 200, {"ok": True, "viewpoint": saved, "viewpoints": items}
 
     def delete_viewpoint(self, vp_id: str) -> Tuple[int, Dict[str, Any]]:
@@ -91,32 +123,39 @@ class ViewpointStore:
         if not vp_id:
             return 400, {"error": "Standort-ID fehlt."}
         with self._lock:
-            items = self._read_unlocked()
+            items, default_vp = self._read_unlocked()
             remaining = [v for v in items if v["id"] != vp_id]
             if len(remaining) == len(items):
                 return 404, {"error": "Standort nicht gefunden."}
-            self._write_unlocked(remaining)
+            self._write_unlocked(remaining, default_vp)
             return 200, {"ok": True, "viewpoints": remaining}
 
-    def _read_unlocked(self) -> List[Dict[str, Any]]:
+    def _read_unlocked(self) -> Tuple[List[Dict[str, Any]], Optional[Dict[str, Any]]]:
         path = self._file_path()
         if not os.path.isfile(path):
-            return []
+            return [], None
         try:
             with open(path, "r", encoding="utf-8") as handle:
                 data = json.load(handle)
         except Exception as exc:
             logger.warning("Could not read %s: %s", path, exc)
-            return []
-        raw_list = data.get("viewpoints") if isinstance(data, dict) else None
-        if not isinstance(raw_list, list):
-            return []
-        return [vp for vp in (_valid_viewpoint(item) for item in raw_list) if vp is not None]
+            return [], None
+        if not isinstance(data, dict):
+            return [], None
+        raw_list = data.get("viewpoints")
+        items = ([vp for vp in (_valid_viewpoint(item) for item in raw_list) if vp is not None]
+                 if isinstance(raw_list, list) else [])
+        default_vp = _valid_camera(data.get("default"))
+        return items, default_vp
 
-    def _write_unlocked(self, items: List[Dict[str, Any]]) -> None:
+    def _write_unlocked(self, items: List[Dict[str, Any]],
+                        default_vp: Optional[Dict[str, Any]] = None) -> None:
         path = self._file_path()
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        payload: Dict[str, Any] = {"viewpoints": items}
+        if default_vp is not None:
+            payload["default"] = default_vp
         tmp_path = path + ".tmp"
         with open(tmp_path, "w", encoding="utf-8") as handle:
-            json.dump({"viewpoints": items}, handle, ensure_ascii=False, indent=2)
+            json.dump(payload, handle, ensure_ascii=False, indent=2)
         os.replace(tmp_path, path)

@@ -14,14 +14,14 @@ window.Parts3d=(function(){
  function add(group,pick,m,data){if(!m)return;m.userData=data;group.add(m);pick.push(m)}
  // box along the part axes: x width, y height, w depth (the body lies behind the front face for boxes)
  function body(T,p){const [w,h,d]=p.size||[0.07,0.07,0.04];const ax=p.axes;
-  const m=new T.Mesh(new T.BoxGeometry(w,h,d),mat(T,p.color,p.shape==='box'?0.85:1));
+  const m=new T.Mesh(new T.BoxGeometry(w,h,d),mat(T,p.color,p.shape==='panel'?0.65:p.shape==='box'?0.85:1));
   // the plan -> scene swap of y and z mirrors, so the third axis is rebuilt as a cross product (box is symmetric)
   const X=v3(T,ax.x),Y=v3(T,ax.y),basis=new T.Matrix4().makeBasis(X,Y,X.clone().cross(Y));m.quaternion.setFromRotationMatrix(basis);
   const off=p.shape==='box'?-d/2:d/2;m.position.copy(v3(T,p.origin.map((c,i)=>c+ax.w[i]*off)));return m}
  function build(T,group,pick,inst,trade){if(!inst||!inst.parts)return;
   const parts=trade?inst.parts.filter(p=>p.trade===trade):inst.parts;
   parts.forEach(p=>{const r=(p.outer_diameter||0.02)/2;
-   if(p.shape==='box'||p.shape==='insert')add(group,pick,body(T,p),{kind:'ip_part',p});
+   if(p.shape==='box'||p.shape==='insert'||p.shape==='panel')add(group,pick,body(T,p),{kind:'ip_part',p});
    p.legs.forEach(([a,b])=>add(group,pick,cylinder(T,a,b,r,p.color),{kind:'ip_part',p}));
    // socket ends (Muffe) thicker: shows the flow direction of HT pipes (socket upstream)
    p.ports.forEach(q=>{if(q.gender!=='socket')return;const leg=p.legs.find(l=>l.some(x=>Math.hypot(x[0]-q.position[0],x[1]-q.position[1],x[2]-q.position[2])<1e-6));if(!leg)return;

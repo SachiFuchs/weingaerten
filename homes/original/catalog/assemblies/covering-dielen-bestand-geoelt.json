@@ -1,0 +1,22 @@
+{
+  "id": "covering-dielen-bestand-geoelt",
+  "name": "Bodenbelag Dielenboden Bestand, abgeschliffen & geölt",
+  "ifc": {
+    "entity": "IfcCovering",
+    "predefined_type": "FLOORING"
+  },
+  "category": "covering",
+  "din276": "352",
+  "description": "Bestehender Nadelholz-Dielenboden (ca. 25 mm, Dicke geschätzt), abgeschliffen und mit Remmers eco Hartwachsöl farblos eingelassen; Schichten vom Untergrund zum Raum",
+  "layer_order": "wall_out",
+  "layers": [
+    {
+      "material": "material:dielen-nadelholz-bestand-geoelt",
+      "thickness": 0.025
+    }
+  ],
+  "visualization": {
+    "view": "all_layers",
+    "section": "all_layers"
+  }
+}

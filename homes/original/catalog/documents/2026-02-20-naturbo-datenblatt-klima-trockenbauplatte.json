@@ -1,0 +1,29 @@
+{
+  "id": "2026-02-20-naturbo-datenblatt-klima-trockenbauplatte",
+  "name": "Naturbo – Datenblatt Klima-Trockenbauplatte (ehem. therm 30)",
+  "doc_type": "datasheet",
+  "supplier": "company:naturbo",
+  "date": "2026-02-20",
+  "number": "1002-13..44",
+  "customer_number": null,
+  "category": "heizung-kamin",
+  "object": "weingaerten-8",
+  "project": "Produktdokumentation naturbo Lehmputz-Trockenbausystem (Stand 20.02.2026, 3 Seiten)",
+  "description": "Technisches Datenblatt naturbo Klima-Trockenbauplatte (ehemals naturbo therm 30), Artikel-Nummern 1002-13, 1002-14, 1002-15, 1002-24, 1002-25, 1002-30 bis 1002-44. Selbsttragende, dampfdiffusionsoffene Lehmputz-Trockenbauplatte mit integriertem Heiz-Kühlrohr für Wand- und Deckenflächen. Aufbau: 3 mm Lehmputz auf Rückseite mit Glasgewebe (λ = 1,1 W/(m·K)), 17 mm Holzweichfaserplatte (DIN EN 13986, λ_Bemessungswert = 0,05 W/(m·K)), 10 mm Lehmputz auf Vorderseite mit Glasgewebe (λ = 1,1 W/(m·K)), Mehrschichtverbundrohr 11,6 mm in der vorderen Lehmputzschicht (~97 % umgeben). Gesamtdicke 30 mm, Gewicht 27,0 kg/m², Durchschnittsdichte 900 kg/m³, µ ges < 7, Lehmauftrag 15 mm im Gesamtsystem, lichter Rohrabstand 90 mm. Heizkreise in Reihe bis < 67 m Gesamtrohrlänge (max. 10 Platten), Zuleitung 16 × 2 mm.",
+  "prices_are_net": true,
+  "items": [],
+  "subtotal_net": null,
+  "discount_net": null,
+  "shipping_net": null,
+  "total_net": null,
+  "vat_rate": null,
+  "vat_amount": null,
+  "total_gross": null,
+  "currency": "EUR",
+  "pdf": null,
+  "original_filename": "Datenblatt_naturbo_Klima-Trockenbauplatte.pdf",
+  "related": [
+    "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+    "document:2026-03-25-naturbo-s03806-angebot-lehm-wandheizung"
+  ]
+}

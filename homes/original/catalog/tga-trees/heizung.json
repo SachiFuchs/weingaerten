@@ -1,0 +1,64 @@
+{
+  "id": "heizung",
+  "name": "Heizung",
+  "description": "Wandheizung (naturbo Klima-Dämmplatten 70 mm), Alu-Verbundrohre und Pressfittings",
+  "order": 4,
+  "nodes": [
+    {
+      "id": "wandheizung",
+      "name": "Wandheizung (naturbo)",
+      "nodes": [
+        {
+          "id": "klimaplatten",
+          "name": "Klima-Dämmplatten 70 mm",
+          "filter": {
+            "class": "tga-class:wall-heating-panel"
+          },
+          "nodes": [
+            {"id": "naturbo-klima-platte-d", "ref": "tga-component:naturbo-klima-platte-d"},
+            {"id": "naturbo-klima-platte-e", "ref": "tga-component:naturbo-klima-platte-e"},
+            {"id": "naturbo-klima-platte-f", "ref": "tga-component:naturbo-klima-platte-f"},
+            {"id": "naturbo-klima-platte-g", "ref": "tga-component:naturbo-klima-platte-g"},
+            {"id": "naturbo-klima-platte-i", "ref": "tga-component:naturbo-klima-platte-i"},
+            {"id": "naturbo-klima-platte-k", "ref": "tga-component:naturbo-klima-platte-k"},
+            {"id": "naturbo-klima-platte-l", "ref": "tga-component:naturbo-klima-platte-l"}
+          ]
+        },
+        {
+          "id": "alu-verbundrohre",
+          "name": "Alu-Verbundrohre",
+          "filter": {
+            "class": "tga-class:pipe",
+            "query": "naturbo"
+          },
+          "nodes": [
+            {"id": "naturbo-alu-verbundrohr-11-6", "ref": "tga-component:naturbo-alu-verbundrohr-11-6"},
+            {"id": "naturbo-alu-verbundrohr-16", "ref": "tga-component:naturbo-alu-verbundrohr-16"}
+          ]
+        },
+        {
+          "id": "presskupplungen",
+          "name": "Presskupplungen",
+          "filter": {
+            "class": "tga-class:pipe-fitting",
+            "query": "presskupplung"
+          },
+          "nodes": [
+            {"id": "naturbo-presskupplung-11-6", "ref": "tga-component:naturbo-presskupplung-11-6"},
+            {"id": "naturbo-presskupplung-11-6-90", "ref": "tga-component:naturbo-presskupplung-11-6-90"},
+            {"id": "naturbo-presskupplung-11-6-16", "ref": "tga-component:naturbo-presskupplung-11-6-16"},
+            {"id": "naturbo-presskupplung-11-6-16-90", "ref": "tga-component:naturbo-presskupplung-11-6-16-90"}
+          ]
+        },
+        {
+          "id": "zubehoer",
+          "name": "Zubehör & Werkzeug",
+          "nodes": [
+            {"id": "naturbo-pressfenster-einleger", "ref": "tga-component:naturbo-pressfenster-einleger"},
+            {"id": "naturbo-innenkalibrierer", "ref": "tga-component:naturbo-innenkalibrierer"}
+          ]
+        }
+      ]
+    }
+  ]
+}
