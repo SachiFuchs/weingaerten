@@ -2,11 +2,11 @@
 import importlib, json, os, shutil, sys, tempfile
 
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CORE = os.path.join(r"c:\Development\weingaerten", "code", "weingaerten_core")
+CORE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code", "weingaerten_core")
 
 tmp = tempfile.mkdtemp()
 for d in ("catalog", "house"):
-    shutil.copytree(os.path.join(SRC, d), os.path.join(tmp, d))
+    shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(SRC, "homes", "original")), d), os.path.join(tmp, d))
 os.environ["WEINGAERTEN_HOME"] = tmp
 sys.path.insert(0, os.path.dirname(CORE))
 core = importlib.import_module("weingaerten_core")
@@ -28,7 +28,7 @@ def check(name, cond):
 v = call(command="VALIDATE")
 prod_errs = [e for e in v["errors"] if "Firma" in e["message"] or "product" in e["message"] or "company" in e["where"]]
 check("VALIDATE no product/company errors %s" % prod_errs, not prod_errs)
-N_COMPANIES = len([f for f in os.listdir(os.path.join(SRC, "catalog", "companies")) if f.endswith(".json")])
+N_COMPANIES = len([f for f in os.listdir(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(SRC, "homes", "original")), "catalog", "companies")) if f.endswith(".json")])
 check("counts.companies == %d" % N_COMPANIES, v["counts"].get("companies") == N_COMPANIES)
 cat = call(command="CATALOG", type="company")
 check("CATALOG company", len(cat["elements"]) == N_COMPANIES and cat["elements"][0]["category"])

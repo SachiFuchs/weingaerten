@@ -1,0 +1,18 @@
+{
+  "id": "wh-dg-w04-c1",
+  "component": "tga-component:naturbo-presskupplung-11-6",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-north",
+    "face": "inside"
+  },
+  "u": 5.465,
+  "z": 1.064,
+  "depth": 0.06,
+  "system": "heating-dg-hk03",
+  "connections": {
+    "a": "wh-dg-w04-d.a",
+    "b": "wh-dg-w04-k.a"
+  },
+  "note": "02_DG_Bad 04 DA Wand Nord (HK 03) – Presskupplung D–K"
+}

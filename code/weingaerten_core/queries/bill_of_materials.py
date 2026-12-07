@@ -49,6 +49,9 @@ class BillOfMaterials:
 
     def build(self) -> Dict[str, Any]:
         """Return `{materials, walls, components, rooms, ceilings, structure, outdoor_areas, railings, totals}` (3 decimals)."""
+        blocker = self._timber_blocker()
+        if blocker:
+            return {"error": blocker}
         walls, rooms, ceilings, structure, outdoor_areas, roof_structure, roof_covering = [], [], [], [], [], [], []
         stairs, floors, heating, wall_heating, light_wells, railings = [], [], [], [], [], []  # type: ignore[var-annotated]
         facades, linings, coverings = [], [], []  # type: List[Dict[str, Any]], List[Dict[str, Any]], List[Dict[str, Any]]
@@ -198,20 +201,40 @@ class BillOfMaterials:
         return {"ceiling": ceiling["id"], "storey": storey["id"], "name": ceiling["name"],
                 "assembly": ceiling["assembly"], "area": ceiling["area"], "volume": volume, "joists": joist_summary}
 
+    def _timber_blocker(self) -> Any:
+        active = set()
+        for s in self._model.get("storeys_out") or []:
+            for w in s.get("walls") or []:
+                if not w.get("timber_frame_active"):
+                    continue
+                active.add((s["id"], w["id"]))
+                con = w.get("timber_frame_construction") or {}
+                if not con.get("valid"):
+                    return "BOM verweigert: aktive Fachwerkwand %s.%s ist ungültig" % (s["id"], w["id"])
+        for slot in (self._model.get("installation") or {}).get("slots") or []:
+            if (slot.get("storey"), slot.get("wall")) in active:
+                return "BOM verweigert: Schlitz in aktiver Fachwerkwand %s.%s" % (slot.get("storey"), slot.get("wall"))
+        return None
+
     def _wall(self, wall: Dict[str, Any]) -> Dict[str, Any]:
         volume = 0.0
         for layer in wall["layers"]:
             self._materials.add(layer["material"], "volume", layer["volume"])
             volume += layer["volume"]
+        con = wall.get("timber_frame_construction")
+        if con and con.get("valid"):
+            for mat, vol in (con.get("material_volumes") or {}).items():
+                self._materials.add(mat, "volume", vol)
+                volume += vol
         self._totals["wall_volume"] += volume
         faces = wall["faces"]
         if "outside" in faces:
-            self._materials.add(faces["outside"]["material"], "area_outside", faces["outside"]["area"])
-            self._materials.add(faces["inside"]["material"], "area_inside", faces["inside"]["area"])
+            self._add_face_area(faces["outside"], "area_outside")
+            self._add_face_area(faces["inside"], "area_inside")
             length_outside, length_inside = faces["outside"]["length"], faces["inside"]["length"]
         else:
             for side in ("left", "right"):
-                self._materials.add(faces[side]["material"], "area_inside", faces[side]["area"])
+                self._add_face_area(faces[side], "area_inside")
             length_outside, length_inside = faces["left"]["length"], faces["right"]["length"]
         for end_cap in wall.get("end_caps") or []:
             self._materials.add(end_cap["material"], "area_reveal", end_cap["area"])
@@ -219,6 +242,14 @@ class BillOfMaterials:
             self._add_opening(opening)
         return {"wall": wall["id"], "assembly": wall["assembly"], "length_outside": length_outside,
                 "length_inside": length_inside, "volume": volume, "openings": len(wall["openings"])}
+
+    def _add_face_area(self, face: Dict[str, Any], field: str) -> None:
+        areas = face.get("material_areas")
+        if areas:
+            for mat, val in areas.items():
+                self._materials.add(mat, field, val)
+        else:
+            self._materials.add(face["material"], field, face["area"])
 
     def _add_opening(self, opening: Dict[str, Any]) -> None:
         self._totals["opening_area"] += opening["rough"]["area"]

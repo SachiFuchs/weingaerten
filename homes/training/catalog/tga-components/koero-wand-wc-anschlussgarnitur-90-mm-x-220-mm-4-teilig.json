@@ -76,5 +76,142 @@
   },
   "photos": [
     "8711962037127_1.webp"
-  ]
+  ],
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "ht",
+    "ends": [
+      {
+        "id": "a",
+        "line": "other",
+        "dn": 90,
+        "gender": "socket",
+        "flow": "in"
+      },
+      {
+        "id": "b",
+        "dn": 90,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Abläufe",
+    "shape": "fitting",
+    "outer_diameter": 0.09,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.11,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "other",
+        "dn": 90,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "WC-Stutzen DN 90"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.11,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 90,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "HT-Abgang DN 90"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.22,
+          "h": 0.09,
+          "stroke": "#455A64",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "rect",
+          "x": -0.09,
+          "y": 0,
+          "w": 0.04,
+          "h": 0.115,
+          "stroke": "#263238",
+          "fill": "#546E7A"
+        },
+        {
+          "kind": "rect",
+          "x": 0.09,
+          "y": 0,
+          "w": 0.04,
+          "h": 0.09,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "line",
+          "x": -0.045,
+          "y": 0.0,
+          "x2": 0.045,
+          "y2": 0.0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.045,
+          "y": 0.0,
+          "x2": 0.027,
+          "y2": 0.0126,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.045,
+          "y": 0.0,
+          "x2": 0.027,
+          "y2": -0.0126,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.085,
+          "text": "WC-Anschluss DN 90",
+          "size": 0.025,
+          "stroke": "#263238"
+        }
+      ]
+    }
+  }
 }

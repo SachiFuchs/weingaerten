@@ -7,5 +7,106 @@
   "params": {
     "terminal_type": "sanitary",
     "mounting": "free"
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "connection": {
+    "line": "ht",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Endgeräte",
+    "shape": "fitting",
+    "outer_diameter": 0.05,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0.06,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Abgang DN 50"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.045,
+          "y": 0,
+          "w": 0.03,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.12,
+          "h": 0.12,
+          "stroke": "#455A64",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.04,
+          "stroke": "#37474F",
+          "fill": "#CFD8DC"
+        },
+        {
+          "kind": "line",
+          "x": -0.028,
+          "y": 0,
+          "x2": 0.028,
+          "y2": 0,
+          "stroke": "#37474F"
+        },
+        {
+          "kind": "line",
+          "x": 0,
+          "y": -0.028,
+          "x2": 0,
+          "y2": 0.028,
+          "stroke": "#37474F"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.09,
+          "text": "Dusche DN 50",
+          "size": 0.028,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

@@ -8,7 +8,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -39,7 +39,7 @@ def save(storey, wall, lining, create=True):
 
 
 # catalog of the project itself: the new elements are valid
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 new_refs = ("lehmkleber", "holzfaserplatte", "lehmputz", "lehmfarbe", "naturbo", "fesche-farbe", "interior-insulation")
 own = [e for e in validate["errors"] if any(r in e["where"] for r in new_refs) or e.get("kind") == "lining"]
@@ -48,7 +48,7 @@ check("neue Katalogelemente ohne Fehler", not own, own)
 temp = tempfile.mkdtemp()
 try:
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(temp, folder))
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(temp, folder))
     os.environ["WEINGAERTEN_HOME"] = temp
     ground_file = os.path.join(temp, "house", "storeys", "ground.json")
 
@@ -128,6 +128,6 @@ try:
     answer = ask({"command": "LINING_DELETE", "storey": "ground", "wall": "w-north", "id": "id-nord"})
     check("LINING_DELETE unbekannt", "unbekannt" in answer.get("error", ""), answer)
 finally:
-    os.environ["WEINGAERTEN_HOME"] = ROOT
+    os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
     shutil.rmtree(temp, ignore_errors=True)
 sys.exit(1 if failures else 0)

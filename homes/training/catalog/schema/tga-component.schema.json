@@ -815,7 +815,10 @@
                   "ppr",
                   "conduit",
                   "insert",
-                  "power"
+                  "power",
+                  "thread",
+                  "metal",
+                  "other"
                 ],
                 "description": "power = Kabelende (dn = Aderzahl)"
               },

@@ -89,9 +89,12 @@ class RoomBuilder:
             for side, face in wall.faces.items():
                 for segment in face.get("segments", []):
                     if segment["room"] == room_id:
-                        faces.append({"wall": wall.id, "side": side, "length": segment["length"],
-                                      "area": segment["area"], "material": face["material"],
-                                      "line": segment["line"]})
+                        entry = {"wall": wall.id, "side": side, "length": segment["length"],
+                                 "area": segment["area"], "material": face["material"],
+                                 "line": segment["line"]}
+                        if segment.get("material_areas"):
+                            entry["material_areas"] = segment["material_areas"]
+                        faces.append(entry)
         return faces
 
     def _check_edges(self, where: str, polygon: List[tuple], walls: List[WallData]) -> None:

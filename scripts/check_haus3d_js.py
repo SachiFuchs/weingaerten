@@ -5,7 +5,8 @@ import subprocess
 import tempfile
 import urllib.request
 
-html = urllib.request.urlopen("http://localhost:8008/haus3d", timeout=120).read().decode("utf-8")
+BASE = os.environ.get("WEINGAERTEN_TEST_SERVER", "http://localhost:8008").rstrip("/")
+html = urllib.request.urlopen(BASE + "/haus3d", timeout=120).read().decode("utf-8")
 scripts = re.findall(r'<script type="module">(.*?)</script>', html, re.S)
 print("module scripts:", len(scripts), "decke3d" in html)
 fails = 0 if scripts else 1

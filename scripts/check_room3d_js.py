@@ -10,11 +10,11 @@ import subprocess
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 home = tempfile.mkdtemp()
 for folder in ("catalog", "house"):
-    shutil.copytree(os.path.join(ROOT, folder), os.path.join(home, folder))
+    shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(home, folder))
 os.environ["WEINGAERTEN_HOME"] = home
 import weingaerten_core  # noqa: E402
 

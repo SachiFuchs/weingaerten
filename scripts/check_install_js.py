@@ -9,7 +9,7 @@ import random
 import subprocess
 import sys
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 os.environ.setdefault("WEINGAERTEN_HOME", ROOT)
 from weingaerten_core.compute.part_frame import FACES, PartFrame  # noqa: E402

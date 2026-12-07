@@ -47,5 +47,124 @@
       "in",
       "on"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Übergänge",
+    "shape": "fitting",
+    "outer_diameter": 0.11,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.03,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe DN 50 (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.03,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": -0.015,
+          "y": 0,
+          "w": 0.03,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.015,
+          "y": 0,
+          "w": 0.03,
+          "h": 0.11,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0217,
+          "y": 0,
+          "w": 0.0165,
+          "h": 0.0675,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.008,
+          "h": 0.1232,
+          "stroke": "#455A64",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": -0.0135,
+          "y": 0.0,
+          "x2": 0.0165,
+          "y2": 0.0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0165,
+          "y": 0.0,
+          "x2": 0.006,
+          "y2": 0.0073,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0165,
+          "y": 0.0,
+          "x2": 0.006,
+          "y2": -0.0073,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.0924,
+          "text": "HT DN 110/50",
+          "size": 0.0308,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

@@ -10,7 +10,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -45,7 +45,7 @@ def near(a, b, limit=1e-4):
 
 
 # --- project data: valid, Wohnzimmer is one polygon with the old area
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 own = [e for e in validate["errors"] if "room" in e["where"] or "shaft" in e["where"] or e.get("kind") == "covering"]
 check("project: no room / covering / shaft errors", not own, own)
@@ -67,7 +67,7 @@ check("EG floor area reduced by the shaft", near(sum(r["shaft_area"] for r in f_
 # --- temp copy for edits
 home = tempfile.mkdtemp()
 for folder in ("catalog", "house"):
-    shutil.copytree(os.path.join(ROOT, folder), os.path.join(home, folder))
+    shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(home, folder))
 os.environ["WEINGAERTEN_HOME"] = home
 try:
     room = room_json("ground", "room-wohnzimmer")

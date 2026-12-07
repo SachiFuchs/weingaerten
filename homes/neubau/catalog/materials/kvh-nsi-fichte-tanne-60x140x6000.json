@@ -1,0 +1,84 @@
+{
+  "id": "kvh-nsi-fichte-tanne-60x140x6000",
+  "name": "Konstruktionsvollholz NSI Fichte/Tanne 60 mm x 140 mm x 6000 mm",
+  "category": "Holz",
+  "description": "Konstruktionsvollholz eignet sich hervorragend für den Holzbau im nicht sichtbaren Bereich. Es ist zum Teil keilgezinkt und herzgetrennt geschnitten. Außerdem liegt die Holzfeuchte durch Trocknung bei maximal 15 % (+/- 3 %). Dadurch ist das Holz besonders form- und dimensionsstabil, maßhaltig und berechenbar. Es ist gehobelt und gefast und zeichnet sich durch hochwertige Zimmererqualität aus. Das Konstruktionsvollholz kommt vor allem beim Dach- und Innenausbau sowie beim Bau von Carports, Pergolen und Vordächern zum Einsatz. - Qualitäts- und Güteüberwacht Das Konstruktionsvollholz ist zusätzlich in individuellen Sondermaßen bis maximal 8 m Länge bestellbar. - Lieferzeit ca. 3 Wochen - +/- 2 cm - Abmessungen auf Anfrage Typischer Einsatzbereich: Leichtere Sparren, Aufschieblinge, durchgehende Zangen.",
+  "conductivity": null,
+  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "properties": {
+    "weight": {
+      "value": 22.7,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2002459",
+      "raw": "Gewicht: 22,7 kg"
+    },
+    "height": {
+      "value": 6.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2002459",
+      "raw": "Höhe: 6,00 m"
+    },
+    "width": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2002459",
+      "raw": "Breite: 6,0 cm"
+    },
+    "depth": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2002459",
+      "raw": "Tiefe: 14,0 cm"
+    },
+    "wood_species": {
+      "value": "Fichte/Tanne",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/2002459",
+      "raw": "Holzart: Fichte/Tanne"
+    }
+  },
+  "product": {
+    "model": "Konstruktionsvollholz NSI Fichte/Tanne 60 mm x 140 mm x 6000 mm",
+    "article_no": "2002459",
+    "ean": "4000868340313",
+    "url": "https://www.obi.de/p/2002459",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 46.14,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-07",
+        "source": "OBI Online-Shop (https://www.obi.de/p/2002459), 7,69 EUR/m"
+      }
+    ],
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "22,7 kg"
+        },
+        {
+          "label": "Höhe",
+          "value": "6,00 m"
+        },
+        {
+          "label": "Breite",
+          "value": "6,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "14,0 cm"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#D8B991",
+    "roughness": 0.7,
+    "hatch": "wood"
+  },
+  "photos": [
+    "4000868340313_1.jpeg"
+  ]
+}

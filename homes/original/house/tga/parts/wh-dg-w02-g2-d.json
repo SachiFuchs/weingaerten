@@ -1,0 +1,20 @@
+{
+  "id": "wh-dg-w02-g2-d",
+  "component": "tga-component:naturbo-klima-platte-d",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-west",
+    "face": "inside"
+  },
+  "u": 5.8245,
+  "z": 0.589,
+  "depth": 0.0,
+  "system": "heating-dg-hk01",
+  "note": "01_DG_Schlafzimmer 02 DA Wand Kniestock West Gruppe 2 (HK 01) – Platte D (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
+  "open_ok": [
+    "b"
+  ],
+  "connections": {
+    "a": "wh-dg-w02-g2-c1.a"
+  }
+}

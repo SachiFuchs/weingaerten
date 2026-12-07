@@ -1,0 +1,18 @@
+{
+  "id": "wh-dg-w07-k",
+  "component": "tga-component:naturbo-klima-platte-k",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-west",
+    "face": "inside"
+  },
+  "u": 10.018,
+  "z": 0.9015,
+  "depth": 0.0,
+  "system": "heating-dg-hk04",
+  "note": "03_DG_Treppenzimmer 07 DA Wand Kniestock West (HK 04) – Platte K (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
+  "connections": {
+    "a": "wh-dg-w07-c2.b",
+    "b": "wh-dg-w07-c3.b"
+  }
+}

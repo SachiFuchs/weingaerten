@@ -1,0 +1,18 @@
+{
+  "id": "wh-dg-w01-hk02-c1",
+  "component": "tga-component:naturbo-presskupplung-11-6",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-south-balkon",
+    "face": "inside"
+  },
+  "u": 1.411,
+  "z": 0.11,
+  "depth": 0.06,
+  "system": "heating-dg-hk02",
+  "connections": {
+    "a": "wh-dg-w01-hk02-e.b",
+    "b": "wh-dg-w01-hk02-f.a"
+  },
+  "note": "01 DA Wand Ost – Presskupplung E–F"
+}

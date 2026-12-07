@@ -109,6 +109,30 @@
           "type": "string"
         }
       }
+    },
+    "timber_cut": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false,
+      "description": "Endschnitt eines Fachwerkbalkens",
+      "properties": {
+        "kind": {
+          "enum": [
+            "square",
+            "flush",
+            "miter",
+            "bevel"
+          ]
+        },
+        "angle": {
+          "type": "number",
+          "minimum": -60,
+          "maximum": 60,
+          "description": "Schnittwinkel in Grad (nur bei bevel)"
+        }
+      }
     }
   },
   "properties": {
@@ -747,6 +771,116 @@
                 "note": {
                   "type": "string"
                 }
+              }
+            }
+          },
+          "timber_frame_active": {
+            "type": "boolean",
+            "description": "Aktiviert den gespeicherten Fachwerkentwurf als reale Wandkonstruktion"
+          },
+          "timber_frame_draft": {
+            "type": "object",
+            "description": "Gespeicherter Fachwerkentwurf dieser Wand (wandlokale Koordinaten [u, z] in Metern)",
+            "required": [
+              "layer",
+              "default_material",
+              "visible_first",
+              "visible_last",
+              "beams",
+              "infill"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "layer": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "0-basierter Index der Fachwerk-Kernschicht im Wandaufbau"
+              },
+              "default_material": {
+                "type": "string",
+                "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Standard-Gefachmaterial"
+              },
+              "visible_first": {
+                "type": "boolean",
+                "description": "Fachwerk auf erster Wandseite sichtbar (Außenwand: außen, Innenwand: links)"
+              },
+              "visible_last": {
+                "type": "boolean",
+                "description": "Fachwerk auf letzter Wandseite sichtbar (Außenwand: innen, Innenwand: rechts)"
+              },
+              "beams": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "material",
+                    "start",
+                    "end"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "material": {
+                      "type": "string",
+                      "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "start": {
+                      "$ref": "#/$defs/point",
+                      "description": "Startpunkt [u, z] wandlokal in Metern"
+                    },
+                    "end": {
+                      "$ref": "#/$defs/point",
+                      "description": "Endpunkt [u, z] wandlokal in Metern"
+                    },
+                    "rotated": {
+                      "type": "boolean",
+                      "description": "Querschnitt um 90° gedreht (width und height getauscht)"
+                    },
+                    "start_cut": {
+                      "$ref": "#/$defs/timber_cut"
+                    },
+                    "end_cut": {
+                      "$ref": "#/$defs/timber_cut"
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "infill": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "point",
+                    "material"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "point": {
+                      "$ref": "#/$defs/point",
+                      "description": "Referenzpunkt [u, z] im Gefach (wandlokal in Metern)"
+                    },
+                    "material": {
+                      "type": "string",
+                      "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "note": {
+                "type": "string"
               }
             }
           }

@@ -20,5 +20,150 @@
         "source": "Rechnung 30024A01, Pos. 3, je Stk"
       }
     ]
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "connection": {
+    "line": "kg",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in"
+      },
+      {
+        "id": "b",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Anlagen",
+    "shape": "box",
+    "size": [
+      2.0,
+      1.0,
+      2.0
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -1.0,
+          0.15,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Zulauf KG DN 110"
+      },
+      {
+        "id": "b",
+        "pos": [
+          1.0,
+          -0.2,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Drainage KG DN 110"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1.9,
+          "h": 0.96,
+          "stroke": "#2D4F38",
+          "fill": "#5D7A52"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.12,
+          "w": 1.74,
+          "h": 0.45,
+          "stroke": "#2D4F38",
+          "fill": "#7A9B68"
+        },
+        {
+          "kind": "line",
+          "x": -0.15,
+          "y": -0.45,
+          "x2": -0.15,
+          "y2": 0.45,
+          "stroke": "#2D4F38"
+        },
+        {
+          "kind": "circle",
+          "x": 0.65,
+          "y": -0.2,
+          "r": 0.12,
+          "stroke": "#263238",
+          "fill": "#CFD8DC"
+        },
+        {
+          "kind": "rect",
+          "x": -0.96,
+          "y": 0.15,
+          "w": 0.08,
+          "h": 0.1485,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "rect",
+          "x": 0.96,
+          "y": -0.2,
+          "w": 0.08,
+          "h": 0.11,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.32,
+          "text": "Vererdung 4-6 EW",
+          "size": 0.1,
+          "stroke": "#ECEFF1"
+        }
+      ]
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "description": "Register der freien Eigenschaften (Feld `properties` an Material, Bauteil, TGA-Bauteil). Schlüssel = snake_case-Name; type number|text|bool; unit = SI-Einheit, in der `value` gespeichert wird; aliases = Original-Beschriftungen (Händler, Belege), die auf diesen Schlüssel abgebildet werden. Neue Eigenschaften zuerst hier eintragen (verhindert Dubletten wie lambda / waermeleitfaehigkeit).",
+  "description": "Register der freien Eigenschaften (Feld `properties` an Material, Bauteil, TGA-Bauteil). Schlüssel = snake_case-Name; type number|text|bool|tags (bei tags optional `options` als erlaubte Werte); unit = SI-Einheit, in der `value` gespeichert wird; aliases = Original-Beschriftungen (Händler, Belege), die auf diesen Schlüssel abgebildet werden. Neue Eigenschaften zuerst hier eintragen (verhindert Dubletten wie lambda / waermeleitfaehigkeit).",
   "keys": {
     "width": {"label": "Breite", "type": "number", "unit": "m", "aliases": ["Breite"]},
     "height": {"label": "Höhe", "type": "number", "unit": "m", "aliases": ["Höhe"]},
@@ -52,7 +52,7 @@
     "variant": {"label": "Variante", "type": "text", "unit": null, "aliases": ["Variante"]},
     "model": {"label": "Modell", "type": "text", "unit": null, "aliases": ["Modell"]},
     "features": {"label": "Eigenschaften / Merkmale", "type": "text", "unit": null, "aliases": ["Eigenschaft", "Eigenschaften", "Merkmale", "Besonderheiten", "Artikelvorteil", "Funktion", "Funktionen"]},
-    "suitable_for": {"label": "Geeignet für", "type": "text", "unit": null, "aliases": ["Geeignet für", "Ideal geeignet für", "Verwendbar für"]},
+    "suitable_for": {"label": "Geeignet für", "type": "tags", "unit": null, "options": ["Dachstuhl", "Fachwerk", "Fassade", "Außenwand", "Innenwand", "Decke", "Boden", "Dach", "Keller", "Sockel", "Feuchtraum", "Außenbereich", "Innenbereich", "Treppe", "Fenster", "Tür"], "aliases": ["Geeignet für", "Ideal geeignet für", "Verwendbar für"]},
     "suitable_substrate": {"label": "Geeigneter Untergrund", "type": "text", "unit": null, "aliases": ["Geeignet für Untergrund"]},
     "rooms": {"label": "Räume", "type": "text", "unit": null, "aliases": ["Räume"]},
     "notes": {"label": "Hinweise", "type": "text", "unit": null, "aliases": ["Hinweis", "Hinweis zur Reichweite", "Hinweis zur Norm", "Hinweis zum RAL- Farbton"]},

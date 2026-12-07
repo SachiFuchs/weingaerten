@@ -364,7 +364,7 @@ function cableEndMove(ev,w){const s=buf.get(drag.id),v=ptView(ev,w),st=ev.shiftK
    buf=null;dels=new Set();carry=null;on=false;reload(false,'Einbauteile gespeichert: '+(c.upsert.length+c.delete.length))})}
  function discard(){if(dirty()&&!confirm('Änderungen an Einbauteilen verwerfen?'))return;buf=null;dels=new Set();carry=null;on=false;cur=null;buildPanel();draw()}
  function buildBar(w){palTop=pal.scrollTop;bar.textContent='';pal.textContent='';
-  if(!on){bar.appendChild(h('button',{class:'btn2',text:'Installation bearbeiten',onclick:()=>{on=true;buildPanel();draw()}}));
+  if(!on){bar.appendChild(h('button',{class:'btn2',text:'Installation bearbeiten',onclick:()=>{if(window.TimberFrameUI&&TimberFrameUI.on()){alert('Bitte zuerst den Fachwerk-Editor beenden.');return}on=true;buildPanel();draw()}}));
    bar.appendChild(h('span',{class:'note',style:'margin-left:.6rem',text:'Elektro, Abwasser und Zuwasser als Einzelteile; Anschlüsse rot = offen, grün = verbunden, blau = bewusst offen / Übergabe.'}));return}
   const ps=sel([['in','in der Wand (Unterputz)'],['out','vor der Wand (Aufputz)']],place);ps.onchange=()=>{place=ps.value;buildBar(w)};
   const cl=clashes();

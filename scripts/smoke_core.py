@@ -3,8 +3,8 @@
 Veraltet: erwartet noch das alte 4-Wand-Beispiel (`w-south`) und schlägt daher mit den aktuellen Hausdaten fehl.
 """
 import json, os, shutil, sys, tempfile
-sys.path.insert(0, os.path.join(r"c:\Development\weingaerten", "code"))
-HOME = os.environ.get("WEINGAERTEN_SMOKE_HOME", r"c:\Development\weingaerten")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code"))
+HOME = os.environ.get("WEINGAERTEN_SMOKE_HOME", os.environ.get("WEINGAERTEN_HOME", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "homes", "original")))
 os.environ["WEINGAERTEN_HOME"] = HOME
 import weingaerten_core as c
 

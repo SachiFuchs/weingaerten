@@ -6,7 +6,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -62,7 +62,7 @@ check("BOM outdoor area", [a for a in bom["outdoor_areas"] if a["storey"] == "gr
 temp = tempfile.mkdtemp(prefix="weingaerten-eg-")
 try:
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(temp, folder))
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(temp, folder))
     path = os.path.join(temp, "house", "storeys", "ground.json")
     original = json.load(open(path, encoding="utf-8"))
     broken = copy.deepcopy(original)
@@ -110,7 +110,7 @@ try:
     errors = {(e["where"], e["message"]) for e in ask({"command": "VALIDATE"})["errors"]}
     check("free_ends on exterior wall -> error", ("storey:ground." + exterior["id"], "free_ends nur bei Innenwänden") in errors, sorted(errors))
 finally:
-    os.environ["WEINGAERTEN_HOME"] = ROOT
+    os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
     shutil.rmtree(temp, ignore_errors=True)
 
 print("%d failures" % len(failures))

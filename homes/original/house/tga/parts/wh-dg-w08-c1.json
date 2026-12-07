@@ -1,0 +1,18 @@
+{
+  "id": "wh-dg-w08-c1",
+  "component": "tga-component:naturbo-presskupplung-11-6",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-north",
+    "face": "inside"
+  },
+  "u": 1.056,
+  "z": 1.06,
+  "depth": 0.06,
+  "system": "heating-dg-hk04",
+  "connections": {
+    "a": "wh-dg-w08-d.a",
+    "b": "wh-dg-w08-e.a"
+  },
+  "note": "03_DG_Treppenzimmer 08 DA Wand Nord – Presskupplung D–E"
+}

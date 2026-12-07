@@ -51,5 +51,124 @@
       "in",
       "on"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Übergänge",
+    "shape": "fitting",
+    "outer_diameter": 0.04,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.03,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "other",
+        "dn": 30,
+        "gender": "any",
+        "flow": "in",
+        "angle": "right",
+        "label": "Fremdanschluss (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.03,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 40,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": -0.015,
+          "y": 0,
+          "w": 0.03,
+          "h": 0.03,
+          "stroke": "#263238",
+          "fill": "#546E7A"
+        },
+        {
+          "kind": "rect",
+          "x": 0.015,
+          "y": 0,
+          "w": 0.03,
+          "h": 0.04,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0217,
+          "y": 0,
+          "w": 0.0165,
+          "h": 0.0405,
+          "stroke": "#1C262B",
+          "fill": "#455A64"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.008,
+          "h": 0.0448,
+          "stroke": "#455A64",
+          "fill": "#455A64"
+        },
+        {
+          "kind": "line",
+          "x": -0.0135,
+          "y": 0.0,
+          "x2": 0.0165,
+          "y2": 0.0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0165,
+          "y": 0.0,
+          "x2": 0.006,
+          "y2": 0.0073,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0165,
+          "y": 0.0,
+          "x2": 0.006,
+          "y2": -0.0073,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.0444,
+          "text": "HT/GUMMI 40/30",
+          "size": 0.018,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

@@ -7,7 +7,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -28,7 +28,7 @@ def with_change(change, expected):
     temp = tempfile.mkdtemp()
     try:
         for folder in ("catalog", "house"):
-            shutil.copytree(os.path.join(ROOT, folder), os.path.join(temp, folder))
+            shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(temp, folder))
         path = os.path.join(temp, "catalog", "assemblies", "exterior-wall-ew1-holz.json")
         data = json.load(open(path, encoding="utf-8"))
         change(data["layers"][1])
@@ -38,11 +38,11 @@ def with_change(change, expected):
         messages = [e["message"] for e in answer.get("errors", []) if e["where"] == "storey:upper.w-dg-north"]
         check("Fehler '%s'" % expected, expected in messages, messages)
     finally:
-        os.environ["WEINGAERTEN_HOME"] = ROOT
+        os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
         shutil.rmtree(temp, ignore_errors=True)
 
 
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 facade_errors = [e for e in validate.get("errors", []) if "facade" in e["where"] or "facade" in e["message"]
                  or e["where"].startswith("storey:upper.w-dg")]

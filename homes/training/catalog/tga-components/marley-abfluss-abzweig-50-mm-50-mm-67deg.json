@@ -53,5 +53,189 @@
       "in",
       "on"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Abzweige",
+    "shape": "fitting",
+    "outer_diameter": 0.05,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.03,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.03,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      },
+      {
+        "id": "c",
+        "pos": [
+          -0.0117,
+          0.0276,
+          0
+        ],
+        "dir": [
+          -0.390731,
+          0.920505,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Abzweig DN 50 (Einfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.06,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "circle",
+          "x": -0.0059,
+          "y": 0.0138,
+          "r": 0.025,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "circle",
+          "x": -0.0091,
+          "y": 0.0215,
+          "r": 0.0284,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": -0.023,
+          "y": -0.0098,
+          "x2": -0.0347,
+          "y2": 0.0178,
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "line",
+          "x": 0.023,
+          "y": 0.0098,
+          "x2": 0.0113,
+          "y2": 0.0374,
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "line",
+          "x": 0.0193,
+          "y": 0.0408,
+          "x2": -0.0428,
+          "y2": 0.0144,
+          "stroke": "#37474F"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0217,
+          "y": 0,
+          "w": 0.0165,
+          "h": 0.0675,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": -0.0135,
+          "y": 0.0,
+          "x2": 0.0195,
+          "y2": 0.0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0195,
+          "y": 0.0,
+          "x2": 0.0075,
+          "y2": 0.0084,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0195,
+          "y": 0.0,
+          "x2": 0.0075,
+          "y2": -0.0084,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": -0.01,
+          "y": 0.0235,
+          "x2": -0.0029,
+          "y2": 0.0069,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": -0.0029,
+          "y": 0.0069,
+          "x2": -0.0009,
+          "y2": 0.0166,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": -0.0029,
+          "y": 0.0069,
+          "x2": -0.0113,
+          "y2": 0.0121,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.0558,
+          "text": "HT 50/50 67°",
+          "size": 0.018,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

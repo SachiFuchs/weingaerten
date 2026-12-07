@@ -39,5 +39,79 @@
       "in",
       "on"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Stopfen",
+    "shape": "cap",
+    "outer_diameter": 0.09,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 90,
+        "gender": "spigot",
+        "flow": "none",
+        "angle": "right",
+        "label": "Spitzende (Stopfen)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0158,
+          "y": 0,
+          "w": 0.0315,
+          "h": 0.09,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0355,
+          "y": 0,
+          "w": 0.008,
+          "h": 0.1125,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": 0.0079,
+          "y": -0.0315,
+          "x2": 0.0252,
+          "y2": 0.0315,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0079,
+          "y": 0.0315,
+          "x2": 0.0252,
+          "y2": -0.0315,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0.0158,
+          "y": 0.0814,
+          "text": "HT Stopfen DN 90",
+          "size": 0.027,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

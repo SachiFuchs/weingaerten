@@ -9,7 +9,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -52,7 +52,7 @@ def hosted(pid, component, wall, face, u, z, depth, rot=None, length=None):
 temp = tempfile.mkdtemp()
 try:
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(temp, folder),
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(temp, folder),
                         ignore=shutil.ignore_patterns("imported_*"))
     shutil.rmtree(os.path.join(temp, "house", "tga", "parts"), ignore_errors=True)
     os.environ["WEINGAERTEN_HOME"] = temp
@@ -148,7 +148,7 @@ try:
     check("falsche Wandseite abgelehnt", "error" in save(hosted("t-x", "ht-pipe-50", wid, "inside", 0, 0, 0)))
     check("Löschen unbekannt", "error" in ask({"command": "PART_DELETE", "id": "gibt-es-nicht"}))
 finally:
-    os.environ["WEINGAERTEN_HOME"] = ROOT
+    os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
     shutil.rmtree(temp, ignore_errors=True)
 
 print("%d Fehler" % len(failures) if failures else "alles ok")

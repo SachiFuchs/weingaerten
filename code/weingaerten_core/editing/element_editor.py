@@ -1,9 +1,11 @@
 """SAVE and DELETE of catalog elements."""
+import copy
 import json
 import logging
 import os
 from typing import Any, Dict, List, Optional
 
+from ..compute.model_computer import ModelComputer
 from ..constants import CATALOG_FOLDERS, EDIT_RE, TGA_FOLDERS
 from ..model.model_cache import ModelCache
 from ..queries.usage_finder import UsageFinder
@@ -86,6 +88,8 @@ class ElementEditor:
             connections = ConnectionValidator(model)
             results = {r: connections.errors(r, e, element) for r, e in model["tga"]["elements"].items()
                        if r.startswith("tga-component:") and e.get("class") == ref}
+        elif ref.startswith(("material:", "assembly:")):
+            return self._timber_dependant_errors(model, ref, element)
         else:
             return []
         failing = [r for r, errors in results.items() if errors]
@@ -93,6 +97,27 @@ class ElementEditor:
             return []
         messages = ["%s: %s" % (r, message) for r in failing for message in results[r]]
         return [headline + ", ".join(sorted(failing))] + messages
+
+    @staticmethod
+    def _timber_dependant_errors(model: Dict[str, Any], ref: str, element: Dict[str, Any]) -> List[str]:
+        # active timber-frame walls must remain valid when a referenced timber material or wall assembly changes
+        active_walls = [(sref, w.get("id")) for sref, s in (model.get("storeys") or {}).items()
+                        for w in (s.get("walls") or []) if isinstance(w, dict) and w.get("timber_frame_active")]
+        if not active_walls:
+            return []
+        sim = copy.deepcopy(model)
+        sim["elements"][ref] = copy.deepcopy(element)
+        ModelComputer(sim).compute()
+        problems: List[str] = []
+        for storey in sim.get("storeys_out") or []:
+            for wall in storey.get("walls") or []:
+                if not wall.get("timber_frame_active"):
+                    continue
+                preview = wall.get("timber_frame_preview") or {}
+                if not preview.get("valid"):
+                    issues = preview.get("issues") or ["Fachwerk ungültig"]
+                    problems.append("%s.%s: %s" % (storey.get("ref"), wall.get("id"), "; ".join(issues)))
+        return (["Aktive Fachwerkwände passen nicht mehr zu %s" % ref] + problems) if problems else []
 
     @staticmethod
     def _tga_users(model: Dict[str, Any], ref: str) -> List[str]:

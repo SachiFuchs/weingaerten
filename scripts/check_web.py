@@ -3,9 +3,9 @@ routes for house, walls and openings incl. rejected saves (data unchanged afterw
 
 Teilweise veraltet: die Prüfung "opening outside" erwartet noch die Wand `w-south`.
 """
-import json, re, urllib.request, urllib.error
-B = "http://localhost:8008"
-HOME = r"c:\Development\weingaerten"
+import json, os, re, urllib.request, urllib.error
+B = os.environ.get("WEINGAERTEN_TEST_SERVER", "http://localhost:8008").rstrip("/")
+HOME = os.environ.get("WEINGAERTEN_HOME", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "homes", "original"))
 fails = []
 def get(p):
     try:

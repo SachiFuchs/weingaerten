@@ -25,11 +25,18 @@ class WallSerializer:
         else:
             u_range = {"left": list(first_range), "right": list(second_range)}
         source = wall.source
-        return {"id": wall.id, "name": source.get("name"), "assembly": wall.info["ref"], "category": wall.category,
-                "start": list(wall.start), "end": list(wall.end), "reference": source.get("reference"), "shape": source.get("shape") or {"kind": "rect"},
-                "outside": source.get("outside"), "free_ends": list(source.get("free_ends") or []), "length": wall.length, "ref_length": wall.length,
-                "direction": wall.degrees, "normal_in": list(wall.normal), "thickness": wall.thickness,
-                "height": wall.height, "z0": z0, "z1": z0 + wall.height, "profile": wall.profile(*first_range),
-                "footprint": [list(p) for p in wall.footprint],
-                "u_range": u_range, "layers": wall.layers, "faces": wall.faces,
-                "end_caps": WallEndCapBuilder(z0).build(wall), "openings": wall.openings_out}
+        out = {"id": wall.id, "name": source.get("name"), "assembly": wall.info["ref"], "category": wall.category,
+               "start": list(wall.start), "end": list(wall.end), "reference": source.get("reference"), "shape": source.get("shape") or {"kind": "rect"},
+               "outside": source.get("outside"), "free_ends": list(source.get("free_ends") or []), "length": wall.length, "ref_length": wall.length,
+               "direction": wall.degrees, "normal_in": list(wall.normal), "thickness": wall.thickness,
+               "height": wall.height, "z0": z0, "z1": z0 + wall.height, "profile": wall.profile(*first_range),
+               "footprint": [list(p) for p in wall.footprint],
+               "u_range": u_range, "layers": wall.layers, "faces": wall.faces,
+               "end_caps": WallEndCapBuilder(z0).build(wall), "openings": wall.openings_out}
+        if wall.timber_frame_draft is not None or wall.timber_frame_active:
+            out["timber_frame_draft"] = wall.timber_frame_draft
+            out["timber_frame_active"] = wall.timber_frame_active
+            out["timber_frame_preview"] = wall.timber_frame_preview
+        if wall.timber_frame_construction is not None:
+            out["timber_frame_construction"] = wall.timber_frame_construction
+        return out

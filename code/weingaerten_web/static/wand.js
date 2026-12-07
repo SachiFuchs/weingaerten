@@ -74,7 +74,7 @@ function drawNav(w){navTop.textContent='';navBot.textContent='';const [fa,fb]=fa
  navTop.append(h('span',{},[...L].map(([id,n])=>navBtn('◀ '+n,'zur angrenzenden Wand '+n,()=>jumpWall(id)))),navBtn('▲ Decke','Decke – noch nicht implementiert',null),
   h('span',{},[...R].map(([id,n])=>navBtn(n+' ▶','zur angrenzenden Wand '+n,()=>jumpWall(id)))));
  rooms.forEach(r=>navBot.appendChild(navBtn('▼ '+((r.number?r.number+' ':'')+r.name),'Raum auf der Seite Räume öffnen',()=>PlanNav.go('/raeume?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(r.id),'Wände: '+(w.name||w.id)))))}
-const zoomable=()=>editing||!!(window.InstallUI&&InstallUI.on());
+const zoomable=()=>editing||!!(window.InstallUI&&InstallUI.on())||!!(window.TimberFrameUI&&TimberFrameUI.on());
 // keeps the point under (cx, cy) of the scroll box in place
 function setZoom(z,cx,cy){z=Math.max(1,Math.min(8,z));if(z===ZOOM)return;const r=zwrap.getBoundingClientRect();
  const px=cx==null?zwrap.clientWidth/2:cx-r.left,py=cy==null?zwrap.clientHeight/2:cy-r.top;
@@ -107,6 +107,7 @@ function draw(){const w=wall();if(!w){svg.textContent='';return}
   r.addEventListener('pointermove',ev=>{if(drag)return;if(showTip(ev,info))tipLink('Wand „'+q.name+'“ öffnen',wallUrl(q.id,ST),e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();jumpWall(q.id)})});
   r.addEventListener('pointerleave',hideTip);svg.appendChild(r);pts.add(q.u0);pts.add(q.u1)});
  if(window.LiningUI)LiningUI.drawAreas(w,pts);
+ if(window.TimberFrameUI)TimberFrameUI.draw(w,pts);
  drawHeating(w);
  const ops=opsOf(w);
  ops.forEach(o=>{const r=rough(o);const x0=Math.min(sx(w,r.u0),sx(w,r.u1)),x1=Math.max(sx(w,r.u0),sx(w,r.u1));const y0=sz(w,r.zt),y1=sz(w,r.zb);
@@ -126,7 +127,7 @@ function draw(){const w=wall();if(!w){svg.textContent='';return}
  for(let i=0;i<P.length-1;i++){const a=sx(w,P[i]),b=sx(w,P[i+1]);svg.appendChild(sv('line',{x1:a,y1:yy,x2:b,y2:yy,stroke:'#1C69D4'}));
   const t=sv('text',{x:(a+b)/2,y:yy-4,'text-anchor':'middle','font-size':11,fill:'#1C69D4'});t.textContent=num(cmv(Math.abs(P[i+1]-P[i])));svg.appendChild(t)}
  const t=sv('text',{x:PADL,y:yy+28,'font-size':11,fill:'#777'});t.textContent='Maße in cm, '+(mirrorOf(w,view)?'Blick: Wandende links':'Blick: Wandanfang links');svg.appendChild(t);
- drawList();drawTable();modeButtons();drawNav(w);if(window.LiningUI)LiningUI.table(w);if(window.InstallUI)InstallUI.after(w)}
+ drawList();drawTable();modeButtons();drawNav(w);if(window.LiningUI)LiningUI.table(w);if(window.TimberFrameUI)TimberFrameUI.after(w);if(window.InstallUI)InstallUI.after(w)}
 let drag=null;
 // wall heating panels (storey.wall_heating) whose field lies on the shown face of this wall
 function drawHeating(w){const x=ST.wall_heating;if(!x)return;const a=w.direction*Math.PI/180,d=[Math.cos(a),Math.sin(a)],n=w.normal_in;
@@ -158,7 +159,7 @@ function select(id){curSel=id;work=editing&&edits?edits.find(x=>x.id===id)||null
 function modeButtons(){const show=(id,on)=>{document.getElementById(id).style.display=on?'':'none'};
  show('wedmode',!editing);show('opnew',editing);show('opsave',editing);show('wcancel',editing);
  const c=changes(),bad=editing&&edits?edits.some(o=>problems(wall(),o).length):false;const sb=document.getElementById('opsave');sb.disabled=saving||bad||!(c.dels.length+c.saves.length);sb.textContent=saving?'Speichert …':'Speichern und zurück'}
-function startEdit(){const w=wall();if(!w)return;editing=true;edits=(w.openings||[]).map(plain);select(curSel)}
+function startEdit(){if(window.TimberFrameUI&&TimberFrameUI.on()){alert('Bitte zuerst den Fachwerk-Editor beenden.');return}const w=wall();if(!w)return;editing=true;edits=(w.openings||[]).map(plain);select(curSel)}
 function stopEdit(){editing=false;ZOOM=1;edits=null;work=null;saveErr.textContent='';buildPanel();draw()}
 function cancelEdit(){if(!confirmDiscard())return;stopEdit()}
 const saveErr=h('div',{id:'wsaveerr',style:'color:#C62828;margin:.4rem 0'});document.getElementById('katdetail').prepend(saveErr);
@@ -228,7 +229,7 @@ function drawList(){list.textContent='';const cw=wall();document.getElementById(
  const on=list.querySelector('.wcard.on');if(on)on.scrollIntoView({block:'nearest'})}
 const wallUrl=(id,s=ST)=>'/waende?storey='+encodeURIComponent(s.id)+(new URLSearchParams(location.search).get('embed')?'&embed=1':'')+'#'+encodeURIComponent(id);
 function jumpWall(id){const cur=wall();if(!cur||id===wallId)return;const back=wallUrl(cur.id,ST),label='Wände: '+(cur.name||cur.id);if(pickWall(id,ST))PlanNav.push(label,back)}
-function pickWall(id,s){s=s||storeyOf(id);if(!s||(id===wallId&&s===ST)||!confirmDiscard()||(window.InstallUI&&!InstallUI.reset()))return false;hideTip();ST=s;wallId=id;
+function pickWall(id,s){s=s||storeyOf(id);if(!s||(id===wallId&&s===ST)||!confirmDiscard()||(window.TimberFrameUI&&!TimberFrameUI.reset())||(window.InstallUI&&!InstallUI.reset()))return false;hideTip();ST=s;wallId=id;
  history.replaceState(null,'','?storey='+encodeURIComponent(s.id)+(new URLSearchParams(location.search).get('embed')?'&embed=1':'')+'#'+encodeURIComponent(id));
  PlanNav.refresh();
  editing=false;edits=null;work=null;curSel=null;ZOOM=1;saveErr.textContent='';if(window.LiningUI)LiningUI.reset();buildPanel();draw();return true}
@@ -244,10 +245,10 @@ function reload(done,msgText){fetch('/api/house',{method:'POST',headers:{'Conten
 document.getElementById('opnew').onclick=newOpening;document.getElementById('wedmode').onclick=startEdit;
 document.getElementById('opsave').onclick=saveEdit;document.getElementById('wcancel').onclick=cancelEdit;
 document.getElementById('wedit').onclick=()=>PlanNav.push('Wände: '+((wall()||{}).name||wallId));
-PlanNav.bind(document.getElementById('planback'),()=>{if(!confirmDiscard()||(window.InstallUI&&!InstallUI.reset()))return false;editing=false;edits=null;work=null;if(window.LiningUI)LiningUI.reset();return true});
+PlanNav.bind(document.getElementById('planback'),()=>{if(!confirmDiscard()||(window.TimberFrameUI&&!TimberFrameUI.reset())||(window.InstallUI&&!InstallUI.reset()))return false;editing=false;edits=null;work=null;if(window.LiningUI)LiningUI.reset();return true});
 fillFloors();floorSel.onchange=()=>{localStorage.setItem(FK,floorSel.value);drawList()};wsearch.oninput=drawList;
 document.querySelectorAll('input[name=wview]').forEach(r=>r.onchange=()=>{view=r.value;ZOOM=1;if(window.LiningUI)LiningUI.reset();fillPanel();draw()});
-window.addEventListener('resize',draw);window.addEventListener('beforeunload',ev=>{if(dirty()||(window.LiningUI&&LiningUI.dirty())||(window.InstallUI&&InstallUI.dirty())){ev.preventDefault();ev.returnValue=''}});
+window.addEventListener('resize',draw);window.addEventListener('beforeunload',ev=>{if(dirty()||(window.LiningUI&&LiningUI.dirty())||(window.TimberFrameUI&&TimberFrameUI.dirty())||(window.InstallUI&&InstallUI.dirty())){ev.preventDefault();ev.returnValue=''}});
 WaendeLayout.init();new ResizeObserver(()=>draw()).observe(document.getElementById('katdetail'));
 window.addEventListener('hashchange',()=>pickWall(decodeURIComponent(location.hash.slice(1))));
 draw();

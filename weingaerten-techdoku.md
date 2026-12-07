@@ -679,9 +679,16 @@ Grundsätze: jede neue Funktion bekommt ein `smoke_<thema>.py`; ein Test prüft 
 ### Durchführung
 
 - Alle Tests: `python scripts\run_tests.py` (für die Web-Ebene vorher `start.cmd`).
-- Eine Ebene: `python scripts\run_tests.py --level smoke` (`struktur`, `daten`, `web`, `fachlich` oder `check`/`smoke`).
+- Verbindliches Generation-Quality-Gate (nach jeder Codeerzeugung, startet eigenen isolierten Testserver): `python scripts\verify_generation.py`.
+- Architektur- & Import-Prüfung (AST, ohne Ausführung): `python scripts\check_architecture.py` (Ebene `struktur`, Ziel: 0 ungenehmigte Layer-Verstöße und 0 Zyklen; enge dokumentierte Ausnahmen sind im Skript begründet).
+- Geometrie-Regressionen: `python scripts\smoke_geometry.py` (`Vector2D`, `Polygon`, `OrthoPolygon`, `Polyline`, `SegmentPrism` und isolierte Gebäude-Fälle).
+- Real-House Golden Master (`VALIDATE`, `HOUSE`, `BOM` gegen `homes\original`):
+  - Reguläre Prüfung (read-only): `python scripts\smoke_golden_master.py`
+  - Erstmalige Baseline nach fachlichem Review (`VALIDATE ok: true` zwingend): `python scripts\smoke_golden_master.py --accept`
+  - Bewusste Aktualisierung nach Review des Field-Level-Diffs: `python scripts\smoke_golden_master.py --replace` (niemals automatisch bei Fehler überschreiben; die Baseline liegt lokal unter `scripts\golden_master\` und wird durch `.gitignore` aus Git herausgehalten).
+- Eine Ebene: `python scripts\run_tests.py --level smoke` (`struktur`, `daten`, `web`, `fachlich`, `szenario` oder `check`/`smoke`/`scen`).
 - Ein Test: `python scripts\run_tests.py --only smoke_dg`.
-- Wann: nach jeder Codeerzeugung und vor jedem Commit; Exit-Code des Runners ≠ 0, sobald ein Test fehlschlägt.
+- Wann: nach jeder Codeerzeugung (`verify_generation.py` zwingend vor Erfolgsmeldung) und vor jedem Commit; Exit-Code ≠ 0, sobald ein Pflichtschritt fehlschlägt oder übersprungen wird. Bei veraltetem Spec-Hash muss das betroffene Paket sauber aus der Spezifikation neu erzeugt werden – niemals nur die Hash-Datei überschreiben.
 
 ### Testfälle
 
@@ -724,7 +731,7 @@ Ein frischer Klon ist damit sofort lauffähig (`start.cmd`). Die Baumarkt-Import
 
 Arbeitsweise:
 
-- Änderungen zuerst in der Spezifikation, dann Code erzeugen, prüfen (`check_clean_code.py`, `check_web.py`), Hash schreiben – erst dann committen, damit Spezifikation, Code und Hash zusammenpassen.
+- Änderungen zuerst in der Spezifikation, dann Code erzeugen, Hash schreiben und verbindlich mit `python scripts\verify_generation.py` prüfen – erst wenn alle Pflichtstufen grün sind committen, damit Spezifikation, Code, Architektur und Golden Master zusammenpassen.
 - Kein Geheimnis ins Repository: `.token\` und `data\` sind ausgeschlossen.
 - Fremdcode (three.js, Pygments) bleibt unverändert; ein Update heißt neue Version und neuer SHA-256 in der *Library specification*.
 

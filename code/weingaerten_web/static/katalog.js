@@ -46,7 +46,7 @@ const companies=role=>Object.keys(D.elements).filter(r=>r.startsWith('company:')
 const link=r=>{const t=r.split(':')[0],pg={company:'firmen',component:'bauteile',assembly:'aufbauten',material:'materialien',document:'dokumente'}[t];return h('a',{href:'/katalog/'+pg+'#'+encodeURIComponent(r),text:el(r).name||r})};
 
 function summary(ref,e){const s=h('div',{class:'katrow','data-ref':ref,
-  'data-search':PAGE==='document'?KatDocs.search(e):((e.name||'')+' '+(e.id||'')+' '+(e.category||'')+' '+(e.class||'')+' '+(e.geometry||'')).toLowerCase()});
+  'data-search':PAGE==='document'?KatDocs.search(e):((e.name||'')+' '+(e.id||'')+' '+(e.category||'')+' '+(e.class||'')+' '+(e.geometry||'')+(PAGE==='material'?' '+KatMat.suitabilityOf(e).join(' '):'')).toLowerCase()});
  if(PAGE==='document')KatDocs.row(ref,e,s);
  else if(PAGE==='assembly'){const b=bar(e.layers||[],14);b.style.cssText+=';width:120px;flex:none;margin:0';s.append(b,h('b',{text:e.name||e.id}),
   h('span',{text:CAT[e.category]||e.category||''}),h('span',{text:cmf((e.layers||[]).reduce((a,l)=>a+(+l.thickness||0),0))}))}
@@ -129,10 +129,16 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
   if(e.description)body.appendChild(h('p',{class:'note',text:e.description}));body.append(kv([KatIfc.row(e)]),bar(e.layers||[],28));
   body.appendChild(table(['Nr','Material','Kategorie','Dicke','Wärmeleitwert λ'],(e.layers||[]).map((l,i)=>[i+1,D.elements[l.material]?h('span',{},swatch(col(l.material)),' ',link(l.material)):matCell(l.material),el(l.material).category,cmf(l.thickness),el(l.material).conductivity==null?'–':num(el(l.material).conductivity)])))}
  else if(PAGE==='material'){const ap=e.appearance||{},tu=matTexUrl(e),tx=ap.texture;
+  const suitProp=((e.properties||{}).suitable_for)||null,suits=KatMat.suitabilityOf(e);
+  const suitView=suits.length
+   ?h('span',{class:'mat-tags',title:suitProp&&suitProp.source?'Quelle: '+suitProp.source:''},suits.map(s=>h('span',{class:'pill',text:s})))
+   :(suitProp&&typeof suitProp.value==='string'&&suitProp.value.trim()?h('span',{class:'note',text:'Shop-Text: '+suitProp.value.trim()}):'–');
   const pvStyle=tu?'width:60px;height:60px;border:1px solid #888;background:url("'+tu+'") center/cover':'width:60px;height:30px;border:1px solid #888;background:'+bgOf(ap);
   body.append(h('div',{style:pvStyle}),
-   kv([['Name',e.name],['Kategorie',e.category],['Bestand',e.existing?'ja (beim Kauf vorhanden)':'nein'],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
-    ['Rohdichte',e.density==null?'–':num(e.density)+' kg/m³'],['Farbe',ap.color],['Rauheit',ap.roughness==null?'–':num(ap.roughness)],
+   kv([['Name',e.name],['Kategorie',e.category],['Bestand',e.existing?'ja (beim Kauf vorhanden)':'nein'],['Eignung',suitView],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
+    ['Rohdichte',e.density==null?'–':num(e.density)+' kg/m³'],
+    ...(e.timber_stock?[['Balkenmaße',cmv(e.timber_stock.width)+' × '+cmv(e.timber_stock.height)+' × '+cmv(e.timber_stock.length)+' cm']]:[]),
+    ['Farbe',ap.color],['Rauheit',ap.roughness==null?'–':num(ap.roughness)],
     ['Schraffur',(EN.hatch.find(x=>x[0]===ap.hatch)||[0,ap.hatch])[1]],
     ...(tx?[['Textur',tx.photo+' ('+cmf(tx.width).replace(' cm','')+' × '+cmf(tx.height)+')']]:[]),
     ['Kennwerte',e.values_source],['Import',(e.imported_from||[]).join(', ')||null],tgaRow(ref),['Datei',e.file]]),productView(e))}
@@ -171,20 +177,40 @@ function edit(c,e,isNew){
   const cats=[...new Set(Object.values(D.elements).filter(x=>x.type==='material').map(x=>x.category).filter(Boolean))];
   const dlId='dl-'+Math.random().toString(36).slice(2);const dl=h('datalist',{id:dlId},cats.map(x=>h('option',{value:x})));
   const cat=inp(e.category,{list:dlId}),ex=h('input',{type:'checkbox'}),lam=inp(e.conductivity,{type:'number',step:'0.001',min:'0'}),den=inp(e.density,{type:'number',step:'1',min:'0'}),
+   ts=e.timber_stock||{},tsW=inp(ts.width?cmv(ts.width):'',{type:'number',step:'0.1',min:'0',placeholder:'Breite',style:'width:80px'}),
+   tsH=inp(ts.height?cmv(ts.height):'',{type:'number',step:'0.1',min:'0',placeholder:'Höhe',style:'width:80px'}),
+   tsL=inp(ts.length?cmv(ts.length):'',{type:'number',step:'1',min:'0',placeholder:'Länge',style:'width:90px'}),
    ro=inp(ap.roughness==null?0.9:ap.roughness,{type:'range',min:'0',max:'1',step:'0.05'}),
    rv=h('span',{text:num(ro.value)}),ha=sel(EN.hatch,ap.hatch||'none'),pv=h('div',{style:'width:60px;height:30px;border:1px solid #888'});
   ex.checked=!!e.existing;
+  const suitOpts=EN.material_suitability||[],suitProp=((e.properties||{}).suitable_for)||null;
+  const legacySuit=suitProp&&typeof suitProp.value==='string'&&suitProp.value.trim()?suitProp.value.trim():'';
+  const chosenSuits=new Set(KatMat.suitabilityOf(e));let suitTouched=false;
+  const suitBox=h('div',{class:'mat-opt-list'});
+  suitOpts.forEach(opt=>{const cb=h('input',{type:'checkbox'});cb.checked=chosenSuits.has(opt);
+   const chip=h('label',{class:'mat-opt-chip'+(cb.checked?' on':'')},cb,opt);
+   cb.onchange=()=>{if(cb.checked)chosenSuits.add(opt);else chosenSuits.delete(opt);chip.classList.toggle('on',cb.checked);suitTouched=true;if(editing)editing.dirty=true};
+   suitBox.appendChild(chip)});
+  const suitHint=legacySuit?'Bisheriger Shop-Text (wird erst bei Auswahl ersetzt): '+legacySuit:(suitOpts.length?'':'Keine Optionen in property-keys.json konfiguriert');
   let color=parseColor(ap.color)||'#CCCCCC';
   const upd=()=>{pv.style.background=bgOf({color,hatch:ha.value});rv.textContent=num(ro.value)};
   const cf=colorField(color,v=>{color=v;upd()}),hx=cf.text;ha.onchange=upd;ro.oninput=upd;upd();
-  form.append(dl,field('Kategorie',cat),field('Bestand',ex,'war beim Kauf bereits vorhanden'),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
+  form.append(dl,field('Kategorie',cat),field('Bestand',ex,'war beim Kauf bereits vorhanden'),field('Eignung',suitBox,suitHint),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
+   field('Balkenmaße cm (B × H × L)',h('span',{style:'display:flex;gap:6px;align-items:center'},tsW,'×',tsH,'×',tsL),'alle drei gemeinsam angeben oder leer lassen'),
    field('Farbe',cf.node),field('Rauheit',h('span',{style:'display:flex;gap:6px;align-items:center'},ro,rv)),
    field('Schraffur',h('span',{style:'display:flex;gap:10px;align-items:center'},ha,pv)));
   const prod=productForm(e,'Material als gekaufter Artikel mit Hersteller und Lieferanten');form.append(...prod.fields);
   collect=()=>{let ok=req(name)&req(cat)&msg(hx,parseColor(hx.value)?'':'Format #RRGGBB oder R, G, B');
    const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(ex.checked)o.existing=true;else delete o.existing;if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
+   const selectedSuits=suitOpts.filter(opt=>chosenSuits.has(opt));
+   if(suitTouched||selectedSuits.length){if(selectedSuits.length){o.properties=Object.assign({},o.properties||{});o.properties.suitable_for={value:selectedSuits,unit:null,source:'manual:katalog'}}
+    else if(o.properties){delete o.properties.suitable_for;if(!Object.keys(o.properties).length)delete o.properties}}
    o.conductivity=lam.value===''?null:+lam.value;if(lam.value!==''&&!(+lam.value>0))ok=msg(lam,'Wert > 0')&&0;
    if(den.value==='')delete o.density;else{o.density=+den.value;if(!(o.density>0))ok=msg(den,'Wert > 0')&&0}
+   const tsVals=[tsW.value.trim(),tsH.value.trim(),tsL.value.trim()];
+   if(tsVals.every(v=>v==='')){delete o.timber_stock;msg(tsL,'')}
+   else if(tsVals.some(v=>v==='')||tsVals.some(v=>!(+v>0))){ok=msg(tsL,'Alle drei Balkenmaße > 0 cm angeben')&&0}
+   else{msg(tsL,'');o.timber_stock={width:tom(+tsW.value),height:tom(+tsH.value),length:tom(+tsL.value)}}
    o.appearance={color:parseColor(hx.value),roughness:+ro.value,hatch:ha.value};if(ap.texture)o.appearance.texture=ap.texture;if(!prod.collect(o))ok=0;return ok?o:null}}
  else if(PAGE==='assembly'){const cat=sel(EN.assembly_category,e.category||'exterior_wall');
   const lo=h('span',{});

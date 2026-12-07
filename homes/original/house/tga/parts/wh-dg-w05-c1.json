@@ -1,0 +1,21 @@
+{
+  "id": "wh-dg-w05-c1",
+  "component": "tga-component:naturbo-presskupplung-11-6",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 1.624,
+  "z": 0.487,
+  "depth": 0.06,
+  "system": "heating-dg-hk03",
+  "connections": {
+    "a": "wh-dg-w05-l.b",
+    "b": "wh-dg-w05-g.b"
+  },
+  "note": "02_DG_Bad 05 DA Wand Kniestock Ost (HK 03) – Presskupplung G–L",
+  "rot": {
+    "plane": 90.0
+  }
+}

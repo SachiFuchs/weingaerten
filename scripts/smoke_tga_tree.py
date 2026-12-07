@@ -32,7 +32,7 @@ def walk(nodes):
 def main():
     home = tempfile.mkdtemp(prefix="wg-tree-")
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(home, folder))
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(home, folder))
     os.environ["WEINGAERTEN_HOME"] = home
     from weingaerten_core.command_handler import handle
     validate = call(handle, "VALIDATE")

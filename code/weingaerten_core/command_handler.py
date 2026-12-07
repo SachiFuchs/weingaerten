@@ -61,6 +61,8 @@ class CommandHandler:
                 return self._dump({"error": HOME_MISSING})
             logger.debug("command %s", command)
             if command.startswith("IFC_"):
+                if command == "IFC_EXPORT" and self._has_active_timber_frame(model):
+                    return self._dump({"error": "IFC-Export für aktive Fachwerkwände wird nicht unterstützt"})
                 return self._dump(self._ifc.handle(command, request, model))
             if command in WRITE_COMMANDS:
                 return self._dump(self._write(command, request))
@@ -68,6 +70,10 @@ class CommandHandler:
         except Exception as error:
             logger.exception("command %s failed", command)
             return json.dumps({"error": "interner Fehler: %s" % type(error).__name__})
+
+    @staticmethod
+    def _has_active_timber_frame(model: Dict[str, Any]) -> bool:
+        return any(w.get("timber_frame_active") for s in model.get("storeys_out") or [] for w in s.get("walls") or [])
 
     @staticmethod
     def _dump(answer: Dict[str, Any]) -> str:

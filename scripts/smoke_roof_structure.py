@@ -7,7 +7,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -29,7 +29,7 @@ def near(a, b, eps=2e-3):
     return abs(a - b) < eps
 
 
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 check("VALIDATE ok", validate["ok"], validate["errors"][:3])
 check("count roof_structure 39", validate["counts"].get("roof_structure") == 39, validate["counts"])
@@ -77,7 +77,7 @@ check("spruce volume includes the roof structure", spruce["volume"] >= total - 1
 temp = tempfile.mkdtemp(prefix="weingaerten-rs-")
 try:
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(temp, folder))
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(temp, folder))
     path = os.path.join(temp, "house", "storeys", "upper.json")
     original = json.load(open(path, encoding="utf-8"))
     os.environ["WEINGAERTEN_HOME"] = temp
@@ -92,7 +92,7 @@ try:
         errors = {(e["where"], e["message"]) for e in ask({"command": "VALIDATE"})["errors"]}
         check("error " + message, ("storey:upper.roof_structure", message) in errors, sorted(errors)[:3])
 finally:
-    os.environ["WEINGAERTEN_HOME"] = ROOT
+    os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
     shutil.rmtree(temp, ignore_errors=True)
 
 print("%d failures" % len(failures))

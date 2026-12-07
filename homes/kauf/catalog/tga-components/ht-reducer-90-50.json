@@ -35,7 +35,9 @@
         "line": "ht",
         "dn": 50,
         "gender": "socket",
-        "flow": "in"
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe DN 50 (Einfluss)"
       },
       {
         "id": "b",
@@ -52,9 +54,84 @@
         "line": "ht",
         "dn": 90,
         "gender": "spigot",
-        "flow": "out"
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
       }
-    ]
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": -0.02,
+          "y": 0,
+          "w": 0.04,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.02,
+          "y": 0,
+          "w": 0.04,
+          "h": 0.09,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": -0.029,
+          "y": 0,
+          "w": 0.022,
+          "h": 0.0675,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.008,
+          "h": 0.1008,
+          "stroke": "#455A64",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": -0.018,
+          "y": 0.0,
+          "x2": 0.022,
+          "y2": 0.0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.022,
+          "y": 0.0,
+          "x2": 0.008,
+          "y2": 0.0098,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.022,
+          "y": 0.0,
+          "x2": 0.008,
+          "y2": -0.0098,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.0756,
+          "text": "HT DN 90/50",
+          "size": 0.0252,
+          "stroke": "#263238"
+        }
+      ]
+    }
   },
   "connection": {
     "line": "ht",

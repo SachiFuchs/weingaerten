@@ -34,7 +34,9 @@
         "line": "ht",
         "dn": 50,
         "gender": "socket",
-        "flow": "in"
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
       },
       {
         "id": "b",
@@ -51,7 +53,9 @@
         "line": "ht",
         "dn": 50,
         "gender": "spigot",
-        "flow": "out"
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
       },
       {
         "id": "c",
@@ -68,9 +72,130 @@
         "line": "ht",
         "dn": 50,
         "gender": "socket",
-        "flow": "in"
+        "flow": "in",
+        "angle": "right",
+        "label": "Abzweig DN 50 (Einfluss)"
       }
-    ]
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.06,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.015,
+          "r": 0.025,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0234,
+          "r": 0.0284,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": -0.025,
+          "y": 0.0,
+          "x2": -0.025,
+          "y2": 0.03,
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "line",
+          "x": 0.025,
+          "y": 0.0,
+          "x2": 0.025,
+          "y2": 0.03,
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "line",
+          "x": 0.0338,
+          "y": 0.03,
+          "x2": -0.0338,
+          "y2": 0.03,
+          "stroke": "#37474F"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0217,
+          "y": 0,
+          "w": 0.0165,
+          "h": 0.0675,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": -0.0135,
+          "y": 0.0,
+          "x2": 0.0195,
+          "y2": 0.0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0195,
+          "y": 0.0,
+          "x2": 0.0075,
+          "y2": 0.0084,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0195,
+          "y": 0.0,
+          "x2": 0.0075,
+          "y2": -0.0084,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0,
+          "y": 0.0255,
+          "x2": 0.0,
+          "y2": 0.0075,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0,
+          "y": 0.0075,
+          "x2": 0.0057,
+          "y2": 0.0156,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0,
+          "y": 0.0075,
+          "x2": -0.0057,
+          "y2": 0.0156,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.0558,
+          "text": "HT 50/50 90°",
+          "size": 0.018,
+          "stroke": "#263238"
+        }
+      ]
+    }
   },
   "connection": {
     "line": "ht",

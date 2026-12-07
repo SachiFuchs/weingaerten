@@ -5,7 +5,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -34,7 +34,7 @@ def temp_home(change):
     # a fresh copy per variant (the core caches the model per WEINGAERTEN_HOME)
     home = tempfile.mkdtemp(prefix="wg-kg-")
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(home, folder))
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(home, folder))
     change(home)
     return home
 
@@ -47,7 +47,7 @@ def edit_json(path, change):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 check("VALIDATE ok", validate["ok"], validate["errors"][:3])
 check("count light_wells 2", validate["counts"].get("light_wells") == 2, validate["counts"])

@@ -63,8 +63,9 @@ usage = ask("USAGE", all=True)["usage"]
 check(invoice in usage.get("company:schuck-dach", []), "schuck-dach used by invoice 1783")
 check(invoice in usage.get("component:roof-window-velux-ck04", []), "VELUX CK04 used by invoice 1783")
 
+BASE = os.environ.get("WEINGAERTEN_TEST_SERVER", "http://localhost:8008").rstrip("/")
 try:
-    html = urllib.request.urlopen("http://localhost:8008/katalog/dokumente", timeout=60).read().decode("utf-8")
+    html = urllib.request.urlopen(BASE + "/katalog/dokumente", timeout=60).read().decode("utf-8")
     check("Katalog – Dokumente" in html and "KatDocs" in html and 'id="katnew"' not in html
           and "<textarea" not in html, "web /katalog/dokumente")
 except OSError as exc:

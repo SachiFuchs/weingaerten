@@ -194,5 +194,80 @@
     "hornbach-10257155_1.jpg",
     "hornbach-10257155_2.jpg",
     "hornbach-10257155_3.jpg"
-  ]
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Dichtungen",
+    "shape": "insert",
+    "outer_diameter": 0.039,
+    "size": [
+      0.039,
+      0.039,
+      0.01
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "other",
+        "dn": 40,
+        "gender": "any",
+        "flow": "none",
+        "angle": "any",
+        "label": "Dichtring Ø 30-39 mm"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.039,
+        0.039,
+        0.01
+      ],
+      "shapes": [
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.0195,
+          "stroke": "#263238",
+          "fill": "#455A64"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.015,
+          "stroke": "#263238",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.035,
+          "text": "Dichtset DN 40",
+          "size": 0.018,
+          "stroke": "#263238"
+        }
+      ]
+    }
+  }
 }

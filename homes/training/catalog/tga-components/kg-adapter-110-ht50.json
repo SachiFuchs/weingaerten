@@ -38,5 +38,124 @@
     "modes": [
       "in"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Übergänge",
+    "shape": "fitting",
+    "outer_diameter": 0.11,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.05,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe DN 50 (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.05,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": -0.025,
+          "y": 0,
+          "w": 0.05,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.025,
+          "y": 0,
+          "w": 0.05,
+          "h": 0.11,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0363,
+          "y": 0,
+          "w": 0.0275,
+          "h": 0.0675,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.01,
+          "h": 0.1232,
+          "stroke": "#7A3814",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": -0.0225,
+          "y": 0.0,
+          "x2": 0.0275,
+          "y2": 0.0,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0275,
+          "y": 0.0,
+          "x2": 0.0135,
+          "y2": 0.0098,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0275,
+          "y": 0.0,
+          "x2": 0.0135,
+          "y2": -0.0098,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.0924,
+          "text": "KG/HT 110/50",
+          "size": 0.0308,
+          "stroke": "#4A1F08"
+        }
+      ]
+    }
   }
 }

@@ -8,7 +8,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -35,7 +35,7 @@ def area(profile):
     return sum((q[0] - p[0]) * (p[1] + q[1]) / 2 for p, q in zip(profile, profile[1:]))
 
 
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 check("VALIDATE ok", validate["ok"], validate["errors"][:3])
 check("3 storeys (EG, DG, KG)", validate["counts"]["storeys"] == 3, validate["counts"])
@@ -69,7 +69,7 @@ check("EG walls rectangular", all(p["top_plane"] is None for w in house["storeys
 temp = tempfile.mkdtemp(prefix="weingaerten-dg-")
 try:
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(temp, folder))
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(temp, folder))
     path = os.path.join(temp, "house", "storeys", "upper.json")
     original = json.load(open(path, encoding="utf-8"))
     os.environ["WEINGAERTEN_HOME"] = temp
@@ -107,7 +107,7 @@ try:
     saved = next(w for w in json.load(open(path, encoding="utf-8"))["walls"] if w["id"] == "w-dg-west")
     check("WALLS_SAVE keeps shape roof", saved.get("shape") == {"kind": "roof"}, saved)
 finally:
-    os.environ["WEINGAERTEN_HOME"] = ROOT
+    os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
     shutil.rmtree(temp, ignore_errors=True)
 
 print("%d failures" % len(failures))

@@ -1,0 +1,21 @@
+{
+  "id": "wh-dg-w07-c3",
+  "component": "tga-component:naturbo-presskupplung-11-6",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-west",
+    "face": "inside"
+  },
+  "u": 9.443,
+  "z": 0.687,
+  "depth": 0.06,
+  "system": "heating-dg-hk04",
+  "connections": {
+    "a": "wh-dg-w07-i.a",
+    "b": "wh-dg-w07-k.b"
+  },
+  "note": "03_DG_Treppenzimmer 07 DA Wand Kniestock West (HK 04) – Presskupplung K–I",
+  "rot": {
+    "plane": 90.0
+  }
+}

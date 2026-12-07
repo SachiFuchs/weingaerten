@@ -6,7 +6,7 @@ CORE = os.path.join(SRC, "code", "weingaerten_core")
 
 tmp = tempfile.mkdtemp()
 for d in ("catalog", "house"):
-    shutil.copytree(os.path.join(SRC, d), os.path.join(tmp, d),
+    shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(SRC, "homes", "original")), d), os.path.join(tmp, d),
                     ignore=shutil.ignore_patterns("imported_*", "photos"))
 os.environ["WEINGAERTEN_HOME"] = tmp
 sys.path.insert(0, os.path.dirname(CORE))

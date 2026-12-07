@@ -31,9 +31,23 @@ if(box){
    const m=i===0?b[1]-1e-6:i===b.length-2?b[i]+1e-6:(b[i]+b[i+1])/2;let z=w.z0;
    ops.filter(r=>r.u0<m&&m<r.u1).map(r=>[w.z0+r.zb,w.z0+r.zt]).sort((x,y)=>x[0]-y[0]).forEach(([lo,hi])=>{if(lo>z+1e-9)out.push({fp:s,z0:z,z1:Math.min(lo,w.z1)});z=Math.max(z,hi)});
    if(z<w.z1-1e-9)out.push({fp:s,z0:z,z1:w.z1})}return out}
+ function timberMesh(part,color,opacity){const fr=part.front||[],bk=part.back||[],n=fr.length;if(n<3||bk.length!==n)return null;
+  const pos=[],push=p=>pos.push(p[0],p[2],p[1]);
+  for(let i=1;i<n-1;i++){push(fr[0]);push(fr[i]);push(fr[i+1]);push(bk[0]);push(bk[i+1]);push(bk[i])}
+  for(let i=0;i<n;i++){const j=(i+1)%n;push(fr[i]);push(bk[i]);push(bk[j]);push(fr[i]);push(bk[j]);push(fr[j])}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();
+  return new THREE.Mesh(g,new THREE.MeshStandardMaterial({color,transparent:opacity<1,opacity,side:THREE.DoubleSide}))}
  function build(w,face,parts,cur,materials){scene.remove(content);content=new THREE.Group();scene.add(content);
-  (w.layers||[]).forEach(l=>{const m=(materials||{})[l.material]||{},c=((m.appearance||{}).color)||'#cccccc';
+  const tfCon=w.timber_frame_active&&w.timber_frame_construction&&w.timber_frame_construction.valid?w.timber_frame_construction:null;
+  const tfPrev=!tfCon&&window.TimberFrameUI&&TimberFrameUI.preview3d()&&w.timber_frame_preview&&w.timber_frame_preview.valid?w.timber_frame_preview:null;
+  const tfParts=tfCon?tfCon.solid_parts:(tfPrev?tfPrev.solid_parts:null);
+  const replaced=new Set(tfCon?(tfCon.replaced_layers||[]):(tfPrev?(tfPrev.replaced_layers||[]):[]));
+  (w.layers||[]).forEach(l=>{if(replaced.has(l.index))return;if(w.timber_frame_active&&!(l.pieces&&l.pieces.length))return;
+   const m=(materials||{})[l.material]||{},c=((m.appearance||{}).color)||'#cccccc';
    pieces(w,l.footprint).forEach(p=>{const pr=prism(p.fp,p.z0,p.z1,c);content.add(pr);content.add(new THREE.LineSegments(new THREE.EdgesGeometry(pr.geometry),new THREE.LineBasicMaterial({color:'#999',transparent:true,opacity:0.5})))})});
+  (tfParts||[]).forEach(tp=>{const m=(materials||{})[tp.material]||{},c=((m.appearance||{}).color)||'#c8a068';
+   const mesh=timberMesh(tp,c,tfCon?0.9:0.75);if(!mesh)return;content.add(mesh);
+   content.add(new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry),new THREE.LineBasicMaterial({color:'#4E342E',transparent:true,opacity:0.45})))});
   const pick=[];Parts3d.build(THREE,content,pick,{parts});
   if(window.TgaWall){const tga=TgaWall.near3d(w);
    if(window.Waste3d&&tga.waste_water)Waste3d.build(THREE,content,pick,tga.waste_water);

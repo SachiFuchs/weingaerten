@@ -7,5 +7,100 @@
   "params": {
     "terminal_type": "stub",
     "mounting": "free"
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "ht",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 50,
+        "gender": "socket",
+        "flow": "in"
+      }
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Endgeräte",
+    "shape": "cap",
+    "outer_diameter": 0.05,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.03,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Anschluss DN 50"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": -0.01,
+          "y": 0,
+          "w": 0.04,
+          "h": 0.0675,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "rect",
+          "x": 0.015,
+          "y": 0,
+          "w": 0.012,
+          "h": 0.072,
+          "stroke": "#263238",
+          "fill": "#455A64"
+        },
+        {
+          "kind": "line",
+          "x": -0.02,
+          "y": -0.02,
+          "x2": 0.005,
+          "y2": 0.02,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": -0.02,
+          "y": 0.02,
+          "x2": 0.005,
+          "y2": -0.02,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.062,
+          "text": "Anschluss DN 50",
+          "size": 0.024,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

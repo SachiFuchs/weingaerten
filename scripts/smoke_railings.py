@@ -26,7 +26,7 @@ def near(a, b, eps=2e-3):
     return abs(a - b) < eps
 
 
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 check("VALIDATE ok", validate["ok"], validate["errors"][:3])
 check("count railings == 1", validate["counts"].get("railings") == 1, validate["counts"])
@@ -85,6 +85,6 @@ with_change("error height 0", lambda r: r.update(height=0), "Maße ungültig")
 with_change("error path 1 point", lambda r: r.update(path=[[3.56, 13.09]]), "Verlauf ungültig")
 with_change("warning low height", lambda r: r.update(height=0.8), "Geländer niedriger als 90 cm", kind="warnings")
 
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 print("FAILED: %s" % failures if failures else "all ok")
 sys.exit(1 if failures else 0)

@@ -39,5 +39,79 @@
       "in",
       "on"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Stopfen",
+    "shape": "cap",
+    "outer_diameter": 0.05,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "none",
+        "angle": "right",
+        "label": "Spitzende (Stopfen)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0125,
+          "y": 0,
+          "w": 0.025,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.029,
+          "y": 0,
+          "w": 0.008,
+          "h": 0.0625,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": 0.0063,
+          "y": -0.0175,
+          "x2": 0.02,
+          "y2": 0.0175,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.0063,
+          "y": 0.0175,
+          "x2": 0.02,
+          "y2": -0.0175,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0.0125,
+          "y": 0.0513,
+          "text": "HT Stopfen DN 50",
+          "size": 0.018,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

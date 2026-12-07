@@ -7,5 +7,100 @@
   "params": {
     "terminal_type": "sanitary",
     "mounting": "free"
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "ht",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 90,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Endgeräte",
+    "shape": "insert",
+    "outer_diameter": 0.09,
+    "size": [
+      0.36,
+      0.4,
+      0.54
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          -0.09,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "ht",
+        "dn": 90,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Abgang DN 90"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.36,
+        0.4,
+        0.54
+      ],
+      "shapes": [
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0.03,
+          "r": 0.17,
+          "stroke": "#455A64",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0.03,
+          "r": 0.11,
+          "stroke": "#455A64",
+          "fill": "#CFD8DC"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.07,
+          "w": 0.09,
+          "h": 0.04,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.03,
+          "text": "WC DN 90",
+          "size": 0.045,
+          "stroke": "#263238"
+        }
+      ]
+    }
   }
 }

@@ -98,6 +98,10 @@ class SlotBuilder:
             self._issues.warning("tga-part:" + part["id"], "Schlitz %.1f cm tief in der tragenden Schicht von %s "
                                  "(Richtwert %.1f cm, geschätzt)" % (bearing_depth * 100, wall.get("name") or wall["id"],
                                                                    limit * 100))
+        if wall.get("timber_frame_active"):
+            self._issues.error("tga-part:" + part["id"],
+                               "Schlitz in aktiver Fachwerkwand %s nicht für Mengenermittlung unterstützt"
+                               % (wall.get("name") or wall["id"]))
         return {"part": part["id"], "component": part["component"], "component_name": part["component_name"],
                 "storey": part["storey"], "wall": wall["id"], "wall_name": wall.get("name"), "face": part["host"]["face"],
                 "kind": piece["kind"], "direction": piece["direction"], "length": piece["length"],

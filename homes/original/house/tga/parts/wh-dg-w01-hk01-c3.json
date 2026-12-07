@@ -1,0 +1,21 @@
+{
+  "id": "wh-dg-w01-hk01-c3",
+  "component": "tga-component:naturbo-presskupplung-11-6",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-south-balkon",
+    "face": "inside"
+  },
+  "u": 5.479,
+  "z": 0.687,
+  "depth": 0.06,
+  "system": "heating-dg-hk01",
+  "connections": {
+    "a": "wh-dg-w01-hk01-i.a",
+    "b": "wh-dg-w01-hk01-k.b"
+  },
+  "note": "01_DG_Schlafzimmer 01 DA Wand West (HK 01) – Presskupplung K–I",
+  "rot": {
+    "plane": 90.0
+  }
+}

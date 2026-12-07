@@ -1,0 +1,20 @@
+{
+  "id": "wh-dg-w01-hk01-i",
+  "component": "tga-component:naturbo-klima-platte-i",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-south-balkon",
+    "face": "inside"
+  },
+  "u": 6.054,
+  "z": 0.3725,
+  "depth": 0.0,
+  "system": "heating-dg-hk01",
+  "note": "01_DG_Schlafzimmer 01 DA Wand West (HK 01) – Platte I (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
+  "open_ok": [
+    "b"
+  ],
+  "connections": {
+    "a": "wh-dg-w01-hk01-c3.a"
+  }
+}

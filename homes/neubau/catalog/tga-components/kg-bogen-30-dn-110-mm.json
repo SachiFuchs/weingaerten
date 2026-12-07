@@ -47,5 +47,146 @@
     "modes": [
       "in"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Bögen",
+    "shape": "fitting",
+    "outer_diameter": 0.11,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.03,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.026,
+          0.015,
+          0
+        ],
+        "dir": [
+          0.866025,
+          0.5,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.055,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "rect",
+          "x": -0.015,
+          "y": 0,
+          "w": 0.03,
+          "h": 0.11,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0217,
+          "y": 0,
+          "w": 0.0165,
+          "h": 0.1485,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "line",
+          "x": -0.0275,
+          "y": 0.0476,
+          "x2": -0.0015,
+          "y2": 0.0626,
+          "stroke": "#7A3814"
+        },
+        {
+          "kind": "line",
+          "x": 0.0275,
+          "y": -0.0476,
+          "x2": 0.0535,
+          "y2": -0.0326,
+          "stroke": "#7A3814"
+        },
+        {
+          "kind": "line",
+          "x": 0.0535,
+          "y": -0.0326,
+          "x2": -0.0015,
+          "y2": 0.0626,
+          "stroke": "#7A3814"
+        },
+        {
+          "kind": "line",
+          "x": -0.0195,
+          "y": 0,
+          "x2": 0,
+          "y2": 0,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0,
+          "y": 0.0,
+          "x2": 0.0234,
+          "y2": 0.0135,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0234,
+          "y": 0.0135,
+          "x2": 0.0088,
+          "y2": 0.0148,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0234,
+          "y": 0.0135,
+          "x2": 0.0172,
+          "y2": 0.0002,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.1072,
+          "text": "KG 30° DN 110",
+          "size": 0.032,
+          "stroke": "#4A1F08"
+        }
+      ]
+    }
   }
 }

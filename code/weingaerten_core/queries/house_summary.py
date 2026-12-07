@@ -94,13 +94,39 @@ class HouseSummary:
                     materials.update(part["material"] for part in opening["parts"] if part["material"])
                     if opening["reveal_material"]:
                         materials.add(opening["reveal_material"])
+                self._collect_timber_materials(wall, materials)
         return materials, assemblies, components
+
+    @staticmethod
+    def _collect_timber_materials(wall: Dict[str, Any], materials: Set[str]) -> None:
+        draft = wall.get("timber_frame_draft")
+        if isinstance(draft, dict):
+            if isinstance(draft.get("default_material"), str):
+                materials.add(draft["default_material"])
+            for beam in draft.get("beams") or []:
+                if isinstance(beam, dict) and isinstance(beam.get("material"), str):
+                    materials.add(beam["material"])
+            for cell in draft.get("infill") or []:
+                if isinstance(cell, dict) and isinstance(cell.get("material"), str):
+                    materials.add(cell["material"])
+        preview = wall.get("timber_frame_preview")
+        if isinstance(preview, dict):
+            for part in preview.get("solid_parts") or []:
+                if isinstance(part, dict) and isinstance(part.get("material"), str):
+                    materials.add(part["material"])
 
     def _materials(self, refs: Set[str]) -> Dict[str, Any]:
         elements = self._model["elements"]
-        return {ref: {"name": elements[ref].get("name"), "category": elements[ref].get("category"),
-                      "appearance": elements[ref].get("appearance"), "conductivity": elements[ref].get("conductivity")}
-                for ref in sorted(refs) if ref in elements}
+        result = {}
+        for ref in sorted(refs):
+            if ref not in elements:
+                continue
+            entry = {"name": elements[ref].get("name"), "category": elements[ref].get("category"),
+                     "appearance": elements[ref].get("appearance"), "conductivity": elements[ref].get("conductivity")}
+            if elements[ref].get("timber_stock") is not None:
+                entry["timber_stock"] = elements[ref]["timber_stock"]
+            result[ref] = entry
+        return result
 
     def _assemblies(self, refs: Set[str]) -> Dict[str, Any]:
         elements = self._model["elements"]

@@ -46,7 +46,9 @@
         "line": "ht",
         "dn": 90,
         "gender": "socket",
-        "flow": "in"
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
       },
       {
         "id": "b",
@@ -64,9 +66,66 @@
         "dn": 90,
         "gender": "spigot",
         "at_length": true,
-        "flow": "out"
+        "flow": "out",
+        "angle": "right",
+        "label": "Spitzende (Ausfluss)"
       }
-    ]
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.5292,
+          "y": 0,
+          "w": 0.9415,
+          "h": 0.09,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0293,
+          "y": 0,
+          "w": 0.0585,
+          "h": 0.1215,
+          "stroke": "#37474F",
+          "fill": "#9AA0A6"
+        },
+        {
+          "kind": "line",
+          "x": 0.3644,
+          "y": 0,
+          "x2": 0.694,
+          "y2": 0,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.694,
+          "y": 0,
+          "x2": 0.6652,
+          "y2": 0.0202,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "line",
+          "x": 0.694,
+          "y": 0,
+          "x2": 0.6652,
+          "y2": -0.0202,
+          "stroke": "#263238"
+        },
+        {
+          "kind": "text",
+          "x": 0.5292,
+          "y": 0.0922,
+          "text": "HT DN 90",
+          "size": 0.0288,
+          "stroke": "#263238"
+        }
+      ]
+    }
   },
   "connection": {
     "line": "ht",

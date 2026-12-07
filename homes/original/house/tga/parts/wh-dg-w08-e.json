@@ -1,0 +1,20 @@
+{
+  "id": "wh-dg-w08-e",
+  "component": "tga-component:naturbo-klima-platte-e",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-north",
+    "face": "inside"
+  },
+  "u": 1.3705,
+  "z": 0.585,
+  "depth": 0.0,
+  "system": "heating-dg-hk04",
+  "note": "03_DG_Treppenzimmer 08 DA Wand Nord (HK 04) – Platte E (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
+  "open_ok": [
+    "b"
+  ],
+  "connections": {
+    "a": "wh-dg-w08-c1.b"
+  }
+}

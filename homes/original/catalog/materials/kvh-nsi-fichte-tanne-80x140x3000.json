@@ -1,0 +1,84 @@
+{
+  "id": "kvh-nsi-fichte-tanne-80x140x3000",
+  "name": "Konstruktionsvollholz NSI Fichte/Tanne 80 mm x 140 mm x 3000 mm",
+  "category": "Holz",
+  "description": "Konstruktionsvollholz NSI eignet sich für vielseitige Holzbauweisen, den Dach- und Innenausbau sowie für den Bau von Carport, Pergola und Vordach. Erhältlich in verschiedenen Dimensionen und Längen. Typischer Einsatzbereich: Kürzere Sparren, Kehlbalken oder Zangen.",
+  "conductivity": null,
+  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "properties": {
+    "weight": {
+      "value": 15.1,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/6055552",
+      "raw": "Gewicht: 15,1 kg"
+    },
+    "height": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6055552",
+      "raw": "Höhe: 3,00 m"
+    },
+    "width": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6055552",
+      "raw": "Breite: 8,0 cm"
+    },
+    "depth": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6055552",
+      "raw": "Tiefe: 14,0 cm"
+    },
+    "wood_species": {
+      "value": "Fichte/Tanne",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6055552",
+      "raw": "Holzart: Fichte/Tanne"
+    }
+  },
+  "product": {
+    "model": "Konstruktionsvollholz NSI Fichte/Tanne 80 mm x 140 mm x 3000 mm",
+    "article_no": "6055552",
+    "ean": "4000868341556",
+    "url": "https://www.obi.de/p/6055552",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 32.97,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-07",
+        "source": "OBI Online-Shop (https://www.obi.de/p/6055552), 10,99 EUR/m"
+      }
+    ],
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "15,1 kg"
+        },
+        {
+          "label": "Höhe",
+          "value": "3,00 m"
+        },
+        {
+          "label": "Breite",
+          "value": "8,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "14,0 cm"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#D8B991",
+    "roughness": 0.7,
+    "hatch": "wood"
+  },
+  "photos": [
+    "4000868341556_1.jpeg"
+  ]
+}

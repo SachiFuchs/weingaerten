@@ -2,6 +2,7 @@
 import logging
 
 from ..catalog_enums import FORM_ENUMS
+from ..catalog_labels import CatalogLabels
 from ..constants import CATALOG_PAGES
 from ..rendering.html_tools import HtmlTools
 from ..rendering.page_context import PageContext
@@ -31,9 +32,10 @@ class KatalogPage:
         elements = context.all_elements()
         # every element is embedded because the forms need materials and classes of other types
         usage = context.core.ask("USAGE", all=True).get("usage", {})
+        enums = dict(FORM_ENUMS, material_suitability=CatalogLabels.property_options(context.settings.home(), "suitable_for"))
         data = {"page": element_type, "elements": elements,
                 "usage": {ref: usage.get(ref, []) for ref in elements},
-                "enums": FORM_ENUMS}
+                "enums": enums}
         assets = context.assets
         new_button = '<button class="btn" id="katnew">%s</button>' % HtmlTools.escape(new_label) if new_label else ""
         body = ['<h1>Katalog – %s</h1>' % HtmlTools.escape(title),

@@ -1,0 +1,20 @@
+{
+  "id": "wh-dg-w05-i",
+  "component": "tga-component:naturbo-klima-platte-i",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 2.303,
+  "z": 0.3725,
+  "depth": 0.0,
+  "system": "heating-dg-hk03",
+  "note": "02_DG_Bad 05 DA Wand Kniestock Ost (HK 03) – Platte I (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
+  "open_ok": [
+    "b"
+  ],
+  "connections": {
+    "a": "wh-dg-w05-c3.a"
+  }
+}

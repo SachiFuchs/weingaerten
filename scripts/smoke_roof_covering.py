@@ -6,7 +6,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -32,7 +32,7 @@ def upper_of(house):
     return next(s for s in house["storeys"] if s["id"] == "upper")
 
 
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 validate = ask({"command": "VALIDATE"})
 check("VALIDATE ok", validate["ok"], validate["errors"][:3])
 check("count roof_covering 3", validate["counts"].get("roof_covering") == 3, validate["counts"])
@@ -104,6 +104,6 @@ with_change("error assembly", lambda d: d["roof_covering"].update(assembly="asse
 with_change("error overhang", lambda d: d["roof_covering"].update(eaves_overhang=-1), "Überstand ungültig")
 with_change("error sill", lambda d: d["roof_covering"]["openings"][0].update(sill=1.0), "Unterkante unter dem Kniestock")
 with_change("error outside", lambda d: d["roof_covering"]["openings"][0].update(y=30), "außerhalb der Dachfläche")
-os.environ["WEINGAERTEN_HOME"] = ROOT
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
 print("FAILED: %s" % failures if failures else "all ok")
 sys.exit(1 if failures else 0)

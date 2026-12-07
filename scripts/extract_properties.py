@@ -62,6 +62,21 @@ def convert(key, definition, text):
     """Return the register value for a text, or None if it cannot be converted safely."""
     if definition["type"] == "text":
         return text.strip() or None
+    if definition["type"] == "tags":
+        options = definition.get("options")
+        opt_map = {opt.lower(): opt for opt in options} if isinstance(options, list) and options else None
+        tags = []
+        for part in re.split(r"[,;]", text):
+            cleaned = part.strip()
+            if not cleaned:
+                continue
+            if opt_map is not None:
+                matched = opt_map.get(cleaned.lower())
+                if matched and matched not in tags:
+                    tags.append(matched)
+            elif cleaned not in tags:
+                tags.append(cleaned)
+        return tags or None
     if definition["type"] == "bool":
         low = text.strip().lower()
         if low == "ja":

@@ -16,7 +16,12 @@
         "required": ["value", "source"],
         "additionalProperties": false,
         "properties": {
-          "value":  { "type": ["number", "string", "boolean"] },
+          "value":  {
+            "oneOf": [
+              { "type": ["number", "string", "boolean"] },
+              { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true }
+            ]
+          },
           "unit":   { "type": ["string", "null"] },
           "source": { "type": "string", "pattern": "^(document|shop|datasheet|manual|estimate|photo):.+$", "description": "Herkunft, z. B. document:<id>, shop:<url>, datasheet:<text>" },
           "raw":    { "type": "string", "description": "Originaltext (Beschriftung: Wert)" }

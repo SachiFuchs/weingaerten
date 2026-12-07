@@ -8,7 +8,7 @@ import shutil
 import sys
 import tempfile
 
-ROOT = r"c:\Development\weingaerten"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import weingaerten_core  # noqa: E402
 
@@ -30,7 +30,7 @@ def check(name, condition, detail=""):
 temp = tempfile.mkdtemp()
 try:
     for folder in ("catalog", "house"):
-        shutil.copytree(os.path.join(ROOT, folder), os.path.join(temp, folder), ignore=shutil.ignore_patterns("imported_*"))
+        shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(temp, folder), ignore=shutil.ignore_patterns("imported_*"))
     os.environ["WEINGAERTEN_HOME"] = temp
     house = ask({"command": "HOUSE"})
     inst = house["installation"]

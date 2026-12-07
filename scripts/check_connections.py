@@ -4,8 +4,8 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.join(r"c:\Development\weingaerten", "code"))
-os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_SMOKE_HOME", r"c:\Development\weingaerten")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code"))
+os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_SMOKE_HOME", os.environ.get("WEINGAERTEN_HOME", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "homes", "original")))
 import weingaerten_core as c
 
 v = json.loads(c.handle(json.dumps({"command": "VALIDATE"})))

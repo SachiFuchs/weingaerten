@@ -30,5 +30,79 @@
     "modes": [
       "in"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Stopfen",
+    "shape": "cap",
+    "outer_diameter": 0.11,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "none",
+        "angle": "right",
+        "label": "Spitzende (Stopfen)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0192,
+          "y": 0,
+          "w": 0.0385,
+          "h": 0.11,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0433,
+          "y": 0,
+          "w": 0.0096,
+          "h": 0.1375,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "line",
+          "x": 0.0096,
+          "y": -0.0385,
+          "x2": 0.0308,
+          "y2": 0.0385,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0096,
+          "y": 0.0385,
+          "x2": 0.0308,
+          "y2": -0.0385,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "text",
+          "x": 0.0192,
+          "y": 0.0996,
+          "text": "KG Stopfen DN 110",
+          "size": 0.03,
+          "stroke": "#4A1F08"
+        }
+      ]
+    }
   }
 }

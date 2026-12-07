@@ -151,5 +151,105 @@
   "photos": [
     "hornbach-12187229_1.jpg",
     "hornbach-12187229_2.jpg"
-  ]
+  ],
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "connection": {
+    "line": "ht",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Abläufe",
+    "shape": "fitting",
+    "outer_diameter": 0.09,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0.075,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "HT-Abgang DN 50"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.055,
+          "y": 0,
+          "w": 0.04,
+          "h": 0.05,
+          "stroke": "#455A64",
+          "fill": "#B0B6BC"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.045,
+          "stroke": "#455A64",
+          "fill": "#CFD8DC"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.03,
+          "stroke": "#37474F",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "line",
+          "x": -0.02,
+          "y": 0,
+          "x2": 0.02,
+          "y2": 0,
+          "stroke": "#37474F"
+        },
+        {
+          "kind": "line",
+          "x": 0,
+          "y": -0.02,
+          "x2": 0,
+          "y2": 0.02,
+          "stroke": "#37474F"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.068,
+          "text": "Duschablauf DN 50",
+          "size": 0.02,
+          "stroke": "#263238"
+        }
+      ]
+    }
+  }
 }

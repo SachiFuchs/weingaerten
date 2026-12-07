@@ -27,7 +27,12 @@
         "required": ["value", "source"],
         "additionalProperties": false,
         "properties": {
-          "value":  { "type": ["number", "string", "boolean"] },
+          "value":  {
+            "oneOf": [
+              { "type": ["number", "string", "boolean"] },
+              { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true }
+            ]
+          },
           "unit":   { "type": ["string", "null"] },
           "source": { "type": "string", "pattern": "^(document|shop|datasheet|manual|estimate|photo):.+$", "description": "Herkunft, z. B. document:<id>, shop:<url>, datasheet:<text>" },
           "raw":    { "type": "string", "description": "Originaltext (Beschriftung: Wert)" }
@@ -85,6 +90,17 @@
             }
           }
         }
+      }
+    },
+    "timber_stock": {
+      "type": "object",
+      "description": "Standard-Balkenmaße (Breite, Höhe, Länge in Metern) für Fachwerkkonstruktionen",
+      "required": ["width", "height", "length"],
+      "additionalProperties": false,
+      "properties": {
+        "width":  { "type": "number", "exclusiveMinimum": 0, "description": "Balkenbreite in m" },
+        "height": { "type": "number", "exclusiveMinimum": 0, "description": "Balkenhöhe/-tiefe in m" },
+        "length": { "type": "number", "exclusiveMinimum": 0, "description": "Maximale Lieferlänge in m" }
       }
     },
     "values_source": { "type": "string", "description": "Herkunft der Kennwerte, z. B. \"Richtwert\", \"Datenblatt\"" },

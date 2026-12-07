@@ -28,6 +28,8 @@ from .roof_structure_builder import RoofStructureBuilder
 from .stair_builder import StairBuilder
 from .storey_checks import StoreyChecks
 from .structure_builder import StructureBuilder
+from .timber_frame_construction import TimberFrameConstruction
+from .timber_frame_draft import TimberFrameDraft
 from .wall_data import WallData
 from .wall_face_builder import WallFaceBuilder
 from .wall_heating_builder import WallHeatingBuilder
@@ -136,6 +138,13 @@ class StoreyBuilder:
         output_builder = OpeningOutputBuilder(z0)
         for wall in walls:
             wall.openings_out = output_builder.build(wall)
+        draft_builder = TimberFrameDraft(self._model)
+        construction_builder = TimberFrameConstruction(self._model, self._issues)
+        for wall in walls:
+            if wall.timber_frame_draft is not None:
+                wall.timber_frame_preview = draft_builder.evaluate(wall, z0)
+            if wall.timber_frame_active:
+                construction_builder.apply(wall)
 
     def _set_top(self, wall: WallData, storey_height: float, roof: Optional[RoofProfile]) -> None:
         # `shape: roof` follows the storey roof (height = highest point over the outside u range)

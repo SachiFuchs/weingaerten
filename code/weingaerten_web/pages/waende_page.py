@@ -68,7 +68,9 @@ class WaendePage:
                 '<div class="wpanel" id="oppanel" style="display:none"></div>'
                 '<table id="optable"></table>'
                 '<h3>Innendämmung</h3><div id="linbar"></div><div class="wpanel" id="linpanel" style="display:none"></div>'
-                '<table id="lintable"></table></div>'
+                '<table id="lintable"></table>'
+                '<div id="tfsection"><h3>Fachwerk</h3><div id="tfbar"></div><div class="wpanel" id="tfpanel" style="display:none"></div>'
+                '<div id="tferr" style="color:#C62828;margin:.3rem 0"></div><table id="tftable"></table></div></div>'
                 '<div id="wcsplit" class="hsplit" title="Höhe ändern"></div>'
                 '<div id="wbottom"><h3>Einbauteile dieser Wandseite</h3><table id="insttable"></table></div></div>'
                 '<div id="wrsplit" class="vsplit" title="Breite ändern"></div><div id="wright"><div id="instpal"></div>'
@@ -79,7 +81,7 @@ class WaendePage:
                 '<div id="kattoast"></div>' + INSTALL_STYLE,
                 '<script type="application/json" id="wanddata">%s</script>' % HtmlTools.embed_json(data),
                 '<script>%s</script>' % (assets.text("tip.js") + assets.text("common.js") + assets.text("front.js")
-                                         + assets.text("katalog_layout.js") + assets.text("waende_layout.js") + assets.text("wand.js") + assets.text("lining.js") + assets.text("tga_wall.js")
+                                         + assets.text("katalog_layout.js") + assets.text("waende_layout.js") + assets.text("wand.js") + assets.text("lining.js") + assets.text("timber_frame.js") + assets.text("tga_wall.js")
                                          + assets.text("install_tree.js") + assets.text("install.js") + assets.text("waste3d.js") + assets.text("water3d.js") + assets.text("electric3d.js") + assets.text("parts3d.js")),
                 '<script type="module">%s</script>' % assets.text("install3d.js")]
         return context.model_page(TITLE, URL, "".join(body), house, IMPORT_MAP)

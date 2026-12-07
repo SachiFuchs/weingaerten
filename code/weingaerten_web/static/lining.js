@@ -48,10 +48,10 @@ window.LiningUI=(()=>{
    tr.onclick=()=>edit(l.id);tab.appendChild(tr)});
   errs.forEach(e=>{const tr=h('tr',{style:'color:#C62828'},h('td',{text:e.lining}),h('td',{colspan:'7',text:'Fehler: '+e.message+' (nicht berechnet)'}),
    h('td',{},h('button',{class:'btn2',text:'Löschen',onclick:()=>remove(w,e.lining)})));tab.appendChild(tr)})}
- function create(w,f){const ids=new Set((ST.linings||[]).map(l=>l.id).concat((H.errors||[]).filter(e=>e.kind==='lining').map(e=>e.lining)));
+ function create(w,f){if(window.TimberFrameUI&&TimberFrameUI.on()){alert('Bitte zuerst den Fachwerk-Editor beenden.');return}const ids=new Set((ST.linings||[]).map(l=>l.id).concat((H.errors||[]).filter(e=>e.kind==='lining').map(e=>e.lining)));
   let n=1;while(ids.has('id-'+n))n++;const [a,b]=range(w,f);
   work={id:'id-'+n,assembly:asms()[0],face:f,u0:a,u1:b,z0:0,z1:null,note:'',_new:true};buildPanel();draw()}
- function edit(id){const w=wall();const l=listOf(w).find(x=>x.id===id);if(!l)return;
+ function edit(id){if(window.TimberFrameUI&&TimberFrameUI.on()){alert('Bitte zuerst den Fachwerk-Editor beenden.');return}const w=wall();const l=listOf(w).find(x=>x.id===id);if(!l)return;
   work={id:l.id,assembly:l.assembly,face:l.face,u0:l.u0,u1:l.u1,z0:l.z0,z1:Math.abs(l.z1-top(w))<1e-6?null:l.z1,note:l.note||''};buildPanel();draw()}
  function close(){work=null;buildPanel();draw()}
  let pf={};

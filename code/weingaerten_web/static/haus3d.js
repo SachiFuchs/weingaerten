@@ -396,6 +396,16 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hoveredMat=
    m.userData={kind:'layer',w,l,i,n:nL};wallGroup.add(m);pick.push(m);
    if(i===0||i===nL-1){wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry),
     new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.35})))}})});
+   const tfCon=w.timber_frame_active&&w.timber_frame_construction&&w.timber_frame_construction.valid?w.timber_frame_construction:null;
+   (tfCon?tfCon.solid_parts||[]:[]).forEach(tp=>{const fr=tp.front||[],bk=tp.back||[],n=fr.length;if(n<3||bk.length!==n)return;
+    const pos=[],push=p=>pos.push(p[0],p[2],p[1]);
+    for(let i=1;i<n-1;i++){push(fr[0]);push(fr[i]);push(fr[i+1]);push(bk[0]);push(bk[i+1]);push(bk[i])}
+    for(let i=0;i<n;i++){const j=(i+1)%n;push(fr[i]);push(bk[i]);push(bk[j]);push(fr[i]);push(bk[j]);push(fr[j])}
+    const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.computeVertexNormals();
+    const mat=new THREE.MeshStandardMaterial({color:col(tp.material),roughness:rough(tp.material),metalness:0,transparent:op,opacity:op?0.3:1,side:THREE.DoubleSide});
+    const m=new THREE.Mesh(geo,mat);m.castShadow=!op;m.receiveShadow=true;
+    m.userData={kind:'timber',w,part:tp};wallGroup.add(m);pick.push(m);
+    wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.35})))});
   const quadMesh=(q,matRef,data)=>{const geo=new THREE.BufferGeometry();const p=q.map(v=>[v[0],v[2],v[1]]);
    geo.setAttribute('position',new THREE.Float32BufferAttribute([...p[0],...p[1],...p[2],...p[0],...p[2],...p[3]],3));geo.computeVertexNormals();
    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:col(matRef),side:THREE.DoubleSide,roughness:rough(matRef),polygonOffset:true,polygonOffsetFactor:-1}));

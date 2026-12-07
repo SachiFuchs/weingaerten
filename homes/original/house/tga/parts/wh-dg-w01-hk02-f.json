@@ -1,0 +1,21 @@
+{
+  "id": "wh-dg-w01-hk02-f",
+  "component": "tga-component:naturbo-klima-platte-f",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-south-balkon",
+    "face": "inside"
+  },
+  "u": 1.938,
+  "z": 0.3725,
+  "depth": 0.0,
+  "system": "heating-dg-hk02",
+  "note": "01_DG_Schlafzimmer 01 DA Wand Ost (HK 02, Verlegeskizze naturbo S03806 (08.05.2026_B_); Hinweis: Modellwand bis Balkontür schmaler als PDF) – Platte F +90°",
+  "rot": {
+    "plane": 90.0
+  },
+  "connections": {
+    "a": "wh-dg-w01-hk02-c1.b",
+    "b": "wh-dg-w01-hk02-c2.a"
+  }
+}

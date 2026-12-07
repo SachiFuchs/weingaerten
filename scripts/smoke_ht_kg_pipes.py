@@ -199,7 +199,7 @@ def main():
     home = tempfile.mkdtemp(prefix="wg-htkg-")
     try:
         for folder in ("catalog", "house"):
-            shutil.copytree(os.path.join(ROOT, folder), os.path.join(home, folder),
+            shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original")), folder), os.path.join(home, folder),
                             ignore=shutil.ignore_patterns("imported_*", "photos"))
         shutil.rmtree(os.path.join(home, "house", "tga", "parts"), ignore_errors=True)
         os.environ["WEINGAERTEN_HOME"] = home
@@ -214,7 +214,7 @@ def main():
         check_save_rules(handle, tga)
         check_installation_rules(handle, house)
     finally:
-        os.environ["WEINGAERTEN_HOME"] = ROOT
+        os.environ["WEINGAERTEN_HOME"] = os.environ.get("WEINGAERTEN_HOME", os.path.join(ROOT, "homes", "original"))
         shutil.rmtree(home, ignore_errors=True)
     print("FAILED: %s" % FAILED if FAILED else "alle Prüfungen ok")
     sys.exit(1 if FAILED else 0)

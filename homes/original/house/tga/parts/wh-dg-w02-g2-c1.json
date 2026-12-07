@@ -1,0 +1,18 @@
+{
+  "id": "wh-dg-w02-g2-c1",
+  "component": "tga-component:naturbo-presskupplung-11-6",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-west",
+    "face": "inside"
+  },
+  "u": 6.139,
+  "z": 1.064,
+  "depth": 0.06,
+  "system": "heating-dg-hk01",
+  "connections": {
+    "a": "wh-dg-w02-g2-d.a",
+    "b": "wh-dg-w02-g2-k.a"
+  },
+  "note": "01_DG_Schlafzimmer 02 DA Wand Kniestock West Gruppe 2 (HK 01) – Presskupplung D–K"
+}

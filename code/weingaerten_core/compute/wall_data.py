@@ -50,6 +50,10 @@ class WallData:
         self.layers: list = []
         self.faces: Dict[str, Any] = {}
         self.openings_out: list = []
+        self.timber_frame_draft: Optional[Dict[str, Any]] = source.get("timber_frame_draft")
+        self.timber_frame_active: bool = bool(source.get("timber_frame_active"))
+        self.timber_frame_preview: Optional[Dict[str, Any]] = None
+        self.timber_frame_construction: Optional[Dict[str, Any]] = None
 
     @property
     def is_exterior(self) -> bool:

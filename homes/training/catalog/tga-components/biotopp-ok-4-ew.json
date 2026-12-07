@@ -30,5 +30,158 @@
         "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp"
       }
     ]
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "connection": {
+    "line": "kg",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in"
+      },
+      {
+        "id": "b",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out"
+      }
+    ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Anlagen",
+    "shape": "box",
+    "size": [
+      1.6,
+      1.5,
+      1.6
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.8,
+          0.25,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Zulauf KG DN 110"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.8,
+          0.15,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "spigot",
+        "flow": "out",
+        "angle": "right",
+        "label": "Ablauf KG DN 110"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        1.6,
+        1.5,
+        1.6
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1.5,
+          "h": 1.4,
+          "stroke": "#2D4F38",
+          "fill": "#4E7A5B"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.72,
+          "w": 0.6,
+          "h": 0.12,
+          "stroke": "#263238",
+          "fill": "#37474F"
+        },
+        {
+          "kind": "line",
+          "x": 0,
+          "y": -0.65,
+          "x2": 0,
+          "y2": 0.55,
+          "stroke": "#2D4F38"
+        },
+        {
+          "kind": "circle",
+          "x": -0.35,
+          "y": -0.15,
+          "r": 0.22,
+          "stroke": "#ECEFF1",
+          "fill": "#6A9B78"
+        },
+        {
+          "kind": "circle",
+          "x": 0.35,
+          "y": -0.15,
+          "r": 0.22,
+          "stroke": "#ECEFF1",
+          "fill": "#6A9B78"
+        },
+        {
+          "kind": "rect",
+          "x": -0.76,
+          "y": 0.25,
+          "w": 0.08,
+          "h": 0.1485,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "rect",
+          "x": 0.76,
+          "y": 0.15,
+          "w": 0.08,
+          "h": 0.11,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.52,
+          "text": "BioTopp OK 4 EW",
+          "size": 0.1,
+          "stroke": "#ECEFF1"
+        }
+      ]
+    }
   }
 }

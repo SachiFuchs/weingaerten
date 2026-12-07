@@ -84,6 +84,12 @@ class WallsEditor:
                 taken.append(OpeningTransfer.moved_opening(opening, source, new_wall, model))
             index = next((i for i, w in enumerate(walls) if isinstance(w, dict) and w.get("id") == upsert["id"]), None)
             if index is None:
+                if new_wall.get("timber_frame_draft") is None:
+                    new_wall.pop("timber_frame_draft", None)
+                if not new_wall.get("timber_frame_active"):
+                    new_wall.pop("timber_frame_active", None)
+                elif "timber_frame_draft" not in new_wall:
+                    return {"error": "Fachwerk kann ohne Entwurf nicht aktiviert werden"}
                 new_wall["openings"] = taken
                 walls.append(new_wall)
                 continue
@@ -91,10 +97,58 @@ class WallsEditor:
             new_wall["openings"] = OpeningTransfer.shifted_openings(walls[index], new_wall) + taken
             if walls[index].get("linings"):
                 new_wall["linings"] = OpeningTransfer.shifted_linings(walls[index], new_wall)
+            timber_error = self._merge_timber_frame(walls[index], new_wall, upsert)
+            if timber_error:
+                return {"error": timber_error}
             walls[index] = new_wall
         deleted = set(request.get("delete") or [])
         storey["walls"] = [w for w in walls if not (isinstance(w, dict) and w.get("id") in deleted)]
         return None
+
+    @staticmethod
+    def _merge_timber_frame(old_wall: Dict[str, Any], new_wall: Dict[str, Any],
+                            upsert: Dict[str, Any]) -> Optional[str]:
+        has_draft_key = "timber_frame_draft" in upsert
+        has_active_key = "timber_frame_active" in upsert
+        if not has_draft_key and old_wall.get("timber_frame_draft") is not None:
+            shifted, err = WallsEditor._shift_timber_draft(old_wall, new_wall)
+            if err:
+                return err
+            new_wall["timber_frame_draft"] = shifted
+        elif has_draft_key and upsert.get("timber_frame_draft") is None:
+            new_wall.pop("timber_frame_draft", None)
+        if not has_active_key and old_wall.get("timber_frame_active"):
+            new_wall["timber_frame_active"] = True
+        elif has_active_key and not upsert.get("timber_frame_active"):
+            new_wall.pop("timber_frame_active", None)
+        if new_wall.get("timber_frame_active") and not new_wall.get("timber_frame_draft"):
+            return "Fachwerk kann ohne Entwurf nicht aktiviert werden"
+        return None
+
+    @staticmethod
+    def _shift_timber_draft(old_wall: Dict[str, Any], new_wall: Dict[str, Any]) -> tuple:
+        if old_wall.get("assembly") != new_wall.get("assembly"):
+            return None, "Aufbau einer Wand mit Fachwerkentwurf kann nicht still geändert werden"
+        os_, oe = old_wall.get("start"), old_wall.get("end")
+        ns, ne = new_wall.get("start"), new_wall.get("end")
+        odx, ody = oe[0] - os_[0], oe[1] - os_[1]
+        ndx, ndy = ne[0] - ns[0], ne[1] - ns[1]
+        olen = (odx * odx + ody * ody) ** 0.5
+        nlen = (ndx * ndx + ndy * ndy) ** 0.5
+        if olen <= 1e-9 or nlen <= 1e-9:
+            return None, "Wandgeometrie ungültig"
+        dot = (odx * ndx + ody * ndy) / (olen * nlen)
+        if dot < 0.9999:
+            return None, "Richtung einer Wand mit Fachwerkentwurf kann nicht still geändert werden"
+        du = ((os_[0] - ns[0]) * ndx + (os_[1] - ns[1]) * ndy) / nlen
+        draft = copy.deepcopy(old_wall["timber_frame_draft"])
+        if abs(du) > 1e-6:
+            for beam in draft.get("beams") or []:
+                beam["start"] = [round(beam["start"][0] + du, 4), beam["start"][1]]
+                beam["end"] = [round(beam["end"][0] + du, 4), beam["end"][1]]
+            for cell in draft.get("infill") or []:
+                cell["point"] = [round(cell["point"][0] + du, 4), cell["point"][1]]
+        return draft, None
 
     @staticmethod
     def _taken_openings(upserts: List[Any]) -> Dict[Any, Any]:

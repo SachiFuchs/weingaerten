@@ -1,0 +1,84 @@
+{
+  "id": "brettschichtholz-si-fichte-tanne-80x160x3000",
+  "name": "Brettschichtholz SI Fichte/Tanne 80 mm x 160 mm x 3000 mm",
+  "category": "Holz",
+  "description": "Das Brettschichtholz findet vorwiegend beim Bau von Konstruktionen mit hoher statischer Beanspruchung Verwendung. Weil es aus getrocknetem Holz hergestellt ist, ist die Gefahr der Rissbildung wesentlich geringer als bei Vollholz. So eignet sich das Brettschichtholz z.B. hervorragend zur Herstellung von offenen Dachkonstruktionen in Wohnhäusern. Das Holz ist mehrschichtig verleimt und besteht aus ausgesuchten Lamellen. Flachseitig ist es mit einem hochbelastbaren, formaldehydfreien Leim wasserfest verleimt. Die Holzfeuchte ist durch Trocknung auf maximal 15 % reduziert. Dadurch ist es form- und dimensionsstabil, maßhaltig und berechenbar. So eignet es sich vor allem für die Verbauung im sichtbaren Bereich, z.B. zum konstruktiven Innenausbau, für Zwischenwände, Vordächer, den Dachausbau uvm. Das Brettschichtholz ist 4-seitig gehobelt und die Kanten sind gefast. - Qualitäts- und Güteüberwacht - Gutes Stehvermögen Das Brettschichtholz ist in individuellen Sondermaßen von 2,5 m bis 8 m bestellbar. - Lieferzeit ca. 3 Wochen - Länge +/- 1 cm - Bestellbar ab 3 Stück Typischer Einsatzbereich: Sichtsparren im Dachgeschoss, höher belastete Pfetten.",
+  "conductivity": null,
+  "values_source": "Baumarkt-Artikel, Kennwerte offen",
+  "properties": {
+    "weight": {
+      "value": 17.3,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/3326873",
+      "raw": "Gewicht: 17,3 kg"
+    },
+    "height": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3326873",
+      "raw": "Höhe: 3,00 m"
+    },
+    "width": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3326873",
+      "raw": "Breite: 8,0 cm"
+    },
+    "depth": {
+      "value": 0.16,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/3326873",
+      "raw": "Tiefe: 16,0 cm"
+    },
+    "wood_species": {
+      "value": "Fichte/Tanne",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/3326873",
+      "raw": "Holzart: Fichte/Tanne"
+    }
+  },
+  "product": {
+    "model": "Brettschichtholz SI Fichte/Tanne 80 mm x 160 mm x 3000 mm",
+    "article_no": "3326873",
+    "ean": "4000868724526",
+    "url": "https://www.obi.de/p/3326873",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 44.97,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-07",
+        "source": "OBI Online-Shop (https://www.obi.de/p/3326873), 14,99 EUR/m"
+      }
+    ],
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "17,3 kg"
+        },
+        {
+          "label": "Höhe",
+          "value": "3,00 m"
+        },
+        {
+          "label": "Breite",
+          "value": "8,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "16,0 cm"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#D8B991",
+    "roughness": 0.7,
+    "hatch": "wood"
+  },
+  "photos": [
+    "4000868724526_1.jpeg"
+  ]
+}

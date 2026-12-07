@@ -1,10 +1,10 @@
 # Runs smoke_core.py on a temp copy of the data with only the four sample openings (user-added openings removed).
 import json, os, shutil, subprocess, sys, tempfile
-SRC = r"c:\Development\weingaerten"
+SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAMPLE = {"o-door", "o-small", "o-win1", "o-win2"}
 tmp = tempfile.mkdtemp()
 for d in ("catalog", "house"):
-    shutil.copytree(os.path.join(SRC, d), os.path.join(tmp, d))
+    shutil.copytree(os.path.join(os.environ.get("WEINGAERTEN_HOME", os.path.join(SRC, "homes", "original")), d), os.path.join(tmp, d))
 p = os.path.join(tmp, "house", "storeys", "ground.json")
 st = json.load(open(p, encoding="utf-8"))
 for w in st["walls"]:

@@ -1,4 +1,4 @@
-// Materials catalog filters: searchable combobox dropdowns for category and supplier with cross-filtering.
+// Materials catalog filters: searchable combobox dropdowns for category, supplier, and suitability with cross-filtering.
 const KatMat=(()=>{
 const NONE='__none__';
 let state=null;
@@ -9,6 +9,15 @@ function suppliersOf(ref,e){
  (((e||{}).product||{}).offers||[]).forEach(o=>{if(o&&o.supplier)out.add(o.supplier)});
  ((D.usage||{})[ref]||[]).forEach(u=>{if(u.startsWith('document:')){const s=el(u).supplier;if(s)out.add(s)}});
  return [...out];
+}
+
+// Return normalized structured suitability tags from properties.suitable_for (array values only).
+function suitabilityOf(e){
+ const v=(((e||{}).properties||{}).suitable_for||{}).value;
+ if(!Array.isArray(v))return [];
+ const out=[];
+ v.forEach(x=>{const s=typeof x==='string'?x.trim():'';if(s&&!out.includes(s))out.push(s)});
+ return out;
 }
 
 // Match space-separated query words against haystack, supporting umlauts via slugify.
@@ -220,11 +229,20 @@ function existingMatch(it){
  return true;
 }
 
-// Build sorted category suggestion options with counts across materials matching the supplier and Bestand filters.
+// Check whether a material matches the current suitability filter (exact selection or typed search).
+function suitMatch(it){
+ const v=state.suit.value();
+ if(v)return v===NONE?it.suits.length===0:it.suits.includes(v);
+ const q=(state.suit.query()||'').trim();
+ if(!q)return true;
+ return it.suits.length?it.suits.some(s=>matchText(s,q)):matchText('ohne Eignung',q);
+}
+
+// Build sorted category suggestion options with counts across materials matching supplier, Bestand, and suitability filters.
 function catOptions(){
  const counts=new Map();let total=0,none=0;
  Object.values(state.info).forEach(it=>{
-  if(!supMatch(it)||!existingMatch(it))return;
+  if(!supMatch(it)||!existingMatch(it)||!suitMatch(it))return;
   total++;
   if(!it.cat)none++;
   else counts.set(it.cat,(counts.get(it.cat)||0)+1);
@@ -237,11 +255,11 @@ function catOptions(){
  return {total,items};
 }
 
-// Build sorted supplier suggestion options with counts across materials matching the category and Bestand filters.
+// Build sorted supplier suggestion options with counts across materials matching category, Bestand, and suitability filters.
 function supOptions(){
  const counts=new Map();let total=0,none=0;
  Object.values(state.info).forEach(it=>{
-  if(!catMatch(it)||!existingMatch(it))return;
+  if(!catMatch(it)||!existingMatch(it)||!suitMatch(it))return;
   total++;
   if(!it.sups.length)none++;
   else it.sups.forEach(s=>counts.set(s,(counts.get(s)||0)+1));
@@ -256,32 +274,53 @@ function supOptions(){
  return {total,items};
 }
 
-// Create and append the category, supplier, and Bestand filters into the catalog toolbar.
+// Build sorted suitability suggestion options with counts across materials matching category, supplier, and Bestand filters.
+function suitOptions(){
+ const counts=new Map();let total=0,none=0;
+ Object.values(state.info).forEach(it=>{
+  if(!catMatch(it)||!supMatch(it)||!existingMatch(it))return;
+  total++;
+  if(!it.suits.length)none++;
+  else it.suits.forEach(s=>counts.set(s,(counts.get(s)||0)+1));
+ });
+ const cur=state.suit.value();
+ if(cur&&cur!==NONE&&!counts.has(cur))counts.set(cur,0);
+ const order=(EN.material_suitability||[]);
+ const rank=s=>{const i=order.indexOf(s);return i>=0?i:order.length};
+ const items=[...counts.entries()].sort((a,b)=>rank(a[0])-rank(b[0])||a[0].localeCompare(b[0],'de'))
+  .map(([v,c])=>({value:v,label:v,count:c,search:v}));
+ if(none||cur===NONE)items.push({value:NONE,label:'ohne Eignung',count:none,isNone:true,search:'ohne Eignung'});
+ return {total,items};
+}
+
+// Create and append the category, supplier, suitability, and Bestand filters into the catalog toolbar.
 function filters(tool,apply){
  const info={};
  Object.keys(D.elements).forEach(r=>{
   if(!r.startsWith('material:'))return;
   const e=el(r);
-  info[r]={cat:e.category||'',sups:suppliersOf(r,e),existing:!!e.existing};
+  info[r]={cat:e.category||'',sups:suppliersOf(r,e),existing:!!e.existing,suits:suitabilityOf(e)};
  });
- state={info,cat:null,sup:null,existing:null};
+ state={info,cat:null,sup:null,suit:null,existing:null};
  state.cat=comboBox({id:'matfilter-category',placeholder:'Alle Kategorien',title:'Kategorie filtern',
   allLabel:'Alle Kategorien',getOptions:catOptions,onChange:apply});
  state.sup=comboBox({id:'matfilter-supplier',placeholder:'Alle Lieferanten',title:'Lieferant filtern',
   allLabel:'Alle Lieferanten',getOptions:supOptions,onChange:apply});
+ state.suit=comboBox({id:'matfilter-suitability',placeholder:'Alle Eignungen',title:'Eignung filtern',
+  allLabel:'Alle Eignungen',getOptions:suitOptions,onChange:apply});
  const exSel=sel([['','Bestand: Alle'],['yes','Nur Bestand'],['no','Kein Bestand']],'');
  exSel.id='matfilter-existing';
  exSel.title='Bestand filtern';
  exSel.onchange=apply;
  state.existing=exSel;
- tool.appendChild(h('div',{id:'matfilter',class:'katfilters'},state.cat.wrap,state.sup.wrap,exSel));
+ tool.appendChild(h('div',{id:'matfilter',class:'katfilters'},state.cat.wrap,state.sup.wrap,state.suit.wrap,exSel));
 }
 
-// Return true if the given list row passes the active material category, supplier, and Bestand filters.
+// Return true if the given list row passes the active material category, supplier, suitability, and Bestand filters.
 function pass(row){
  if(!state)return true;
  const it=state.info[row.dataset.ref];
- return !it||(catMatch(it)&&supMatch(it)&&existingMatch(it));
+ return !it||(catMatch(it)&&supMatch(it)&&existingMatch(it)&&suitMatch(it));
 }
 
-return {filters,pass,suppliersOf}})();
+return {filters,pass,suppliersOf,suitabilityOf}})();

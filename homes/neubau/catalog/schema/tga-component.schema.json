@@ -241,7 +241,7 @@
               "pos":       { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
               "dir":       { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3, "description": "Einheitsvektor nach außen" },
               "at_length": { "type": "boolean", "description": "pos.x wird um die Rohrlänge verschoben (Ende b eines geraden Rohrs)" },
-              "line":      { "enum": ["ht", "kg", "ppr", "conduit", "insert", "power"], "description": "power = Kabelende (dn = Aderzahl)" },
+              "line":      { "enum": ["ht", "kg", "ppr", "conduit", "insert", "power", "thread", "metal", "other"], "description": "power = Kabelende (dn = Aderzahl)" },
               "dn":        { "type": "number", "exclusiveMinimum": 0 },
               "gender":    { "enum": ["spigot", "socket", "any"], "description": "Spitzende passt in Muffe; any passt zu allem" },
               "flow":      { "enum": ["in", "out", "none"], "description": "Abwasser-Fließrichtung: in = Wasser kommt hier an (Muffe), out = verlässt das Teil (Spitzende)" },

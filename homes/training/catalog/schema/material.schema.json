@@ -221,6 +221,33 @@
         }
       }
     },
+    "timber_stock": {
+      "type": "object",
+      "description": "Standard-Balkenmaße (Breite, Höhe, Länge in Metern) für Fachwerkkonstruktionen",
+      "required": [
+        "width",
+        "height",
+        "length"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Balkenbreite in m"
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Balkenhöhe/-tiefe in m"
+        },
+        "length": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Maximale Lieferlänge in m"
+        }
+      }
+    },
     "values_source": {
       "type": "string",
       "description": "Herkunft der Kennwerte, z. B. \"Richtwert\", \"Datenblatt\""

@@ -46,5 +46,123 @@
     "modes": [
       "in"
     ]
+  },
+  "install": {
+    "trade": "waste_water",
+    "group": "Muffen",
+    "shape": "fitting",
+    "outer_diameter": 0.11,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.03,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "in",
+        "angle": "right",
+        "label": "Muffe (Einfluss)"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.03,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "kg",
+        "dn": 110,
+        "gender": "socket",
+        "flow": "out",
+        "angle": "right",
+        "label": "Muffe (Ausfluss)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.06,
+          "h": 0.11,
+          "stroke": "#7A3814",
+          "fill": "#D97A43"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0217,
+          "y": 0,
+          "w": 0.0165,
+          "h": 0.1485,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0217,
+          "y": 0,
+          "w": 0.0165,
+          "h": 0.1485,
+          "stroke": "#5D290C",
+          "fill": "#C0602A"
+        },
+        {
+          "kind": "line",
+          "x": 0,
+          "y": -0.055,
+          "x2": 0,
+          "y2": 0.055,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": -0.0135,
+          "y": 0.0,
+          "x2": 0.0135,
+          "y2": 0.0,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0135,
+          "y": 0.0,
+          "x2": 0.003,
+          "y2": 0.0073,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "line",
+          "x": 0.0135,
+          "y": 0.0,
+          "x2": 0.003,
+          "y2": -0.0073,
+          "stroke": "#4A1F08"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.1072,
+          "text": "KG Muffe DN 110",
+          "size": 0.032,
+          "stroke": "#4A1F08"
+        }
+      ]
+    }
   }
 }

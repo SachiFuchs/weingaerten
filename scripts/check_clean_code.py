@@ -7,7 +7,7 @@ import ast
 import os
 import sys
 
-CACHE = os.path.join(r"c:\Development\weingaerten", "code")
+CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "code")
 PACKAGES = [os.path.join(CACHE, "weingaerten_core"),
             os.path.join(CACHE, "weingaerten_web")]
 problems, files, functions = [], 0, 0
