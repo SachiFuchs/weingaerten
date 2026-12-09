@@ -47,6 +47,7 @@ def main() -> int:
                 {"id": "b-h", "material": "material:kvh-draft-10x14", "start": [u0 + 0.2, 1.0], "end": [u0 + 1.8, 1.0], "rotated": True},
             ],
             "infill": [{"id": "g-1", "point": [u0 + 0.3, 0.5], "material": mats[-1]}],
+            "connectors": {"lap:b-v:b-h": "schraube"},
         }
         r = sb.q("WALLS_SAVE", storey=storey["id"], upsert=[dict(w_src, timber_frame_draft=draft)])
         c.ok("error" not in r, "Entwurf speichern: %s" % r)

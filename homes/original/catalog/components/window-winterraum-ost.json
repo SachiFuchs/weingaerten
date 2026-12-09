@@ -1,0 +1,20 @@
+{
+  "id": "window-winterraum-ost",
+  "name": "Fenster Winterraum Ost 0,90 × 1,50",
+  "description": "Altes Bestandsfenster Ostseite Zimmer 2 (Winterraum), 1-flügelig Dreh-Kipp links, 2-fach verglast, grenzt an Ost-/Südeck",
+  "class": "class:window",
+  "opening_capable": true,
+  "params": {
+    "width": 0.9,
+    "height": 1.5,
+    "depth": 0.07,
+    "frame_width": 0.07,
+    "sashes": 1,
+    "opening_1": "tilt_turn_left",
+    "glazing_type": "double"
+  },
+  "materials": {
+    "frame": "material:pvc-white",
+    "glazing": "material:glass"
+  }
+}

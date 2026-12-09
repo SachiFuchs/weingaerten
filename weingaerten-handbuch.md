@@ -291,6 +291,19 @@ Die Seite **Katalog – TGA** zeigt Rohre, Formteile, Kabel, Klemmen, Dosen und 
 - **Klemme:** Pole, Querschnitt min/max, *Endstück erlaubt*, *Teilbelegung erlaubt*. **Dose:** Aufputz, Unterputz oder Hohlwand. **Endgerät** (Steckdose, Schalter, Lampenfassung …): welche Leiter es aufnimmt.
 - Kabel dürfen nur in Dosen oder an Endgeräten enden; in der Dose wird jede Ader über eine Klemme gleicher Leiterart geführt (in der Leitungsdatei unter `joints`). Verstöße erscheinen als Hinweis auf der Seite und unter **Mengen**.
 
+## Fotos
+
+Unter **Planung → Fotos** (`/fotos`) werden reale Haus- und Renovierungsfotos des aktiven Homes verwaltet (`<home>/house/photos/`):
+- **Hochladen & Ordner einlesen:** Neue Fotos (`jpg`, `png`, `webp`) können im Browser hochgeladen oder direkt in den Ordner kopiert und über **Ordner einlesen** automatisch mit EXIF-Daten erkannt werden.
+- **Filtern & Zuordnen:** Suche, Filter nach Raum/Bereich, Jahr, 3D-Kamerastatus und Verweis, variable Thumbnail-Größe (S/M/L/XL) sowie Mehrfachauswahl für Bulk-Zuordnung (Räume, Bereiche, TGA-Gewerke, Katalogelemente) und Löschen.
+- **3D-Kamera & Standorte:** In **Haus 3D** lassen sich Kamerastandorte (`Viewpoints`) benannt oder als Standardansicht speichern (`house/viewpoints.json`) und reale Fotos im Detailpanel rechts mit der aktuellen 3D-Kameraperspektive verknüpfen (`photos3d` / `PhotoPanel3d`).
+
+## Homes verwalten
+
+Unter **Administration → Homes** (`/homes`) werden mehrere Haus-Instanzen unter `homes/` verwaltet:
+- **Wechseln:** Schaltet `WEINGAERTEN_HOME` im laufenden Betrieb auf ein anderes Home um (inkl. OS-Dateisperre, sodass dasselbe Home nicht doppelt auf verschiedenen Ports läuft).
+- **Umbenennen, Klonen, Neu anlegen & Löschen:** Neue Homes werden wahlweise mit Standard- oder Minimalkatalog erzeugt; `original` ist gegen Löschen und Ordner-Umbenennung geschützt; Löschen erfordert eine Bestätigungs-ID und einen 10-Sekunden-Sicherheitstimer.
+
 ## Mengen
 
 - Oben das **Prüfergebnis**: grün „Modell gültig“ oder rot „Modell ungültig“ mit der Liste der Fehler (Ort und Meldung); Warnungen orange.

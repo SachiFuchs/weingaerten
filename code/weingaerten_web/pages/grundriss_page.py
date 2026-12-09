@@ -42,7 +42,7 @@ class GrundrissPage:
         hatch_defs = assets.text("hatch_defs.svg")
         body = ['<h1>Grundriss</h1><p class="sub">Horizontalschnitt bei %s m – alle Schichten und Öffnungen</p>'
                 % GermanFormat.decimal(cut, 2), self._toolbar(house, cut)]
-        body.append('<div class="planlay"><div id="planbox"><div id="planview">'
+        body.append('<div class="planlay"><div id="planbox" class="lmode-name"><div id="planview">'
                     + PlanSvg(house, storey, hatch_defs, cut).render() + '</div>'
                     '<div id="planarea" style="display:none"><svg id="planedsvg" '
                     'style="width:100%;background:#fff;touch-action:none;user-select:none"></svg></div></div>'
@@ -70,14 +70,19 @@ class GrundrissPage:
     def _toolbar(house: Dict[str, Any], cut: float) -> str:
         return ('<div id="plantools"><button class="btn2" id="planback" type="button" style="display:none">← Zurück</button><label>Geschoss %s</label>'
                 '<label>Schnitthöhe cm <input id="plancut" type="number" step="1" min="0" value="%d"></label>'
-                '<label><input type="checkbox" id="planroomnames" checked> Raumnamen</label>'
-                '<label><input type="checkbox" id="planwallnames" checked> Wandnamen</label>'
+                '<span class="zoombtns" role="group" aria-label="Anzeige">'
+                '<button class="btn2 on" id="planroomnames" type="button" aria-pressed="true" title="Raumbeschriftungen ein-/ausblenden">Räume</button>'
+                '<button class="btn2 on" id="planwallnames" type="button" aria-pressed="true" title="Wandbeschriftungen ein-/ausblenden">Wände</button>'
+                '<button class="btn2 on" id="planopeningnames" type="button" aria-pressed="true" title="Öffnungs-Beschriftungen ein-/ausblenden">Öffnungen</button>'
+                '<button class="btn2 on" id="plantga" type="button" aria-pressed="true" title="TGA-Installationen ein-/ausblenden">TGA</button></span>'
+                '<select id="planlabelmode" title="Beschriftungsmodus (Räume, Wände, Öffnungen)" aria-label="Beschriftungsmodus">'
+                '<option value="name">Name</option><option value="both">Name + ID</option><option value="id">ID</option></select>'
+                '<button class="btn2" id="planmeasure" type="button" title="Abstände &amp; Winkel messen (M) · Shift = H/V · Esc = Ende">📏 Maßband</button>'
                 '<span class="zoombtns"><button class="btn2" id="zoomin" title="Vergrößern">+</button>'
                 '<button class="btn2" id="zoomout" title="Verkleinern">−</button>'
                 '<button class="btn2" id="zoomfit">Einpassen</button></span>'
-                '<button class="btn" id="planedit">Bearbeiten</button>'
-                '<span class="note">Wände verschieben, verlängern, drehen, teilen, Versprung, Räume und Geschosshöhe'
-                ' · Mausrad = Zoom, rechte Maustaste ziehen = Verschieben, Slider bei Überstand</span></div>'
+                '<span class="note">Mausrad = Zoom · Rechts-Ziehen = Verschieben</span>'
+                '<button class="btn" id="planedit" style="margin-left:auto">Bearbeiten</button></div>'
                 % (StoreySelector.select(house), round(cut * 100)))
 
     def _wall_assemblies(self) -> Dict[str, Dict[str, Any]]:

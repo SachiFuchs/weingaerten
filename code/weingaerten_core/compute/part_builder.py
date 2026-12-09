@@ -101,6 +101,7 @@ class PartBuilder:
                 continue
             rows.append({"ref": ref, "name": element.get("name"), "trade": install.get("trade"),
                          "trade_name": TRADE_NAMES.get(install.get("trade")), "group": install.get("group"),
+                         "system_type": element.get("system_type"),
                          "paths": PaletteTree.paths(element, install),
                          "shape": install.get("shape"), "outer_diameter": install.get("outer_diameter"),
                          "size": install.get("size"), "stretch": install.get("stretch"), "ports": install.get("ports"),
@@ -330,7 +331,7 @@ class PartBuilder:
             points = [frame.origin] + [frame.point(p) for p in (path or [])] if path else [ports[0]["position"], ports[1]["position"]]
             legs = [[points[i], points[i + 1]] for i in range(len(points) - 1)]
         return {"id": source["id"], "ref": ref, "component": source["component"], "component_name": component.get("name"),
-                "trade": install.get("trade"), "shape": install["shape"], "storey": storey["id"],
+                "trade": install.get("trade"), "system_type": component.get("system_type"), "shape": install["shape"], "storey": storey["id"],
                 "host": source.get("host"), "u": source.get("u"), "z": source.get("z"), "depth": source.get("depth"),
                 "rot": source.get("rot") or {}, "length": length, "path": path, "outer_diameter": install.get("outer_diameter"),
                 "size": install.get("size"), "color": self._color(install, component, source),

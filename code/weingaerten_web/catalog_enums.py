@@ -42,10 +42,10 @@ IFC_PAGE_ENTITIES = {
 IFC_PAGE_ENTITIES["component"] = IFC_PAGE_ENTITIES["class"]
 
 FORM_ENUMS = {
-    "assembly_category": [["exterior_wall", "Außenwand"], ["interior_wall", "Innenwand"], ["base_slab", "Bodenplatte"],
+    "assembly_category": [["exterior_wall", "Außenwand"], ["interior_wall", "Innenwand"], ["timber_frame", "Fachwerk"], ["base_slab", "Bodenplatte"],
                           ["slab", "Decke"], ["roof", "Dach"], ["plinth", "Sockel"], ["interior_lining", "Innendämmung"],
                           ["covering", "Belag"]],
-    "layer_order": {"exterior_wall": "outside_in", "interior_wall": "left_right", "base_slab": "top_down",
+    "layer_order": {"exterior_wall": "outside_in", "interior_wall": "left_right", "timber_frame": "outside_in", "base_slab": "top_down",
                     "slab": "top_down", "roof": "top_down", "plinth": "top_down", "interior_lining": "wall_out",
                     "covering": "wall_out"},
     "layer_order_de": {"outside_in": "außen → innen", "left_right": "links → rechts", "top_down": "oben → unten",

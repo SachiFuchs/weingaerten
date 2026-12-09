@@ -879,6 +879,20 @@
                   }
                 }
               },
+              "connectors": {
+                "type": "object",
+                "description": "Optionale Verbindungstypen je Knoten-ID",
+                "additionalProperties": {
+                  "type": "string",
+                  "enum": [
+                    "zapfen",
+                    "schraube",
+                    "konstruktionsschraube",
+                    "gewindestange",
+                    "gerades_blatt"
+                  ]
+                }
+              },
               "note": {
                 "type": "string"
               }

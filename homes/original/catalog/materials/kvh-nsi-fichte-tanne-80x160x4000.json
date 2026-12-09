@@ -7,13 +7,13 @@
   "values_source": "Baumarkt-Artikel, Kennwerte offen",
   "properties": {
     "weight": {
-      "value": 23.0,
+      "value": 23,
       "unit": "kg",
       "source": "shop:https://www.obi.de/p/3326733",
       "raw": "Gewicht: 23,0 kg"
     },
     "height": {
-      "value": 4.0,
+      "value": 4,
       "unit": "m",
       "source": "shop:https://www.obi.de/p/3326733",
       "raw": "Höhe: 4,00 m"
@@ -35,23 +35,19 @@
       "unit": null,
       "source": "shop:https://www.obi.de/p/3326733",
       "raw": "Holzart: Fichte/Tanne"
+    },
+    "suitable_for": {
+      "value": [
+        "Dachstuhl",
+        "Fachwerk"
+      ],
+      "unit": null,
+      "source": "manual:katalog"
     }
   },
   "product": {
-    "model": "Konstruktionsvollholz NSI Fichte/Tanne 80 mm x 160 mm x 4000 mm",
-    "article_no": "3326733",
     "ean": "4000868341365",
     "url": "https://www.obi.de/p/3326733",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 49.96,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-12-07",
-        "source": "OBI Online-Shop (https://www.obi.de/p/3326733), 12,49 EUR/m"
-      }
-    ],
     "details": {
       "dimensions_weight": [
         {
@@ -71,7 +67,19 @@
           "value": "8,0 cm"
         }
       ]
-    }
+    },
+    "model": "Konstruktionsvollholz NSI Fichte/Tanne 80 mm x 160 mm x 4000 mm",
+    "article_no": "3326733",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 49.96,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-07",
+        "source": "OBI Online-Shop (https://www.obi.de/p/3326733), 12,49 EUR/m"
+      }
+    ]
   },
   "appearance": {
     "color": "#D8B991",
@@ -80,5 +88,11 @@
   },
   "photos": [
     "4000868341365_1.jpeg"
-  ]
+  ],
+  "timber_stock": {
+    "width": 0.08,
+    "height": 0.16,
+    "length": 4
+  },
+  "load_bearing": true
 }

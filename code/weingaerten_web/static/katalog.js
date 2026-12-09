@@ -127,7 +127,7 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
  if(PAGE==='assembly'){const tot=(e.layers||[]).reduce((a,l)=>a+(+l.thickness||0),0);
   body.appendChild(h('p',{},(CAT[e.category]||e.category)+' · Schichtung '+(EN.layer_order_de[e.layer_order]||e.layer_order)+' · Gesamtdicke ',h('b',{text:cmf(tot)})));
   if(e.description)body.appendChild(h('p',{class:'note',text:e.description}));body.append(kv([KatIfc.row(e)]),bar(e.layers||[],28));
-  body.appendChild(table(['Nr','Material','Kategorie','Dicke','Wärmeleitwert λ'],(e.layers||[]).map((l,i)=>[i+1,D.elements[l.material]?h('span',{},swatch(col(l.material)),' ',link(l.material)):matCell(l.material),el(l.material).category,cmf(l.thickness),el(l.material).conductivity==null?'–':num(el(l.material).conductivity)])))}
+  body.appendChild(table(['Nr','Material','Kategorie','Dicke','Tragend','Wärmeleitwert λ'],(e.layers||[]).map((l,i)=>[i+1,D.elements[l.material]?h('span',{},swatch(col(l.material)),' ',link(l.material)):matCell(l.material),el(l.material).category,cmf(l.thickness),l.load_bearing?h('span',{class:'pill',text:'Tragend'}):'–',el(l.material).conductivity==null?'–':num(el(l.material).conductivity)])))}
  else if(PAGE==='material'){const ap=e.appearance||{},tu=matTexUrl(e),tx=ap.texture;
   const suitProp=((e.properties||{}).suitable_for)||null,suits=KatMat.suitabilityOf(e);
   const suitView=suits.length
@@ -135,7 +135,7 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
    :(suitProp&&typeof suitProp.value==='string'&&suitProp.value.trim()?h('span',{class:'note',text:'Shop-Text: '+suitProp.value.trim()}):'–');
   const pvStyle=tu?'width:60px;height:60px;border:1px solid #888;background:url("'+tu+'") center/cover':'width:60px;height:30px;border:1px solid #888;background:'+bgOf(ap);
   body.append(h('div',{style:pvStyle}),
-   kv([['Name',e.name],['Kategorie',e.category],['Bestand',e.existing?'ja (beim Kauf vorhanden)':'nein'],['Eignung',suitView],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
+   kv([['Name',e.name],['Kategorie',e.category],['Bestand',e.existing?'ja (beim Kauf vorhanden)':'nein'],['Tragfähig',e.load_bearing?'ja (statisch tragend)':'nein'],['Eignung',suitView],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
     ['Rohdichte',e.density==null?'–':num(e.density)+' kg/m³'],
     ...(e.timber_stock?[['Balkenmaße',cmv(e.timber_stock.width)+' × '+cmv(e.timber_stock.height)+' × '+cmv(e.timber_stock.length)+' cm']]:[]),
     ['Farbe',ap.color],['Rauheit',ap.roughness==null?'–':num(ap.roughness)],
@@ -159,12 +159,18 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
    h('h4',{text:'Materialrollen'}),table(['Schlüssel','Bezeichnung','Default-Material'],(e.material_roles||[]).map(r=>[r.key,r.name,r.default?matCell(r.default):'–'])),
    h('p',{text:'Bauteile dieser Klasse: '+(comps.map(r=>el(r).name||r).join(', ')||'keine')}))}
  KatDocs.belege(body,ref);
- const used=D.usage[ref]||[];body.appendChild(h('p',{text:used.length?'Verwendet von: '+used.join(', '):'nicht verwendet'}));
+ const used=[...new Set(D.usage[ref]||[])];const ul=D.usage_links||{};
+ const usedP=h('p',{},used.length?'Verwendet von: ':'nicht verwendet');
+ used.forEach((u,i)=>{if(i>0)usedP.append(', ');const m=ul[u];
+  if(m)usedP.appendChild(h('a',{href:m.url,text:m.label}));
+  else usedP.append(u)});
+ body.appendChild(usedP);
  const del=h('button',{class:'btn2',text:'Löschen',onclick:()=>{if(!confirm('„'+(e.name||e.id)+'“ ('+ref+') löschen? Die Datei wird entfernt.'))return;
   post('/api/element/delete',{ref}).then(({ok,j})=>{if(ok)done('Gelöscht: '+(e.name||e.id));else errBox(c).textContent=j.error})}});
  if(used.length){del.disabled=true;del.title='Wird verwendet – erst die Verwendung entfernen'}
- btnBox.textContent='';btnBox.style.display='';btnBox.append(h('button',{class:'btn',id:'katedit',text:'Bearbeiten',onclick:()=>edit(c,e,false)}),del);
- if(PAGE==='component'||PAGE==='class')btnBox.appendChild(h('button',{class:'btn2',text:'Kopieren',onclick:()=>{const x=clean(e);x.id=e.id+'-kopie';x.name=(e.name||'')+' (Kopie)';newCard(x)}}))}
+ btnBox.textContent='';btnBox.style.display='';btnBox.append(h('button',{class:'btn',id:'katedit',text:'Bearbeiten',onclick:()=>edit(c,e,false)}));
+ if(PAGE==='assembly'||PAGE==='component'||PAGE==='class')btnBox.appendChild(h('button',{class:'btn2',text:'Kopieren',onclick:()=>{const x=clean(e);x.id=e.id+'-kopie';x.name=(e.name||'')+' (Kopie)';newCard(x)}}));
+ btnBox.appendChild(del)}
 
 function edit(c,e,isNew){
  editing={card:c,dirty:false,isNew};btnBox.style.display='none';const body=c.querySelector('.kbody');body.textContent='';
@@ -176,13 +182,13 @@ function edit(c,e,isNew){
  if(PAGE==='material'){const ap=e.appearance||{};
   const cats=[...new Set(Object.values(D.elements).filter(x=>x.type==='material').map(x=>x.category).filter(Boolean))];
   const dlId='dl-'+Math.random().toString(36).slice(2);const dl=h('datalist',{id:dlId},cats.map(x=>h('option',{value:x})));
-  const cat=inp(e.category,{list:dlId}),ex=h('input',{type:'checkbox'}),lam=inp(e.conductivity,{type:'number',step:'0.001',min:'0'}),den=inp(e.density,{type:'number',step:'1',min:'0'}),
+  const cat=inp(e.category,{list:dlId}),ex=h('input',{type:'checkbox'}),lb=h('input',{type:'checkbox'}),lam=inp(e.conductivity,{type:'number',step:'0.001',min:'0'}),den=inp(e.density,{type:'number',step:'1',min:'0'}),
    ts=e.timber_stock||{},tsW=inp(ts.width?cmv(ts.width):'',{type:'number',step:'0.1',min:'0',placeholder:'Breite',style:'width:80px'}),
    tsH=inp(ts.height?cmv(ts.height):'',{type:'number',step:'0.1',min:'0',placeholder:'Höhe',style:'width:80px'}),
    tsL=inp(ts.length?cmv(ts.length):'',{type:'number',step:'1',min:'0',placeholder:'Länge',style:'width:90px'}),
    ro=inp(ap.roughness==null?0.9:ap.roughness,{type:'range',min:'0',max:'1',step:'0.05'}),
    rv=h('span',{text:num(ro.value)}),ha=sel(EN.hatch,ap.hatch||'none'),pv=h('div',{style:'width:60px;height:30px;border:1px solid #888'});
-  ex.checked=!!e.existing;
+  ex.checked=!!e.existing;lb.checked=!!e.load_bearing;
   const suitOpts=EN.material_suitability||[],suitProp=((e.properties||{}).suitable_for)||null;
   const legacySuit=suitProp&&typeof suitProp.value==='string'&&suitProp.value.trim()?suitProp.value.trim():'';
   const chosenSuits=new Set(KatMat.suitabilityOf(e));let suitTouched=false;
@@ -195,13 +201,13 @@ function edit(c,e,isNew){
   let color=parseColor(ap.color)||'#CCCCCC';
   const upd=()=>{pv.style.background=bgOf({color,hatch:ha.value});rv.textContent=num(ro.value)};
   const cf=colorField(color,v=>{color=v;upd()}),hx=cf.text;ha.onchange=upd;ro.oninput=upd;upd();
-  form.append(dl,field('Kategorie',cat),field('Bestand',ex,'war beim Kauf bereits vorhanden'),field('Eignung',suitBox,suitHint),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
+  form.append(dl,field('Kategorie',cat),field('Bestand',ex,'war beim Kauf bereits vorhanden'),field('Tragfähig',lb,'statisch tragend – erlaubt „Tragend“ bei Wandschichten'),field('Eignung',suitBox,suitHint),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
    field('Balkenmaße cm (B × H × L)',h('span',{style:'display:flex;gap:6px;align-items:center'},tsW,'×',tsH,'×',tsL),'alle drei gemeinsam angeben oder leer lassen'),
    field('Farbe',cf.node),field('Rauheit',h('span',{style:'display:flex;gap:6px;align-items:center'},ro,rv)),
    field('Schraffur',h('span',{style:'display:flex;gap:10px;align-items:center'},ha,pv)));
   const prod=productForm(e,'Material als gekaufter Artikel mit Hersteller und Lieferanten');form.append(...prod.fields);
   collect=()=>{let ok=req(name)&req(cat)&msg(hx,parseColor(hx.value)?'':'Format #RRGGBB oder R, G, B');
-   const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(ex.checked)o.existing=true;else delete o.existing;if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
+   const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(ex.checked)o.existing=true;else delete o.existing;if(lb.checked)o.load_bearing=true;else delete o.load_bearing;if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
    const selectedSuits=suitOpts.filter(opt=>chosenSuits.has(opt));
    if(suitTouched||selectedSuits.length){if(selectedSuits.length){o.properties=Object.assign({},o.properties||{});o.properties.suitable_for={value:selectedSuits,unit:null,source:'manual:katalog'}}
     else if(o.properties){delete o.properties.suitable_for;if(!Object.keys(o.properties).length)delete o.properties}}
@@ -215,25 +221,34 @@ function edit(c,e,isNew){
  else if(PAGE==='assembly'){const cat=sel(EN.assembly_category,e.category||'exterior_wall');
   const lo=h('span',{});
   const vis=e.visualization||{},vw=sel(EN.view,vis.view||'outer_layers'),sc=sel(EN.view,vis.section||'all_layers');
-  let layers=(e.layers||[]).map(l=>({material:l.material,thickness:l.thickness}));const tbl=h('table',{class:'ptab'}),tot=h('b',{}),barBox=h('div',{}),lm=h('small',{style:'color:#C62828'});
+  let layers=(e.layers||[]).map(l=>Object.assign({},l));const tbl=h('table',{class:'ptab'}),tot=h('b',{}),barBox=h('div',{}),lm=h('small',{style:'color:#C62828'});
   const M=mats();const ends={outside_in:['außen','innen'],left_right:['links','rechts'],top_down:['oben','unten'],wall_out:['Wand','Raum']};
+  const isWallCat=()=>cat.value==='exterior_wall'||cat.value==='interior_wall';
   function refresh(){const t=layers.reduce((a,x)=>a+(+x.thickness||0),0);tot.textContent=cmf(t);
    barBox.textContent='';barBox.appendChild(bar(layers,20))}
-  function draw(){const order=EN.layer_order[cat.value];lo.textContent=EN.layer_order_de[order];tbl.textContent='';
-   tbl.appendChild(h('tr',{},['Nr','','Material','Dicke cm','','',''].map(x=>h('th',{text:x}))));
+  function draw(){const order=EN.layer_order[cat.value],showLb=isWallCat();lo.textContent=EN.layer_order_de[order];tbl.textContent='';
+   tbl.appendChild(h('tr',{},(showLb?['Nr','','Material','Dicke cm','Tragend','','','']:['Nr','','Material','Dicke cm','','','']).map(x=>h('th',{text:x}))));
    layers.forEach((l,i)=>{const ms=sel(M.map(r=>[r,el(r).name||r]),l.material||M[0]);if(!l.material)l.material=ms.value;const sw=swatch(col(ms.value));
-    ms.onchange=()=>{l.material=ms.value;sw.style.background=col(ms.value);refresh()};
+    const canLb=()=>!!el(ms.value).load_bearing;
+    const lbc=h('input',{type:'checkbox'});
+    const syncLb=()=>{const ok=canLb();lbc.disabled=!ok;if(!ok){l.load_bearing=false;lbc.checked=false;lbc.title='Material ist nicht als tragfähig markiert'}else{lbc.checked=!!l.load_bearing;lbc.title='Tragende Schicht'}};
+    lbc.onchange=()=>{l.load_bearing=lbc.checked;editing.dirty=true};syncLb();
+    ms.onchange=()=>{l.material=ms.value;sw.style.background=col(ms.value);syncLb();refresh()};
     const th=inp(l.thickness?cmv(l.thickness):'',{type:'number',step:'0.1',min:'0',style:'width:80px'});th.oninput=()=>{l.thickness=th.value===''?0:tom(+th.value);refresh()};
     const mv=d=>()=>{const j=i+d;if(j<0||j>=layers.length)return;[layers[i],layers[j]]=[layers[j],layers[i]];editing.dirty=true;draw()};
-    tbl.appendChild(h('tr',{},h('td',{text:String(i+1)}),h('td',{class:'note',text:i===0?ends[order][0]:(i===layers.length-1?ends[order][1]:'')}),h('td',{},sw,' ',ms),h('td',{},th),
-     h('td',{},h('button',{class:'btn2',text:'↑',onclick:mv(-1)})),h('td',{},h('button',{class:'btn2',text:'↓',onclick:mv(1)})),
-     h('td',{},h('button',{class:'btn2',text:'✕',onclick:()=>{layers.splice(i,1);editing.dirty=true;draw()}}))))});refresh()}
+    const cells=[h('td',{text:String(i+1)}),h('td',{class:'note',text:i===0?ends[order][0]:(i===layers.length-1?ends[order][1]:'')}),h('td',{},sw,' ',ms),h('td',{},th)];
+    if(showLb)cells.push(h('td',{style:'text-align:center'},lbc));
+    cells.push(h('td',{},h('button',{class:'btn2',text:'↑',onclick:mv(-1)})),h('td',{},h('button',{class:'btn2',text:'↓',onclick:mv(1)})),
+     h('td',{},h('button',{class:'btn2',text:'✕',onclick:()=>{layers.splice(i,1);editing.dirty=true;draw()}})));
+    tbl.appendChild(h('tr',{},cells))});refresh()}
   cat.onchange=draw;draw();const ifc=KatIfc.form(e,'assembly');
   form.append(field('Kategorie',cat,'bestimmt die Schichtung'),field('Schichtung',lo,'ergibt sich aus der Kategorie'),field('Beschreibung',desc),field('Darstellung Ansicht',vw),field('Darstellung Schnitt',sc),...ifc.fields,
    h('h4',{text:'Schichten'}),tbl,h('button',{class:'btn2',text:'+ Schicht',onclick:()=>{layers.push({material:M[0],thickness:0});editing.dirty=true;draw()}}),h('p',{},'Gesamtdicke ',tot),barBox,lm);
   collect=()=>{let ok=req(name);lm.textContent='';if(!layers.length){lm.textContent='Mindestens eine Schicht';ok=0}else if(layers.some(l=>!(l.thickness>0))){lm.textContent='Jede Schicht braucht eine Dicke > 0';ok=0}
    const o=clean(e);o.name=name.value.trim();o.category=cat.value;delete o.class;if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
-   o.layer_order=EN.layer_order[cat.value];o.layers=layers.map(l=>({material:l.material,thickness:l.thickness}));o.visualization={view:vw.value,section:sc.value};if(!ifc.collect(o))ok=0;return ok?o:null}}
+   o.layer_order=EN.layer_order[cat.value];
+   o.layers=layers.map(l=>{const x=Object.assign({},l,{material:l.material,thickness:l.thickness});if(isWallCat()&&l.load_bearing&&el(l.material).load_bearing)x.load_bearing=true;else delete x.load_bearing;return x});
+   o.visualization={view:vw.value,section:sc.value};if(!ifc.collect(o))ok=0;return ok?o:null}}
  else if(PAGE==='component'){const classes=Object.keys(D.elements).filter(r=>r.startsWith('class:'));
   const cs=sel(classes.map(r=>[r,el(r).name||r]),e.class||classes[0]);const dyn=h('div',{});const prev=h('div',{style:'border:1px solid #E0E0E0;padding:6px'});
   const capable=h('input',{type:'checkbox'});let ctl={};

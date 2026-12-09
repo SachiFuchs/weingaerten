@@ -3,10 +3,10 @@
   "component": "tga-component:abzweigkasten-aufputz-100-mm-x-100-mm-grau-ip54",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 4.55,
+  "u": 2.32,
   "z": 1.08,
   "depth": 0.04,
   "connections": {

@@ -31,6 +31,7 @@
       "enum": [
         "exterior_wall",
         "interior_wall",
+        "timber_frame",
         "base_slab",
         "slab",
         "roof",
@@ -180,6 +181,10 @@
                 "type": "boolean"
               }
             }
+          },
+          "load_bearing": {
+            "type": "boolean",
+            "description": "Tragende Schicht einer Wand (Material muss load_bearing: true haben)"
           }
         }
       }

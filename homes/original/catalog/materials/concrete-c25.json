@@ -13,5 +13,6 @@
     "roughness": 0.9,
     "hatch": "concrete"
   },
-  "existing": true
+  "existing": true,
+  "load_bearing": true
 }

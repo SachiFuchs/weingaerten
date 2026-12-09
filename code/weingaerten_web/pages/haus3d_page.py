@@ -173,11 +173,18 @@ class Haus3dPage:
         return '<label title="noch nicht vorhanden"><input type="checkbox" disabled> Innendämmung</label>'
 
     @staticmethod
+    def _part_trade(part: Dict[str, Any]) -> Any:
+        trade = part.get("trade")
+        if trade == "heating" and (part.get("shape") == "panel" or part.get("system_type") == "Wandheizung"):
+            return "wall_heating"
+        return trade
+
+    @staticmethod
     def _technik_fieldset(house: Dict[str, Any]) -> str:
         # one checkbox per technical system, active when a storey, house block or installed part of that trade exists
         storeys = house.get("storeys") or []
         parts = (house.get("installation") or {}).get("parts") or []
-        part_trades = {p.get("trade") for p in parts if p.get("trade")}
+        part_trades = {Haus3dPage._part_trade(p) for p in parts if p.get("trade")}
         boxes = []
         for box_id, label, key in TECHNIK:
             if any(s.get(key) for s in storeys) or Haus3dPage._present(house.get(key)) or key in part_trades:

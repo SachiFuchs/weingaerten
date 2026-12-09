@@ -42,6 +42,8 @@ class WallParser:
             self._issues.error(where, "unbekannt: %s" % assembly_ref)
             return None
         category = assembly.get("category")
+        if category == "timber_frame":
+            category = "exterior_wall" if source.get("outside") is not None else "interior_wall"
         if category not in ("exterior_wall", "interior_wall"):
             self._issues.error(where, "%s ist keine Wand" % assembly_ref)
             return None

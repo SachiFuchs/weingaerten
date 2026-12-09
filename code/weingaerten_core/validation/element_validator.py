@@ -85,8 +85,16 @@ class ElementValidator:
             errors.append("layer_order '%s' passt nicht zu category '%s' (erwartet %s)"
                           % (layer_order, category, LAYER_ORDER_BY_CATEGORY[category]))
         for i, layer in enumerate(element.get("layers", []) or []):
-            if isinstance(layer, dict) and not ClassValidator.is_material(self._model, layer.get("material")):
-                errors.append("layers[%d]: unbekannt: %s" % (i, layer.get("material")))
+            if not isinstance(layer, dict):
+                continue
+            mat_ref = layer.get("material")
+            if not ClassValidator.is_material(self._model, mat_ref):
+                errors.append("layers[%d]: unbekannt: %s" % (i, mat_ref))
+            elif layer.get("load_bearing"):
+                if category not in ("exterior_wall", "interior_wall"):
+                    errors.append("layers[%d]: load_bearing ist nur bei Außen- oder Innenwand erlaubt" % i)
+                elif not (self._model["elements"].get(mat_ref) or {}).get("load_bearing"):
+                    errors.append("layers[%d]: Material %s ist nicht als tragfähig (load_bearing) markiert" % (i, mat_ref))
         return errors
 
     @staticmethod

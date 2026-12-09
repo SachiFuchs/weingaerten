@@ -10,6 +10,7 @@ from .dimension_svg import DimensionSvg
 from .layer_svg import LayerSvg
 from .opening_svg import OpeningSvg
 from .outdoor_area_svg import OutdoorAreaSvg
+from .plan_geometry import PlanGeometry
 from .light_well_svg import LightWellSvg
 from .railing_svg import RailingSvg
 from .stair_svg import StairSvg
@@ -62,8 +63,10 @@ class PlanSvg:
     def render(self) -> str:
         """Return the complete `<svg>` element."""
         house, storey = self._house, self._storey
-        svg = ['<svg viewBox="0 0 %.0f %.0f" style="width:100%%;background:#fff" '
-               'font-family="Arial, Helvetica, sans-serif">' % self._size, self._hatch_defs]
+        svg = ['<svg viewBox="0 0 %.0f %.0f" data-ox="%.6f" data-oy="%.6f" data-scale="%.6f" data-margin="%.6f" '
+               'style="width:100%%;background:#fff" font-family="Arial, Helvetica, sans-serif">'
+               % (self._size[0], self._size[1], self._origin[0], self._origin[1], SCALE, MARGIN),
+               self._hatch_defs]
         for room in storey["rooms"]:
             svg.append('<polygon points="%s" fill="#F7F3EA"/>' % self._points(room["polygon"]))
         svg.append(self._slab_cutouts())
@@ -76,16 +79,20 @@ class PlanSvg:
         svg.append(LightWellSvg(self.to_x, self.to_y).render(storey))
         svg.append(RailingSvg(self.to_x, self.to_y).render(storey))
         ground = abs(storey["elevation"] - (house.get("foundation") or {}).get("top", 0.0)) < 1e-6
+        svg.append('<g class="plan-tga">')
         svg.append(WasteWaterSvg(self.to_x, self.to_y, SCALE).render(house.get("waste_water"), storey, ground))
         svg.append(WaterSupplySvg(self.to_x, self.to_y, SCALE).render(house.get("water_supply"), storey))
         svg.append(ElectricalSvg(self.to_x, self.to_y, SCALE).render(house.get("electrical"), storey))
         svg.append(InstallationSvg(self.to_x, self.to_y, SCALE).render(house.get("installation"), storey))
+        svg.append('</g>')
         svg.append(self._foundation_outline())
         svg.append(self._two_metre_lines())
         for room in storey["rooms"]:
             svg.append(self._room_labels(room))
         for wall in storey["walls"]:
             svg.append(self._wall_label(wall))
+        for wall in storey["walls"]:
+            svg.append(self._opening_labels(wall))
         bx0, by0, bx1, by1 = house["bbox"]
         svg.append(DimensionSvg.horizontal(self.to_x(bx0), MARGIN - 45, self.to_x(bx1), MARGIN - 45,
                                            decimal(bx1 - bx0, 2), "#000"))
@@ -162,9 +169,10 @@ class PlanSvg:
         x, y, w, h = max(room["rects"], key=lambda r: r[2] * r[3])
         center_x, center_y = self.to_x(x + w / 2), self.to_y(y + h / 2)
         title = room["name"] if not room.get("number") else "%s %s" % (room["number"], room["name"])
+        room_label = self._label_tspans(title, room.get("id") or "")
         parts = ['<g class="roomlabel" pointer-events="none">'
                  '<text x="%.1f" y="%.1f" text-anchor="middle" font-size="16" font-weight="bold">%s</text>'
-                 % (center_x, center_y - 10, HtmlTools.escape(title))]
+                 % (center_x, center_y - 10, room_label)]
         if len(polygon) == 4:
             parts.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="13">%s × %s m</text>'
                          % (center_x, center_y + 8, decimal(max(xs) - min(xs), 2), decimal(max(ys) - min(ys), 2)))
@@ -178,18 +186,62 @@ class PlanSvg:
                                             decimal(y1 - y0, 2), "#777")]
         return "".join(parts)
 
-    def _wall_label(self, wall: Dict[str, Any]) -> str:
-        # wall name in the middle of the footprint, along the wall and kept upright
-        footprint = wall.get("footprint") or []
-        if not footprint or not wall.get("name"):
-            return ""
-        center_x = self.to_x(sum(p[0] for p in footprint) / len(footprint))
-        center_y = self.to_y(sum(p[1] for p in footprint) / len(footprint))
+    @staticmethod
+    def _label_tspans(name: str, item_id: str) -> str:
+        name = (name or "").strip()
+        item_id = (item_id or "").strip()
+        parts = []
+        if name:
+            parts.append('<tspan class="lbl-name">%s</tspan>' % HtmlTools.escape(name))
+        if name and item_id:
+            parts.append('<tspan class="lbl-sep"> · </tspan>')
+        if item_id:
+            parts.append('<tspan class="lbl-id">%s</tspan>' % HtmlTools.escape(item_id))
+        return "".join(parts)
+
+    @staticmethod
+    def _wall_angle(wall: Dict[str, Any]) -> float:
         (sx, sy), (ex, ey) = wall["start"], wall["end"]
         angle = math.degrees(math.atan2(ey - sy, ex - sx))
         if angle > 90 or angle <= -90:
             angle -= 180 if angle > 0 else -180
+        return angle
+
+    def _wall_label(self, wall: Dict[str, Any]) -> str:
+        # wall name/id in the middle of the footprint, along the wall and kept upright
+        footprint = wall.get("footprint") or []
+        label = self._label_tspans(wall.get("name") or "", wall.get("id") or "")
+        if not footprint or not label:
+            return ""
+        center_x = self.to_x(sum(p[0] for p in footprint) / len(footprint))
+        center_y = self.to_y(sum(p[1] for p in footprint) / len(footprint))
+        angle = self._wall_angle(wall)
         return ('<text class="walllabel" x="%.1f" y="%.1f" text-anchor="middle" dominant-baseline="central" '
                 'font-size="11" fill="#1C69D4" stroke="#fff" stroke-width="3" paint-order="stroke" '
                 'pointer-events="none" transform="rotate(%.1f %.1f %.1f)">%s</text>'
-                % (center_x, center_y, angle, center_x, center_y, HtmlTools.escape(wall["name"])))
+                % (center_x, center_y, angle, center_x, center_y, label))
+
+    def _opening_labels(self, wall: Dict[str, Any]) -> str:
+        # opening name/id centred on the opening, along the wall and kept upright
+        openings = wall.get("openings") or []
+        if not openings:
+            return ""
+        frame = PlanGeometry(wall)
+        angle = self._wall_angle(wall)
+        parts = []
+        for opening in openings:
+            rough = opening.get("rough") or {}
+            if "u0" not in rough or "u1" not in rough:
+                continue
+            label = self._label_tspans(opening.get("name") or opening.get("component") or "",
+                                       opening.get("id") or "")
+            if not label:
+                continue
+            px, py = frame.point((rough["u0"] + rough["u1"]) / 2, frame.thickness / 2)
+            cx, cy = self.to_x(px), self.to_y(py)
+            parts.append('<text class="openinglabel" x="%.1f" y="%.1f" text-anchor="middle" '
+                         'dominant-baseline="central" font-size="10" fill="#00695C" stroke="#fff" '
+                         'stroke-width="3" paint-order="stroke" pointer-events="none" '
+                         'transform="rotate(%.1f %.1f %.1f)">%s</text>'
+                         % (cx, cy, angle, cx, cy, label))
+        return "".join(parts)

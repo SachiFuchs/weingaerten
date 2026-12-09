@@ -16,7 +16,7 @@
       "raw": "Gewicht: 1,89 kg"
     },
     "height": {
-      "value": 3.0,
+      "value": 3,
       "unit": "m",
       "source": "shop:https://www.obi.de/p/1410893",
       "raw": "Höhe: 3,00 m"
@@ -32,12 +32,17 @@
       "unit": "m",
       "source": "shop:https://www.obi.de/p/1410893",
       "raw": "Tiefe: 2,8 cm"
+    },
+    "suitable_for": {
+      "value": [
+        "Dachstuhl",
+        "Fachwerk"
+      ],
+      "unit": null,
+      "source": "manual:katalog"
     }
   },
   "product": {
-    "manufacturer": "company:rettenmeier-holzindustrie-ramstein",
-    "model": "Konstruktionsholz Douglasie Natur 2,8 cm x 4,5 cm x 300 cm",
-    "article_no": "1410893",
     "ean": "4000868800299",
     "url": "https://www.obi.de/p/1410893",
     "details": {
@@ -60,6 +65,9 @@
         }
       ]
     },
+    "manufacturer": "company:rettenmeier-holzindustrie-ramstein",
+    "model": "Konstruktionsholz Douglasie Natur 2,8 cm x 4,5 cm x 300 cm",
+    "article_no": "1410893",
     "offers": [
       {
         "supplier": "company:obi",
@@ -80,5 +88,6 @@
     "4000868800299_1.webp",
     "4000868800299_2.webp",
     "4000868800299_3.webp"
-  ]
+  ],
+  "load_bearing": true
 }

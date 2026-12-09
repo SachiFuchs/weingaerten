@@ -92,6 +92,13 @@
       "unit": null,
       "source": "shop:https://www.hornbach.de/p/konsta-konstruktionsvollholz-3000-x-100-x-60-mm-fichte-nsi-nicht-sichtbarer-einbau/8099459/",
       "raw": "EAN: 2007003147556, 4007622012615, 4049868900271, 4250821000642, 4260031143343"
+    },
+    "suitable_for": {
+      "value": [
+        "Fachwerk"
+      ],
+      "unit": null,
+      "source": "manual:katalog"
     }
   },
   "product": {
@@ -194,5 +201,11 @@
     "hornbach-8099459_1.jpg",
     "hornbach-8099459_2.jpg",
     "hornbach-8099459_3.jpg"
-  ]
+  ],
+  "timber_stock": {
+    "width": 0.06,
+    "height": 0.1,
+    "length": 3.0
+  },
+  "load_bearing": true
 }

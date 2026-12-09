@@ -1,11 +1,12 @@
 """Evaluates a wall's stored timber_frame_draft into a validated preview with 2D cells and 3D solids."""
 import logging
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 from ..geometry.polygon import Polygon
 from ..geometry.timber_frame import AREA_EPS, TimberFrame
-from ..geometry.timber_frame_joints import TimberFrameJoints
+from ..geometry.timber_frame_joints import TimberFrameJoints, VALID_CONNECTORS
 from ..geometry.vector2d import Point, Vector2D
+from .timber_frame_edges import TimberFrameEdges
 from .timber_frame_solids import TimberFrameSolids
 from .wall_data import WallData
 
@@ -23,7 +24,8 @@ class TimberFrameDraft:
         """
         self._elements = model.get("elements") or {}
 
-    def evaluate(self, wall: WallData, z0: float) -> Optional[Dict[str, Any]]:
+    def evaluate(self, wall: WallData, z0: float,
+                 storey_walls: Optional[Sequence[WallData]] = None) -> Optional[Dict[str, Any]]:
         """Evaluate `wall.timber_frame_draft` and return the preview dict, or None if no draft exists."""
         draft = wall.timber_frame_draft
         if not isinstance(draft, dict):
@@ -39,56 +41,70 @@ class TimberFrameDraft:
         default_mat = draft.get("default_material")
         if not isinstance(default_mat, str) or default_mat not in self._elements:
             issues.append("Standard-Gefachmaterial unbekannt: %r" % (default_mat,))
+        connectors = self._parse_connectors(draft.get("connectors"), issues)
 
         u_min, u_max = self._core_u_range(wall)
-        wall_parts = TimberFrame.split_wall_convex(u_min, u_max, wall.profile(u_min, u_max))
+        profile = wall.profile(u_min, u_max)
+        wall_parts = TimberFrame.split_wall_convex(u_min, u_max, profile)
         opening_rects = self._opening_rects(wall)
-        beams = self._parse_beams(draft.get("beams") or [], layer_thickness, wall_parts, opening_rects, issues)
-        analysis = TimberFrameJoints.analyze(beams)
+        corner_rects = TimberFrameEdges.corner_join_rects(wall, storey_walls, u_min, u_max)
+        beams = self._parse_beams(draft.get("beams") or [], layer_thickness, issues)
+        analysis = TimberFrameJoints.analyze(beams, connectors)
         issues.extend(analysis["issues"])
         beams = analysis["beams"]
+        beam_errors = self._check_beam_bounds(beams, wall_parts, opening_rects, corner_rects, issues)
+        edges = TimberFrameEdges.wall_edges(u_min, u_max, profile, corner_rects)
+        edge_joints = TimberFrameEdges.detect_edge_connections(beams, edges, connectors)
+        all_joints = list(analysis["joints"]) + edge_joints
+        markers = TimberFrameEdges.build_markers(
+            beams, analysis["joints"], analysis["half_laps"], analysis["invalid_points"], edge_joints, beam_errors)
         cells = self._build_cells(wall_parts, opening_rects, beams, draft.get("infill") or [], default_mat, issues)
 
-        visible_first = bool(draft.get("visible_first"))
-        visible_last = bool(draft.get("visible_last"))
+        visible_first, visible_last = bool(draft.get("visible_first")), bool(draft.get("visible_last"))
         valid = len(issues) == 0
         solids = (TimberFrameSolids.build(wall, z0, layer_idx, visible_first, visible_last,
-                                          beams, analysis["half_laps"], cells)
+                                          beams, analysis["half_laps"], cells, analysis["joints"])
                   if valid else {"solid_parts": [], "material_volumes": {},
                                  "material_areas": {"first": {}, "last": {}}, "replaced_layers": []})
         return {
-            "valid": valid,
-            "layer": layer_idx,
-            "layer_offset": layer_offset,
-            "layer_thickness": layer_thickness,
-            "visible_first": visible_first,
-            "visible_last": visible_last,
-            "beams": [self._beam_summary(b) for b in beams],
-            "joints": analysis["joints"],
-            "half_laps": [{"beams": h["beams"], "angle": h["angle"], "point": h["point"],
-                           "polygon": [[p[0], p[1]] for p in h["polygon"]]} for h in analysis["half_laps"]],
-            "cells": [{"id": c["id"], "material": c["material"], "area": c["area"],
-                       "center": list(c["center"]),
+            "valid": valid, "layer": layer_idx, "layer_offset": layer_offset, "layer_thickness": layer_thickness,
+            "visible_first": visible_first, "visible_last": visible_last,
+            "beams": [self._beam_summary(b) for b in beams], "joints": all_joints,
+            "half_laps": [{"id": h["id"], "beams": h["beams"], "connector": h["connector"], "angle": h["angle"],
+                           "point": h["point"], "polygon": [[p[0], p[1]] for p in h["polygon"]]} for h in analysis["half_laps"]],
+            "markers": markers,
+            "cells": [{"id": c["id"], "material": c["material"], "area": c["area"], "center": list(c["center"]),
                        "polygons": [[[p[0], p[1]] for p in poly] for poly in c["pieces"]]} for c in cells],
-            "issues": issues,
-            "solid_parts": solids["solid_parts"],
-            "material_volumes": solids["material_volumes"],
-            "material_areas": solids["material_areas"],
-            "replaced_layers": solids["replaced_layers"],
+            "issues": issues, "solid_parts": solids["solid_parts"], "material_volumes": solids["material_volumes"],
+            "material_areas": solids["material_areas"], "replaced_layers": solids["replaced_layers"],
         }
 
     @staticmethod
     def _error_preview(draft: Dict[str, Any], issues: List[str]) -> Dict[str, Any]:
         return {"valid": False, "layer": draft.get("layer"), "layer_offset": 0.0, "layer_thickness": 0.0,
                 "visible_first": bool(draft.get("visible_first")), "visible_last": bool(draft.get("visible_last")),
-                "beams": [], "joints": [], "half_laps": [], "cells": [], "issues": issues,
+                "beams": [], "joints": [], "half_laps": [], "markers": [], "cells": [], "issues": issues,
                 "solid_parts": [], "material_volumes": {}, "material_areas": {"first": {}, "last": {}},
                 "replaced_layers": []}
 
     @staticmethod
+    def _parse_connectors(raw: Any, issues: List[str]) -> Dict[str, str]:
+        if raw is None:
+            return {}
+        if not isinstance(raw, dict):
+            issues.append("Verbindungstypen (connectors) müssen ein Objekt sein")
+            return {}
+        out: Dict[str, str] = {}
+        for key, val in raw.items():
+            if not isinstance(key, str) or val not in VALID_CONNECTORS:
+                issues.append("Ungültiger Verbindungstyp für %r: %r" % (key, val))
+                continue
+            out[key] = val
+        return out
+
+    @staticmethod
     def _core_u_range(wall: WallData) -> Tuple[float, float]:
-        r0 = wall.u_ranges[0.0]
-        r1 = wall.u_ranges[wall.thickness]
+        r0, r1 = wall.u_ranges[0.0], wall.u_ranges[wall.thickness]
         return (min(r0[0], r0[1], r1[0], r1[1]), max(r0[0], r0[1], r1[0], r1[1]))
 
     @staticmethod
@@ -101,7 +117,6 @@ class TimberFrameDraft:
         return rects
 
     def _parse_beams(self, raw_beams: List[Any], layer_thickness: float,
-                     wall_parts: List[List[Point]], opening_rects: List[Tuple[str, List[Point]]],
                      issues: List[str]) -> List[Dict[str, Any]]:
         beams: List[Dict[str, Any]] = []
         seen_ids = set()
@@ -113,13 +128,12 @@ class TimberFrameDraft:
                 issues.append("Balken-ID fehlt oder doppelt: %r" % (bid,))
                 continue
             seen_ids.add(bid)
-            beam = self._validate_beam(raw, bid, layer_thickness, wall_parts, opening_rects, issues)
+            beam = self._validate_beam(raw, bid, layer_thickness, issues)
             if beam is not None:
                 beams.append(beam)
         return beams
 
     def _validate_beam(self, raw: Dict[str, Any], bid: str, layer_thickness: float,
-                       wall_parts: List[List[Point]], opening_rects: List[Tuple[str, List[Point]]],
                        issues: List[str]) -> Optional[Dict[str, Any]]:
         mat_ref = raw.get("material")
         mat = self._elements.get(mat_ref) if isinstance(mat_ref, str) else None
@@ -152,16 +166,35 @@ class TimberFrameDraft:
         if not poly:
             issues.append("Balken %s hat ungültige Geometrie" % bid)
             return None
-        clipped = TimberFrame.clip_to_parts(poly, wall_parts)
-        inside_area = sum(TimberFrame.area(p) for p in clipped)
-        if TimberFrame.area(poly) - inside_area > 1e-4:
-            issues.append("Balken %s ragt über Wand oder Dachprofil hinaus" % bid)
-        for oid, op_poly in opening_rects:
-            if TimberFrame.area(Polygon.clip(poly, op_poly)) > 1e-4:
-                issues.append("Balken %s kollidiert mit Öffnung %s" % (bid, oid))
         return {"id": bid, "material": mat_ref, "start": start, "end": end, "length": length,
                 "dir": (delta[0] / length, delta[1] / length), "width": width, "depth": depth,
                 "rotated": rotated, "start_cut": start_cut, "end_cut": end_cut, "poly": poly}
+
+    @staticmethod
+    def _check_beam_bounds(beams: Sequence[Dict[str, Any]], wall_parts: Sequence[List[Point]],
+                           opening_rects: Sequence[Tuple[str, List[Point]]],
+                           corner_rects: Sequence[Tuple[str, List[Point], Tuple[float, float, float, float]]],
+                           issues: List[str]) -> Dict[str, List[str]]:
+        beam_errors: Dict[str, List[str]] = {}
+        for beam in beams:
+            bid, poly = beam["id"], beam["poly"]
+            clipped = TimberFrame.clip_to_parts(poly, wall_parts)
+            inside_area = sum(TimberFrame.area(p) for p in clipped)
+            if TimberFrame.area(poly) - inside_area > 1e-4:
+                msg = "Balken %s ragt über Wand oder Dachprofil hinaus" % bid
+                issues.append(msg)
+                beam_errors.setdefault(bid, []).append(msg)
+            for oid, op_poly in opening_rects:
+                if TimberFrame.area(Polygon.clip(poly, op_poly)) > 1e-4:
+                    msg = "Balken %s kollidiert mit Öffnung %s" % (bid, oid)
+                    issues.append(msg)
+                    beam_errors.setdefault(bid, []).append(msg)
+            for cname, cpoly, _ in corner_rects:
+                if TimberFrame.area(Polygon.clip(poly, cpoly)) > 1e-4:
+                    msg = "Balken %s liegt im Eck-/Anschlussbereich von %s" % (bid, cname)
+                    issues.append(msg)
+                    beam_errors.setdefault(bid, []).append(msg)
+        return beam_errors
 
     @staticmethod
     def _check_cut(bid: str, label: str, cut: Any, issues: List[str]) -> None:

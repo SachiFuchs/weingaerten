@@ -1,7 +1,10 @@
 {
   "id": "exterior-wall-ew1",
   "name": "Außenwand Hohlraumziegel 30 cm, verputzt",
-  "ifc": { "entity": "IfcWall", "predefined_type": "STANDARD" },
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
   "category": "exterior_wall",
   "din276": "330",
   "description": "Hohlraumziegel 30 cm, außen und innen verputzt und weiß gestrichen",
@@ -17,7 +20,8 @@
     },
     {
       "material": "material:hollow-brick",
-      "thickness": 0.3
+      "thickness": 0.3,
+      "load_bearing": true
     },
     {
       "material": "material:interior-plaster",

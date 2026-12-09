@@ -17,7 +17,7 @@ CATALOG_FOLDERS = {"materials": "material", "assemblies": "assembly",
                    "documents": "document"}
 TYPE_ORDER = ["material", "assembly", "class", "component", "company", "document"]
 
-LAYER_ORDER_BY_CATEGORY = {"exterior_wall": "outside_in", "interior_wall": "left_right", "base_slab": "top_down",
+LAYER_ORDER_BY_CATEGORY = {"exterior_wall": "outside_in", "interior_wall": "left_right", "timber_frame": "outside_in", "base_slab": "top_down",
                            "slab": "top_down", "roof": "top_down", "plinth": "top_down", "interior_lining": "wall_out",
                            "covering": "wall_out"}
 

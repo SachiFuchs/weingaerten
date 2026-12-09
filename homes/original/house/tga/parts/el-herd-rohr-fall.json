@@ -3,10 +3,10 @@
   "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 5.06,
+  "u": 2.83,
   "z": 0.54,
   "depth": 0.217,
   "rot": {

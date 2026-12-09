@@ -37,7 +37,15 @@ class WallJoints:
                 tee = self._tee_wall(wall, walls, point)
                 if tee is not None:
                     wall.tees[at_end] = tee
-                elif ("end" if at_end else "start") not in (wall.source.get("free_ends") or []):
+        self._resolve_mutual_tees(walls)
+        for wall in walls:
+            for at_end in (False, True):
+                if wall.neighbours[at_end] is not None or wall.tees[at_end] is not None:
+                    continue
+                point = wall.end if at_end else wall.start
+                if (not self._has_collinear_neighbour(wall, walls, point)
+                        and not self._has_attached_tee(wall, walls, at_end)
+                        and ("end" if at_end else "start") not in (wall.source.get("free_ends") or [])):
                     self._issues.warning(wall.where, "offenes Wandende bei [%g, %g]" % (point[0], point[1]))
 
     @staticmethod
@@ -50,21 +58,62 @@ class WallJoints:
                 return other
         return None
 
+    @classmethod
+    def _has_collinear_neighbour(cls, wall: WallData, walls: List[WallData], point: Point) -> bool:
+        return any(
+            other is not wall
+            and other.is_free_end_of(point) is not None
+            and not cls._crosses(wall, other)
+            for other in walls
+        )
+
     def _tee_wall(self, wall: WallData, walls: List[WallData], point: Point) -> Optional[WallData]:
-        # the end point lies inside the band of another, crossing wall, or inside the corner block of
-        # that wall with its corner neighbour (both bands meet there, beyond the wall's own end)
+        # check the centre of the wall's end face along `other` so a wall whose outer face merely grazes
+        # another wall's end (without overlapping its band) is not falsely trimmed as a mutual T-joint
+        mid = Vector2D.add(point, Vector2D.scale(wall.normal, wall.thickness / 2.0 - wall.shift))
         for other in walls:
             if other is wall or not self._crosses(wall, other):
                 continue
-            along = Vector2D.dot(Vector2D.sub(point, other.start), other.direction)
             if not self._inside_depth(other, point):
                 continue
+            along = Vector2D.dot(Vector2D.sub(mid, other.start), other.direction)
             if -TOLERANCE <= along <= other.length + TOLERANCE:
                 return other
             neighbour = other.neighbours[along > other.length]
-            if neighbour is not None and self._inside_depth(neighbour, point):
+            if neighbour is not None and self._inside_depth(neighbour, mid):
                 return other
         return None
+
+    @staticmethod
+    def _resolve_mutual_tees(walls: List[WallData]) -> None:
+        # if two walls mutually T-join each other, both would trim back and leave a hole at the corner;
+        # let the higher-priority wall (exterior over interior, else thicker, else earlier) run through
+        for idx, wall in enumerate(walls):
+            for at_end in (False, True):
+                other = wall.tees[at_end]
+                if other is None:
+                    continue
+                other_end = next((e for e in (False, True) if other.tees[e] is wall), None)
+                if other_end is None:
+                    continue
+                wall_prio = (wall.is_exterior, wall.thickness, -idx)
+                other_prio = (other.is_exterior, other.thickness, -walls.index(other))
+                if wall_prio >= other_prio:
+                    wall.tees[at_end] = None
+                else:
+                    other.tees[other_end] = None
+
+    @staticmethod
+    def _has_attached_tee(wall: WallData, walls: List[WallData], at_end: bool) -> bool:
+        end_u = wall.length if at_end else 0.0
+        for other in walls:
+            for other_end in (False, True):
+                if other.tees[other_end] is wall:
+                    pt = other.end if other_end else other.start
+                    u = Vector2D.dot(Vector2D.sub(pt, wall.start), wall.direction)
+                    if abs(u - end_u) <= wall.thickness + TOLERANCE:
+                        return True
+        return False
 
     @staticmethod
     def _inside_depth(wall: WallData, point: Point) -> bool:

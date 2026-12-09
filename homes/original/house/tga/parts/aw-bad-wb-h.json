@@ -3,10 +3,10 @@
   "component": "tga-component:ht-pipe-50",
   "storey": "ground",
   "host": {
-    "wall": "iw-alt-nord-ost",
+    "wall": "iw-alt-nord-west",
     "face": "left"
   },
-  "u": 0.6062,
+  "u": 3.6912,
   "z": 0.1,
   "depth": 0.1,
   "length": 1.6264,

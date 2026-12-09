@@ -526,7 +526,14 @@ Die folgenden Unterseiten beschreiben die JSON-Struktur je Ordner `catalog\<ordn
 
 ### reference – Referenzlisten
 
-`catalog\reference\din276.json`, Schema `din276.schema.json`: **`id`** = `din276`, **`name`**, `description`, **`groups[]`** `{code (100–899), name, parent?, trade?}`. Liefert Namen der Kostengruppen und das Gewerk der KG 4xx.
+- `catalog\reference\din276.json`, Schema `din276.schema.json`: **`id`** = `din276`, **`name`**, `description`, **`groups[]`** `{code (100–899), name, parent?, trade?}`. Liefert Namen der Kostengruppen und das Gewerk der KG 4xx.
+- `catalog\reference\property-keys.json`: Schlüsselregister für freie Produktmerkmale (`properties` an Materialien, Bauteilen und TGA-Komponenten), geprüft durch `PropertyValidator` (`number`, `text`, `bool`, `tags` inkl. optionaler `options`-Liste für Eignungs-/Suitability-Tags und Einheitenprüfung).
+
+### Multi-Home, Fotos und 3D-Standorte
+
+- **Multi-Home (`homes/<id>/`):** Jedes Home besitzt eine eigene `catalog/`- und `house/`-Struktur inkl. `house/instance.json` (`display_name`). `HomeLock` sichert per OS-Dateisperre, dass kein Home parallel auf mehreren Ports läuft; `HomeManager` und `HomeScaffolder` steuern Wechsel, Klonen, Neuanlage und Löschen über `/homes` und `/api/homes/*`.
+- **Hausfotos (`<home>/house/photos/photos.json`):** `HousePhotoStore`, `HousePhotoFs`, `HousePhotoExif`, `HousePhotoValidator` und `HousePhotoSender` verwalten reale Bau- und Renovierungsfotos inkl. EXIF-Auslesung, Thumbnail-Cache, Duplikatprüfung und 3D-Kameraperspektiven (`/fotos`, `/api/photos/*`, `/house-photo/<id>[/thumb]`).
+- **3D-Standorte (`<home>/house/viewpoints.json`):** `ViewpointStore` speichert benannte Kamerastandorte (`pos`, `focus`, `zoom`) und die Standardansicht je Home (`/api/viewpoints/*`).
 
 ### Import-Ordner (nicht Teil des Modells)
 
@@ -551,6 +558,14 @@ Regeln für Ausnahmen:
 - Eine neue Ausnahme braucht eine Zeile in der Exception list **und** einen eigenen Spezifikationsabschnitt; ohne Zeile kein Code.
 - **Fremdcode** (three.js, Pygments) wird nicht erzeugt, sondern einmal bezogen, auf eine Version festgelegt und per SHA-256 geprüft (Abschnitt *Library specification*). Er wird nie geändert und zur Laufzeit nur aus dem Projekt geladen.
 - Ausnahmen werden vom Benutzer freigegeben („approved by the user“ in den *Hard rules*).
+
+### Externe Pflicht-Artefakte außerhalb von `weingaerten-*.md`
+
+Für eine vollständige Generierung, Verifikation und den produktiven Betrieb werden neben den fünf `weingaerten-*.md`-Dateien zwingend folgende Projektartefakte benötigt:
+- **Daten & Schemas:** `homes/<id>/catalog/` (inkl. `catalog/schema/*.json` und `catalog/reference/*.json`) sowie `homes/<id>/house/`.
+- **Quality-Gate, Tests & Hilfsskripte:** `scripts/verify_generation.py`, `scripts/check_*.py`, `scripts/smoke_*.py`, `scripts/golden_master/`, `scripts/vendor_pygments.py`, `scripts/manage_service.py`, `start.cmd` und `tests/`.
+- **Externe Bibliotheken (hash-geprüft):** `three.js r160` (`three.module.js`, `OrbitControls.js`) und `Pygments 2.20.0`.
+- **Arbeitsregeln & Skills:** `skills/clean-code.instructions.md` sowie `.agents/skills/`.
 
 ## Sicherheit
 

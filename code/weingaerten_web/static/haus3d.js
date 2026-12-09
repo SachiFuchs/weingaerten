@@ -356,6 +356,7 @@ transp.checked=localStorage.getItem('weingaerten.transp')==='1';
 const stuhl=document.getElementById('dachstuhl3d');
 const dach=document.getElementById('dach3d');
 const heiz=document.getElementById('heizung3d');if(heiz)heiz.checked=localStorage.getItem('weingaerten.heizung')!=='0';
+const partTrade=p=>(p.trade==='heating'&&(p.shape==='panel'||p.system_type==='Wandheizung'))?'wall_heating':p.trade;
 const heizOn=()=>!!(heiz&&heiz.checked);const abw=document.getElementById('abwasser3d');if(abw)abw.checked=localStorage.getItem('weingaerten.abwasser')!=='0';const zuw=document.getElementById('zuwasser3d');if(zuw)zuw.checked=localStorage.getItem('weingaerten.zuwasser')!=='0';const elk=document.getElementById('elektrik3d');if(elk)elk.checked=localStorage.getItem('weingaerten.elektrik')!=='0';const whz=document.getElementById('wandheizung3d');if(whz)whz.checked=localStorage.getItem('weingaerten.wandheizung')!=='0';
 const daemm=document.getElementById('daemmung3d');
 const belag=document.getElementById('belag3d');
@@ -460,7 +461,8 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hoveredMat=
   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'lining',p};wallGroup.add(m);pick.push(m);
   if(p.layer===p._lin.layers.length-1)wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
- buildFloors(op);buildHeating();if(heizOn())Parts3d.build(THREE,wallGroup,pick,H.installation,'heating');if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water')}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply')}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical')}if(whz&&whz.checked)WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);
+ const pOpts={transparent:op,shown,tradeOf:partTrade};
+ buildFloors(op);buildHeating();if(heizOn())Parts3d.build(THREE,wallGroup,pick,H.installation,'heating',pOpts);if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water',pOpts)}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply',pOpts)}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical',pOpts)}if(whz&&whz.checked){WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);Parts3d.build(THREE,wallGroup,pick,H.installation,'wall_heating',pOpts)}
  Railing3d.build(THREE,wallGroup,pick,ALL,prism,shown,{col,mname,transparent:op});
  Room3d.build(THREE,wallGroup,pick,H,prism,shown,{col,rough,texOf,transparent:op,coverings:!!(belag&&belag.checked)});
  Photos3d.build(THREE,wallGroup,pick,housePhotos,activePhotoId,!!(photoMarker&&photoMarker.checked));
@@ -739,7 +741,7 @@ function ensureVisibleForWhere(where){
   const pid=where.slice(9).split('.')[0];
   const part=((H.installation&&H.installation.parts)||[]).find(p=>p.id===pid);
   if(part){if(part.storey)enable(storeyBox(part.storey),'weingaerten.geschoss.'+part.storey);
-   const tb=tradeBox[part.trade];if(tb)enable(tb[0],tb[1])}}
+   const tb=tradeBox[partTrade(part)];if(tb)enable(tb[0],tb[1])}}
  else if(where.startsWith('tga-run:')||where.startsWith('tga-terminal:')){
   const isRun=where.startsWith('tga-run:'),id=where.slice(isRun?8:13).split('.')[0];
   const key=isRun?'runs':'terminals';

@@ -3,10 +3,10 @@
   "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-5-polig",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 9.5,
+  "u": 7.27,
   "z": 2.525,
   "depth": 0.035,
   "connections": {

@@ -3,10 +3,10 @@
   "component": "tga-component:ht-bend-50-45",
   "storey": "ground",
   "host": {
-    "wall": "iw-alt-nord-ost",
+    "wall": "iw-alt-nord-west",
     "face": "left"
   },
-  "u": 2.2626,
+  "u": 5.3476,
   "z": 0.1,
   "depth": 0.1,
   "rot": {

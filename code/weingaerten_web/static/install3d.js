@@ -48,7 +48,7 @@ if(box){
   (tfParts||[]).forEach(tp=>{const m=(materials||{})[tp.material]||{},c=((m.appearance||{}).color)||'#c8a068';
    const mesh=timberMesh(tp,c,tfCon?0.9:0.75);if(!mesh)return;content.add(mesh);
    content.add(new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry),new THREE.LineBasicMaterial({color:'#4E342E',transparent:true,opacity:0.45})))});
-  const pick=[];Parts3d.build(THREE,content,pick,{parts});
+  const pick=[];Parts3d.build(THREE,content,pick,{parts},null,{transparent:true});
   if(window.TgaWall){const tga=TgaWall.near3d(w);
    if(window.Waste3d&&tga.waste_water)Waste3d.build(THREE,content,pick,tga.waste_water);
    if(window.Water3d&&tga.water_supply)Water3d.build(THREE,content,pick,tga.water_supply);

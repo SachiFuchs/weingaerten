@@ -49,14 +49,15 @@ function problems(w,o){const out=[];const r=rough(o),[a,b]=allowed(w);const p=co
  opsOf(w).forEach(x=>{if(x.id===o.id)return;const q=rough(x);const ov=Math.max(0,Math.min(r.u1,q.u1)-Math.max(r.u0,q.u0))*Math.max(0,Math.min(r.zt,q.zt)-Math.max(r.zb,q.zb));if(ov>1e-4)out.push('Überlappt mit '+x.id)});
  return out}
 let S=100,PADL=40,PADT=30;
-// zoom of the wall view, only in the edit modes (openings or installation): 1 = fitted to the width
-const ZOOMS=[1,1.5,2,3,4,6,8];let ZOOM=1;
+// zoom and pan of the wall view: 1 = fitted to the width
+const ZF=1.15,ZMIN=0.2,ZMAX=20;let ZOOM=1;
 const zwrap=h('div',{id:'wzoomwrap',style:'overflow:auto;max-height:80vh'});svg.parentNode.insertBefore(zwrap,svg);zwrap.appendChild(svg);
 const zlab=h('span',{class:'note',style:'min-width:3.5em;display:inline-block;text-align:center'});
-const zbar=h('div',{id:'wzoombar',style:'display:none;gap:.4rem;align-items:center;margin:.3rem 0'},
- h('button',{class:'btn2',text:'−',title:'verkleinern (Strg+Mausrad)',onclick:()=>zoomStep(-1)}),zlab,
- h('button',{class:'btn2',text:'+',title:'vergrößern (Strg+Mausrad)',onclick:()=>zoomStep(1)}),
- h('button',{class:'btn2',text:'Einpassen',onclick:()=>setZoom(1)}),h('span',{class:'note',text:'Zoom: Strg+Mausrad um den Mauszeiger'}));
+const zbar=h('div',{id:'wzoombar',style:'display:flex;gap:.4rem;align-items:center;margin:.3rem 0;flex-wrap:wrap'},
+ h('button',{class:'btn2',text:'−',title:'verkleinern (Mausrad)',onclick:()=>zoomStep(-1)}),zlab,
+ h('button',{class:'btn2',text:'+',title:'vergrößern (Mausrad)',onclick:()=>zoomStep(1)}),
+ h('button',{class:'btn2',text:'Einpassen',title:'Einpassen (Doppelklick rechts)',onclick:()=>fit()}),
+ h('span',{class:'note',text:'Zoom: Mausrad drehen oder gedrückt ziehen · Verschieben: Rechts-Ziehen · Einpassen: Doppelklick rechts'}));
 zwrap.parentNode.insertBefore(zbar,zwrap);
 // arrows around the view: neighbour walls on the shown face (left / right as seen; one arrow each), ceiling above
 // (not implemented yet), the room in front of the face below (only faces that bound a room, i.e. inside views)
@@ -73,16 +74,42 @@ function drawNav(w){navTop.textContent='';navBot.textContent='';const [fa,fb]=fa
  const side=w.faces[view==='outside'?'outside':'inside']?view:'left',rooms=(ST.rooms||[]).filter(r=>(r.faces||[]).some(f=>f.wall===w.id&&f.side===side));
  navTop.append(h('span',{},[...L].map(([id,n])=>navBtn('◀ '+n,'zur angrenzenden Wand '+n,()=>jumpWall(id)))),navBtn('▲ Decke','Decke – noch nicht implementiert',null),
   h('span',{},[...R].map(([id,n])=>navBtn(n+' ▶','zur angrenzenden Wand '+n,()=>jumpWall(id)))));
- rooms.forEach(r=>navBot.appendChild(navBtn('▼ '+((r.number?r.number+' ':'')+r.name),'Raum auf der Seite Räume öffnen',()=>PlanNav.go('/raeume?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(r.id),'Wände: '+(w.name||w.id)))))}
-const zoomable=()=>editing||!!(window.InstallUI&&InstallUI.on())||!!(window.TimberFrameUI&&TimberFrameUI.on());
+ rooms.forEach(r=>navBot.appendChild(navBtn('▼ '+((r.number?r.number+' ':'')+r.name),'Raum auf der Seite Räume öffnen',()=>PlanNav.go('/raeume?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(r.id),'Wände: '+(w.name||w.id)))));
+ const grBtn=h('button',{class:'btn2',id:'wedit',type:'button',style:'margin-left:auto',text:'In Grundriss wechseln',onclick:()=>PlanNav.go('/grundriss?storey='+encodeURIComponent(ST.id)+'#edit','Wände: '+(w.name||w.id))});
+ navBot.appendChild(grBtn)}
 // keeps the point under (cx, cy) of the scroll box in place
-function setZoom(z,cx,cy){z=Math.max(1,Math.min(8,z));if(z===ZOOM)return;const r=zwrap.getBoundingClientRect();
- const px=cx==null?zwrap.clientWidth/2:cx-r.left,py=cy==null?zwrap.clientHeight/2:cy-r.top;
+function setZoom(z,cx,cy){z=Math.max(ZMIN,Math.min(ZMAX,z));if(Math.abs(z-1)<0.005)z=1;if(z===ZOOM)return;const r=zwrap.getBoundingClientRect();
+ const px=cx==null?zwrap.clientWidth/2:cx-r.left-zwrap.clientLeft,py=cy==null?zwrap.clientHeight/2:cy-r.top-zwrap.clientTop;
  const fx=(zwrap.scrollLeft+px)/Math.max(1,zwrap.scrollWidth),fy=(zwrap.scrollTop+py)/Math.max(1,zwrap.scrollHeight);
  ZOOM=z;draw();zwrap.scrollLeft=fx*zwrap.scrollWidth-px;zwrap.scrollTop=fy*zwrap.scrollHeight-py}
-function zoomStep(d,cx,cy){const z=d>0?ZOOMS.find(x=>x>ZOOM+1e-9):ZOOMS.slice().reverse().find(x=>x<ZOOM-1e-9);if(z)setZoom(z,cx,cy)}
-zwrap.addEventListener('wheel',ev=>{if(!ev.ctrlKey||!zoomable())return;ev.preventDefault();zoomStep(ev.deltaY<0?1:-1,ev.clientX,ev.clientY)},{passive:false});
-function zoomUI(){const on=zoomable();if(!on&&ZOOM!==1){ZOOM=1}zbar.style.display=on?'flex':'none';zlab.textContent=Math.round(ZOOM*100)+' %'}
+function zoomStep(d,cx,cy){setZoom(ZOOM*(d>0?ZF:1/ZF),cx,cy)}
+function fit(){const changed=ZOOM!==1;ZOOM=1;if(changed)draw();else zoomUI();zwrap.scrollLeft=0;zwrap.scrollTop=0}
+zwrap.addEventListener('wheel',ev=>{ev.preventDefault();setZoom(ZOOM*(ev.deltaY<0?ZF:1/ZF),ev.clientX,ev.clientY)},{passive:false});
+zwrap.addEventListener('mousedown',ev=>{if(ev.button===1)ev.preventDefault()});
+let pan=null,wzoom=null,lastRC={t:0,x:0,y:0},suppressCtx=false;
+zwrap.addEventListener('pointerdown',ev=>{
+ if(ev.button===1){ev.preventDefault();ev.stopPropagation();hideTip();wzoom={id:ev.pointerId,x:ev.clientX,y:ev.clientY,z0:ZOOM};zwrap.style.cursor='ns-resize';try{zwrap.setPointerCapture(ev.pointerId)}catch(e){}return}
+ if(ev.button===2){ev.preventDefault();ev.stopPropagation();hideTip();pan={id:ev.pointerId,x:ev.clientX,y:ev.clientY,sl:zwrap.scrollLeft,st:zwrap.scrollTop,moved:false}}
+},true);
+zwrap.addEventListener('pointermove',ev=>{
+ if(wzoom){ev.preventDefault();ev.stopPropagation();setZoom(wzoom.z0*Math.exp(-(ev.clientY-wzoom.y)*0.008),wzoom.x,wzoom.y);return}
+ if(pan){ev.stopPropagation();const dx=ev.clientX-pan.x,dy=ev.clientY-pan.y;
+  if(!pan.moved&&Math.hypot(dx,dy)>3){pan.moved=true;zwrap.style.cursor='grabbing';try{zwrap.setPointerCapture(pan.id)}catch(e){}}
+  if(pan.moved){zwrap.scrollLeft=pan.sl-dx;zwrap.scrollTop=pan.st-dy}}
+},true);
+function endNav(ev){
+ if(wzoom&&(ev.button===1||ev.type==='pointercancel')){wzoom=null;zwrap.style.cursor='';ev.stopPropagation();try{zwrap.releasePointerCapture(ev.pointerId)}catch(e){}return}
+ if(pan&&(ev.button===2||ev.type==='pointercancel')){const moved=pan.moved;pan=null;zwrap.style.cursor='';ev.stopPropagation();try{zwrap.releasePointerCapture(ev.pointerId)}catch(e){}
+  if(moved){suppressCtx=true;setTimeout(()=>{suppressCtx=false},50)}
+  else if(ev.type==='pointerup'){const now=performance.now();
+   if(now-lastRC.t<400&&Math.hypot(ev.clientX-lastRC.x,ev.clientY-lastRC.y)<8){lastRC.t=0;suppressCtx=true;setTimeout(()=>{suppressCtx=false},50);fit()}
+   else lastRC={t:now,x:ev.clientX,y:ev.clientY}}}
+}
+zwrap.addEventListener('pointerup',endNav,true);
+zwrap.addEventListener('pointercancel',endNav,true);
+zwrap.addEventListener('contextmenu',ev=>{if(suppressCtx){ev.preventDefault();ev.stopPropagation()}},true);
+zwrap.addEventListener('contextmenu',ev=>ev.preventDefault());
+function zoomUI(){zlab.textContent=Math.round(ZOOM*100)+' %'}
 function sx(w,u){const [fa,fb]=faceRange(w,view);return PADL+(mirrorOf(w,view)?(fb-u):(u-fa))*S}
 function sz(w,z){return PADT+(w.height-z)*S}
 function draw(){const w=wall();if(!w){svg.textContent='';return}
@@ -90,7 +117,7 @@ function draw(){const w=wall();if(!w){svg.textContent='';return}
  const Wp=(fb-fa)*S+2*PADL,Hp=w.height*S+PADT+110;svg.setAttribute('viewBox','0 0 '+Wp+' '+Hp);
  if(ZOOM===1){svg.removeAttribute('width');svg.style.width='';svg.setAttribute('height',Hp*(width/Wp))}else{svg.setAttribute('width',Wp);svg.style.width=Wp+'px';svg.setAttribute('height',Hp)}svg.textContent='';
  const face=w.faces[view==='outside'?'outside':'inside']||w.faces.left;
- document.getElementById('wedit').href='/grundriss?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(w.id);document.getElementById('wtitle').textContent=(w.name||w.id)+' – '+(view==='outside'?'Außenansicht':'Innenansicht')+' – Fläche '+num((fb-fa).toFixed(3))+' × '+num(w.height)+' m'+((w.profile||[]).some(p=>Math.abs(p[1]-w.height)>1e-6)?' (Giebel, max.)':'');
+ const we=document.getElementById('wedit');if(we)we.href='/grundriss?storey='+encodeURIComponent(ST.id)+'#'+encodeURIComponent(w.id);document.getElementById('wtitle').textContent=(w.name||w.id)+' – '+(view==='outside'?'Außenansicht':'Innenansicht')+' – Fläche '+num((fb-fa).toFixed(3))+' × '+num(w.height)+' m'+((w.profile||[]).some(p=>Math.abs(p[1]-w.height)>1e-6)?' (Giebel, max.)':'');
  svg.appendChild(sv('polygon',{points:[[fa,0],[fb,0],[fb,topAt(w,fb)],...(w.profile||[]).filter(p=>p[0]>fa&&p[0]<fb).reverse().map(p=>[p[0],p[1]]),[fa,topAt(w,fa)]]
   .map(p=>sx(w,p[0]).toFixed(1)+','+sz(w,p[1]).toFixed(1)).join(' '),fill:face.color||'#eee',stroke:'#333','stroke-width':1}));
  svg.appendChild(sv('line',{x1:PADL-20,y1:sz(w,0),x2:PADL+(fb-fa)*S+20,y2:sz(w,0),stroke:'#000','stroke-width':2}));
@@ -123,11 +150,11 @@ function draw(){const w=wall();if(!w){svg.textContent='';return}
  if(window.TgaWall)TgaWall.draw(w);
  if(window.InstallUI)InstallUI.drawParts(w,pts);
  const P=[...pts].sort((a,b)=>sx(w,a)-sx(w,b));const yy=sz(w,0)+40;
- P.forEach(u=>svg.appendChild(sv('line',{x1:sx(w,u),y1:yy-6,x2:sx(w,u),y2:yy+6,stroke:'#1C69D4'})));
- for(let i=0;i<P.length-1;i++){const a=sx(w,P[i]),b=sx(w,P[i+1]);svg.appendChild(sv('line',{x1:a,y1:yy,x2:b,y2:yy,stroke:'#1C69D4'}));
-  const t=sv('text',{x:(a+b)/2,y:yy-4,'text-anchor':'middle','font-size':11,fill:'#1C69D4'});t.textContent=num(cmv(Math.abs(P[i+1]-P[i])));svg.appendChild(t)}
- const t=sv('text',{x:PADL,y:yy+28,'font-size':11,fill:'#777'});t.textContent='Maße in cm, '+(mirrorOf(w,view)?'Blick: Wandende links':'Blick: Wandanfang links');svg.appendChild(t);
- drawList();drawTable();modeButtons();drawNav(w);if(window.LiningUI)LiningUI.table(w);if(window.TimberFrameUI)TimberFrameUI.after(w);if(window.InstallUI)InstallUI.after(w)}
+ P.forEach(u=>svg.appendChild(sv('line',{class:'wb-dim',x1:sx(w,u),y1:yy-6,x2:sx(w,u),y2:yy+6,stroke:'#1C69D4'})));
+ for(let i=0;i<P.length-1;i++){const a=sx(w,P[i]),b=sx(w,P[i+1]);svg.appendChild(sv('line',{class:'wb-dim',x1:a,y1:yy,x2:b,y2:yy,stroke:'#1C69D4'}));
+  const t=sv('text',{class:'wb-dim',x:(a+b)/2,y:yy-4,'text-anchor':'middle','font-size':11,fill:'#1C69D4'});t.textContent=num(cmv(Math.abs(P[i+1]-P[i])));svg.appendChild(t)}
+ const t=sv('text',{class:'wb-dim',x:PADL,y:yy+28,'font-size':11,fill:'#777'});t.textContent='Maße in cm, '+(mirrorOf(w,view)?'Blick: Wandende links':'Blick: Wandanfang links');svg.appendChild(t);
+ drawList();drawTable();modeButtons();drawNav(w);if(window.LiningUI)LiningUI.table(w);if(window.TimberFrameUI)TimberFrameUI.after(w);if(window.InstallUI)InstallUI.after(w);if(window.WaendeWB)WaendeWB.after(w)}
 let drag=null;
 // wall heating panels (storey.wall_heating) whose field lies on the shown face of this wall
 function drawHeating(w){const x=ST.wall_heating;if(!x)return;const a=w.direction*Math.PI/180,d=[Math.cos(a),Math.sin(a)],n=w.normal_in;
@@ -144,6 +171,7 @@ function drawHeating(w){const x=ST.wall_heating;if(!x)return;const a=w.direction
    g.addEventListener('pointermove',ev=>showTip(ev,info));g.addEventListener('pointerleave',hideTip);svg.appendChild(g)});
   const pu=wu(fl.port.u);if(pu>=-0.01&&pu<=len+0.01){const z=Math.min(...fl.panels.map(p=>p.z0));
    svg.appendChild(sv('polygon',{points:[[sx(w,pu)-6,sz(w,z)+12],[sx(w,pu)+6,sz(w,z)+12],[sx(w,pu),sz(w,z)]].map(q=>q.join(',')).join(' '),fill:'#E040FB'}))}})}
+function cap(ev){try{svg.setPointerCapture(ev.pointerId)}catch(e){}}
 function startDrag(ev,o){ev.preventDefault();if(curSel!==o.id)select(o.id);if(!editing||!work)return;const w=wall();
  drag={x:ev.clientX,y:ev.clientY,off:work.offset,sill:work.sill,k:(svg.viewBox.baseVal.width/svg.clientWidth)/S,m:mirrorOf(w,view)?-1:1};cap(ev)}
 svg.addEventListener('pointermove',ev=>{if(!drag||!work)return;const du=(ev.clientX-drag.x)*drag.k*drag.m,dz=-(ev.clientY-drag.y)*drag.k;
@@ -244,7 +272,7 @@ function reload(done,msgText){fetch('/api/house',{method:'POST',headers:{'Conten
  if(done){editing=false;edits=null;work=null}select(curSel);if(msgText)toast(msgText)})}
 document.getElementById('opnew').onclick=newOpening;document.getElementById('wedmode').onclick=startEdit;
 document.getElementById('opsave').onclick=saveEdit;document.getElementById('wcancel').onclick=cancelEdit;
-document.getElementById('wedit').onclick=()=>PlanNav.push('Wände: '+((wall()||{}).name||wallId));
+const weditEl=document.getElementById('wedit');if(weditEl)weditEl.onclick=()=>PlanNav.push('Wände: '+((wall()||{}).name||wallId));
 PlanNav.bind(document.getElementById('planback'),()=>{if(!confirmDiscard()||(window.TimberFrameUI&&!TimberFrameUI.reset())||(window.InstallUI&&!InstallUI.reset()))return false;editing=false;edits=null;work=null;if(window.LiningUI)LiningUI.reset();return true});
 fillFloors();floorSel.onchange=()=>{localStorage.setItem(FK,floorSel.value);drawList()};wsearch.oninput=drawList;
 document.querySelectorAll('input[name=wview]').forEach(r=>r.onchange=()=>{view=r.value;ZOOM=1;if(window.LiningUI)LiningUI.reset();fillPanel();draw()});

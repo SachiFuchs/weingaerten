@@ -17,7 +17,8 @@ class TimberFrameSolids:
     @staticmethod
     def build(wall: WallData, z0: float, layer_index: int, visible_first: bool, visible_last: bool,
               beams: Sequence[Dict[str, Any]], half_laps: Sequence[Dict[str, Any]],
-              cells: Sequence[Dict[str, Any]]) -> Dict[str, Any]:
+              cells: Sequence[Dict[str, Any]],
+              joints: Sequence[Dict[str, Any]] = ()) -> Dict[str, Any]:
         """Build all 3D solid parts and volume/area summaries.
 
         Args:
@@ -44,7 +45,11 @@ class TimberFrameSolids:
         areas_first: Dict[str, float] = {}
         areas_last: Dict[str, float] = {}
 
-        TimberFrameSolids._add_beams(wall, z0, t_mid, beams, half_laps, solid_parts, volumes,
+        all_laps = list(half_laps) + [
+            {"beams": j["beams"], "polygon": j["lap_polygon"]}
+            for j in joints if j.get("lap_polygon")
+        ]
+        TimberFrameSolids._add_beams(wall, z0, t_mid, beams, all_laps, solid_parts, volumes,
                                      areas_first if visible_first else None,
                                      areas_last if visible_last else None)
         TimberFrameSolids._add_infills(wall, z0, t_core0, t_core1, cells, solid_parts, volumes)

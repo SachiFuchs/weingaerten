@@ -3,10 +3,10 @@
   "component": "tga-component:ht-pipe-90",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 5.0,
+  "u": 2.77,
   "z": 1.578,
   "depth": 0.142,
   "rot": {

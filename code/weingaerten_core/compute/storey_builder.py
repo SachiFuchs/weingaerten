@@ -142,7 +142,7 @@ class StoreyBuilder:
         construction_builder = TimberFrameConstruction(self._model, self._issues)
         for wall in walls:
             if wall.timber_frame_draft is not None:
-                wall.timber_frame_preview = draft_builder.evaluate(wall, z0)
+                wall.timber_frame_preview = draft_builder.evaluate(wall, z0, walls)
             if wall.timber_frame_active:
                 construction_builder.apply(wall)
 

@@ -355,7 +355,6 @@
     },
     {
       "id": "w-dg-west",
-      "name": "Kniestock West",
       "assembly": "assembly:exterior-wall-ew1-holz",
       "start": [
         -0.011,
@@ -366,10 +365,166 @@
         2.069
       ],
       "reference": "outside_face",
+      "name": "Kniestock West",
+      "outside": "left",
       "shape": {
         "kind": "roof"
       },
-      "outside": "left",
+      "timber_frame_draft": {
+        "layer": 2,
+        "default_material": "material:hollow-brick",
+        "visible_first": true,
+        "visible_last": false,
+        "beams": [
+          {
+            "id": "b-2",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              3.5481,
+              1.21
+            ],
+            "end": [
+              7.6538,
+              1.2
+            ]
+          },
+          {
+            "id": "b-3",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              3.5242,
+              0.04
+            ],
+            "end": [
+              7.6635,
+              0.05
+            ]
+          },
+          {
+            "id": "b-5",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              0.339,
+              1.21
+            ],
+            "end": [
+              3.0002,
+              1.21
+            ]
+          },
+          {
+            "id": "b-1",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              0.339,
+              0.04
+            ],
+            "end": [
+              2.9287,
+              0.04
+            ]
+          },
+          {
+            "id": "b-4",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              0.5582,
+              1.21
+            ],
+            "end": [
+              0.5582,
+              0.04
+            ]
+          },
+          {
+            "id": "b-6",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              1.2134,
+              1.1957
+            ],
+            "end": [
+              1.2134,
+              0.0703
+            ]
+          },
+          {
+            "id": "b-7",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              2.0174,
+              1.21
+            ],
+            "end": [
+              2.0174,
+              0.08
+            ]
+          },
+          {
+            "id": "b-8",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              2.8155,
+              1.21
+            ],
+            "end": [
+              2.8155,
+              0
+            ]
+          },
+          {
+            "id": "b-9",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              4.1019,
+              0.0406
+            ],
+            "end": [
+              3.7803,
+              1.21
+            ]
+          },
+          {
+            "id": "b-10",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              4.3402,
+              1.2081
+            ],
+            "end": [
+              4.3402,
+              0.042
+            ]
+          },
+          {
+            "id": "b-11",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              5.3169,
+              1.2057
+            ],
+            "end": [
+              5.3169,
+              0.0443
+            ]
+          },
+          {
+            "id": "b-12",
+            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "start": [
+              5.536,
+              0.1
+            ],
+            "end": [
+              5.536,
+              1.15
+            ]
+          }
+        ],
+        "infill": [],
+        "connectors": {}
+      },
+      "timber_frame_active": true,
       "openings": []
     },
     {

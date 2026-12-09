@@ -135,7 +135,42 @@ const portText=q=>(q.label?q.label+': ':'')+(q.line==='power'?'Kabel '+q.dn+'-ad
    dotc.addEventListener('pointermove',ev=>showTip(ev,['Anschluss '+q.id+' – '+STATUS_DE[q.status]+(q.transfer?' '+TRANSFER_DE[q.transfer]:''),portText(q)+' ('+({spigot:'Spitzende',socket:'Muffe',any:'beliebig'})[q.gender]+(q.flow==='in'||q.flow==='out'?', Fluss: '+(q.flow==='in'?'rein':'raus'):'')+')',q.connected_to?'an '+q.connected_to:'Rechtsklick: bewusst offen / weiterbauen',['pipe','cable'].includes(p.shape)?'Länge '+num(cmv(p.length))+' cm – Ende ziehen zum Kürzen':'']));
    dotc.addEventListener('pointerleave',hideTip);dotc.addEventListener('contextmenu',ev=>{ev.preventDefault();portMenu(ev,w,p,q)});g.appendChild(dotc)});
   g.addEventListener('pointermove',ev=>{if(!drag)showTip(ev,[(p.component_name||p.component)+(ghost?' (andere Wandseite)':''),'Teil '+p.id+(p.length?' – Länge '+num(cmv(p.length))+' cm':''),layerText(w,f,p)])});
-  g.addEventListener('pointerleave',hideTip);if(!ghost)g.addEventListener('pointerdown',ev=>startDrag(ev,w,p));svg.appendChild(g)}
+  g.addEventListener('pointerleave',hideTip);if(!ghost)g.addEventListener('pointerdown',ev=>startDrag(ev,w,p));
+  if(on&&isCur&&!ghost)drawRotHandle(g,w,f,p);
+  svg.appendChild(g)}
+ // interactive rotation handle (↻) on the selected TGA part to adjust rot.plane directly in 2D
+ function drawRotHandle(g,w,f,p){
+  const c0=P2(w,f,p.origin),cY=P2(w,f,[0,1,2].map(i=>p.origin[i]+0.15*p.axes.y[i]));
+  let dx=cY[0]-c0[0],dy=cY[1]-c0[1],dl=Math.hypot(dx,dy);if(dl<1e-3){dx=0;dy=-1;dl=1}
+  const dist=28,hx=c0[0]+(dx/dl)*dist,hy=c0[1]+(dy/dl)*dist;
+  const rg=sv('g',{style:'cursor:grab'});
+  rg.appendChild(sv('line',{x1:c0[0],y1:c0[1],x2:hx,y2:hy,stroke:'#1C69D4','stroke-width':1.3,'stroke-dasharray':'3 2','pointer-events':'none'}));
+  rg.appendChild(sv('circle',{cx:hx,cy:hy,r:8,fill:'#fff',stroke:'#1C69D4','stroke-width':1.8}));
+  const rt=sv('text',{x:hx,y:hy+3.5,'text-anchor':'middle','font-size':11,'font-weight':'700',fill:'#1C69D4','pointer-events':'none'});rt.textContent='↻';rg.appendChild(rt);
+  if(drag&&drag.rotate&&drag.id===p.id){
+   const ang=Math.round(((p.rot&&p.rot.plane)||0)*10)/10;
+   rg.appendChild(sv('rect',{x:hx+11,y:hy-9,width:38,height:17,rx:3,fill:'#1C69D4','pointer-events':'none'}));
+   const at=sv('text',{x:hx+30,y:hy+3,'text-anchor':'middle','font-size':9.5,'font-weight':'600',fill:'#fff','pointer-events':'none'});at.textContent=ang+'°';rg.appendChild(at);
+  }
+  rg.addEventListener('pointermove',ev=>{if(!drag)showTip(ev,['Winkel drehen (aktuell '+(((p.rot&&p.rot.plane)||0))+'°)','Ziehen: 15°-Schritte · mit Shift: 1°-Schritte'])});
+  rg.addEventListener('pointerleave',hideTip);
+  rg.addEventListener('pointerdown',ev=>{if(ev.button!==0||carry)return;ev.preventDefault();ev.stopPropagation();startRotate(ev,w,p,c0)});
+  g.appendChild(rg)}
+ function startRotate(ev,w,p,c0){
+  const s=edit(p),pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;
+  const q=pt.matrixTransform(svg.getScreenCTM().inverse());
+  const startAng=Math.atan2(-(q.y-c0[1]),q.x-c0[0])*180/Math.PI;
+  drag={rotate:true,w,id:p.id,c0,startAng,startPlane:(s.rot&&s.rot.plane)||0,mirror:mirrorOf(w,view)};
+  svg.setPointerCapture(ev.pointerId);buildPanel();draw()}
+ function rotateMove(ev){
+  const s=buf.get(drag.id);if(!s)return;
+  const pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;
+  const q=pt.matrixTransform(svg.getScreenCTM().inverse());
+  const curAng=Math.atan2(-(q.y-drag.c0[1]),q.x-drag.c0[0])*180/Math.PI;
+  const delta=(curAng-drag.startAng)*(drag.mirror?-1:1);
+  const step=ev.shiftKey?1:15;
+  const next=((Math.round((drag.startPlane+delta)/step)*step)%360+360)%360;
+  s.rot=Object.assign({},s.rot,{plane:next});fill();draw()}
  // cable: bend points as squares (drag = move, double click / right click = remove); a press on a piece of the
 // selected cable inserts a bend point there and drags it
 function bends(g,w,f,p,isCur){if(!on||!isCur)return;
@@ -239,6 +274,7 @@ function cableEndMove(ev,w){const s=buf.get(drag.id),v=ptView(ev,w),st=ev.shiftK
   setLength(w,s,drag.end,L);fill();draw()}
  svg.addEventListener('pointermove',ev=>{const w=wall();if(carry&&on){const v=ptView(ev,w);carry.u=r4(Math.round(v.u*100)/100);carry.z=r4(Math.max(0,Math.round(v.z*100)/100));
    const s=snap(w,carry,pool([carry.id]));if(s)apply(carry,s);draw();return}
+  if(drag&&drag.rotate){rotateMove(ev);return}
   if(drag&&drag.bend!=null){bendMove(ev,w);return}
   if(drag&&drag.cable){cableEndMove(ev,w);return}
   if(drag&&drag.end){endMove(ev,w);return}

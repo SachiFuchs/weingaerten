@@ -3,10 +3,10 @@
   "component": "tga-component:ppr-rohr-dn-20-x-2-m",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 4.9014,
+  "u": 2.6714,
   "z": 0.25,
   "depth": 0.0765,
   "rot": {

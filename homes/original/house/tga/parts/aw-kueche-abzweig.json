@@ -3,10 +3,10 @@
   "component": "tga-component:ht-branch-90-50-90",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 5.0,
+  "u": 2.77,
   "z": 0.426,
   "depth": 0.142,
   "rot": {

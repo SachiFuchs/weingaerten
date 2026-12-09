@@ -3,10 +3,10 @@
   "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 4.55,
+  "u": 2.32,
   "z": 0.58,
   "depth": 0.02,
   "rot": {

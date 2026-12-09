@@ -13,5 +13,6 @@
     "roughness": 0.95,
     "hatch": "masonry"
   },
-  "existing": true
+  "existing": true,
+  "load_bearing": true
 }

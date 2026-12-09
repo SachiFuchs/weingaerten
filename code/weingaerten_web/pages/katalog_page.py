@@ -1,5 +1,6 @@
 """Pages /katalog/<slug>: one catalog type, edited in the browser by `katalog.js`."""
 import logging
+from typing import Any, Dict
 
 from ..catalog_enums import FORM_ENUMS
 from ..catalog_labels import CatalogLabels
@@ -35,6 +36,7 @@ class KatalogPage:
         enums = dict(FORM_ENUMS, material_suitability=CatalogLabels.property_options(context.settings.home(), "suitable_for"))
         data = {"page": element_type, "elements": elements,
                 "usage": {ref: usage.get(ref, []) for ref in elements},
+                "usage_links": self._usage_links(house, elements),
                 "enums": enums}
         assets = context.assets
         new_button = '<button class="btn" id="katnew">%s</button>' % HtmlTools.escape(new_label) if new_label else ""
@@ -53,3 +55,34 @@ class KatalogPage:
                                          + assets.text("katalog_docs.js") + assets.text("katalog_mat.js")
                                          + assets.text("katalog.js"))]
         return context.model_page(page_title, url, "".join(body), house)
+
+    @staticmethod
+    def _usage_links(house: Dict[str, Any], elements: Dict[str, Dict[str, Any]]) -> Dict[str, Dict[str, str]]:
+        """Map raw USAGE identifiers (walls, rooms, storeys, catalog refs) to human-readable labels and URLs."""
+        links: Dict[str, Dict[str, str]] = {"house": {"label": house.get("name") or "Haus", "url": "/haus3d"}}
+        slug_by_type = {t: slug for slug, (t, _, _) in CATALOG_PAGES.items()}
+        for ref, elem in elements.items():
+            elem_type = ref.split(":")[0]
+            slug = slug_by_type.get(elem_type)
+            if slug:
+                links[ref] = {"label": elem.get("name") or ref, "url": "/katalog/%s#%s" % (slug, ref)}
+        for storey in house.get("storeys") or []:
+            sid = storey.get("id") or ""
+            sname = storey.get("name") or sid
+            prefix = "storey:%s" % sid
+            links[prefix] = {"label": sname, "url": "/grundriss?storey=%s" % sid}
+            for wall in storey.get("walls") or []:
+                wid = wall.get("id") or ""
+                links["%s.%s" % (prefix, wid)] = {
+                    "label": "%s – %s" % (sname, wall.get("name") or wid),
+                    "url": "/waende?storey=%s#%s" % (sid, wid),
+                }
+            for room in storey.get("rooms") or []:
+                rid = room.get("id") or ""
+                rnum = room.get("number")
+                rlabel = ("%s %s" % (rnum, room.get("name") or rid)).strip() if rnum else (room.get("name") or rid)
+                links["%s.%s" % (prefix, rid)] = {
+                    "label": "%s – %s" % (sname, rlabel),
+                    "url": "/raeume?storey=%s#%s" % (sid, rid),
+                }
+        return links

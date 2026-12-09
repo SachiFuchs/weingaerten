@@ -3,10 +3,10 @@
   "component": "tga-component:ppr-winkel-45deg-dn-20",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
+    "wall": "w-1",
     "face": "inside"
   },
-  "u": 3.9049,
+  "u": 1.6749,
   "z": 0.25,
   "depth": 0.05,
   "rot": {

@@ -499,6 +499,15 @@
           "inset": 0.1,
           "reveal_material": "material:interior-plaster"
         }
+      ],
+      "linings": [
+        {
+          "id": "id-1",
+          "assembly": "assembly:interior-insulation-ii1",
+          "face": "inside",
+          "u0": 1.328,
+          "u1": 4.328
+        }
       ]
     },
     {

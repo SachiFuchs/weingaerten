@@ -377,7 +377,7 @@
           1.338,
           0.328,
           1.902,
-          1.76
+          1.752
         ],
         "pattern": "spiral",
         "spacing": 0.15,
@@ -503,7 +503,7 @@
     },
     {
       "id": "w-east",
-      "name": "Außenwand Ost",
+      "name": "Außenwand Ost Nord (Bad)",
       "assembly": "assembly:exterior-wall-ew1",
       "start": [
         7.12,
@@ -511,7 +511,7 @@
       ],
       "end": [
         7.12,
-        13.13
+        2.23
       ],
       "reference": "outside_face",
       "shape": {
@@ -527,44 +527,6 @@
           "joint": 0.01,
           "inset": 0.1,
           "reveal_material": "material:interior-plaster"
-        },
-        {
-          "id": "o-kueche",
-          "component": "component:window-eg-kueche",
-          "offset": 3.4,
-          "sill": 1.0,
-          "joint": 0.01,
-          "inset": 0.1,
-          "reveal_material": "material:interior-plaster"
-        },
-        {
-          "id": "o-kammer",
-          "component": "component:window-eg-kammer",
-          "offset": 5.75,
-          "sill": 1.4,
-          "joint": 0.01,
-          "inset": 0.1,
-          "reveal_material": "material:interior-plaster"
-        },
-        {
-          "id": "o-wz-ost",
-          "component": "component:window-wz-klein",
-          "offset": 7.0,
-          "sill": 1.0,
-          "joint": 0.01,
-          "inset": 0.1,
-          "reveal_material": "material:interior-plaster"
-        }
-      ],
-      "linings": [
-        {
-          "id": "id-wz-east",
-          "assembly": "assembly:interior-insulation-ii1",
-          "face": "inside",
-          "u0": 6.62,
-          "u1": 9.612,
-          "z1": 2.5,
-          "note": "Innendämmung Wohnzimmer"
         }
       ]
     },
@@ -774,29 +736,10 @@
     },
     {
       "id": "iw-alt-nord-west",
-      "name": "Innenwand Flur/Treppe (ehem. Außenwand)",
+      "name": "Innenwand Flur/Treppe/Bad/Küche (ehem. Außenwand)",
       "assembly": "assembly:interior-wall-iw2",
       "start": [
         1.01,
-        2.238
-      ],
-      "end": [
-        3.24,
-        2.238
-      ],
-      "reference": "center",
-      "height": 2.5,
-      "shape": {
-        "kind": "rect"
-      },
-      "openings": []
-    },
-    {
-      "id": "iw-alt-nord-ost",
-      "name": "Innenwand Bad/Küche (ehem. Außenwand)",
-      "assembly": "assembly:interior-wall-iw2",
-      "start": [
-        4.095,
         2.23
       ],
       "end": [
@@ -808,7 +751,16 @@
       "shape": {
         "kind": "rect"
       },
-      "openings": []
+      "openings": [
+        {
+          "id": "o-durchgang-flur",
+          "component": "component:passage-80x200",
+          "offset": 2.2575,
+          "sill": 0,
+          "joint": 0.01,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
     },
     {
       "id": "iw-flur-bad",
@@ -983,6 +935,93 @@
         "kind": "rect"
       },
       "openings": []
+    },
+    {
+      "id": "w-1",
+      "name": "Außenwand Ost Mitte",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        7.12,
+        2.23
+      ],
+      "end": [
+        7.12,
+        9.762
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "o-kueche",
+          "component": "component:window-eg-kueche",
+          "offset": 1.17,
+          "sill": 1.0,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        },
+        {
+          "id": "o-kammer",
+          "component": "component:window-eg-kammer",
+          "offset": 3.52,
+          "sill": 1.4,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        },
+        {
+          "id": "o-wz-ost",
+          "component": "component:window-wz-klein",
+          "offset": 4.77,
+          "sill": 1.0,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        }
+      ],
+      "linings": [
+        {
+          "id": "id-wz-east",
+          "assembly": "assembly:interior-insulation-ii1",
+          "face": "inside",
+          "u0": 4.39,
+          "u1": 7.382,
+          "z1": 2.5,
+          "note": "Innendämmung Wohnzimmer"
+        }
+      ]
+    },
+    {
+      "id": "w-2",
+      "name": "Außenwand Ost Süd (Zimmer 2)",
+      "assembly": "assembly:exterior-wall-ew1",
+      "start": [
+        7.12,
+        9.762
+      ],
+      "end": [
+        7.12,
+        13.13
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left",
+      "openings": [
+        {
+          "id": "o-winterraum-fenster-ost",
+          "component": "component:window-winterraum-ost",
+          "offset": 2.06,
+          "sill": 0.8,
+          "joint": 0.01,
+          "inset": 0.1,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
     }
   ],
   "rooms": [
@@ -1010,11 +1049,11 @@
         ],
         [
           3.24,
-          2.088
+          2.08
         ],
         [
           1.338,
-          2.088
+          2.08
         ]
       ],
       "estimated": true,
@@ -1251,7 +1290,7 @@
               "wall": "w-south-wz"
             },
             {
-              "wall": "w-east"
+              "wall": "w-1"
             },
             {
               "wall": "iw-treppe-sued"
