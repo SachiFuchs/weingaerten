@@ -64,3 +64,7 @@ homes/*/.weingaerten.lock
 /catalog/imported_documents
 /catalog/imported_material
 ifc-versions/
+
+# Large catalog photos excluded from git sync
+homes/original/catalog/photos/weishaupt-wsb-8-a-rme-ai/weishaupt-wsb-8-a-rme-ai-schnitt-aussen.png
+homes/original/catalog/photos/weishaupt-wsb-8-a-rme-ai/weishaupt-wsb-8-a-rme-ai-schnitt-innen.png
