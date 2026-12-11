@@ -396,6 +396,22 @@ function clearFocusHighlight(keepList){
    else if(orig.color&&mat.color){mat.color.copy(orig.color)}});
   focusMatOrig.clear();requestRender()}
  if(!keepList)notifyMengen({type:'mengen-clear-focus'})}
+const lg=document.getElementById('legend3d');
+function renderLegend(){
+ if(!lg)return;
+ lg.textContent='';
+ const lbOnly=!!(tragend&&tragend.checked);
+ const ln=document.createElement('p');ln.className='note';
+ ln.textContent='Farbfeld = Darstellungsfarbe in der 3D-Ansicht'+(lbOnly?' (nur tragende Materialien)':'');
+ lg.appendChild(ln);
+ const order=[];
+ if(st.walls[0])st.walls[0].layers.forEach(l=>{if(!order.includes(l.material)&&(!lbOnly||isLoadBearing(l.material)))order.push(l.material)});
+ Object.keys(M).sort((a,b)=>mname(a).localeCompare(mname(b))).forEach(k=>{if(!order.includes(k)&&(!lbOnly||isLoadBearing(k)))order.push(k)});
+ const t=document.createElement('table');const hr=t.insertRow();['','Material','Kategorie'].forEach(x=>{const th=document.createElement('th');th.textContent=x;hr.appendChild(th)});
+ order.forEach(k=>{const tr=t.insertRow();const s=document.createElement('span');s.className='sw';const tu=texUrl(k);
+  if(tu){s.style.backgroundImage='url("'+tu+'")';s.style.backgroundSize='cover'}s.style.backgroundColor=col(k);tr.insertCell().appendChild(s);
+  tr.insertCell().textContent=mname(k);tr.insertCell().textContent=(M[k]&&M[k].category)||''});lg.appendChild(t);
+}
 function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hoveredMat=null;if(wallGroup){scene.remove(wallGroup);wallGroup.traverse(o=>{if(o.geometry)o.geometry.dispose();
   if(o.material){if(Array.isArray(o.material))o.material.forEach(m=>m.dispose());else o.material.dispose()}});
  for(let i=pick.length-1;i>=0;i--)if(['layer','timber','part','reveal','end_cap','ceil','joist','struct','roofm','roofc','roofo','stair','well','facade','lining','floor','pipe','manifold',...Waste3d.KINDS,...Water3d.KINDS,...Electric3d.KINDS,...Parts3d.KINDS,...Room3d.KINDS,...WallHeat3d.KINDS,...Railing3d.KINDS,...Photos3d.KINDS].includes(pick[i].userData.kind))pick.splice(i,1)}
@@ -733,23 +749,6 @@ function linksOf(u){const links=[],enc=encodeURIComponent;
  const wc=u.kind==='layer'&&WALL_COMP.get(u.w._sid+'/'+u.w.id);if(wc)links.push(['Bauteil','/katalog/bauteile?embed=1#'+enc(wc)]);
  return links}
 renderer.domElement.addEventListener('pointerdown',()=>{cancelPick();Detail3d.idle()});
-const lg=document.getElementById('legend3d');
-function renderLegend(){
- if(!lg)return;
- lg.textContent='';
- const lbOnly=!!(tragend&&tragend.checked);
- const ln=document.createElement('p');ln.className='note';
- ln.textContent='Farbfeld = Darstellungsfarbe in der 3D-Ansicht'+(lbOnly?' (nur tragende Materialien)':'');
- lg.appendChild(ln);
- const order=[];
- if(st.walls[0])st.walls[0].layers.forEach(l=>{if(!order.includes(l.material)&&(!lbOnly||isLoadBearing(l.material)))order.push(l.material)});
- Object.keys(M).sort((a,b)=>mname(a).localeCompare(mname(b))).forEach(k=>{if(!order.includes(k)&&(!lbOnly||isLoadBearing(k)))order.push(k)});
- const t=document.createElement('table');const hr=t.insertRow();['','Material','Kategorie'].forEach(x=>{const th=document.createElement('th');th.textContent=x;hr.appendChild(th)});
- order.forEach(k=>{const tr=t.insertRow();const s=document.createElement('span');s.className='sw';const tu=texUrl(k);
-  if(tu){s.style.backgroundImage='url("'+tu+'")';s.style.backgroundSize='cover'}s.style.backgroundColor=col(k);tr.insertCell().appendChild(s);
-  tr.insertCell().textContent=mname(k);tr.insertCell().textContent=(M[k]&&M[k].category)||''});lg.appendChild(t);
-}
-renderLegend();
 function size(){const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;viewW=w;viewH=h;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();requestRender()}
 new ResizeObserver(()=>{size();localStorage.setItem(hk,box.clientHeight)}).observe(box);size();
 function ensureVisibleForWhere(where){
