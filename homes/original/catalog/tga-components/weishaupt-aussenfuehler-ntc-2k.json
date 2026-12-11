@@ -1,0 +1,79 @@
+{
+  "id": "weishaupt-aussenfuehler-ntc-2k",
+  "name": "Weishaupt Außenfühler NTC 2k",
+  "description": "Außentemperaturfühler NTC 2k für Aufputzmontage an der Außenwand",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Steuerung",
+  "catalog_material": "material:weishaupt-aussenfuehler-ntc-2k",
+  "params": {
+    "part_type": "other",
+    "unit": "pcs",
+    "mounting": "surface"
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Sensorik",
+    "shape": "box",
+    "size": [
+      0.06,
+      0.08,
+      0.04
+    ],
+    "ports": [
+      {
+        "id": "bus",
+        "pos": [
+          0,
+          -0.04,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 2,
+        "gender": "any",
+        "angle": "any",
+        "label": "Fühlerleitung 2-adrig"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.06,
+        0.08,
+        0.04
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.06,
+          "h": 0.08,
+          "stroke": "#111827",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "text": "NTC2k",
+          "size": 0.016,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

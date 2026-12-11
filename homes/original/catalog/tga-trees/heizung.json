@@ -59,6 +59,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "waermepumpe-weishaupt",
+      "name": "Wärmepumpe (Weishaupt WSB 8-A-RME-AI)",
+      "nodes": [
+        {
+          "id": "geraete",
+          "name": "Wärmepumpe & Montage",
+          "nodes": [
+            {"id": "weishaupt-wsb-8-a-rme-a", "ref": "tga-component:weishaupt-wsb-8-a-rme-a"},
+            {"id": "weishaupt-wsb-8-a-rme-i", "ref": "tga-component:weishaupt-wsb-8-a-rme-i"},
+            {"id": "weishaupt-bodenkonsole-wsb", "ref": "tga-component:weishaupt-bodenkonsole-wsb"},
+            {"id": "weishaupt-schutzgitter-wsb", "ref": "tga-component:weishaupt-schutzgitter-wsb"},
+            {"id": "weishaupt-kaeltemittelleitung-wsb-10m", "ref": "tga-component:weishaupt-kaeltemittelleitung-wsb-10m"},
+            {"id": "ringraumdichtung-hrd-150", "ref": "tga-component:ringraumdichtung-hrd-150"}
+          ]
+        },
+        {
+          "id": "hydraulik-verteiler",
+          "name": "Verteiler & Pumpengruppen",
+          "nodes": [
+            {"id": "weishaupt-whi-distri-comp-25-2", "ref": "tga-component:weishaupt-whi-distri-comp-25-2"},
+            {"id": "weishaupt-whi-mix-25-6-2-5", "ref": "tga-component:weishaupt-whi-mix-25-6-2-5"},
+            {"id": "weishaupt-whi-pump-25-6", "ref": "tga-component:weishaupt-whi-pump-25-6"},
+            {"id": "weishaupt-whue-a-o", "ref": "tga-component:weishaupt-whue-a-o"}
+          ]
+        }
+      ]
     }
   ]
 }

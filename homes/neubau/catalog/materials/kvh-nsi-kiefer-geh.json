@@ -25,5 +25,6 @@
     "color": "#D8B991",
     "roughness": 0.7,
     "hatch": "wood"
-  }
+  },
+  "load_bearing": true
 }

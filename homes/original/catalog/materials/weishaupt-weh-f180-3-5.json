@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Flansch Ø 180 mm, 400 V Sternschaltung, Heizleistung 0,5–3,5 kW wählbar (PV-Nutzung), elektropoliert gegen Kalk (E9 im Hydraulikplan)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Daten laut Fachhandel (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "WEH F180 3,5 - 0,5/1/2",
@@ -20,11 +20,38 @@
         "source": "Angebot 25-0023, Pos. 1.17, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "power_kw",
+          "value": "3.5"
+        },
+        {
+          "label": "voltage",
+          "value": "400 V"
+        },
+        {
+          "label": "steps_kw",
+          "value": "0.5 / 1.0 / 1.5 / 2.0 / 2.5 / 3.0 / 3.5"
+        },
+        {
+          "label": "flange_mm",
+          "value": "180"
+        },
+        {
+          "label": "temp_range_c",
+          "value": "32 - 75 (STB 98)"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#9CA3AF",
+    "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-weh-f180-3-5.png"
+  ]
 }

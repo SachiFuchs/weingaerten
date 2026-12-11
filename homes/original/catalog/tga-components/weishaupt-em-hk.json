@@ -1,0 +1,148 @@
+{
+  "id": "weishaupt-em-hk",
+  "name": "Weishaupt Erweiterungsmodul EM-HK",
+  "description": "Heizkreis-Erweiterungsmodul für Wand- oder Hutschienenmontage (223 × 230 × 55 mm)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Steuerung",
+  "catalog_material": "material:weishaupt-em-hk",
+  "params": {
+    "terminal_type": "distribution_board",
+    "mounting": "surface",
+    "width": 0.223,
+    "height": 0.23,
+    "depth": 0.055
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Steuerung",
+    "shape": "box",
+    "size": [
+      0.223,
+      0.23,
+      0.055
+    ],
+    "ports": [
+      {
+        "id": "pwr",
+        "pos": [
+          -0.06,
+          -0.115,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "angle": "any",
+        "label": "Versorgung 230 V"
+      },
+      {
+        "id": "bus",
+        "pos": [
+          0.06,
+          -0.115,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 4,
+        "gender": "any",
+        "angle": "any",
+        "label": "CAN-Bus"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [
+        0.223,
+        0.23,
+        0.055
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.223,
+          "h": 0.23,
+          "stroke": "#111827",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.06,
+          "w": 0.16,
+          "h": 0.04,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "circle",
+          "x": -0.05,
+          "y": -0.02,
+          "r": 0.008,
+          "stroke": "#111827",
+          "fill": "#16A34A"
+        },
+        {
+          "kind": "circle",
+          "x": -0.025,
+          "y": -0.02,
+          "r": 0.008,
+          "stroke": "#111827",
+          "fill": "#F59E0B"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": -0.02,
+          "r": 0.008,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "circle",
+          "x": 0.025,
+          "y": -0.02,
+          "r": 0.008,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "circle",
+          "x": 0.05,
+          "y": -0.02,
+          "r": 0.008,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.08,
+          "text": "EM-HK",
+          "size": 0.035,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

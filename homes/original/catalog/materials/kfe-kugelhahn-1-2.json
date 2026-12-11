@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "selbstdichtend, PN 16, mit Schlauchverschraubung",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; technische Daten laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "model": "KFE-Kugelhahn Simplex 1/2\"",
     "offers": [
@@ -17,11 +17,34 @@
         "source": "Angebot 25-0023, Pos. 2.1, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "size",
+          "value": "1/2\" (DN 15)"
+        },
+        {
+          "label": "pressure",
+          "value": "PN 16 (max. 10 bar)"
+        },
+        {
+          "label": "max_temp_c",
+          "value": "110"
+        },
+        {
+          "label": "material",
+          "value": "Pressmessing vernickelt, selbstdichtend (EPDM)"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#C0C5CE",
+    "roughness": 0.25,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "kfe-kugelhahn-1-2.png"
+  ]
 }

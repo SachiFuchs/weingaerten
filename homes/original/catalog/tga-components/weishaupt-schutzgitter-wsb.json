@@ -1,0 +1,111 @@
+{
+  "id": "weishaupt-schutzgitter-wsb",
+  "name": "Weishaupt Schutzgitter-Set WSB 6/8/10",
+  "description": "Schutzgitter für Verdampfer/Ventilator des Außengeräts WSB 6/8/10",
+  "class": "tga-class:install-part",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:weishaupt-schutzgitter-wsb",
+  "params": {
+    "part_type": "mounting",
+    "unit": "pcs"
+  },
+  "placement": {
+    "hosts": [
+      "floor",
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Wärmepumpe",
+    "shape": "box",
+    "size": [
+      0.96,
+      0.86,
+      0.05
+    ],
+    "ports": [
+      {
+        "id": "mount",
+        "pos": [
+          0,
+          0,
+          -0.025
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "other",
+        "dn": 25,
+        "gender": "any",
+        "angle": "right",
+        "label": "Montage am Außengerät"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.96,
+        0.86,
+        0.05
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.96,
+          "h": 0.86,
+          "stroke": "#111827",
+          "fill": "none"
+        },
+        {
+          "kind": "line",
+          "x": -0.46,
+          "y": 0.25,
+          "x2": 0.46,
+          "y2": 0.25,
+          "stroke": "#374151"
+        },
+        {
+          "kind": "line",
+          "x": -0.46,
+          "y": 0.08,
+          "x2": 0.46,
+          "y2": 0.08,
+          "stroke": "#374151"
+        },
+        {
+          "kind": "line",
+          "x": -0.46,
+          "y": -0.08,
+          "x2": 0.46,
+          "y2": -0.08,
+          "stroke": "#374151"
+        },
+        {
+          "kind": "line",
+          "x": -0.46,
+          "y": -0.25,
+          "x2": 0.46,
+          "y2": -0.25,
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.36,
+          "text": "Schutzgitter WSB",
+          "size": 0.05,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

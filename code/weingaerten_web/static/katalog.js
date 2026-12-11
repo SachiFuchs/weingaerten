@@ -53,6 +53,7 @@ function summary(ref,e){const s=h('div',{class:'katrow','data-ref':ref,
  else if(PAGE==='material'){const sw=swatch((e.appearance||{}).color||'#ccc'),tu=matTexUrl(e);
   if(tu){sw.style.backgroundImage='url("'+tu+'")';sw.style.backgroundSize='cover'}
   s.append(sw,h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),e.existing?h('span',{class:'pill',text:'Bestand'}):'',
+   e.load_bearing?h('span',{class:'pill',text:'Tragend'}):'',
    h('span',{text:'λ '+(e.conductivity==null?'–':num(e.conductivity))}),
    bestPrice(e)?h('span',{text:'ab '+eur(bestPrice(e).price,bestPrice(e).currency)}):'');}
  else if(PAGE==='component'){const p=e.params||{};s.append(frontSVG(geoOf(e),p,colorFn(e),48,36),h('b',{text:e.name||e.id}),h('span',{text:clsOf(e).name||e.class}),

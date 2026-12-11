@@ -7,5 +7,6 @@
     "color": "#2E8B57",
     "roughness": 0.85,
     "hatch": "concrete"
-  }
+  },
+  "load_bearing": true
 }

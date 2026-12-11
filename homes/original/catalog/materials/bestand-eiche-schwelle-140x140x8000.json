@@ -1,0 +1,58 @@
+{
+  "id": "bestand-eiche-schwelle-140x140x8000",
+  "name": "Schwellen (EG/OG) Eiche 14 × 14 cm × 8,00 m (Bestand)",
+  "category": "Holz",
+  "existing": true,
+  "load_bearing": true,
+  "description": "Unterstes Wandauflager auf dem Sockel/Geschoss; wird für Giebel und Traufseiten abgelängt. Bestand Fachwerkhaus ca. 1930 (beim Kauf 2022 vorhanden).",
+  "conductivity": 0.18,
+  "density": 650,
+  "vapour_resistance": 50,
+  "fire_class": "B2",
+  "values_source": "Richtwert Laubholz/Eiche (DIN EN ISO 10456)",
+  "timber_stock": {
+    "width": 0.14,
+    "height": 0.14,
+    "length": 8.0
+  },
+  "properties": {
+    "width": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Breite: 14 cm"
+    },
+    "height": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Höhe: 14 cm"
+    },
+    "length": {
+      "value": 8.0,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Roh-Länge: 8,00 m"
+    },
+    "wood_species": {
+      "value": "Eiche (scharfkantig)",
+      "unit": null,
+      "source": "manual:bestand-1930"
+    },
+    "suitable_for": {
+      "value": [
+        "Fachwerk",
+        "Außenwand",
+        "Innenwand",
+        "Sockel"
+      ],
+      "unit": null,
+      "source": "manual:bestand-1930"
+    }
+  },
+  "appearance": {
+    "color": "#8B6943",
+    "roughness": 0.8,
+    "hatch": "wood"
+  }
+}

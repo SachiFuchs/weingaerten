@@ -78,6 +78,20 @@
       "filter": {
         "query": "ppr"
       }
+    },
+    {
+      "id": "trinkwasserspeicher-weishaupt",
+      "name": "Trinkwasserspeicher & Anschluss (Weishaupt)",
+      "nodes": [
+        {
+          "id": "weishaupt-was-200-le",
+          "ref": "tga-component:weishaupt-was-200-le"
+        },
+        {
+          "id": "weishaupt-aqua-anschlussgruppe",
+          "ref": "tga-component:weishaupt-aqua-anschlussgruppe"
+        }
+      ]
     }
   ]
 }

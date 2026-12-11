@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Luft/Wasser-Split-Wärmepumpe 2,0–7,7 kW aus Innengerät WSB 8-A-RME-I und Außengerät WSB 8-A-RME-A, verbunden über Kältemittelleitung (Zubehör); Heizen und Kühlen, Heizwasser nach VDI 2035",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; technische Daten & Maße laut Websuche (wolf-online-shop.de / weishaupt.de, Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "WSB 8-A-RME-AI",
@@ -19,11 +19,77 @@
         "source": "Angebot 25-0023, Pos. 1.1, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "efficiency_class_35c",
+          "value": "A+++"
+        },
+        {
+          "label": "efficiency_class_55c",
+          "value": "A++"
+        },
+        {
+          "label": "heating_capacity_a2_w35_kw",
+          "value": "2.0 - 7.7"
+        },
+        {
+          "label": "cop_a7_w35",
+          "value": "4.69"
+        },
+        {
+          "label": "cop_a2_w35",
+          "value": "3.76"
+        },
+        {
+          "label": "cop_a_minus7_w35",
+          "value": "3.03"
+        },
+        {
+          "label": "max_flow_temp_c",
+          "value": "60"
+        },
+        {
+          "label": "operating_range_c",
+          "value": "-20 bis +45"
+        },
+        {
+          "label": "refrigerant",
+          "value": "R32 (1.30 kg)"
+        },
+        {
+          "label": "sound_power_outdoor_db",
+          "value": "58 - 61"
+        },
+        {
+          "label": "electrical",
+          "value": "3N/PE 400 V, 50 Hz, C 20 A"
+        },
+        {
+          "label": "dimensions_outdoor_mm",
+          "value": "966 x 355 x 866 (B x T x H)"
+        },
+        {
+          "label": "dimensions_indoor_mm",
+          "value": "600 x 345 x 791 (B x T x H)"
+        },
+        {
+          "label": "connections",
+          "value": "Kältemittel 1/4\" & 5/8\", Heizkreis 28 mm"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#F2F4F7",
+    "roughness": 0.35,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-wsb-8-a-rme-ai.jpg",
+    "weishaupt-wsb-8-a-rme-ai.png",
+    "weishaupt-wsb-8-a-rme-ai-schnitt-aussen.png",
+    "weishaupt-wsb-8-a-rme-ai-schnitt-innen.png"
+  ]
 }

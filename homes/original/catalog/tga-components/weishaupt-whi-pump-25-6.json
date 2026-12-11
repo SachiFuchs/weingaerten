@@ -1,0 +1,166 @@
+{
+  "id": "weishaupt-whi-pump-25-6",
+  "name": "Weishaupt Pumpengruppe WHI pump 25-6 #5",
+  "description": "Ungemischte Pumpengruppe mit Grundfos Alpha 2.2 (280 × 355 × 248 mm)",
+  "class": "tga-class:install-part",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:weishaupt-whi-pump-25-6",
+  "params": {
+    "part_type": "valve",
+    "unit": "pcs",
+    "size": "280 x 355 x 248 mm"
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Verteiler & Gruppen",
+    "shape": "valve",
+    "size": [
+      0.28,
+      0.355,
+      0.248
+    ],
+    "ports": [
+      {
+        "id": "vltop",
+        "pos": [
+          -0.06,
+          0.1775,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Vorlauf oben Rp 1\""
+      },
+      {
+        "id": "rltop",
+        "pos": [
+          0.06,
+          0.1775,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Rücklauf oben Rp 1\""
+      },
+      {
+        "id": "vlbot",
+        "pos": [
+          -0.06,
+          -0.1775,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Vorlauf unten G 1 1/2\""
+      },
+      {
+        "id": "rlbot",
+        "pos": [
+          0.06,
+          -0.1775,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Rücklauf unten G 1 1/2\""
+      }
+    ],
+    "layout": {
+      "symbol": "valve",
+      "size": [
+        0.28,
+        0.355,
+        0.248
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.28,
+          "h": 0.355,
+          "stroke": "#111827",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.04,
+          "w": 0.22,
+          "h": 0.21,
+          "stroke": "#111827",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "circle",
+          "x": -0.06,
+          "y": 0.11,
+          "r": 0.032,
+          "stroke": "#DC2626",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "circle",
+          "x": 0.06,
+          "y": 0.11,
+          "r": 0.032,
+          "stroke": "#2563EB",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "circle",
+          "x": -0.06,
+          "y": -0.03,
+          "r": 0.04,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "text",
+          "x": -0.04,
+          "y": -0.125,
+          "text": "weishaupt",
+          "size": 0.022,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

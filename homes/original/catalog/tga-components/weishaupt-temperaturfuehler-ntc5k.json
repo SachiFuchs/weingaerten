@@ -1,0 +1,78 @@
+{
+  "id": "weishaupt-temperaturfuehler-ntc5k",
+  "name": "Weishaupt Temperaturfühler-Set NTC 5k, 5 m",
+  "description": "Tauch-/Anlegefühler NTC 5k mit 5 m Anschlussleitung für Speicher/Weiche",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Steuerung",
+  "catalog_material": "material:weishaupt-temperaturfuehler-ntc5k",
+  "params": {
+    "part_type": "other",
+    "unit": "pcs"
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Sensorik",
+    "shape": "box",
+    "size": [
+      0.04,
+      0.04,
+      0.03
+    ],
+    "ports": [
+      {
+        "id": "bus",
+        "pos": [
+          0,
+          -0.02,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 2,
+        "gender": "any",
+        "angle": "any",
+        "label": "Fühlerleitung 5 m"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.04,
+        0.04,
+        0.03
+      ],
+      "shapes": [
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.018,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "text": "NTC5k",
+          "size": 0.012,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

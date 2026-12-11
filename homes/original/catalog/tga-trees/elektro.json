@@ -140,6 +140,36 @@
         "class": "tga-class:install-part",
         "query": "\"part_type\":\"box\""
       }
+    },
+    {
+      "id": "regelung-waermepumpe-weishaupt",
+      "name": "Wärmepumpen-Steuerung & Sensorik (Weishaupt)",
+      "nodes": [
+        {
+          "id": "weishaupt-em-hk",
+          "ref": "tga-component:weishaupt-em-hk"
+        },
+        {
+          "id": "weishaupt-aussenfuehler-ntc-2k",
+          "ref": "tga-component:weishaupt-aussenfuehler-ntc-2k"
+        },
+        {
+          "id": "weishaupt-temperaturfuehler-ntc5k",
+          "ref": "tga-component:weishaupt-temperaturfuehler-ntc5k"
+        },
+        {
+          "id": "weishaupt-can-bus-rj11-5m",
+          "ref": "tga-component:weishaupt-can-bus-rj11-5m"
+        },
+        {
+          "id": "weishaupt-pumpenabschaltung-fbh",
+          "ref": "tga-component:weishaupt-pumpenabschaltung-fbh"
+        },
+        {
+          "id": "weishaupt-weh-f180-3-5",
+          "ref": "tga-component:weishaupt-weh-f180-3-5"
+        }
+      ]
     }
   ]
 }

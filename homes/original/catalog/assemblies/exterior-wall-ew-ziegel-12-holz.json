@@ -1,0 +1,39 @@
+{
+  "id": "exterior-wall-ew-ziegel-12-holz",
+  "name": "Außenwand Ziegel 12 cm mit Holzfassade taubenblau",
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
+  "category": "exterior_wall",
+  "din276": "330",
+  "description": "Ziegelwand 12 cm (Winterraum) mit Stülpschalung Fichte taubenblau außen und Innenputz",
+  "layer_order": "outside_in",
+  "layers": [
+    {
+      "material": "material:facade-paint-taubenblau",
+      "thickness": 0.001
+    },
+    {
+      "material": "material:facade-board-spruce",
+      "thickness": 0.025
+    },
+    {
+      "material": "material:hollow-brick",
+      "thickness": 0.12,
+      "load_bearing": true
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    },
+    {
+      "material": "material:interior-paint-white",
+      "thickness": 0.003
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

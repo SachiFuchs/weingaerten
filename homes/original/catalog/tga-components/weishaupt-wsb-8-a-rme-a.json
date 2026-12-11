@@ -1,0 +1,169 @@
+{
+  "id": "weishaupt-wsb-8-a-rme-a",
+  "name": "Weishaupt Splitblock WSB 8-A-RME-A (Außengerät)",
+  "description": "Außengerät der Luft/Wasser-Split-Wärmepumpe WSB 8-A-RME-AI (966 × 866 × 355 mm)",
+  "class": "tga-class:terminal",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:weishaupt-wsb-8-a-rme-ai",
+  "params": {
+    "terminal_type": "heat_pump",
+    "mounting": "free",
+    "width": 0.966,
+    "height": 0.866,
+    "depth": 0.355
+  },
+  "placement": {
+    "hosts": [
+      "floor",
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Wärmepumpe",
+    "shape": "box",
+    "size": [
+      0.966,
+      0.866,
+      0.355
+    ],
+    "ports": [
+      {
+        "id": "km1",
+        "pos": [
+          0.483,
+          -0.32,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "metal",
+        "dn": 6,
+        "gender": "any",
+        "angle": "any",
+        "label": "Kältemittel Flüssigkeit 1/4\""
+      },
+      {
+        "id": "km2",
+        "pos": [
+          0.483,
+          -0.22,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "metal",
+        "dn": 16,
+        "gender": "any",
+        "angle": "any",
+        "label": "Kältemittel Heißgas 5/8\""
+      },
+      {
+        "id": "pwr",
+        "pos": [
+          0.483,
+          0.15,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 5,
+        "gender": "any",
+        "angle": "any",
+        "label": "Stromanschluss 3N/PE 400 V"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.966,
+        0.866,
+        0.355
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.966,
+          "h": 0.866,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "rect",
+          "x": -0.15,
+          "y": 0,
+          "w": 0.56,
+          "h": 0.78,
+          "stroke": "#111827",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "circle",
+          "x": -0.15,
+          "y": 0.18,
+          "r": 0.17,
+          "stroke": "#111827",
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "circle",
+          "x": -0.15,
+          "y": -0.18,
+          "r": 0.17,
+          "stroke": "#111827",
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "rect",
+          "x": 0.31,
+          "y": 0,
+          "w": 0.3,
+          "h": 0.78,
+          "stroke": "#111827",
+          "fill": "#F3F4F6"
+        },
+        {
+          "kind": "rect",
+          "x": 0.31,
+          "y": 0.31,
+          "w": 0.26,
+          "h": 0.08,
+          "stroke": "#111827",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "x": 0.31,
+          "y": 0.31,
+          "text": "weishaupt",
+          "size": 0.04,
+          "stroke": "#B91C1C"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.38,
+          "text": "WSB 8-A-RME-A",
+          "size": 0.055,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

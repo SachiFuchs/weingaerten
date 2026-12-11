@@ -203,6 +203,7 @@ class Haus3dPage:
     @staticmethod
     def _details_fieldset() -> str:
         return ('<fieldset class="opt3d"><legend>Details</legend>'
+                '<label><input type="checkbox" id="tragend3d"> Tragend</label>'
                 '<label><input type="checkbox" id="transp3d"> transparent</label>'
                 '<label><input type="checkbox" id="beschr3d"> Beschriftungen</label>'
                 '<label><input type="checkbox" id="moebel3d"> Möbel</label>'

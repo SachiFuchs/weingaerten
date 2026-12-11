@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "10 bar, mit automatischem Absperrventil",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Daten laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "model": "Schnellentlüfter 3/8\"",
     "offers": [
@@ -17,11 +17,30 @@
         "source": "Angebot 25-0023, Pos. 2.2, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "size",
+          "value": "3/8\""
+        },
+        {
+          "label": "max_pressure_bar",
+          "value": "10"
+        },
+        {
+          "label": "material",
+          "value": "Messing mit automatischem Absperrventil"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#D4AF37",
+    "roughness": 0.3,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "schnellentluefter-3-8.png"
+  ]
 }

@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Wärmepumpenspeicher 200 l mit vergrößertem Rohrwendel-Wärmetauscher, emaillierter Stahlbehälter mit Schutzanode, 10 bar, Effizienzklasse A (Art.-Nr. bei Händlern 47520001 bzw. 47720001, nicht eindeutig)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; technische Daten & Maße laut wolf-online-shop.de / intec-heizung.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "WAS 200 LE / Eco",
@@ -19,11 +19,54 @@
         "source": "Angebot 25-0023, Pos. 1.16, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "volume_total_l",
+          "value": "202"
+        },
+        {
+          "label": "volume_dhw_l",
+          "value": "190"
+        },
+        {
+          "label": "heat_exchanger_m2",
+          "value": "1.9"
+        },
+        {
+          "label": "efficiency_class",
+          "value": "A"
+        },
+        {
+          "label": "standby_loss_w",
+          "value": "42"
+        },
+        {
+          "label": "max_pressure_bar",
+          "value": "10"
+        },
+        {
+          "label": "dimensions_mm",
+          "value": "Ø 648 x 1323 (H)"
+        },
+        {
+          "label": "tilt_height_mm",
+          "value": "1453"
+        },
+        {
+          "label": "weight_kg",
+          "value": "115"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#F2F4F7",
+    "roughness": 0.35,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-was-200-le.png"
+  ]
 }

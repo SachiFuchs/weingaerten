@@ -1,0 +1,28 @@
+{
+  "id": "2023-09-01-weishaupt-83327901-anleitung-wsb-6-10-a-rme-i",
+  "name": "Weishaupt 83327901 – Montage- und Betriebsanleitung Splitblock WSB 6–10-A-RME-I",
+  "doc_type": "datasheet",
+  "supplier": "company:weishaupt",
+  "date": "2023-09-01",
+  "number": "83327901",
+  "customer_number": null,
+  "category": "heizung-kamin",
+  "object": "weingaerten-8",
+  "project": "Produktdokumentation Weishaupt Luft/Wasser-Wärmepumpe Splitblock WSB 6…10-A-RME-I (Druck-Nr. 83327901, Stand 2/2023-09, 136 Seiten)",
+  "description": "Original-Montage- und Betriebsanleitung (inkl. Produktbeschreibung, Technischer Daten, Installations-, Bedien-, Wartungs- und Ersatzteilkapitel) für das Innengerät der reversiblen, modulierenden Luft/Wasser-Wärmepumpe Weishaupt Splitblock WSB 6, WSB 8 und WSB 10-A-RME-I (im Projekt: WSB 8-A-RME-I mit Außengerät WSB 8-A-RME-A, KEYMARK 011-1W0615). Technische Kerndaten WSB 8: Heizleistung A2/W35 2,0–7,7 kW (Nenn 5,04 kW, COP 3,76), A7/W35 Nenn 6,68 kW (COP 4,69), A-7/W35 5,91 kW (COP 3,03); Kühlleistung A35/W18 3,0–7,5 kW (EER 4,07); Vorlauftemperatur Heizen +20…+60 °C, Einsatzgrenze Außengerät -20…+45 °C; Heizwasser nach VDI 2035 (max. 3 bar, Mindestvolumenstrom 0,5 m³/h, mind. 60 l Abtauwasservolumen). Integrierte Komponenten im Innengerät: Verflüssiger, PWM-Umwälzpumpe (M1), Dreiwege-Umschaltventil (Heizen/Warmwasser), Schlammabscheider, Luftabscheider mit Schnellentlüfter, Sicherheitsventil, Ausdehnungsgefäß 18 l / 0,75 bar, Volumenstromsensor (B10), Elektroheizung 2 × 3,5 kW (400 V 3~ / 230 V 1~ optional, STB 85 °C, Installationsschütze K1/K2 extern im Elektroverteiler), Geräteelektronik WWP-CPU COM (230 V, max. 89 W, Standby 3 W, IP42) mit Bedieneinheit. Kältemittel R32 (GWP 675, 1,30 kg / 0,88 t CO2-Äq. bei WSB 8/10), Mindestraumvolumen 6 m³ (EN 378). Maße Innengerät: 600 × 445 × 790 mm (B × T × H Korpus, 972 mm inkl. Anschlüsse), Leergewicht ca. 54 kg, Anschlüsse Heizkreis/Warmwasser Ø 28 mm, Kältemittel 1/4\" und 5/8\". Regelung und Schnittstellen: witterungs-/raumgeführt oder Festwert, Estrichprogramm, Legionellenschutz, SG Ready / EVU-Sperre (SGR1/2), Erweiterungsmodul EM-HK (RJ11), WEM-Portal (RJ45/LAN), Modbus TCP, Fehlercodes (1–99) sowie vollständige Ersatzteilliste.",
+  "prices_are_net": true,
+  "items": [],
+  "subtotal_net": null,
+  "discount_net": null,
+  "shipping_net": null,
+  "total_net": null,
+  "vat_rate": null,
+  "vat_amount": null,
+  "total_gross": null,
+  "currency": "EUR",
+  "pdf": null,
+  "related": [
+    "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe",
+    "document:2025-05-26-weishaupt-hydraulikplan-waermepumpe"
+  ]
+}

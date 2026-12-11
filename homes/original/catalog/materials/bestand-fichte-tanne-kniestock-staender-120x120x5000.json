@@ -1,0 +1,57 @@
+{
+  "id": "bestand-fichte-tanne-kniestock-staender-120x120x5000",
+  "name": "Kniestock-Ständer Fichte/Tanne 12 × 12 cm × 5,00 m (Bestand)",
+  "category": "Holz",
+  "existing": true,
+  "load_bearing": true,
+  "description": "Kurze Ständer der Drempelwand (ca. 0,80–1,20 m hoch); aus einem 5 m Balken werden 4–5 Stück geschnitten. Bestand Fachwerkhaus ca. 1930 (beim Kauf 2022 vorhanden).",
+  "conductivity": 0.13,
+  "density": 450,
+  "vapour_resistance": 50,
+  "fire_class": "B2",
+  "values_source": "Richtwert Nadelholz (DIN EN ISO 10456)",
+  "timber_stock": {
+    "width": 0.12,
+    "height": 0.12,
+    "length": 5.0
+  },
+  "properties": {
+    "width": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Breite: 12 cm"
+    },
+    "height": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Höhe: 12 cm"
+    },
+    "length": {
+      "value": 5.0,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Roh-Länge: 5,00 m"
+    },
+    "wood_species": {
+      "value": "Fichte/Tanne",
+      "unit": null,
+      "source": "manual:bestand-1930"
+    },
+    "suitable_for": {
+      "value": [
+        "Fachwerk",
+        "Dachstuhl",
+        "Außenwand"
+      ],
+      "unit": null,
+      "source": "manual:bestand-1930"
+    }
+  },
+  "appearance": {
+    "color": "#C8A068",
+    "roughness": 0.75,
+    "hatch": "wood"
+  }
+}

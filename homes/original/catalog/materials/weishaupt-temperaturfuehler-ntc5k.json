@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Tauchfühler für Trinkwasserspeicher sowie Puffer, Weiche, Systemtrennung, 5 m Kabel mit Kabelhalter (B2/B3 im Hydraulikplan)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "Temperaturfühler NTC5k 5 m",
@@ -20,11 +20,30 @@
         "source": "Angebot 25-0023, Pos. 1.15, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "sensor_type",
+          "value": "NTC 5k"
+        },
+        {
+          "label": "cable_length_m",
+          "value": "5"
+        },
+        {
+          "label": "application",
+          "value": "Puffer, Weiche, Warmwasser"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#4B5563",
+    "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-temperaturfuehler-ntc5k.png"
+  ]
 }

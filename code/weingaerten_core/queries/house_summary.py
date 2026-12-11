@@ -123,6 +123,8 @@ class HouseSummary:
                 continue
             entry = {"name": elements[ref].get("name"), "category": elements[ref].get("category"),
                      "appearance": elements[ref].get("appearance"), "conductivity": elements[ref].get("conductivity")}
+            if elements[ref].get("load_bearing"):
+                entry["load_bearing"] = True
             if elements[ref].get("timber_stock") is not None:
                 entry["timber_stock"] = elements[ref]["timber_stock"]
             result[ref] = entry

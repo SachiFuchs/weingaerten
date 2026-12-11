@@ -1,0 +1,56 @@
+{
+  "id": "bestand-fichte-tanne-firstpfette-140x160x7500",
+  "name": "Firstpfette Fichte/Tanne 14 × 16 cm × 7,50 m (Bestand)",
+  "category": "Holz",
+  "existing": true,
+  "load_bearing": true,
+  "description": "Oberster Dachbalken im First (liegt auf den Firstständern der Giebel-/Innenwände auf). Bestand Fachwerkhaus ca. 1930 (beim Kauf 2022 vorhanden).",
+  "conductivity": 0.13,
+  "density": 450,
+  "vapour_resistance": 50,
+  "fire_class": "B2",
+  "values_source": "Richtwert Nadelholz (DIN EN ISO 10456)",
+  "timber_stock": {
+    "width": 0.14,
+    "height": 0.16,
+    "length": 7.5
+  },
+  "properties": {
+    "width": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Breite: 14 cm"
+    },
+    "height": {
+      "value": 0.16,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Höhe: 16 cm"
+    },
+    "length": {
+      "value": 7.5,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Roh-Länge: 7,50 m"
+    },
+    "wood_species": {
+      "value": "Fichte/Tanne",
+      "unit": null,
+      "source": "manual:bestand-1930"
+    },
+    "suitable_for": {
+      "value": [
+        "Dachstuhl",
+        "Dach"
+      ],
+      "unit": null,
+      "source": "manual:bestand-1930"
+    }
+  },
+  "appearance": {
+    "color": "#C8A068",
+    "roughness": 0.75,
+    "hatch": "wood"
+  }
+}

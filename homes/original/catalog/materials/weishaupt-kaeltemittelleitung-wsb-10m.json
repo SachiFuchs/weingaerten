@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "isolierte Verbindungsleitung Außen-/Innengerät, 1/4\" Flüssigkeits- und 5/8\" Heißgasleitung, Kupfer nach EN 12735-1, für R32/R410A/R407C",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Daten laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "Kältemittelleitungs-Set WSB 8/10 10 m",
@@ -20,11 +20,34 @@
         "source": "Angebot 25-0023, Pos. 1.3, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "length_m",
+          "value": "10"
+        },
+        {
+          "label": "lines",
+          "value": "1/4\" Flüssigkeit & 5/8\" Heißgas, vollständig isoliert"
+        },
+        {
+          "label": "material",
+          "value": "Kupfer nach EN 12735-1"
+        },
+        {
+          "label": "refrigerants",
+          "value": "R32, R410A, R407C"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#D1D5DB",
+    "roughness": 0.6,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-kaeltemittelleitung-wsb-10m.png"
+  ]
 }

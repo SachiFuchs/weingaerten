@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "zum Einbetonieren in Punktfundamente, B × T × H 755 × 500 × 800 mm",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Maße laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "Bodenkonsole WSB",
@@ -20,11 +20,26 @@
         "source": "Angebot 25-0023, Pos. 1.5, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "dimensions_mm",
+          "value": "755 x 500 x 800 (B x T x H)"
+        },
+        {
+          "label": "mounting",
+          "value": "zum Einbetonieren in Punktfundamente"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#4B5563",
+    "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-bodenkonsole-wsb.png"
+  ]
 }

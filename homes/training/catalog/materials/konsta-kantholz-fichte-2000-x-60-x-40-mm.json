@@ -2,7 +2,7 @@
   "id": "konsta-kantholz-fichte-2000-x-60-x-40-mm",
   "name": "Konsta Kantholz Fichte 2000 x 60 x 40 mm",
   "category": "Holz",
-  "description": "Planst Du den Ausbau Deines Dachbodens oder andere Bauprojekte? Dann ist das Konsta Kantholz Fichte 2000 x 60 x 40 mm genau das Richtige für Dich.\n\nProduktmerkmale des Konsta Kantholzes Fichte 2000 x 60 x 40 mm\nDarum solltest Du zugreifen: Das Kantholz aus Fichte überzeugt durch seine Stabilität und ist ideal für den Innenausbau geeignet. Die sägeraue Oberfläche sorgt für einen festen Halt in Deinen Konstruktionen, sei es an Wänden, Böden oder Decken. Mit einer Länge von 2000 mm bietet es ausreichend Spielraum für Anpassungen und kann problemlos gekürzt werden, um den individuellen Anforderungen gerecht zu werden. Die Abmessungen von 40 x 60 mm machen es besonders geeignet für den Innenausbau, während die unbehandelte Oberfläche Dir die Freiheit gibt, es nach Bedarf zu versiegeln, zu lackieren oder zu streichen.\n\nDas Fichtenholz stammt aus europäischem Anbau und ist sowohl für den Innen- als auch für den Außenbereich einsetzbar. Es eignet sich hervorragend für einfache Konstruktionen, die ohne viel Werkzeug auskommen, aber auch für komplexere Projekte, die eine sorgfältige Planung erfordern.\n\nFestgezurrt: Das Konsta Kantholz Fichte bietet eine solide Basis für zahlreiche Holzkonstruktionen und ist ein verlässlicher Partner für Dein Bauvorhaben.",
+  "description": "Planst Du den Ausbau Deines Dachbodens oder andere Bauprojekte? Dann ist das Konsta Kantholz Fichte 2000 x 60 x 40 mm genau das Richtige für Dich.Produktmerkmale des Konsta Kantholzes Fichte 2000 x 60 x 40 mmDarum solltest Du zugreifen: Das Kantholz aus Fichte überzeugt durch seine Stabilität und ist ideal für den Innenausbau geeignet. Die sägeraue Oberfläche sorgt für einen festen Halt in Deinen Konstruktionen, sei es an Wänden, Böden oder Decken. Mit einer Länge von 2000 mm bietet es ausreichend Spielraum für Anpassungen und kann problemlos gekürzt werden, um den individuellen Anforderungen gerecht zu werden. Die Abmessungen von 40 x 60 mm machen es besonders geeignet für den Innenausbau, während die unbehandelte Oberfläche Dir die Freiheit gibt, es nach Bedarf zu versiegeln, zu lackieren oder zu streichen.Das Fichtenholz stammt aus europäischem Anbau und ist sowohl für den Innen- als auch für den Außenbereich einsetzbar. Es eignet sich hervorragend für einfache Konstruktionen, die ohne viel Werkzeug auskommen, aber auch für komplexere Projekte, die eine sorgfältige Planung erfordern.Festgezurrt: Das Konsta Kantholz Fichte bietet eine solide Basis für zahlreiche Holzkonstruktionen und ist ein verlässlicher Partner für Dein Bauvorhaben.",
   "conductivity": null,
   "values_source": "Baumarkt-Artikel, Kennwerte offen",
   "imported_from": [
@@ -40,7 +40,7 @@
       "raw": "Breite: 60 mm"
     },
     "length": {
-      "value": 2.0,
+      "value": 2,
       "unit": "m",
       "source": "shop:https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
       "raw": "Länge: 2.000 mm"
@@ -83,9 +83,6 @@
     }
   },
   "product": {
-    "manufacturer": "company:konsta",
-    "model": "Konsta Kantholz Fichte 2000 x 60 x 40 mm",
-    "article_no": "1000357",
     "ean": "4250821000055",
     "url": "https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-40-mm/1000357/",
     "details": {
@@ -154,6 +151,9 @@
         }
       ]
     },
+    "manufacturer": "company:konsta",
+    "model": "Konsta Kantholz Fichte 2000 x 60 x 40 mm",
+    "article_no": "1000357",
     "offers": [
       {
         "supplier": "company:hornbach",
@@ -174,5 +174,6 @@
     "hornbach-1000357_1.jpg",
     "hornbach-1000357_2.jpg",
     "hornbach-1000357_3.jpg"
-  ]
+  ],
+  "load_bearing": true
 }

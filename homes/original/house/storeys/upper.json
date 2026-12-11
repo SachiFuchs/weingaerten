@@ -164,9 +164,9 @@
       "id": "t-balkon",
       "name": "Balkon",
       "rect": [
-        2.72,
+        2.65,
         9.94,
-        4.4,
+        4.47,
         3.19
       ]
     }
@@ -181,7 +181,7 @@
       "bottom_clearance": 0.09,
       "path": [
         [
-          3.56,
+          3.49,
           13.09
         ],
         [
@@ -212,14 +212,14 @@
     {
       "id": "w-dg-north",
       "name": "Außenwand Nord DG",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-taubenblau",
       "start": [
-        -0.011,
-        2.069
+        0.0,
+        2.08
       ],
       "end": [
-        7.131,
-        2.069
+        7.12,
+        2.08
       ],
       "reference": "outside_face",
       "shape": {
@@ -230,10 +230,10 @@
         {
           "id": "o-balkon-treppenzimmer",
           "component": "component:door-balkon-treppenzimmer",
-          "offset": 3.036,
+          "offset": 3.2,
           "sill": 0,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.06,
           "reveal_material": "material:interior-plaster"
         }
       ]
@@ -241,13 +241,13 @@
     {
       "id": "w-dg-east",
       "name": "Kniestock Ost",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-taubenblau",
       "start": [
-        7.131,
-        2.069
+        7.12,
+        2.08
       ],
       "end": [
-        7.131,
+        7.12,
         9.94
       ],
       "reference": "outside_face",
@@ -255,18 +255,89 @@
         "kind": "roof"
       },
       "outside": "left",
-      "openings": []
+      "openings": [],
+      "timber_frame_draft": {
+        "layer": 2,
+        "default_material": "material:hollow-brick",
+        "visible_first": true,
+        "visible_last": false,
+        "beams": [
+          {
+            "id": "b-1",
+            "material": "material:bestand-fichte-tanne-kniestock-schwelle-raehm-140x140x7500",
+            "start": [
+              3.475,
+              0.07
+            ],
+            "end": [
+              7.55,
+              0.07
+            ]
+          },
+          {
+            "id": "b-2",
+            "material": "material:bestand-fichte-tanne-kniestock-schwelle-raehm-140x140x7500",
+            "start": [
+              3.475,
+              1.18
+            ],
+            "end": [
+              7.55,
+              1.18
+            ]
+          },
+          {
+            "id": "b-3",
+            "material": "material:bestand-fichte-tanne-kniestock-staender-120x120x5000",
+            "start": [
+              4.3,
+              1.18
+            ],
+            "end": [
+              4.3,
+              0.07
+            ]
+          },
+          {
+            "id": "b-4",
+            "material": "material:bestand-fichte-tanne-kniestock-staender-120x120x5000",
+            "start": [
+              5.57,
+              1.18
+            ],
+            "end": [
+              5.57,
+              0.07
+            ]
+          },
+          {
+            "id": "b-5",
+            "material": "material:bestand-fichte-tanne-kniestock-staender-120x120x5000",
+            "start": [
+              6.8,
+              1.18
+            ],
+            "end": [
+              6.8,
+              0.07
+            ]
+          }
+        ],
+        "infill": [],
+        "connectors": {}
+      },
+      "timber_frame_active": false
     },
     {
       "id": "w-dg-south-balkon",
       "name": "Außenwand Schlafzimmer/Balkon",
-      "assembly": "assembly:exterior-wall-ew1",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
-        7.131,
+        7.12,
         9.94
       ],
       "end": [
-        2.72,
+        2.65,
         9.94
       ],
       "reference": "outside_face",
@@ -278,7 +349,7 @@
         {
           "id": "o-fenster-schlaf",
           "component": "component:window-schlafzimmer",
-          "offset": 1.776,
+          "offset": 1.85,
           "sill": 0.8,
           "joint": 0.01,
           "inset": 0.1,
@@ -287,25 +358,36 @@
         {
           "id": "o-balkon-schlaf",
           "component": "component:door-balkon-schlafzimmer",
-          "offset": 2.981,
+          "offset": 3.32,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.1,
           "reveal_material": "material:interior-plaster"
         }
+      ],
+      "linings": [
+        {
+          "id": "id-dg-south-balkon",
+          "assembly": "assembly:interior-insulation-ii1",
+          "face": "inside",
+          "u0": 0.185,
+          "u1": 4.47,
+          "z1": 2.4,
+          "note": "Innendämmung 6 cm Holzfaser Schlafzimmer Süd"
+        }
       ]
     },
     {
       "id": "w-dg-kammer-ost",
-      "name": "Außenwand Kammer 2/Balkon",
-      "assembly": "assembly:exterior-wall-ew1",
+      "name": "Außenwand Balkonzimmer/Balkon",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-10-weiss",
       "start": [
-        2.72,
+        2.65,
         9.94
       ],
       "end": [
-        2.72,
-        13.141
+        2.65,
+        13.13
       ],
       "reference": "outside_face",
       "shape": {
@@ -319,22 +401,22 @@
           "offset": 0.8,
           "sill": 0,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.01,
           "reveal_material": "material:interior-plaster"
         }
       ]
     },
     {
       "id": "w-dg-south-kammer",
-      "name": "Außenwand Süd Kammer 2",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "name": "Außenwand Süd Balkonzimmer",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-20-taubenblau",
       "start": [
-        2.72,
-        13.141
+        2.65,
+        13.13
       ],
       "end": [
-        -0.011,
-        13.141
+        0.0,
+        13.13
       ],
       "reference": "outside_face",
       "shape": {
@@ -345,31 +427,51 @@
         {
           "id": "o-1",
           "component": "component:window-balkonkammer",
-          "offset": 0.77,
+          "offset": 0.82,
           "sill": 0.57,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.06,
           "reveal_material": "material:interior-plaster"
         }
       ]
     },
     {
-      "id": "w-dg-west",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "id": "w-dg-west-balkonzimmer",
+      "name": "Kniestock West Balkonzimmer",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-20-taubenblau",
       "start": [
-        -0.011,
-        13.141
+        0.0,
+        13.13
       ],
       "end": [
-        -0.011,
-        2.069
+        0.0,
+        9.94
       ],
       "reference": "outside_face",
-      "name": "Kniestock West",
-      "outside": "left",
       "shape": {
         "kind": "roof"
       },
+      "outside": "left",
+      "openings": []
+    },
+    {
+      "id": "w-dg-west",
+      "name": "Kniestock West",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-taubenblau",
+      "start": [
+        0.0,
+        9.94
+      ],
+      "end": [
+        0.0,
+        2.08
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": [],
       "timber_frame_draft": {
         "layer": 2,
         "default_material": "material:hollow-brick",
@@ -380,7 +482,7 @@
             "id": "b-2",
             "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
             "start": [
-              3.5481,
+              4.4,
               1.21
             ],
             "end": [
@@ -392,7 +494,7 @@
             "id": "b-3",
             "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
             "start": [
-              3.5242,
+              4.4,
               0.04
             ],
             "end": [
@@ -402,86 +504,74 @@
           },
           {
             "id": "b-5",
-            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "material": "material:bestand-fichte-tanne-kniestock-schwelle-raehm-140x140x7500",
             "start": [
-              0.339,
-              1.21
+              0.308,
+              1.18
             ],
             "end": [
-              3.0002,
-              1.21
+              4.385,
+              1.18
             ]
           },
           {
             "id": "b-1",
-            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "material": "material:bestand-fichte-tanne-kniestock-schwelle-raehm-140x140x7500",
             "start": [
-              0.339,
-              0.04
+              0.308,
+              0.07
             ],
             "end": [
-              2.9287,
-              0.04
+              4.385,
+              0.07
             ]
           },
           {
             "id": "b-4",
-            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "material": "material:bestand-fichte-tanne-staender-streben-120x120x6000",
             "start": [
-              0.5582,
-              1.21
+              1.05,
+              0.07
             ],
             "end": [
-              0.5582,
-              0.04
+              0.65,
+              1.18
             ]
           },
           {
             "id": "b-6",
-            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "material": "material:bestand-fichte-tanne-kniestock-staender-120x120x5000",
             "start": [
-              1.2134,
-              1.1957
+              1.2,
+              1.18
             ],
             "end": [
-              1.2134,
-              0.0703
+              1.2,
+              0.07
             ]
           },
           {
             "id": "b-7",
-            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "material": "material:bestand-fichte-tanne-kniestock-staender-120x120x5000",
             "start": [
-              2.0174,
-              1.21
+              2.4,
+              1.18
             ],
             "end": [
-              2.0174,
-              0.08
+              2.4,
+              0.07
             ]
           },
           {
             "id": "b-8",
-            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
+            "material": "material:bestand-fichte-tanne-kniestock-staender-120x120x5000",
             "start": [
-              2.8155,
-              1.21
+              3.6,
+              1.18
             ],
             "end": [
-              2.8155,
-              0
-            ]
-          },
-          {
-            "id": "b-9",
-            "material": "material:kvh-nsi-fichte-tanne-80x200x6000",
-            "start": [
-              4.1019,
-              0.0406
-            ],
-            "end": [
-              3.7803,
-              1.21
+              3.6,
+              0.07
             ]
           },
           {
@@ -524,20 +614,19 @@
         "infill": [],
         "connectors": {}
       },
-      "timber_frame_active": true,
-      "openings": []
+      "timber_frame_active": false
     },
     {
       "id": "iw-dg-durchgang-schlaf",
       "name": "Innenwand Treppenzimmer, Bad DG/Schlafzimmer",
-      "assembly": "assembly:interior-wall-iw1",
+      "assembly": "assembly:interior-wall-iw-fachwerk-22",
       "start": [
-        0.328,
-        5.46
+        0.185,
+        5.445
       ],
       "end": [
-        6.792,
-        5.46
+        6.935,
+        5.445
       ],
       "reference": "center",
       "shape": {
@@ -547,7 +636,7 @@
         {
           "id": "o-tuer-schlaf",
           "component": "component:door-dg-durchgang",
-          "offset": 2.9,
+          "offset": 3.0,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.03,
@@ -560,12 +649,12 @@
       "name": "Innenwand Treppenzimmer/Bad DG",
       "assembly": "assembly:interior-wall-iw1",
       "start": [
-        4.6815,
-        2.408
+        4.825,
+        2.265
       ],
       "end": [
-        4.6815,
-        5.4
+        4.825,
+        5.335
       ],
       "reference": "center",
       "shape": {
@@ -575,7 +664,7 @@
         {
           "id": "o-tuer-bad-dg",
           "component": "component:door-dg-durchgang",
-          "offset": 0.15,
+          "offset": 0.2,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.03,
@@ -585,32 +674,43 @@
     },
     {
       "id": "iw-dg-schlaf-kammer2",
-      "name": "Innenwand Schlafzimmer/Kammer 2",
+      "name": "Innenwand Schlafzimmer/Balkonzimmer",
       "assembly": "assembly:interior-wall-iw2",
       "start": [
-        0.328,
-        9.762
+        0.185,
+        9.782
       ],
       "end": [
-        2.392,
-        9.762
+        2.55,
+        9.782
       ],
       "reference": "center",
       "shape": {
         "kind": "roof"
       },
-      "openings": []
+      "openings": [],
+      "linings": [
+        {
+          "id": "id-dg-schlaf-kammer2",
+          "assembly": "assembly:interior-insulation-ii1",
+          "face": "left",
+          "u0": 0.0,
+          "u1": 2.365,
+          "z1": 2.4,
+          "note": "Innendämmung 6 cm Holzfaser Schlafzimmer Süd (zum Balkonzimmer)"
+        }
+      ]
     },
     {
       "id": "iw-dg-balkon-trenn",
-      "name": "Trennwand Balkon vor Kammer 2",
+      "name": "Trennwand Balkon vor Balkonzimmer",
       "assembly": "assembly:interior-wall-iw1-holz",
       "start": [
-        3.56,
+        3.49,
         13.073
       ],
       "end": [
-        2.72,
+        2.65,
         13.073
       ],
       "reference": "center",
@@ -631,20 +731,20 @@
       "usage": "NUF1",
       "polygon": [
         [
-          0.328,
-          2.408
+          0.185,
+          2.265
         ],
         [
-          4.621,
-          2.408
+          4.765,
+          2.265
         ],
         [
-          4.621,
-          5.4
+          4.765,
+          5.335
         ],
         [
-          0.328,
-          5.4
+          0.185,
+          5.335
         ]
       ],
       "estimated": true,
@@ -657,20 +757,20 @@
       "usage": "NUF7",
       "polygon": [
         [
-          4.742,
-          2.408
+          4.885,
+          2.265
         ],
         [
-          6.792,
-          2.408
+          6.935,
+          2.265
         ],
         [
-          6.792,
-          5.4
+          6.935,
+          5.335
         ],
         [
-          4.742,
-          5.4
+          4.885,
+          5.335
         ]
       ],
       "estimated": true,
@@ -683,20 +783,20 @@
       "usage": "NUF1",
       "polygon": [
         [
-          0.328,
-          5.52
+          0.185,
+          5.555
         ],
         [
-          6.792,
-          5.52
+          6.935,
+          5.555
         ],
         [
-          6.792,
-          9.612
+          6.935,
+          9.632
         ],
         [
-          0.328,
-          9.612
+          0.185,
+          9.632
         ]
       ],
       "estimated": true,
@@ -715,24 +815,24 @@
     {
       "id": "room-dg-kammer2",
       "number": "1.03",
-      "name": "Kammer 2",
+      "name": "Balkonzimmer",
       "usage": "NUF1",
       "polygon": [
         [
-          0.328,
-          9.912
+          0.2,
+          9.932
         ],
         [
-          2.392,
-          9.912
+          2.55,
+          9.932
         ],
         [
-          2.392,
-          12.802
+          2.55,
+          12.93
         ],
         [
-          0.328,
-          12.802
+          0.2,
+          12.93
         ]
       ],
       "estimated": true,

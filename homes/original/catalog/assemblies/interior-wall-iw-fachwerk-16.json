@@ -1,0 +1,30 @@
+{
+  "id": "interior-wall-iw-fachwerk-16",
+  "name": "Innenwand Fachwerk 16 cm",
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "PARTITIONING"
+  },
+  "category": "interior_wall",
+  "din276": "340",
+  "description": "Fachwerk-Innenwand 16 cm nach Aufmaß EG (14 cm Holzständer/Ausfachung + beidseitig 1 cm Innenputz)",
+  "layer_order": "left_right",
+  "layers": [
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    },
+    {
+      "material": "material:spruce-wood",
+      "thickness": 0.14
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

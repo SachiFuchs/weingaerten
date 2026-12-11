@@ -8,5 +8,10 @@
   "vapour_resistance": 80,
   "fire_class": "A1",
   "values_source": "Richtwert (DIN EN ISO 10456)",
-  "appearance": { "color": "#9E9E9A", "roughness": 0.9, "hatch": "concrete" }
+  "appearance": {
+    "color": "#9E9E9A",
+    "roughness": 0.9,
+    "hatch": "concrete"
+  },
+  "load_bearing": true
 }

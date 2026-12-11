@@ -1,0 +1,87 @@
+{
+  "id": "weishaupt-pumpenabschaltung-fbh",
+  "name": "Weishaupt Pumpenabschaltung-Set Fußbodenheizkreis",
+  "description": "FBH-Anlegethermostat mit Steckerkabel-Adapter (3 × 0,75 mm²)",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Steuerung",
+  "catalog_material": "material:weishaupt-pumpenabschaltung-fbh",
+  "params": {
+    "part_type": "other",
+    "unit": "pcs",
+    "mounting": "surface"
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Steuerung",
+    "shape": "box",
+    "size": [
+      0.08,
+      0.08,
+      0.045
+    ],
+    "ports": [
+      {
+        "id": "pwr",
+        "pos": [
+          0,
+          -0.04,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "angle": "any",
+        "label": "Steckerkabel 3x0,75"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.08,
+        0.08,
+        0.045
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.08,
+          "h": 0.08,
+          "stroke": "#111827",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0.01,
+          "r": 0.02,
+          "stroke": "#DC2626",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.025,
+          "text": "STB FBH",
+          "size": 0.015,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

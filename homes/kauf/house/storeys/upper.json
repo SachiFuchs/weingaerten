@@ -145,9 +145,9 @@
       "id": "t-balkon",
       "name": "Balkon",
       "rect": [
-        2.72,
+        2.65,
         9.94,
-        4.4,
+        4.47,
         3.19
       ]
     }
@@ -162,7 +162,7 @@
       "bottom_clearance": 0.09,
       "path": [
         [
-          3.56,
+          3.49,
           13.09
         ],
         [
@@ -193,14 +193,14 @@
     {
       "id": "w-dg-north",
       "name": "Außenwand Nord DG",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-taubenblau",
       "start": [
-        -0.011,
-        2.069
+        0.0,
+        2.08
       ],
       "end": [
-        7.131,
-        2.069
+        7.12,
+        2.08
       ],
       "reference": "outside_face",
       "shape": {
@@ -211,10 +211,10 @@
         {
           "id": "o-balkon-treppenzimmer",
           "component": "component:door-balkon-treppenzimmer",
-          "offset": 3.036,
+          "offset": 3.2,
           "sill": 0,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.06,
           "reveal_material": "material:interior-plaster"
         }
       ]
@@ -222,13 +222,13 @@
     {
       "id": "w-dg-east",
       "name": "Kniestock Ost",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-taubenblau",
       "start": [
-        7.131,
-        2.069
+        7.12,
+        2.08
       ],
       "end": [
-        7.131,
+        7.12,
         9.94
       ],
       "reference": "outside_face",
@@ -241,13 +241,13 @@
     {
       "id": "w-dg-south-balkon",
       "name": "Außenwand Schlafzimmer/Balkon",
-      "assembly": "assembly:exterior-wall-ew1",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
-        7.131,
+        7.12,
         9.94
       ],
       "end": [
-        2.72,
+        2.65,
         9.94
       ],
       "reference": "outside_face",
@@ -259,7 +259,7 @@
         {
           "id": "o-fenster-schlaf",
           "component": "component:window-schlafzimmer",
-          "offset": 1.776,
+          "offset": 1.85,
           "sill": 0.8,
           "joint": 0.01,
           "inset": 0.1,
@@ -268,7 +268,7 @@
         {
           "id": "o-balkon-schlaf",
           "component": "component:door-balkon-schlafzimmer",
-          "offset": 2.981,
+          "offset": 3.32,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.1,
@@ -278,15 +278,15 @@
     },
     {
       "id": "w-dg-kammer-ost",
-      "name": "Außenwand Kammer 2/Balkon",
-      "assembly": "assembly:exterior-wall-ew1",
+      "name": "Außenwand Balkonzimmer/Balkon",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-10-weiss",
       "start": [
-        2.72,
+        2.65,
         9.94
       ],
       "end": [
-        2.72,
-        13.141
+        2.65,
+        13.13
       ],
       "reference": "outside_face",
       "shape": {
@@ -300,22 +300,22 @@
           "offset": 0.8,
           "sill": 0,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.01,
           "reveal_material": "material:interior-plaster"
         }
       ]
     },
     {
       "id": "w-dg-south-kammer",
-      "name": "Außenwand Süd Kammer 2",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "name": "Außenwand Süd Balkonzimmer",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-20-taubenblau",
       "start": [
-        2.72,
-        13.141
+        2.65,
+        13.13
       ],
       "end": [
-        -0.011,
-        13.141
+        0.0,
+        13.13
       ],
       "reference": "outside_face",
       "shape": {
@@ -326,25 +326,44 @@
         {
           "id": "o-1",
           "component": "component:window-balkonkammer",
-          "offset": 0.77,
+          "offset": 0.82,
           "sill": 0.57,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.06,
           "reveal_material": "material:interior-plaster"
         }
       ]
     },
     {
-      "id": "w-dg-west",
-      "name": "Kniestock West",
-      "assembly": "assembly:exterior-wall-ew1-holz",
+      "id": "w-dg-west-balkonzimmer",
+      "name": "Kniestock West Balkonzimmer",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-20-taubenblau",
       "start": [
-        -0.011,
-        13.141
+        0.0,
+        13.13
       ],
       "end": [
-        -0.011,
-        2.069
+        0.0,
+        9.94
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "roof"
+      },
+      "outside": "left",
+      "openings": []
+    },
+    {
+      "id": "w-dg-west",
+      "name": "Kniestock West",
+      "assembly": "assembly:exterior-wall-dg-fachwerk-taubenblau",
+      "start": [
+        0.0,
+        9.94
+      ],
+      "end": [
+        0.0,
+        2.08
       ],
       "reference": "outside_face",
       "shape": {
@@ -356,14 +375,14 @@
     {
       "id": "iw-dg-durchgang-schlaf",
       "name": "Innenwand Treppenzimmer/Schlafzimmer",
-      "assembly": "assembly:interior-wall-iw1",
+      "assembly": "assembly:interior-wall-iw-fachwerk-22",
       "start": [
-        0.328,
-        5.46
+        0.185,
+        5.445
       ],
       "end": [
-        6.792,
-        5.46
+        6.935,
+        5.445
       ],
       "reference": "center",
       "shape": {
@@ -373,7 +392,7 @@
         {
           "id": "o-tuer-schlaf",
           "component": "component:door-dg-durchgang",
-          "offset": 2.9,
+          "offset": 3.0,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.03,
@@ -383,15 +402,15 @@
     },
     {
       "id": "iw-dg-schlaf-kammer2",
-      "name": "Innenwand Schlafzimmer/Kammer 2",
+      "name": "Innenwand Schlafzimmer/Balkonzimmer",
       "assembly": "assembly:interior-wall-iw2",
       "start": [
-        0.328,
-        9.762
+        0.185,
+        9.782
       ],
       "end": [
-        2.392,
-        9.762
+        2.55,
+        9.782
       ],
       "reference": "center",
       "shape": {
@@ -401,14 +420,14 @@
     },
     {
       "id": "iw-dg-balkon-trenn",
-      "name": "Trennwand Balkon vor Kammer 2",
+      "name": "Trennwand Balkon vor Balkonzimmer",
       "assembly": "assembly:interior-wall-iw1-holz",
       "start": [
-        3.56,
+        3.49,
         13.073
       ],
       "end": [
-        2.72,
+        2.65,
         13.073
       ],
       "reference": "center",
@@ -426,11 +445,11 @@
       "assembly": "assembly:interior-wall-blahton-10",
       "start": [
         1.35,
-        5.52
+        5.555
       ],
       "end": [
         1.35,
-        9.612
+        9.632
       ],
       "reference": "center",
       "height": 1.25,
@@ -445,11 +464,11 @@
       "assembly": "assembly:interior-wall-blahton-10",
       "start": [
         5.77,
-        5.52
+        5.555
       ],
       "end": [
         5.77,
-        9.612
+        9.632
       ],
       "reference": "center",
       "height": 1.25,
@@ -467,20 +486,20 @@
       "usage": "NUF1",
       "polygon": [
         [
-          0.328,
-          2.408
+          0.185,
+          2.265
         ],
         [
-          6.792,
-          2.408
+          6.935,
+          2.265
         ],
         [
-          6.792,
-          5.4
+          6.935,
+          5.335
         ],
         [
-          0.328,
-          5.4
+          0.185,
+          5.335
         ]
       ],
       "estimated": true,
@@ -494,19 +513,19 @@
       "polygon": [
         [
           1.41,
-          5.52
+          5.555
         ],
         [
           5.71,
-          5.52
+          5.555
         ],
         [
           5.71,
-          9.612
+          9.632
         ],
         [
           1.41,
-          9.612
+          9.632
         ]
       ],
       "estimated": true,
@@ -557,24 +576,24 @@
     {
       "id": "room-dg-kammer2",
       "number": "1.03",
-      "name": "Kammer 2",
+      "name": "Balkonzimmer",
       "usage": "NUF1",
       "polygon": [
         [
-          0.328,
-          9.912
+          0.2,
+          9.932
         ],
         [
-          2.392,
-          9.912
+          2.55,
+          9.932
         ],
         [
-          2.392,
-          12.802
+          2.55,
+          12.93
         ],
         [
-          0.328,
-          12.802
+          0.2,
+          12.93
         ]
       ],
       "estimated": true,
@@ -611,11 +630,11 @@
       "outline": [
         [
           2.0,
-          2.408
+          2.265
         ],
         [
           5.13,
-          2.408
+          2.265
         ],
         [
           5.13,
@@ -635,19 +654,19 @@
       "outline": [
         [
           2.0,
-          5.52
+          5.555
         ],
         [
           5.13,
-          5.52
+          5.555
         ],
         [
           5.13,
-          9.612
+          9.632
         ],
         [
           2.0,
-          9.612
+          9.632
         ]
       ]
     }

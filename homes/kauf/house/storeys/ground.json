@@ -11,36 +11,36 @@
       "z": 2.5,
       "outline": [
         [
-          1.338,
-          2.244
+          1.398,
+          2.185
         ],
         [
-          6.792,
-          2.244
+          6.812,
+          2.185
         ],
         [
-          6.792,
-          12.802
+          6.812,
+          12.971
         ],
         [
-          4.168,
-          12.802
+          4.341,
+          12.971
         ],
         [
-          4.168,
-          9.612
+          4.341,
+          9.632
         ],
         [
-          0.328,
-          9.612
+          0.308,
+          9.632
         ],
         [
-          0.328,
-          2.408
+          0.308,
+          2.335
         ],
         [
-          1.338,
-          2.408
+          1.398,
+          2.335
         ]
       ],
       "joists": {
@@ -59,20 +59,20 @@
       "assembly": "assembly:flat-roof-fd1",
       "outline": [
         [
-          1.338,
-          0.328
+          1.398,
+          0.308
         ],
         [
-          6.792,
-          0.328
+          6.812,
+          0.308
         ],
         [
-          6.792,
-          2.244
+          6.812,
+          2.185
         ],
         [
-          1.338,
-          2.244
+          1.398,
+          2.185
         ]
       ]
     },
@@ -83,19 +83,19 @@
       "z": 2.5,
       "outline": [
         [
-          0,
+          0.0,
           9.94
         ],
         [
-          3.84,
+          4.182,
           9.94
         ],
         [
-          3.84,
+          4.182,
           13.13
         ],
         [
-          0,
+          0.0,
           13.13
         ]
       ],
@@ -121,7 +121,7 @@
         "Küche",
         "Kammer",
         "Wohnzimmer",
-        "Zimmer 2 (Winterraum)"
+        "Winterraum"
       ],
       "note": "Altbestand vor Kauf (Mai 2023): Dielen 3 cm / Kork 0,5 cm / Laminat grau 0,2 cm (ohne Fußbodenheizung).",
       "assembly": "assembly:floor-eg-alt"
@@ -136,12 +136,12 @@
       "width": 0.1,
       "height": 0.2,
       "start": [
-        4.155,
-        6.62
+        4.332,
+        6.535
       ],
       "end": [
-        4.155,
-        9.76
+        4.332,
+        9.782
       ],
       "z_top": 2.5
     },
@@ -167,11 +167,11 @@
       "width": 0.12,
       "height": 0.14,
       "start": [
-        4.155,
+        4.332,
         7.05
       ],
       "end": [
-        6.792,
+        6.812,
         7.05
       ],
       "z_top": 2.5
@@ -184,11 +184,11 @@
       "width": 0.12,
       "height": 0.14,
       "start": [
-        4.155,
+        4.332,
         7.85
       ],
       "end": [
-        6.792,
+        6.812,
         7.85
       ],
       "z_top": 2.5
@@ -201,11 +201,11 @@
       "width": 0.12,
       "height": 0.14,
       "start": [
-        4.155,
+        4.332,
         8.65
       ],
       "end": [
-        6.792,
+        6.812,
         8.65
       ],
       "z_top": 2.5
@@ -218,11 +218,11 @@
       "width": 0.12,
       "height": 0.14,
       "start": [
-        4.155,
+        4.332,
         9.45
       ],
       "end": [
-        6.792,
+        6.812,
         9.45
       ],
       "z_top": 2.5
@@ -359,9 +359,9 @@
       "id": "t-terrasse",
       "name": "Terrasse (überdacht)",
       "rect": [
-        0,
+        0.0,
         9.94,
-        3.84,
+        4.182,
         3.19
       ]
     }
@@ -377,10 +377,10 @@
       "risers": 16,
       "run": {
         "rect": [
-          0.328,
-          2.408,
-          2.792,
-          0.967
+          0.308,
+          2.335,
+          2.764,
+          1.07
         ],
         "direction": "west",
         "straight_steps": 11
@@ -401,14 +401,14 @@
     {
       "id": "w-north",
       "name": "Außenwand Nord",
-      "assembly": "assembly:exterior-wall-ew1",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
-        1.01,
-        0
+        1.09,
+        0.0
       ],
       "end": [
         7.12,
-        0
+        0.0
       ],
       "reference": "outside_face",
       "shape": {
@@ -419,7 +419,7 @@
         {
           "id": "o-flur",
           "component": "component:window-eg-flur",
-          "offset": 1.0,
+          "offset": 0.9,
           "sill": 1.4,
           "joint": 0.01,
           "inset": 0.1,
@@ -429,15 +429,15 @@
     },
     {
       "id": "w-east",
-      "name": "Außenwand Ost",
-      "assembly": "assembly:exterior-wall-ew1",
+      "name": "Außenwand Ost Nord (Bad)",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
         7.12,
-        0
+        0.0
       ],
       "end": [
         7.12,
-        13.13
+        2.185
       ],
       "reference": "outside_face",
       "shape": {
@@ -448,16 +448,36 @@
         {
           "id": "o-bad",
           "component": "component:window-eg-bad",
-          "offset": 0.6,
+          "offset": 0.535,
           "sill": 1.2,
           "joint": 0.01,
           "inset": 0.1,
           "reveal_material": "material:interior-plaster"
-        },
+        }
+      ]
+    },
+    {
+      "id": "w-1",
+      "name": "Außenwand Ost Mitte",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
+      "start": [
+        7.12,
+        2.185
+      ],
+      "end": [
+        7.12,
+        9.782
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left",
+      "openings": [
         {
           "id": "o-kueche",
           "component": "component:window-eg-kueche",
-          "offset": 3.4,
+          "offset": 1.15,
           "sill": 1.0,
           "joint": 0.01,
           "inset": 0.1,
@@ -466,7 +486,7 @@
         {
           "id": "o-kammer",
           "component": "component:window-eg-kammer",
-          "offset": 5.75,
+          "offset": 3.46,
           "sill": 1.4,
           "joint": 0.01,
           "inset": 0.1,
@@ -475,7 +495,7 @@
         {
           "id": "o-wz-ost",
           "component": "component:window-wz-klein",
-          "offset": 7.0,
+          "offset": 4.7,
           "sill": 1.0,
           "joint": 0.01,
           "inset": 0.1,
@@ -484,15 +504,34 @@
       ]
     },
     {
+      "id": "w-2",
+      "name": "Außenwand Ost Süd (Winterraum)",
+      "assembly": "assembly:exterior-wall-ew-ziegel-12-holz",
+      "start": [
+        7.12,
+        9.782
+      ],
+      "end": [
+        7.12,
+        13.13
+      ],
+      "reference": "outside_face",
+      "shape": {
+        "kind": "rect"
+      },
+      "outside": "left",
+      "openings": []
+    },
+    {
       "id": "w-south-z2",
-      "name": "Außenwand Süd Zimmer 2",
-      "assembly": "assembly:exterior-wall-ew1",
+      "name": "Außenwand Süd Winterraum",
+      "assembly": "assembly:exterior-wall-ew-ziegel-12-holz",
       "start": [
         7.12,
         13.13
       ],
       "end": [
-        3.84,
+        4.182,
         13.13
       ],
       "reference": "outside_face",
@@ -504,25 +543,25 @@
         {
           "id": "o-winterraum-fenster",
           "component": "component:window-winterraum",
-          "offset": 0.52,
+          "offset": 0.47,
           "sill": 0.8,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.05,
           "reveal_material": "material:interior-plaster"
         }
       ]
     },
     {
       "id": "w-west-z2",
-      "name": "Außenwand West Zimmer 2",
-      "assembly": "assembly:exterior-wall-ew1",
+      "name": "Außenwand West Winterraum",
+      "assembly": "assembly:exterior-wall-ew-ziegel-12-holz",
       "start": [
-        3.84,
+        4.182,
         13.13
       ],
       "end": [
-        3.84,
-        9.612
+        4.182,
+        9.94
       ],
       "reference": "outside_face",
       "shape": {
@@ -533,10 +572,10 @@
         {
           "id": "o-winterraum-tuer",
           "component": "component:door-winterraum",
-          "offset": 0.5,
+          "offset": 1.17,
           "sill": 0,
           "joint": 0.01,
-          "inset": 0.1,
+          "inset": 0.05,
           "reveal_material": "material:interior-plaster"
         }
       ]
@@ -544,13 +583,13 @@
     {
       "id": "w-south-wz",
       "name": "Außenwand Süd Wohnzimmer (Terrasse)",
-      "assembly": "assembly:exterior-wall-ew1",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
-        3.84,
+        4.182,
         9.94
       ],
       "end": [
-        0,
+        0.0,
         9.94
       ],
       "reference": "outside_face",
@@ -562,7 +601,7 @@
         {
           "id": "o-terrassentuer",
           "component": "component:door-terrasse",
-          "offset": 0.4,
+          "offset": 0.08,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.1,
@@ -571,7 +610,7 @@
         {
           "id": "o-terrassenfenster",
           "component": "component:window-wz-terrasse",
-          "offset": 2.2,
+          "offset": 2.28,
           "sill": 0.9,
           "joint": 0.01,
           "inset": 0.1,
@@ -582,14 +621,14 @@
     {
       "id": "w-west-wz",
       "name": "Außenwand West Wohnzimmer",
-      "assembly": "assembly:exterior-wall-ew1",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
-        0,
+        0.0,
         9.94
       ],
       "end": [
-        0,
-        2.08
+        0.0,
+        2.027
       ],
       "reference": "outside_face",
       "shape": {
@@ -600,7 +639,7 @@
         {
           "id": "o-wz-west",
           "component": "component:window-wz-gross",
-          "offset": 0.84,
+          "offset": 0.855,
           "sill": 0.95,
           "joint": 0.01,
           "inset": 0.1,
@@ -609,7 +648,7 @@
         {
           "id": "o-1",
           "component": "component:door-winterraum",
-          "offset": 6.49,
+          "offset": 6.56,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.1,
@@ -620,14 +659,14 @@
     {
       "id": "w-north-treppe",
       "name": "Außenwand Nord Treppe",
-      "assembly": "assembly:exterior-wall-ew1",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
-        0,
-        2.08
+        0.0,
+        2.027
       ],
       "end": [
-        1.01,
-        2.08
+        1.09,
+        2.027
       ],
       "reference": "outside_face",
       "shape": {
@@ -639,14 +678,14 @@
     {
       "id": "w-west-eingang",
       "name": "Außenwand West Eingang",
-      "assembly": "assembly:exterior-wall-ew1",
+      "assembly": "assembly:exterior-wall-ew-ziegel-28",
       "start": [
-        1.01,
-        2.08
+        1.09,
+        2.027
       ],
       "end": [
-        1.01,
-        0
+        1.09,
+        0.0
       ],
       "reference": "outside_face",
       "shape": {
@@ -657,7 +696,7 @@
         {
           "id": "o-haustuer",
           "component": "component:door-d1",
-          "offset": 0.5,
+          "offset": 0.4,
           "sill": 0,
           "joint": 0.01,
           "inset": 0.1,
@@ -667,53 +706,43 @@
     },
     {
       "id": "iw-alt-nord-west",
-      "name": "Innenwand Flur/Treppe (ehem. Außenwand)",
+      "name": "Innenwand Flur/Treppe/Bad/Küche (ehem. Außenwand)",
       "assembly": "assembly:interior-wall-iw2",
       "start": [
-        1.01,
-        2.238
+        1.09,
+        2.185
       ],
       "end": [
-        3.24,
-        2.238
+        6.812,
+        2.185
       ],
       "reference": "center",
       "height": 2.5,
       "shape": {
         "kind": "rect"
       },
-      "openings": []
-    },
-    {
-      "id": "iw-alt-nord-ost",
-      "name": "Innenwand Bad/Küche (ehem. Außenwand)",
-      "assembly": "assembly:interior-wall-iw2",
-      "start": [
-        4.095,
-        2.23
-      ],
-      "end": [
-        6.792,
-        2.23
-      ],
-      "reference": "center",
-      "height": 2.5,
-      "shape": {
-        "kind": "rect"
-      },
-      "openings": []
+      "openings": [
+        {
+          "id": "o-durchgang-flur",
+          "component": "component:passage-80x200",
+          "offset": 2.252,
+          "sill": 0,
+          "joint": 0.01,
+          "reveal_material": "material:interior-plaster"
+        }
+      ]
     },
     {
       "id": "iw-flur-bad",
       "name": "Innenwand Flur/Bad",
-      "assembly": "assembly:interior-wall-iw1",
+      "assembly": "assembly:interior-wall-iw-ziegel-12",
       "start": [
-        4.155,
-        0.328
+        4.362,
+        0.308
       ],
       "end": [
-        4.155,
-        2.23
+        4.362,
+        2.185
       ],
       "reference": "center",
       "height": 2.548,
@@ -734,15 +763,15 @@
     },
     {
       "id": "iw-gang-kueche",
-      "name": "Innenwand Gang/Küche/Kammer",
-      "assembly": "assembly:interior-wall-iw1",
+      "name": "Innenwand Gang/Küche",
+      "assembly": "assembly:interior-wall-iw-ziegel-12",
       "start": [
-        4.155,
-        2.23
+        4.342,
+        2.185
       ],
       "end": [
-        4.155,
-        6.62
+        4.342,
+        5.355
       ],
       "reference": "center",
       "height": 2.5,
@@ -753,7 +782,7 @@
         {
           "id": "o-durchgang-kueche",
           "component": "component:passage-80x200",
-          "offset": 1.3,
+          "offset": 1.85,
           "sill": 0,
           "joint": 0.01,
           "reveal_material": "material:interior-plaster"
@@ -761,16 +790,35 @@
       ]
     },
     {
-      "id": "iw-treppe-ost",
-      "name": "Innenwand Treppe Ost",
-      "assembly": "assembly:interior-wall-iw1",
+      "id": "iw-wz-kammer-west",
+      "name": "Innenwand Wohnzimmer/Kammer West (Fachwerk 16 cm)",
+      "assembly": "assembly:interior-wall-iw-fachwerk-16",
       "start": [
-        3.18,
-        2.23
+        4.332,
+        5.355
       ],
       "end": [
-        3.18,
-        4.99
+        4.332,
+        6.535
+      ],
+      "reference": "center",
+      "height": 2.5,
+      "shape": {
+        "kind": "rect"
+      },
+      "openings": []
+    },
+    {
+      "id": "iw-treppe-ost",
+      "name": "Innenwand Treppe Ost",
+      "assembly": "assembly:interior-wall-iw-ziegel-12",
+      "start": [
+        3.142,
+        2.185
+      ],
+      "end": [
+        3.142,
+        5.185
       ],
       "reference": "center",
       "height": 2.5,
@@ -784,7 +832,7 @@
         {
           "id": "o-2",
           "component": "component:passage-80x200",
-          "offset": 0.38,
+          "offset": 0.25,
           "sill": 0,
           "joint": 0.01,
           "inset": 0,
@@ -794,15 +842,15 @@
     },
     {
       "id": "iw-treppe-sued",
-      "name": "Innenwand Treppe Süd",
-      "assembly": "assembly:interior-wall-iw1",
+      "name": "Innenwand Treppe Süd (Fachwerk 16 cm)",
+      "assembly": "assembly:interior-wall-iw-fachwerk-16",
       "start": [
-        0.328,
-        3.4
+        0.308,
+        3.485
       ],
       "end": [
-        3.24,
-        3.4
+        3.142,
+        3.485
       ],
       "reference": "center",
       "height": 2.5,
@@ -814,14 +862,14 @@
     {
       "id": "iw-kueche-kammer",
       "name": "Innenwand Küche/Kammer",
-      "assembly": "assembly:interior-wall-iw1",
+      "assembly": "assembly:interior-wall-iw-ziegel-12",
       "start": [
-        4.215,
-        5.45
+        4.342,
+        5.355
       ],
       "end": [
-        6.792,
-        5.45
+        6.812,
+        5.355
       ],
       "reference": "center",
       "height": 2.5,
@@ -832,15 +880,15 @@
     },
     {
       "id": "iw-kammer-wz",
-      "name": "Innenwand Kammer/Wohnzimmer",
-      "assembly": "assembly:interior-wall-iw1",
+      "name": "Innenwand Kammer/Wohnzimmer (Fachwerk 16 cm)",
+      "assembly": "assembly:interior-wall-iw-fachwerk-16",
       "start": [
-        4.155,
-        6.56
+        4.332,
+        6.455
       ],
       "end": [
-        6.792,
-        6.56
+        6.812,
+        6.455
       ],
       "reference": "center",
       "height": 2.5,
@@ -851,7 +899,7 @@
         {
           "id": "o-durchgang-kammer",
           "component": "component:passage-60x180",
-          "offset": 0.81,
+          "offset": 0.8,
           "sill": 0,
           "joint": 0.01,
           "reveal_material": "material:interior-plaster"
@@ -860,15 +908,15 @@
     },
     {
       "id": "iw-wz-z2",
-      "name": "Innenwand Wohnzimmer/Zimmer 2",
+      "name": "Innenwand Wohnzimmer/Winterraum",
       "assembly": "assembly:interior-wall-iw2",
       "start": [
-        3.84,
-        9.762
+        4.182,
+        9.782
       ],
       "end": [
-        6.792,
-        9.762
+        6.812,
+        9.782
       ],
       "reference": "center",
       "height": 2.5,
@@ -886,28 +934,36 @@
       "usage": "VF9",
       "polygon": [
         [
-          1.338,
-          0.328
+          1.398,
+          0.308
         ],
         [
-          4.095,
-          0.328
+          4.292,
+          0.308
         ],
         [
-          4.095,
-          4.99
+          4.292,
+          2.035
         ],
         [
-          3.24,
-          4.99
+          4.272,
+          2.035
         ],
         [
-          3.24,
-          2.108
+          4.272,
+          5.185
         ],
         [
-          1.338,
-          2.108
+          3.212,
+          5.185
+        ],
+        [
+          3.212,
+          2.035
+        ],
+        [
+          1.398,
+          2.035
         ]
       ],
       "estimated": true,
@@ -921,20 +977,20 @@
       "usage": "NUF7",
       "polygon": [
         [
-          4.215,
-          0.328
+          4.432,
+          0.308
         ],
         [
-          6.792,
-          0.328
+          6.812,
+          0.308
         ],
         [
-          6.792,
-          2.08
+          6.812,
+          2.035
         ],
         [
-          4.215,
-          2.08
+          4.432,
+          2.035
         ]
       ],
       "estimated": true,
@@ -948,20 +1004,20 @@
       "usage": "VF9",
       "polygon": [
         [
-          0.328,
-          2.408
+          0.308,
+          2.335
         ],
         [
-          3.12,
-          2.408
+          3.072,
+          2.335
         ],
         [
-          3.12,
-          3.33
+          3.072,
+          3.405
         ],
         [
-          0.328,
-          3.33
+          0.308,
+          3.405
         ]
       ],
       "estimated": true,
@@ -974,20 +1030,20 @@
       "usage": "NUF1",
       "polygon": [
         [
-          4.215,
-          2.38
+          4.412,
+          2.335
         ],
         [
-          6.792,
-          2.38
+          6.812,
+          2.335
         ],
         [
-          6.792,
-          5.39
+          6.812,
+          5.285
         ],
         [
-          4.215,
-          5.39
+          4.412,
+          5.285
         ]
       ],
       "estimated": true,
@@ -1001,20 +1057,20 @@
       "usage": "NUF4",
       "polygon": [
         [
-          4.215,
-          5.51
+          4.412,
+          5.425
         ],
         [
-          6.792,
-          5.51
+          6.812,
+          5.425
         ],
         [
-          6.792,
-          6.5
+          6.812,
+          6.375
         ],
         [
-          4.215,
-          6.5
+          4.412,
+          6.375
         ]
       ],
       "estimated": true,
@@ -1027,36 +1083,44 @@
       "usage": "NUF1",
       "polygon": [
         [
-          0.328,
-          3.47
+          0.308,
+          3.565
         ],
         [
-          3.12,
-          3.47
+          3.072,
+          3.565
         ],
         [
-          3.12,
-          4.99
+          3.072,
+          5.185
         ],
         [
-          4.095,
-          4.99
+          4.272,
+          5.185
         ],
         [
-          4.095,
-          6.62
+          4.272,
+          5.355
         ],
         [
-          6.792,
-          6.62
+          4.252,
+          5.355
         ],
         [
-          6.792,
-          9.612
+          4.252,
+          6.535
         ],
         [
-          0.328,
-          9.612
+          6.812,
+          6.535
+        ],
+        [
+          6.812,
+          9.632
+        ],
+        [
+          0.308,
+          9.632
         ]
       ],
       "estimated": true,
@@ -1104,24 +1168,24 @@
     {
       "id": "room-zimmer2",
       "number": "0.07",
-      "name": "Zimmer 2 (Winterraum)",
+      "name": "Winterraum",
       "usage": "NUF1",
       "polygon": [
         [
-          4.168,
-          9.912
+          4.341,
+          9.932
         ],
         [
-          6.792,
-          9.912
+          6.961,
+          9.932
         ],
         [
-          6.792,
-          12.802
+          6.961,
+          12.971
         ],
         [
-          4.168,
-          12.802
+          4.341,
+          12.971
         ]
       ],
       "estimated": true,

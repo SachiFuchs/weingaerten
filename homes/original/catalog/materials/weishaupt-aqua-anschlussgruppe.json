@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Kugelhähne Vor- und Rücklauf mit Verschraubungen für den Speicheranschluss",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "Aqua-Anschlussgruppe (Trinkwasser)",
@@ -20,11 +20,22 @@
         "source": "Angebot 25-0023, Pos. 1.18, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "application",
+          "value": "Trinkwasser-Anschlussgruppe für Split-Wärmepumpe / WAS"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#C0C5CE",
+    "roughness": 0.35,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-aqua-anschlussgruppe.png"
+  ]
 }

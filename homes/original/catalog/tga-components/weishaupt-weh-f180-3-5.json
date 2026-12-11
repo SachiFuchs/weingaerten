@@ -1,0 +1,107 @@
+{
+  "id": "weishaupt-weh-f180-3-5",
+  "name": "Weishaupt Elektro-Heizeinsatz WEH F180 3,5 kW",
+  "description": "Flansch-Elektroheizeinsatz 3,5 kW, 400 V, Flansch Ø 180 mm für Speicher WAS",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Elektro",
+  "catalog_material": "material:weishaupt-weh-f180-3-5",
+  "params": {
+    "part_type": "other",
+    "unit": "pcs",
+    "size": "Flansch 180 mm, 3,5 kW 400 V"
+  },
+  "placement": {
+    "hosts": [
+      "floor",
+      "wall"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Heizeinsätze",
+    "shape": "insert",
+    "size": [
+      0.18,
+      0.18,
+      0.35
+    ],
+    "ports": [
+      {
+        "id": "flange",
+        "pos": [
+          0,
+          0,
+          -0.175
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "other",
+        "dn": 180,
+        "gender": "any",
+        "angle": "right",
+        "label": "Speicherflansch Ø 180 mm"
+      },
+      {
+        "id": "pwr",
+        "pos": [
+          0,
+          -0.09,
+          0.175
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 5,
+        "gender": "any",
+        "angle": "any",
+        "label": "Netzanschluss 400 V"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.18,
+        0.18,
+        0.35
+      ],
+      "shapes": [
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.09,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.08,
+          "h": 0.08,
+          "stroke": "#111827",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "text": "WEH 3,5kW",
+          "size": 0.022,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Außenfühler mit Befestigungs-Set für WAB, WBB, WSB, WGB, WTC-G 15-150, WTC-GB 470/620 (B1 im Hydraulikplan)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Daten laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "Außenfühler NTC 2k",
@@ -20,11 +20,30 @@
         "source": "Angebot 25-0023, Pos. 1.2, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "sensor_type",
+          "value": "NTC 2k"
+        },
+        {
+          "label": "weight_kg",
+          "value": "0.2"
+        },
+        {
+          "label": "mounting",
+          "value": "Aufputz Außenwand inkl. Befestigungsset"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#E5E7EB",
+    "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-aussenfuehler-ntc-2k.png"
+  ]
 }

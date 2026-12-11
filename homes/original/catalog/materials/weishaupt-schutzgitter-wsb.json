@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Schutzgitter für den Verdampfer des Außengeräts",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer laut weishaupt.it / Fachhandel (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "Schutzgitter-Set WSB 6/8/10",
@@ -20,11 +20,22 @@
         "source": "Angebot 25-0023, Pos. 1.6, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "compatibility",
+          "value": "Weishaupt Splitblock WSB 6/8/10 Außengerät"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#374151",
+    "roughness": 0.45,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-schutzgitter-wsb.png"
+  ]
 }

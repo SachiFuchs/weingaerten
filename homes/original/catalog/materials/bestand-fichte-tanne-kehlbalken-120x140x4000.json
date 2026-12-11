@@ -1,0 +1,56 @@
+{
+  "id": "bestand-fichte-tanne-kehlbalken-120x140x4000",
+  "name": "Kehlbalken Fichte/Tanne 12 × 14 cm × 4,00 m (Bestand)",
+  "category": "Holz",
+  "existing": true,
+  "load_bearing": true,
+  "description": "Querriegel im oberen Dachbereich; wird an die Sparrenneigung angepasst (ca. 3,50 m). Bestand Fachwerkhaus ca. 1930 (beim Kauf 2022 vorhanden).",
+  "conductivity": 0.13,
+  "density": 450,
+  "vapour_resistance": 50,
+  "fire_class": "B2",
+  "values_source": "Richtwert Nadelholz (DIN EN ISO 10456)",
+  "timber_stock": {
+    "width": 0.12,
+    "height": 0.14,
+    "length": 4.0
+  },
+  "properties": {
+    "width": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Breite: 12 cm"
+    },
+    "height": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Höhe: 14 cm"
+    },
+    "length": {
+      "value": 4.0,
+      "unit": "m",
+      "source": "manual:bestand-1930",
+      "raw": "Roh-Länge: 4,00 m"
+    },
+    "wood_species": {
+      "value": "Fichte/Tanne",
+      "unit": null,
+      "source": "manual:bestand-1930"
+    },
+    "suitable_for": {
+      "value": [
+        "Dachstuhl",
+        "Dach"
+      ],
+      "unit": null,
+      "source": "manual:bestand-1930"
+    }
+  },
+  "appearance": {
+    "color": "#C8A068",
+    "roughness": 0.75,
+    "hatch": "wood"
+  }
+}

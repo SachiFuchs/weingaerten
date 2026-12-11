@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Wandkonsole für distri-comp 25-2/3-3,5",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "WHÜ-A-O",
@@ -20,11 +20,26 @@
         "source": "Angebot 25-0023, Pos. 1.14, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "compatibility",
+          "value": "WHI distri-comp 25-2/3-3,5"
+        },
+        {
+          "label": "function",
+          "value": "Wandkonsole / Hydraulikübergang"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
+    "color": "#6B7280",
     "roughness": 0.4,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-whue-a-o.png"
+  ]
 }

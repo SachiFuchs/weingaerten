@@ -1,0 +1,195 @@
+{
+  "id": "weishaupt-wsb-8-a-rme-i",
+  "name": "Weishaupt Splitblock WSB 8-A-RME-I (Innengerät)",
+  "description": "Hydraulik-Innengerät der Luft/Wasser-Split-Wärmepumpe WSB 8-A-RME-AI (600 × 791 × 345 mm)",
+  "class": "tga-class:terminal",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:weishaupt-wsb-8-a-rme-ai",
+  "params": {
+    "terminal_type": "heat_pump",
+    "mounting": "surface",
+    "width": 0.6,
+    "height": 0.791,
+    "depth": 0.345
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Wärmepumpe",
+    "shape": "box",
+    "size": [
+      0.6,
+      0.791,
+      0.345
+    ],
+    "ports": [
+      {
+        "id": "vl",
+        "pos": [
+          -0.15,
+          -0.395,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "metal",
+        "dn": 28,
+        "gender": "any",
+        "angle": "right",
+        "label": "Vorlauf Heizung 28 mm"
+      },
+      {
+        "id": "rl",
+        "pos": [
+          -0.05,
+          -0.395,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "metal",
+        "dn": 28,
+        "gender": "any",
+        "angle": "right",
+        "label": "Rücklauf Heizung 28 mm"
+      },
+      {
+        "id": "km1",
+        "pos": [
+          0.08,
+          0.395,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "metal",
+        "dn": 6,
+        "gender": "any",
+        "angle": "any",
+        "label": "Kältemittel Flüssigkeit 1/4\""
+      },
+      {
+        "id": "km2",
+        "pos": [
+          0.16,
+          0.395,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "metal",
+        "dn": 16,
+        "gender": "any",
+        "angle": "any",
+        "label": "Kältemittel Heißgas 5/8\""
+      },
+      {
+        "id": "pwr",
+        "pos": [
+          0.22,
+          -0.395,
+          0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 5,
+        "gender": "any",
+        "angle": "any",
+        "label": "Netz/Steuerung"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.6,
+        0.791,
+        0.345
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.6,
+          "h": 0.791,
+          "stroke": "#111827",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.2,
+          "y": 0,
+          "w": 0.16,
+          "h": 0.75,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "rect",
+          "x": 0.2,
+          "y": 0.12,
+          "w": 0.11,
+          "h": 0.14,
+          "stroke": "#111827",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "circle",
+          "x": 0.2,
+          "y": 0.08,
+          "r": 0.025,
+          "stroke": "#111827",
+          "fill": "#F59E0B"
+        },
+        {
+          "kind": "line",
+          "x": 0.11,
+          "y": -0.38,
+          "x2": 0.11,
+          "y2": 0.38,
+          "stroke": "#16A34A"
+        },
+        {
+          "kind": "text",
+          "x": 0.2,
+          "y": 0.31,
+          "text": "weishaupt",
+          "size": 0.03,
+          "stroke": "#B91C1C"
+        },
+        {
+          "kind": "text",
+          "x": -0.08,
+          "y": 0.02,
+          "text": "WSB 8-A-RME-I",
+          "size": 0.045,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

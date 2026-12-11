@@ -1,0 +1,96 @@
+{
+  "id": "weishaupt-whue-a-o",
+  "name": "Weishaupt Hydraulik-Übergangs-Set WHÜ-A-O",
+  "description": "Wandkonsole / Hydraulikübergang für Verteiler WHI distri-comp",
+  "class": "tga-class:install-part",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:weishaupt-whue-a-o",
+  "params": {
+    "part_type": "mounting",
+    "unit": "pcs"
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Verteiler & Gruppen",
+    "shape": "box",
+    "size": [
+      0.56,
+      0.12,
+      0.08
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.2,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "thread",
+        "dn": 32,
+        "gender": "any",
+        "angle": "right",
+        "label": "Übergang Vorlauf"
+      },
+      {
+        "id": "b",
+        "pos": [
+          -0.1,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "thread",
+        "dn": 32,
+        "gender": "any",
+        "angle": "right",
+        "label": "Übergang Rücklauf"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "size": [
+        0.56,
+        0.12,
+        0.08
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.56,
+          "h": 0.1,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "text": "WHÜ-A-O",
+          "size": 0.035,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

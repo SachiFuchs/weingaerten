@@ -1,0 +1,35 @@
+{
+  "id": "exterior-wall-dg-fachwerk-10-weiss",
+  "name": "Außenwand DG Fachwerk 10 cm mit Holzfassade weiß",
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
+  "category": "exterior_wall",
+  "din276": "330",
+  "description": "Fachwerk-Außenwand 10 cm (Balkonzimmer Ost zum Balkon) mit weißer Holzfassade",
+  "layer_order": "outside_in",
+  "layers": [
+    {
+      "material": "material:exterior-paint-white",
+      "thickness": 0.001
+    },
+    {
+      "material": "material:facade-board-spruce",
+      "thickness": 0.02
+    },
+    {
+      "material": "material:spruce-wood",
+      "thickness": 0.069,
+      "load_bearing": true
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

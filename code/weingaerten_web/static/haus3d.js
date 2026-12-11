@@ -320,7 +320,7 @@ g.rotation.x=-Math.PI/2;g.position.set(cx,groundY,cz);g.receiveShadow=true;scene
 const below=ALL.filter(s=>s.elevation<(F?F.top:0)-1e-6);
 // the foundation slab (ceiling of the basement) is hidden when no storey on top of it is shown
 const foundMeshes=[];const above=ALL.filter(s=>!below.includes(s));
-function updateGround(){const see=below.some(s=>shown(s.id));const fv=!below.length||above.some(s=>shown(s.id));foundMeshes.forEach(m=>m.visible=fv);g.material.transparent=see;g.material.opacity=see?0.35:1;g.material.depthWrite=!see;g.material.needsUpdate=true}
+function updateGround(){const see=below.some(s=>shown(s.id));const fv=!below.length||above.some(s=>shown(s.id));const lbOnly=!!(tragend&&tragend.checked);foundMeshes.forEach(m=>m.visible=fv&&(!lbOnly||isLoadBearing(m.userData.l.material)));g.material.transparent=see;g.material.opacity=see?0.35:1;g.material.depthWrite=!see;g.material.needsUpdate=true}
 const pick=[];
 if(F){const fp=F.polygon||(()=>{const [x,y,w,h]=F.rect;return [[x,y],[x+w,y],[x+w,y+h],[x,y+h]]})();F.layers.forEach(l=>{const m=new THREE.Mesh(prism(fp,l.z0,l.z1-l.z0,null,null,F.cutouts),
  new THREE.MeshStandardMaterial({color:col(l.material),roughness:rough(l.material)}));
@@ -352,6 +352,9 @@ const PART_DE={frame:'Rahmen',mullion:'Pfosten',sash:'Flügel',glass:'Glas',leaf
 const STRUCT_DE={beam:'Unterzug',post:'Stütze'};
 let wallGroup=null,hot=null,hoveredMat=null;const opMeshes={};
 const transp=document.getElementById('transp3d'),decke=document.getElementById('decke3d');
+const tragend=document.getElementById('tragend3d');
+if(tragend)tragend.checked=localStorage.getItem('weingaerten.tragend')==='1';
+const isLoadBearing=r=>!!(M[r]&&M[r].load_bearing);
 transp.checked=localStorage.getItem('weingaerten.transp')==='1';
 const stuhl=document.getElementById('dachstuhl3d');
 const dach=document.getElementById('dach3d');
@@ -368,6 +371,16 @@ try{const re=document.getElementById('housephotorefs');housePhotoRefs=re?JSON.pa
 const STOCKWERK_BOXES=[['decke',decke,'weingaerten.decke'],['dachstuhl',stuhl,'weingaerten.dachstuhl'],['dach',dach,'weingaerten.dach'],['daemmung',daemm,'weingaerten.daemmung'],['belag',belag,'weingaerten.belag']];
 STOCKWERK_BOXES.forEach(([,el,lsKey])=>{if(el)el.checked=localStorage.getItem(lsKey)!=='0'});
 ALL.forEach(s=>{const b=storeyBox(s.id);if(b)b.checked=localStorage.getItem('weingaerten.geschoss.'+s.id)!=='0'});
+function syncTragendControls(){
+ const on=!!(tragend&&tragend.checked);
+ [dach,daemm,belag,heiz,whz,abw,zuw,elk].forEach(el=>{
+  if(!el)return;
+  if(el.dataset.origDisabled===undefined)el.dataset.origDisabled=el.disabled?'1':'0';
+  el.disabled=on||el.dataset.origDisabled==='1';
+  if(el.parentElement)el.parentElement.style.opacity=on&&el.dataset.origDisabled!=='1'?'0.45':'';
+ });
+}
+syncTragendControls();
 camCtrl.resetView();
 let focusHelper=null,focusTimer=0;
 const focusMatOrig=new Map();
@@ -385,20 +398,26 @@ function clearFocusHighlight(keepList){
  if(!keepList)notifyMengen({type:'mengen-clear-focus'})}
 function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hoveredMat=null;if(wallGroup){scene.remove(wallGroup);wallGroup.traverse(o=>{if(o.geometry)o.geometry.dispose();
   if(o.material){if(Array.isArray(o.material))o.material.forEach(m=>m.dispose());else o.material.dispose()}});
- for(let i=pick.length-1;i>=0;i--)if(['layer','part','reveal','end_cap','ceil','joist','struct','roofm','roofc','roofo','stair','well','facade','lining','floor','pipe','manifold',...Waste3d.KINDS,...Water3d.KINDS,...Electric3d.KINDS,...Parts3d.KINDS,...Room3d.KINDS,...WallHeat3d.KINDS,...Railing3d.KINDS,...Photos3d.KINDS].includes(pick[i].userData.kind))pick.splice(i,1)}
+ for(let i=pick.length-1;i>=0;i--)if(['layer','timber','part','reveal','end_cap','ceil','joist','struct','roofm','roofc','roofo','stair','well','facade','lining','floor','pipe','manifold',...Waste3d.KINDS,...Water3d.KINDS,...Electric3d.KINDS,...Parts3d.KINDS,...Room3d.KINDS,...WallHeat3d.KINDS,...Railing3d.KINDS,...Photos3d.KINDS].includes(pick[i].userData.kind))pick.splice(i,1)}
  for(const k in opMeshes)delete opMeshes[k];updateGround();
- floors.forEach(r=>{r._mesh.visible=shown(r._sid)&&!(heizOn()&&r._heated)});
+ const lbOnly=!!(tragend&&tragend.checked);
+ floors.forEach(r=>{r._mesh.visible=!lbOnly&&shown(r._sid)&&!(heizOn()&&r._heated)});
  wallGroup=new THREE.Group();const op=transp.checked;
  WALLS.filter(w=>shown(w._sid)).forEach(w=>{const nL=w.layers.length;
-  w.layers.forEach((l,i)=>{if(CLAD.has(w._sid+'/'+w.id)&&i<=CLAD.get(w._sid+'/'+w.id))return;(l.pieces||[]).forEach(pc=>{const z1=pc.z1,tp=pc.top_plane;
+  w.layers.forEach((l,i)=>{
+   if(lbOnly){if(!isLoadBearing(l.material))return}
+   else if(CLAD.has(w._sid+'/'+w.id)&&i<=CLAD.get(w._sid+'/'+w.id))return;
+   (l.pieces||[]).forEach(pc=>{const z1=pc.z1,tp=pc.top_plane;
    const tx=texOf(l.material);
    const mat=new THREE.MeshStandardMaterial({color:tx?'#ffffff':col(l.material),map:tx||null,roughness:rough(l.material),metalness:0,transparent:op,opacity:op?0.3:1});
    const m=new THREE.Mesh(prism(pc.footprint,pc.z0,z1-pc.z0,tp),mat);m.castShadow=!op;m.receiveShadow=true;
    m.userData={kind:'layer',w,l,i,n:nL};wallGroup.add(m);pick.push(m);
-   if(i===0||i===nL-1){wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry),
+   if(lbOnly||i===0||i===nL-1){wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry),
     new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.35})))}})});
    const tfCon=w.timber_frame_active&&w.timber_frame_construction&&w.timber_frame_construction.valid?w.timber_frame_construction:null;
-   (tfCon?tfCon.solid_parts||[]:[]).forEach(tp=>{const fr=tp.front||[],bk=tp.back||[],n=fr.length;if(n<3||bk.length!==n)return;
+   (tfCon?tfCon.solid_parts||[]:[]).forEach(tp=>{
+    if(lbOnly&&(tp.kind!=='beam'||!isLoadBearing(tp.material)))return;
+    const fr=tp.front||[],bk=tp.back||[],n=fr.length;if(n<3||bk.length!==n)return;
     const pos=[],push=p=>pos.push(p[0],p[2],p[1]);
     for(let i=1;i<n-1;i++){push(fr[0]);push(fr[i]);push(fr[i+1]);push(bk[0]);push(bk[i+1]);push(bk[i])}
     for(let i=0;i<n;i++){const j=(i+1)%n;push(fr[i]);push(bk[i]);push(bk[j]);push(fr[i]);push(bk[j]);push(fr[j])}
@@ -407,66 +426,70 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hoveredMat=
     const m=new THREE.Mesh(geo,mat);m.castShadow=!op;m.receiveShadow=true;
     m.userData={kind:'timber',w,part:tp};wallGroup.add(m);pick.push(m);
     wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.35})))});
-  const quadMesh=(q,matRef,data)=>{const geo=new THREE.BufferGeometry();const p=q.map(v=>[v[0],v[2],v[1]]);
-   geo.setAttribute('position',new THREE.Float32BufferAttribute([...p[0],...p[1],...p[2],...p[0],...p[2],...p[3]],3));geo.computeVertexNormals();
-   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:col(matRef),side:THREE.DoubleSide,roughness:rough(matRef),polygonOffset:true,polygonOffsetFactor:-1}));
-   m.userData=data;wallGroup.add(m);pick.push(m)};
-  (w.end_caps||[]).forEach(ec=>ec.quads.forEach(q=>quadMesh(q,ec.material,{kind:'end_cap',w,ec})));
-  (w.openings||[]).forEach(o=>{opMeshes[o.id]=[];
-   (o.reveals||[]).forEach(rv=>rv.quads.forEach(q=>quadMesh(q,rv.material,{kind:'reveal',w,o,rv})));
-   (o.parts||[]).forEach(p=>{const glass=p.kind==='glass';
-    const mat=new THREE.MeshStandardMaterial({color:col(p.material),roughness:rough(p.material),metalness:glass?0.1:0,transparent:glass,opacity:glass?0.35:1});
-    const m=new THREE.Mesh(new THREE.BoxGeometry(Math.max(p.size[0],1e-4),Math.max(p.size[2],1e-4),Math.max(p.size[1],1e-4)),mat);
-    m.position.set(p.center[0],p.center[2],p.center[1]);m.rotation.y=-p.direction*Math.PI/180;m.castShadow=!glass;
-    m.userData={kind:'part',w,o,p};wallGroup.add(m);pick.push(m);opMeshes[o.id].push(m)})})});
- STRUCT.filter(s=>shown(s._sid)).forEach(s=>{const z1=s.z1;
+  if(!lbOnly){
+   const quadMesh=(q,matRef,data)=>{const geo=new THREE.BufferGeometry();const p=q.map(v=>[v[0],v[2],v[1]]);
+    geo.setAttribute('position',new THREE.Float32BufferAttribute([...p[0],...p[1],...p[2],...p[0],...p[2],...p[3]],3));geo.computeVertexNormals();
+    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:col(matRef),side:THREE.DoubleSide,roughness:rough(matRef),polygonOffset:true,polygonOffsetFactor:-1}));
+    m.userData=data;wallGroup.add(m);pick.push(m)};
+   (w.end_caps||[]).forEach(ec=>ec.quads.forEach(q=>quadMesh(q,ec.material,{kind:'end_cap',w,ec})));
+   (w.openings||[]).forEach(o=>{opMeshes[o.id]=[];
+    (o.reveals||[]).forEach(rv=>rv.quads.forEach(q=>quadMesh(q,rv.material,{kind:'reveal',w,o,rv})));
+    (o.parts||[]).forEach(p=>{const glass=p.kind==='glass';
+     const mat=new THREE.MeshStandardMaterial({color:col(p.material),roughness:rough(p.material),metalness:glass?0.1:0,transparent:glass,opacity:glass?0.35:1});
+     const m=new THREE.Mesh(new THREE.BoxGeometry(Math.max(p.size[0],1e-4),Math.max(p.size[2],1e-4),Math.max(p.size[1],1e-4)),mat);
+     m.position.set(p.center[0],p.center[2],p.center[1]);m.rotation.y=-p.direction*Math.PI/180;m.castShadow=!glass;
+     m.userData={kind:'part',w,o,p};wallGroup.add(m);pick.push(m);opMeshes[o.id].push(m)})})}
+ });
+ STRUCT.filter(s=>shown(s._sid)&&(!lbOnly||isLoadBearing(s.material))).forEach(s=>{const z1=s.z1;
   const m=new THREE.Mesh(prism(s.footprint,s.z0,z1-s.z0),new THREE.MeshStandardMaterial({color:s.color||col(s.material),roughness:rough(s.material),transparent:op,opacity:op?0.3:1}));
   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'struct',s};wallGroup.add(m);pick.push(m)});
  if(decke.checked)CEILS.filter(c=>shown(c._sid)).forEach(c=>{
-  c.layers.forEach((l,i)=>{const m=new THREE.Mesh(prism(c.polygon,l.z0,l.z1-l.z0,null,null,Room3d.slabHoles(c.cutouts,c.polygon)),new THREE.MeshStandardMaterial({color:col(l.material),roughness:rough(l.material),transparent:op,opacity:op?0.3:1}));
+  if(!lbOnly||!c.joists)c.layers.forEach((l,i)=>{if(lbOnly&&!isLoadBearing(l.material))return;const m=new THREE.Mesh(prism(c.polygon,l.z0,l.z1-l.z0,null,null,Room3d.slabHoles(c.cutouts,c.polygon)),new THREE.MeshStandardMaterial({color:col(l.material),roughness:rough(l.material),transparent:op,opacity:op?0.3:1}));
    m.receiveShadow=true;m.castShadow=!op;m.userData={kind:'ceil',c,l,i,n:c.layers.length};wallGroup.add(m);pick.push(m)});
-  const j=c.joists;if(j)j.beams.forEach((b,i)=>{const m=new THREE.Mesh(prism(b.polygon,j.z0,j.z1-j.z0),new THREE.MeshStandardMaterial({color:col(j.material),roughness:rough(j.material),transparent:op,opacity:op?0.3:1}));
+  const j=c.joists;if(j&&(!lbOnly||isLoadBearing(j.material)))j.beams.forEach((b,i)=>{const m=new THREE.Mesh(prism(b.polygon,j.z0,j.z1-j.z0),new THREE.MeshStandardMaterial({color:col(j.material),roughness:rough(j.material),transparent:op,opacity:op?0.3:1}));
    m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'joist',c,j,b,i};wallGroup.add(m);pick.push(m)})});
- if(stuhl&&stuhl.checked)ROOF.filter(r=>shown(r._sid)).forEach(r=>{
+ if(stuhl&&stuhl.checked)ROOF.filter(r=>shown(r._sid)&&(!lbOnly||isLoadBearing(r.material))).forEach(r=>{
   const geo=prism(r.footprint,r.z0,r.z1-r.z0,r.top_plane,r.bottom_plane);
   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:col(r.material),roughness:rough(r.material),transparent:op,opacity:op?0.3:1}));
   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'roofm',r};wallGroup.add(m);pick.push(m);
   wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.35})))});
- if(dach&&dach.checked)COVER.filter(c=>shown(c._sid)).forEach(c=>{
-  c.faces.forEach(f=>{const holes=c.openings.filter(o=>o.slope===f.id).map(o=>rectOf(c,o));
-   f.layers.forEach((l,i)=>{const z0=zAt(l.bottom_plane,f.polygon,Math.min),z1=zAt(l.top_plane,f.polygon,Math.max);
-    const geo=prism(f.polygon,z0,z1-z0,l.top_plane,l.bottom_plane,holes);
-    const tx=texOf(l.material);
-    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:tx?'#ffffff':col(l.material),map:tx||null,roughness:rough(l.material),transparent:op,opacity:op?0.3:1}));
-    m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'roofc',c,f,l,i,n:f.layers.length};wallGroup.add(m);pick.push(m);
-    if(i===0)wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.35})))})});
-  c.openings.forEach(o=>{const pts=rectOf(c,o),f=c.faces.find(x=>x.id===o.slope);let geo,mat;
-   if(o.kind==='chimney'){geo=prism(pts,o.z0,o.z1-o.z0);mat=new THREE.MeshStandardMaterial({color:'#9B4A3A',roughness:0.9})}
-   else{const top=f.layers[0].top_plane,base=f.base_plane;const z0=zAt(base,pts,Math.min),z1=zAt(top,pts,Math.max)+0.02;
-    geo=prism(pts,z0,z1-z0,[top[0],top[1],top[2]+0.02],base);mat=new THREE.MeshStandardMaterial({color:col('material:glass'),roughness:0.1,metalness:0.1,transparent:true,opacity:0.45})}
-   const m=new THREE.Mesh(geo,mat);m.userData={kind:'roofo',c,o};wallGroup.add(m);pick.push(m)})});
- STAIRS.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane,p.bottom_plane);
-  const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
-  m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'stair',p};wallGroup.add(m);pick.push(m);
-  wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
- WELLS.filter(p=>shown(p._sid)).forEach(p=>{const grate=p.kind==='grating';const geo=prism(p.footprint,p.z0,p.z1-p.z0);
-  const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),metalness:grate?0.4:0,transparent:op||grate,opacity:op?0.3:(grate?0.6:1)}));
-  m.castShadow=!op&&!grate;m.receiveShadow=true;m.userData={kind:'well',p};wallGroup.add(m);pick.push(m);
-  wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
- FACADE.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
-  const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:0.75,transparent:op,opacity:op?0.3:1}));
-  m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'facade',p};wallGroup.add(m);pick.push(m);
-  wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#2E3A4A',transparent:true,opacity:0.35})))});
- if(daemm&&daemm.checked)LININGS.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
-  const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
-  m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'lining',p};wallGroup.add(m);pick.push(m);
-  if(p.layer===p._lin.layers.length-1)wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
- const pOpts={transparent:op,shown,tradeOf:partTrade};
- buildFloors(op);buildHeating();if(heizOn())Parts3d.build(THREE,wallGroup,pick,H.installation,'heating',pOpts);if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water',pOpts)}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply',pOpts)}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical',pOpts)}if(whz&&whz.checked){WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);Parts3d.build(THREE,wallGroup,pick,H.installation,'wall_heating',pOpts)}
- Railing3d.build(THREE,wallGroup,pick,ALL,prism,shown,{col,mname,transparent:op});
- Room3d.build(THREE,wallGroup,pick,H,prism,shown,{col,rough,texOf,transparent:op,coverings:!!(belag&&belag.checked)});
+ if(!lbOnly){
+  if(dach&&dach.checked)COVER.filter(c=>shown(c._sid)).forEach(c=>{
+   c.faces.forEach(f=>{const holes=c.openings.filter(o=>o.slope===f.id).map(o=>rectOf(c,o));
+    f.layers.forEach((l,i)=>{const z0=zAt(l.bottom_plane,f.polygon,Math.min),z1=zAt(l.top_plane,f.polygon,Math.max);
+     const geo=prism(f.polygon,z0,z1-z0,l.top_plane,l.bottom_plane,holes);
+     const tx=texOf(l.material);
+     const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:tx?'#ffffff':col(l.material),map:tx||null,roughness:rough(l.material),transparent:op,opacity:op?0.3:1}));
+     m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'roofc',c,f,l,i,n:f.layers.length};wallGroup.add(m);pick.push(m);
+     if(i===0)wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.35})))})});
+   c.openings.forEach(o=>{const pts=rectOf(c,o),f=c.faces.find(x=>x.id===o.slope);let geo,mat;
+    if(o.kind==='chimney'){geo=prism(pts,o.z0,o.z1-o.z0);mat=new THREE.MeshStandardMaterial({color:'#9B4A3A',roughness:0.9})}
+    else{const top=f.layers[0].top_plane,base=f.base_plane;const z0=zAt(base,pts,Math.min),z1=zAt(top,pts,Math.max)+0.02;
+     geo=prism(pts,z0,z1-z0,[top[0],top[1],top[2]+0.02],base);mat=new THREE.MeshStandardMaterial({color:col('material:glass'),roughness:0.1,metalness:0.1,transparent:true,opacity:0.45})}
+    const m=new THREE.Mesh(geo,mat);m.userData={kind:'roofo',c,o};wallGroup.add(m);pick.push(m)})});
+  STAIRS.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane,p.bottom_plane);
+   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
+   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'stair',p};wallGroup.add(m);pick.push(m);
+   wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
+  WELLS.filter(p=>shown(p._sid)).forEach(p=>{const grate=p.kind==='grating';const geo=prism(p.footprint,p.z0,p.z1-p.z0);
+   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),metalness:grate?0.4:0,transparent:op||grate,opacity:op?0.3:(grate?0.6:1)}));
+   m.castShadow=!op&&!grate;m.receiveShadow=true;m.userData={kind:'well',p};wallGroup.add(m);pick.push(m);
+   wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
+  FACADE.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
+   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:0.75,transparent:op,opacity:op?0.3:1}));
+   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'facade',p};wallGroup.add(m);pick.push(m);
+   wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#2E3A4A',transparent:true,opacity:0.35})))});
+  if(daemm&&daemm.checked)LININGS.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
+   const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
+   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'lining',p};wallGroup.add(m);pick.push(m);
+   if(p.layer===p._lin.layers.length-1)wallGroup.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
+  const pOpts={transparent:op,shown,tradeOf:partTrade};
+  buildFloors(op);buildHeating();if(heizOn())Parts3d.build(THREE,wallGroup,pick,H.installation,'heating',pOpts);if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water',pOpts)}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply',pOpts)}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical',pOpts)}if(whz&&whz.checked){WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);Parts3d.build(THREE,wallGroup,pick,H.installation,'wall_heating',pOpts)}
+  Railing3d.build(THREE,wallGroup,pick,ALL,prism,shown,{col,mname,transparent:op});
+  Room3d.build(THREE,wallGroup,pick,H,prism,shown,{col,rough,texOf,transparent:op,coverings:!!(belag&&belag.checked)});
+ }
  Photos3d.build(THREE,wallGroup,pick,housePhotos,activePhotoId,!!(photoMarker&&photoMarker.checked));
- scene.add(wallGroup);renderer.shadowMap.needsUpdate=true;requestRender()}
+ scene.add(wallGroup);renderer.shadowMap.needsUpdate=true;renderLegend();requestRender()}
 // with the heating shown, the layers above the pipe level are left out so the pipes can be seen from above
 function buildFloors(op){FLOORS.filter(f=>shown(f._sid)).forEach(f=>{const heated=f.layers.findIndex(l=>l.heated);
  const cut=heizOn()&&HEAT.some(x=>x._sid===f._sid&&x.floor===f.id)&&heated>=0?heated+1:0;
@@ -585,6 +608,7 @@ addEventListener('keydown',e=>{
  if(e.key==='Escape'){clearFocusHighlight();return}
  if(e.key==='Home'||e.key==='r'||e.key==='R'){e.preventDefault();camCtrl.resetView()}});
 ALL.forEach(s=>{const b=storeyBox(s.id);if(b)b.onchange=()=>{localStorage.setItem('weingaerten.geschoss.'+s.id,b.checked?'1':'0');buildWalls()}});
+if(tragend)tragend.onchange=()=>{localStorage.setItem('weingaerten.tragend',tragend.checked?'1':'0');syncTragendControls();buildWalls()};
 transp.onchange=()=>{localStorage.setItem('weingaerten.transp',transp.checked?'1':'0');buildWalls()};
 decke.onchange=()=>{localStorage.setItem('weingaerten.decke',decke.checked?'1':'0');buildWalls()};
 if(stuhl)stuhl.onchange=()=>{localStorage.setItem('weingaerten.dachstuhl',stuhl.checked?'1':'0');buildWalls()};
@@ -597,15 +621,15 @@ function getLayerState(){
  const storeys={};ALL.forEach(s=>{const b=storeyBox(s.id);if(b)storeys[s.id]=b.checked});
  const technik={};[['heizung',heiz],['wandheizung',whz],['abwasser',abw],['zuwasser',zuw],['elektrik',elk]].forEach(([k,el])=>{if(el&&!el.disabled)technik[k]=el.checked});
  return {storeys,decke:!!(decke&&decke.checked),dachstuhl:!!(stuhl&&stuhl.checked),dach:!!(dach&&dach.checked),
-  daemmung:!!(daemm&&daemm.checked),belag:!!(belag&&belag.checked),transp:!!(transp&&transp.checked),technik}}
+  daemmung:!!(daemm&&daemm.checked),belag:!!(belag&&belag.checked),transp:!!(transp&&transp.checked),tragend:!!(tragend&&tragend.checked),technik}}
 function applyLayerState(layers){
  if(!layers||typeof layers!=='object')return;
  if(layers.storeys)ALL.forEach(s=>{const b=storeyBox(s.id);if(b&&typeof layers.storeys[s.id]==='boolean'){b.checked=layers.storeys[s.id];localStorage.setItem('weingaerten.geschoss.'+s.id,b.checked?'1':'0')}});
- [['decke',decke,'weingaerten.decke'],['dachstuhl',stuhl,'weingaerten.dachstuhl'],['dach',dach,'weingaerten.dach'],['daemmung',daemm,'weingaerten.daemmung'],['belag',belag,'weingaerten.belag'],['transp',transp,'weingaerten.transp']].forEach(([k,el,ls])=>{
+ [['decke',decke,'weingaerten.decke'],['dachstuhl',stuhl,'weingaerten.dachstuhl'],['dach',dach,'weingaerten.dach'],['daemmung',daemm,'weingaerten.daemmung'],['belag',belag,'weingaerten.belag'],['transp',transp,'weingaerten.transp'],['tragend',tragend,'weingaerten.tragend']].forEach(([k,el,ls])=>{
   if(el&&!el.disabled&&typeof layers[k]==='boolean'){el.checked=layers[k];localStorage.setItem(ls,el.checked?'1':'0')}});
  if(layers.technik)[['heizung',heiz,'weingaerten.heizung'],['wandheizung',whz,'weingaerten.wandheizung'],['abwasser',abw,'weingaerten.abwasser'],['zuwasser',zuw,'weingaerten.zuwasser'],['elektrik',elk,'weingaerten.elektrik']].forEach(([k,el,ls])=>{
   if(el&&!el.disabled&&typeof layers.technik[k]==='boolean'){el.checked=layers.technik[k];localStorage.setItem(ls,el.checked?'1':'0')}});
- buildWalls()}
+ syncTragendControls();buildWalls()}
 function flyToRoom(roomKey){
  const m=/^storey:([^/]+)\/(.+)$/.exec(roomKey||'');if(!m)return false;
  const stObj=ALL.find(s=>s.id===m[1]);if(!stObj)return false;
@@ -637,6 +661,7 @@ function handleHover(e){if(dragging||e.buttons||Detail3d.held(e))return;const pr
  const u=o.userData;
  hoveredMat=materialOf(u);
  if(u.kind==='layer')showTip(e,[u.w.name||u.w.id,(asm[u.w.assembly]||{}).name||u.w.assembly,'Schicht '+(u.i+1)+'/'+u.n+': '+mname(u.l.material),'Dicke '+cmf(u.l.thickness)],col(u.l.material));
+ else if(u.kind==='timber')showTip(e,[u.w.name||u.w.id,'Fachwerk: '+(u.part.kind==='beam'?'Balken':'Gefach'),mname(u.part.material)],col(u.part.material));
  else if(u.kind==='part')showTip(e,[u.o.name||u.o.component,'Öffnung '+u.o.id+' in '+(u.w.name||u.w.id),(PART_DE[u.p.kind]||u.p.kind)+': '+mname(u.p.material),
   cmf(u.o.params.width).replace(' cm','')+' × '+cmf(u.o.params.height)],col(u.p.material));
  else if(u.kind==='reveal')showTip(e,['Laibung','Öffnung '+u.o.id+' in '+(u.w.name||u.w.id),mname(u.rv.material)],col(u.rv.material));
@@ -683,7 +708,7 @@ renderer.domElement.addEventListener('pointerup',e=>{if(!clickStart||e.button!==
  const hit=ray.intersectObjects(pick,false).find(h=>h.object.visible);
  if(hit&&hit.object.userData.kind==='photo_cam'&&typeof PhotoPanel3d!=='undefined')PhotoPanel3d.showPhotoDetail(hit.object.userData.photo.id,false)});
 // links to Wände / Aufbau / Material / Bauteil in the hover tooltip, opened in the detail panel
-const MAT_OF={layer:u=>u.l.material,part:u=>u.p.material,reveal:u=>u.rv.material,end_cap:u=>u.ec.material,found:u=>u.l.material,ceil:u=>u.l.material,
+const MAT_OF={layer:u=>u.l.material,timber:u=>u.part.material,part:u=>u.p.material,reveal:u=>u.rv.material,end_cap:u=>u.ec.material,found:u=>u.l.material,ceil:u=>u.l.material,
  joist:u=>u.j.material,roofm:u=>u.r.material,roofc:u=>u.l.material,stair:u=>u.p.material,well:u=>u.p.material,floor:u=>u.l.material,struct:u=>u.s.material,lining:u=>u.p.material,facade:u=>u.p._f.material,...Room3d.MAT_OF,...Railing3d.MAT_OF};
 const COMP_OF={...Waste3d.COMP_OF,...Water3d.COMP_OF,...Electric3d.COMP_OF,...Parts3d.COMP_OF,...WallHeat3d.COMP_OF};
 const materialOf=u=>u?(MAT_OF[u.kind]?MAT_OF[u.kind](u):COMP_OF[u.kind]&&((u.r||u.p||u.t||{}).material))||null:null;
@@ -708,41 +733,53 @@ function linksOf(u){const links=[],enc=encodeURIComponent;
  const wc=u.kind==='layer'&&WALL_COMP.get(u.w._sid+'/'+u.w.id);if(wc)links.push(['Bauteil','/katalog/bauteile?embed=1#'+enc(wc)]);
  return links}
 renderer.domElement.addEventListener('pointerdown',()=>{cancelPick();Detail3d.idle()});
-const lg=document.getElementById('legend3d');const order=[];
-
-const ln=document.createElement('p');ln.className='note';ln.textContent='Farbfeld = Darstellungsfarbe in der 3D-Ansicht';lg.appendChild(ln);
-if(st.walls[0])st.walls[0].layers.forEach(l=>{if(!order.includes(l.material))order.push(l.material)});
-Object.keys(M).sort((a,b)=>mname(a).localeCompare(mname(b))).forEach(k=>{if(!order.includes(k))order.push(k)});
-const t=document.createElement('table');const hr=t.insertRow();['','Material','Kategorie'].forEach(x=>{const th=document.createElement('th');th.textContent=x;hr.appendChild(th)});
-order.forEach(k=>{const tr=t.insertRow();const s=document.createElement('span');s.className='sw';const tu=texUrl(k);
- if(tu){s.style.backgroundImage='url("'+tu+'")';s.style.backgroundSize='cover'}s.style.backgroundColor=col(k);tr.insertCell().appendChild(s);
- tr.insertCell().textContent=mname(k);tr.insertCell().textContent=(M[k]&&M[k].category)||''});lg.appendChild(t);
+const lg=document.getElementById('legend3d');
+function renderLegend(){
+ if(!lg)return;
+ lg.textContent='';
+ const lbOnly=!!(tragend&&tragend.checked);
+ const ln=document.createElement('p');ln.className='note';
+ ln.textContent='Farbfeld = Darstellungsfarbe in der 3D-Ansicht'+(lbOnly?' (nur tragende Materialien)':'');
+ lg.appendChild(ln);
+ const order=[];
+ if(st.walls[0])st.walls[0].layers.forEach(l=>{if(!order.includes(l.material)&&(!lbOnly||isLoadBearing(l.material)))order.push(l.material)});
+ Object.keys(M).sort((a,b)=>mname(a).localeCompare(mname(b))).forEach(k=>{if(!order.includes(k)&&(!lbOnly||isLoadBearing(k)))order.push(k)});
+ const t=document.createElement('table');const hr=t.insertRow();['','Material','Kategorie'].forEach(x=>{const th=document.createElement('th');th.textContent=x;hr.appendChild(th)});
+ order.forEach(k=>{const tr=t.insertRow();const s=document.createElement('span');s.className='sw';const tu=texUrl(k);
+  if(tu){s.style.backgroundImage='url("'+tu+'")';s.style.backgroundSize='cover'}s.style.backgroundColor=col(k);tr.insertCell().appendChild(s);
+  tr.insertCell().textContent=mname(k);tr.insertCell().textContent=(M[k]&&M[k].category)||''});lg.appendChild(t);
+}
+renderLegend();
 function size(){const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;viewW=w;viewH=h;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();requestRender()}
 new ResizeObserver(()=>{size();localStorage.setItem(hk,box.clientHeight)}).observe(box);size();
 function ensureVisibleForWhere(where){
  let changed=false;
  const enable=(el,lsKey)=>{if(el&&!el.disabled&&!el.checked){el.checked=true;if(lsKey)localStorage.setItem(lsKey,'1');changed=true}};
+ const clearTragend=()=>{if(tragend&&tragend.checked){tragend.checked=false;localStorage.setItem('weingaerten.tragend','0');syncTragendControls();changed=true}};
  const tradeBox={waste_water:[abw,'weingaerten.abwasser'],water_supply:[zuw,'weingaerten.zuwasser'],
   electrical:[elk,'weingaerten.elektrik'],heating:[heiz,'weingaerten.heizung'],wall_heating:[whz,'weingaerten.wandheizung']};
  if(where.startsWith('storey:')){
   const parts=where.slice(7).split('.');const sid=parts[0],p1=parts[1],p2=parts[2];
   enable(storeyBox(sid),'weingaerten.geschoss.'+sid);
-  if(p1==='roof_covering')enable(dach,'weingaerten.dach');
+  if(p1==='roof_covering'){clearTragend();enable(dach,'weingaerten.dach')}
   else if(p1==='roof_structure')enable(stuhl,'weingaerten.dachstuhl');
-  else if(p1==='wall_heating')enable(whz,'weingaerten.wandheizung');
-  else if(p1==='heating')enable(heiz,'weingaerten.heizung');
+  else if(p1==='wall_heating'){clearTragend();enable(whz,'weingaerten.wandheizung')}
+  else if(p1==='heating'){clearTragend();enable(heiz,'weingaerten.heizung')}
   else if(p1){
    const stObj=ALL.find(s=>s.id===sid);
    if(stObj){
     if((stObj.ceilings||[]).some(c=>c.id===p1))enable(decke,'weingaerten.decke');
-    if(p2&&(stObj.linings||[]).some(l=>l.id===p2))enable(daemm,'weingaerten.daemmung');
-    if(p2&&(stObj.rooms||[]).some(r=>r.id===p1&&(r.coverings||[]).some(c=>c.id===p2)))enable(belag,'weingaerten.belag')}}}
+    if(p2&&(stObj.linings||[]).some(l=>l.id===p2)){clearTragend();enable(daemm,'weingaerten.daemmung')}
+    if(p2&&(stObj.rooms||[]).some(r=>r.id===p1&&(r.coverings||[]).some(c=>c.id===p2))){clearTragend();enable(belag,'weingaerten.belag')}
+    if(p2&&(stObj.walls||[]).some(w=>w.id===p1&&(w.openings||[]).some(o=>o.id===p2)))clearTragend()}}}
  else if(where.startsWith('tga-part:')){
+  clearTragend();
   const pid=where.slice(9).split('.')[0];
   const part=((H.installation&&H.installation.parts)||[]).find(p=>p.id===pid);
   if(part){if(part.storey)enable(storeyBox(part.storey),'weingaerten.geschoss.'+part.storey);
    const tb=tradeBox[partTrade(part)];if(tb)enable(tb[0],tb[1])}}
  else if(where.startsWith('tga-run:')||where.startsWith('tga-terminal:')){
+  clearTragend();
   const isRun=where.startsWith('tga-run:'),id=where.slice(isRun?8:13).split('.')[0];
   const key=isRun?'runs':'terminals';
   [['waste_water',H.waste_water],['water_supply',H.water_supply],['electrical',H.electrical]].forEach(([tr,blk])=>{

@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Verbindungsleitung Erweiterungsmodul – Hydraulikeinheit",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "CAN-Bus-Leitung RJ11 5 m",
@@ -18,11 +18,27 @@
         "source": "Angebot 25-0023, Pos. 1.9, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "article_no": "48300000277",
+    "details": {
+      "product_data": [
+        {
+          "label": "length_m",
+          "value": "5"
+        },
+        {
+          "label": "connector",
+          "value": "RJ11, 4-polig, geschirmt"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#9CA3AF",
+    "roughness": 0.6,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-can-bus-rj11-5m.png"
+  ]
 }

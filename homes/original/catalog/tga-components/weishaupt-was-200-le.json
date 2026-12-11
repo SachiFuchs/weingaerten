@@ -1,0 +1,204 @@
+{
+  "id": "weishaupt-was-200-le",
+  "name": "Weishaupt Trinkwasserspeicher WAS 200 LE / Eco",
+  "description": "Standspeicher 200 l für Wärmepumpen (Ø 648 × 1323 mm)",
+  "class": "tga-class:terminal",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "catalog_material": "material:weishaupt-was-200-le",
+  "params": {
+    "terminal_type": "sanitary",
+    "mounting": "free",
+    "width": 0.648,
+    "height": 1.323,
+    "depth": 0.648
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "water_supply",
+    "group": "Speicher",
+    "shape": "box",
+    "size": [
+      0.648,
+      1.323,
+      0.648
+    ],
+    "ports": [
+      {
+        "id": "kw",
+        "pos": [
+          0,
+          -0.5,
+          -0.324
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Kaltwasser"
+      },
+      {
+        "id": "ww",
+        "pos": [
+          0,
+          0.6615,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Warmwasser"
+      },
+      {
+        "id": "zirk",
+        "pos": [
+          0,
+          0.35,
+          -0.324
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "thread",
+        "dn": 20,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Zirkulation"
+      },
+      {
+        "id": "wtvl",
+        "pos": [
+          0,
+          0.1,
+          -0.324
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Wärmetauscher Vorlauf"
+      },
+      {
+        "id": "wtrl",
+        "pos": [
+          0,
+          -0.3,
+          -0.324
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Wärmetauscher Rücklauf"
+      },
+      {
+        "id": "flange",
+        "pos": [
+          0,
+          -0.35,
+          0.324
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "other",
+        "dn": 180,
+        "gender": "any",
+        "angle": "right",
+        "label": "Flanschöffnung Ø 180 mm"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.648,
+        1.323,
+        0.648
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.648,
+          "h": 1.323,
+          "stroke": "#111827",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "line",
+          "x": -0.324,
+          "y": 0.56,
+          "x2": 0.324,
+          "y2": 0.56,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.5,
+          "w": 0.24,
+          "h": 0.06,
+          "stroke": "#111827",
+          "fill": "#FFFFFF"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.5,
+          "text": "weishaupt",
+          "size": 0.035,
+          "stroke": "#B91C1C"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": -0.35,
+          "r": 0.09,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.05,
+          "text": "WAS 200 LE",
+          "size": 0.055,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Temperaturwächter zur Pumpenabschaltung (F51/F52 im Hydraulikplan)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Daten laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "Pumpenabschaltung-Set",
@@ -18,11 +18,23 @@
         "source": "Angebot 25-0023, Pos. 1.12, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "article_no": "40900002292",
+    "details": {
+      "product_data": [
+        {
+          "label": "contents",
+          "value": "FBH-Thermostat + Steckerkabel-Adapter (3x0.75 mm2, 450/2500 mm)"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#E5E7EB",
+    "roughness": 0.5,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-pumpenabschaltung-fbh.png"
+  ]
 }

@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Mischergruppe NW 25 mit Grundfos Alpha2.2 25-60, 3-Wege-Mischer Kvs 2,5 mit Stellantrieb, Kugelhähne, Thermometer, Schwerkraftbremse (Heizkreis 2, MM2)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Daten laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "WHI mix 25-6-2,5 #5",
@@ -20,11 +20,42 @@
         "source": "Angebot 25-0023, Pos. 1.11, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "pump",
+          "value": "Grundfos Alpha 2.2 25-60 (EEI <= 0.17)"
+        },
+        {
+          "label": "mixer",
+          "value": "3-Wege-Mischer Kvs 2.5 inkl. Stellantrieb"
+        },
+        {
+          "label": "dimensions_mm",
+          "value": "280 x 248 x 355 (B x T x H)"
+        },
+        {
+          "label": "connections",
+          "value": "oben Rp 1\" IG, unten G 1 1/2\" AG"
+        },
+        {
+          "label": "insulation",
+          "value": "EPP-Wärmedämmung"
+        },
+        {
+          "label": "capacity_kw",
+          "value": "bis 19 kW (dT 15K) / 12 kW (dT 10K)"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#2B2E33",
+    "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-whi-mix-25-6-2-5.png"
+  ]
 }

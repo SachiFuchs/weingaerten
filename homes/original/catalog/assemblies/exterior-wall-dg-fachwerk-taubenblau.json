@@ -1,0 +1,39 @@
+{
+  "id": "exterior-wall-dg-fachwerk-taubenblau",
+  "name": "Außenwand DG Fachwerk mit Holzfassade taubenblau (18,5 cm)",
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
+  "category": "exterior_wall",
+  "din276": "330",
+  "description": "Schlanker Fachwerk-Kniestock/Giebel im DG, außen bündig auf 7,12 m Außenflucht (ergibt 6,75 m lichte Innenbreite), außen Holzfassade taubenblau",
+  "layer_order": "outside_in",
+  "layers": [
+    {
+      "material": "material:facade-paint-taubenblau",
+      "thickness": 0.001
+    },
+    {
+      "material": "material:facade-board-spruce",
+      "thickness": 0.025
+    },
+    {
+      "material": "material:spruce-wood",
+      "thickness": 0.146,
+      "load_bearing": true
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    },
+    {
+      "material": "material:interior-paint-white",
+      "thickness": 0.003
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "weishaupt-kaeltemittelleitung-wsb-10m",
+  "name": "Weishaupt Kältemittelleitungs-Set WSB 8/10, 10 m",
+  "description": "Isolierte Kupfer-Kältemittelleitung 1/4\" & 5/8\", 10 m",
+  "class": "tga-class:pipe",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:weishaupt-kaeltemittelleitung-wsb-10m",
+  "params": {
+    "nominal_size_dn": 16,
+    "outer_diameter": 0.032,
+    "medium": "heating_supply",
+    "system_line": "none"
+  },
+  "cut": {
+    "max_length": 10.0,
+    "default_length": 5.0
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor",
+      "ceiling"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.032,
+    "stretch": {
+      "max_length": 10.0,
+      "default_length": 5.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "metal",
+        "dn": 16,
+        "gender": "any",
+        "angle": "any",
+        "label": "Anschluss Außengerät"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "metal",
+        "dn": 16,
+        "gender": "any",
+        "angle": "any",
+        "at_length": true,
+        "label": "Anschluss Innengerät"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "shapes": [
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 0.008,
+          "x2": 1.0,
+          "y2": 0.008,
+          "stroke": "#B45309"
+        },
+        {
+          "kind": "line",
+          "x": 0,
+          "y": -0.008,
+          "x2": 1.0,
+          "y2": -0.008,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

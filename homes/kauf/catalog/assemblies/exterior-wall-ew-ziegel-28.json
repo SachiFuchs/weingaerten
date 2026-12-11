@@ -1,0 +1,38 @@
+{
+  "id": "exterior-wall-ew-ziegel-28",
+  "name": "Außenwand Ziegel 28 cm, verputzt",
+  "ifc": {
+    "entity": "IfcWall",
+    "predefined_type": "STANDARD"
+  },
+  "category": "exterior_wall",
+  "din276": "330",
+  "description": "Ziegelwand 28 cm nach Aufmaß, außen und innen verputzt und weiß gestrichen",
+  "layer_order": "outside_in",
+  "layers": [
+    {
+      "material": "material:exterior-paint-white",
+      "thickness": 0.005
+    },
+    {
+      "material": "material:exterior-plaster",
+      "thickness": 0.01
+    },
+    {
+      "material": "material:hollow-brick",
+      "thickness": 0.28
+    },
+    {
+      "material": "material:interior-plaster",
+      "thickness": 0.01
+    },
+    {
+      "material": "material:interior-paint-white",
+      "thickness": 0.003
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

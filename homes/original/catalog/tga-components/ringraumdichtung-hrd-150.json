@@ -1,0 +1,112 @@
+{
+  "id": "ringraumdichtung-hrd-150",
+  "name": "Ringraumdichtung HRD 150 für Kältemittelleitungen",
+  "description": "Gas- und wasserdichte Wanddurchführung DN 150 mit 6 Öffnungen (5–23 mm)",
+  "class": "tga-class:install-part",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:ringraumdichtung-hrd-150",
+  "params": {
+    "part_type": "seal",
+    "unit": "pcs",
+    "outer_diameter": 0.15
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Durchführungen",
+    "shape": "insert",
+    "size": [
+      0.15,
+      0.15,
+      0.08
+    ],
+    "ports": [
+      {
+        "id": "in",
+        "pos": [
+          0,
+          0,
+          -0.04
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "metal",
+        "dn": 16,
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung innen"
+      },
+      {
+        "id": "out",
+        "pos": [
+          0,
+          0,
+          0.04
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "metal",
+        "dn": 16,
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung außen"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.15,
+        0.15,
+        0.08
+      ],
+      "shapes": [
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.075,
+          "stroke": "#111827",
+          "fill": "#374151"
+        },
+        {
+          "kind": "circle",
+          "x": -0.03,
+          "y": 0.02,
+          "r": 0.012,
+          "stroke": "#F8FAFC",
+          "fill": "#111827"
+        },
+        {
+          "kind": "circle",
+          "x": 0.03,
+          "y": 0.02,
+          "r": 0.012,
+          "stroke": "#F8FAFC",
+          "fill": "#111827"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": -0.03,
+          "r": 0.012,
+          "stroke": "#F8FAFC",
+          "fill": "#111827"
+        }
+      ]
+    }
+  }
+}

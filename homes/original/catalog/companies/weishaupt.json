@@ -2,7 +2,9 @@
   "id": "weishaupt",
   "name": "Weishaupt",
   "roles": [
-    "manufacturer"
+    "manufacturer",
+    "supplier"
   ],
-  "description": "Hersteller laut Beleg: Weishaupt (Wärmepumpen)"
+  "description": "Hersteller (Max Weishaupt SE, 88475 Schwendi): Wärmepumpen, Speicher, Hydraulik- und Regeltechnik",
+  "web": "https://www.weishaupt.de"
 }

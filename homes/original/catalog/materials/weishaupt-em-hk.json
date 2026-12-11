@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "Regelung eines weiteren Pumpen- oder Mischerheizkreises inkl. Vorlauffühler, Wand- oder Hutschienenmontage (WP-EM HK im Hydraulikplan)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Maße laut wolf-online-shop.de / haustechnik-handrich.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "EM-HK",
@@ -20,11 +20,30 @@
         "source": "Angebot 25-0023, Pos. 1.8, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        {
+          "label": "dimensions_mm",
+          "value": "223 x 55 x 230 (B x T x H)"
+        },
+        {
+          "label": "mounting",
+          "value": "Wand- oder Hutschienenmontage"
+        },
+        {
+          "label": "features",
+          "value": "inkl. Vorlauffühler, Schalteingang H1, 5 Farb-LEDs"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
+    "color": "#F3F4F6",
     "roughness": 0.4,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "weishaupt-em-hk.png"
+  ]
 }

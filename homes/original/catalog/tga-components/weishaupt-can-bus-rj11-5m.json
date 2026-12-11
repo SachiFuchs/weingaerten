@@ -1,0 +1,114 @@
+{
+  "id": "weishaupt-can-bus-rj11-5m",
+  "name": "Weishaupt CAN-Bus-Leitung RJ11 4-polig geschirmt, 5 m",
+  "description": "Vorkonfektionierte CAN-Bus-Verbindungsleitung 4-polig geschirmt, 5 m",
+  "class": "tga-class:cable",
+  "din276": "440",
+  "system_type": "Steuerung",
+  "catalog_material": "material:weishaupt-can-bus-rj11-5m",
+  "params": {
+    "cable_type": "CAN-RJ11",
+    "cores": 4,
+    "cross_section_mm2": 0.5,
+    "conduit_type": "none",
+    "outer_diameter": 0.006
+  },
+  "connection": {
+    "line": "power",
+    "conductors": [
+      {
+        "role": "L1",
+        "color": "#7B4A2A"
+      },
+      {
+        "role": "L2",
+        "color": "#222222"
+      },
+      {
+        "role": "N",
+        "color": "#1E5AA8"
+      },
+      {
+        "role": "PE",
+        "color": "#9ACD32"
+      }
+    ]
+  },
+  "cut": {
+    "max_length": 5.0,
+    "default_length": 2.0
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Leitungen",
+    "shape": "pipe",
+    "outer_diameter": 0.006,
+    "stretch": {
+      "max_length": 5.0,
+      "default_length": 2.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 4,
+        "gender": "any",
+        "angle": "any",
+        "label": "RJ11 Ende A"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 4,
+        "gender": "any",
+        "angle": "any",
+        "at_length": true,
+        "label": "RJ11 Ende B"
+      }
+    ],
+    "layout": {
+      "symbol": "cable",
+      "shapes": [
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 0,
+          "x2": 1.0,
+          "y2": 0,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
+}

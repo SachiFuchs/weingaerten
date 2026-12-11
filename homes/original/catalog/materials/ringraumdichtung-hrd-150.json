@@ -4,7 +4,7 @@
   "category": "Heizung",
   "description": "geteilte Ringraumdichtung für Kernbohrung/Futterrohr Ø 150 mm, Pressplatten Polyamid GF, EPDM, Edelstahlschrauben, gas- und wasserdicht (Hersteller-Nr. bei Händlern 50900103622 bzw. 50900102862, nicht eindeutig)",
   "conductivity": null,
-  "values_source": "aus Beleg; Produktdaten laut Händlerseiten (Websuche Nov 2026), Kennwerte offen",
+  "values_source": "aus Beleg; Artikelnummer & Daten laut wolf-online-shop.de (Dez 2026)",
   "product": {
     "manufacturer": "company:weishaupt",
     "model": "HRD 150",
@@ -19,11 +19,35 @@
         "source": "Angebot 25-0023, Pos. 1.7, je Stk",
         "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
       }
-    ]
+    ],
+    "article_no": "50900103622",
+    "details": {
+      "product_data": [
+        {
+          "label": "core_bore_dn_mm",
+          "value": "150"
+        },
+        {
+          "label": "openings",
+          "value": "6x 5 bis 23 mm"
+        },
+        {
+          "label": "execution",
+          "value": "geteilt, gas- und wasserdicht"
+        },
+        {
+          "label": "material",
+          "value": "EPDM, Polyamid GF, Edelstahl"
+        }
+      ]
+    }
   },
   "appearance": {
-    "color": "#B87333",
-    "roughness": 0.4,
+    "color": "#1F2937",
+    "roughness": 0.7,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "ringraumdichtung-hrd-150.png"
+  ]
 }

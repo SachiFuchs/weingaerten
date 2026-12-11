@@ -12,5 +12,6 @@
     "color": "#B5562F",
     "roughness": 0.95,
     "hatch": "masonry"
-  }
+  },
+  "load_bearing": true
 }
