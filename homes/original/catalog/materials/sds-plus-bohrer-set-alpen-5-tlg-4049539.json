@@ -1,0 +1,32 @@
+{
+  "id": "sds-plus-bohrer-set-alpen-5-tlg-4049539",
+  "name": "SDS Plus Bohrer Set Alpen 5-tlg",
+  "category": "Baustoffe",
+  "description": "SDS Plus Bohrer Set Alpen 5-tlg",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "SDS Plus Bohrer Set Alpen 5-tlg",
+    "article_no": "4049539",
+    "url": "https://www.hornbach.de/p/sds-plus-bohrer-set-alpen-5-tlg/4049539/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 17.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 10, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "4049539_1.jpg"
+  ]
+}

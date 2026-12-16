@@ -66,7 +66,7 @@
   "vat_amount": 208.19,
   "total_gross": 1303.9,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-07-16 WKP-20252112-P-1.pdf",
   "imported_from": "imported_documents/2025-07-11-wohnklimaplatte-WKP-20252112-P-1-angebot-klimaplatten.json",
   "source_sha256": "3e619d768bf58ddc14b75f83072b72d95670f66e5bbf16acdf040736f42f098a",
   "original_filename": "2025-07-16 WKP-20252112-P-1.pdf",

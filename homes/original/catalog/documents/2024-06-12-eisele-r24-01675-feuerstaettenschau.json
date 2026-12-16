@@ -53,7 +53,7 @@
   "vat_amount": 8.14,
   "total_gross": 50.98,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-06-12-Rechung-Schornsteinfeger.pdf",
   "imported_from": "imported_documents/2024-06-12-eisele-R24-01675-feuerstaettenschau.json",
   "source_sha256": "42c895f3cbc62cb58ef517c88fda52fa49b99cfb4e4376ed6287754a3fd39ae7",
   "original_filename": "2024-06-12-Rechung-Schornsteinfeger.pdf"

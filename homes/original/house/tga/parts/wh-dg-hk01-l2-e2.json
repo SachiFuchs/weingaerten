@@ -1,0 +1,29 @@
+{
+  "id": "wh-dg-hk01-l2-e2",
+  "component": "tga-component:naturbo-presskupplung-11-6-90",
+  "storey": "upper",
+  "position": [
+    0.245,
+    7.054,
+    2.76
+  ],
+  "axes": {
+    "x": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "w": [
+      1.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "system": "heating-dg-hk01",
+  "note": "90°-Presskupplung wh-dg-w02-g2-d"
+}

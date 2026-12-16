@@ -1,0 +1,32 @@
+{
+  "id": "arbeitshandschuhe-hammer-workwear-cold-gr-9-4674976",
+  "name": "Arbeitshandschuhe Hammer Workwear Cold Gr. 9",
+  "category": "Baustoffe",
+  "description": "Arbeitshandschuhe Hammer Workwear Cold Gr. 9",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Arbeitshandschuhe Hammer Workwear Cold Gr. 9",
+    "article_no": "4674976",
+    "url": "https://www.hornbach.de/p/arbeitshandschuhe-hammer-workwear-cold-gr-9/4674976/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-03",
+        "source": "Auftragsbestätigung 55505822609030231268, Pos. 5, je Stk",
+        "document": "document:2026-09-03-hornbach-55505822609030231268-installationsrohr-m20-starr-lich"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "4674976_1.jpg"
+  ]
+}

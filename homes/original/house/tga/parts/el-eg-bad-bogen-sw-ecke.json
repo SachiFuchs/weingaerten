@@ -1,0 +1,31 @@
+{
+  "id": "el-eg-bad-bogen-sw-ecke",
+  "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "Steckbogen M20 in SW-Ecke von Südwand auf Westwand",
+  "position": [
+    4.417,
+    2.05,
+    1.025
+  ],
+  "axes": {
+    "x": [
+      -1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "connections": {
+    "a": "el-eg-bad-rohr-sw-quer.b",
+    "b": "el-eg-bad-rohr-west-sued.a"
+  }
+}

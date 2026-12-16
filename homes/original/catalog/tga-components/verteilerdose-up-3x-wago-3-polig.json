@@ -6,7 +6,9 @@
   "system_type": "Stromkreis",
   "params": {
     "part_type": "box",
-    "unit": "m"
+    "mounting": "flush",
+    "box_function": "junction",
+    "size": "95 × 95 × 47 mm"
   },
   "assembly": {
     "main": "tga-component:abzweigkasten-unterputz-95-mm-x-95-mm-schwarz-weiss-ip20",
@@ -26,7 +28,7 @@
     ],
     "max_connections": 3
   },
-  "note": "TGA-Baugruppe (Beispiel): Unterputz-Abzweigkasten mit je einer 3-poligen WAGO-Klemme für L, N und PE -> max. 3 Leitungen",
+  "note": "TGA-Baugruppe: Unterputz-Abzweigkasten (95 × 95 × 47 mm) mit 3 × 3-poliger WAGO-Klemme (L, N, PE); 12 Anschlusspunkte (je 3 pro Seite) für NYM-J 1,5 mm² oder 2,5 mm², max. 3 Leitungen belegbar",
   "placement": {
     "hosts": [
       "wall",
@@ -38,28 +40,286 @@
   },
   "install": {
     "trade": "electrical",
+    "group": "Verteilerdosen",
     "shape": "box",
     "size": [
-      0.07,
-      0.07,
-      0.04
+      0.095,
+      0.095,
+      0.047
     ],
+    "layout": {
+      "points": {
+        "top": 3,
+        "bottom": 3,
+        "left": 3,
+        "right": 3
+      },
+      "max_connections": 3
+    },
     "ports": [
       {
-        "id": "a",
+        "id": "top1",
         "pos": [
-          0.068,
-          0.066,
-          -0.02
+          -0.025,
+          0.0475,
+          -0.015
         ],
         "dir": [
           0,
           1,
           0
         ],
-        "line": "power",
-        "dn": 3,
-        "gender": "any"
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "top2",
+        "pos": [
+          0.0,
+          0.0475,
+          -0.015
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "top3",
+        "pos": [
+          0.025,
+          0.0475,
+          -0.015
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "bot1",
+        "pos": [
+          -0.025,
+          -0.0475,
+          -0.015
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "bot2",
+        "pos": [
+          0.0,
+          -0.0475,
+          -0.015
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "bot3",
+        "pos": [
+          0.025,
+          -0.0475,
+          -0.015
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "left1",
+        "pos": [
+          -0.0475,
+          -0.025,
+          -0.015
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "left2",
+        "pos": [
+          -0.0475,
+          0.0,
+          -0.015
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "left3",
+        "pos": [
+          -0.0475,
+          0.025,
+          -0.015
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "right1",
+        "pos": [
+          0.0475,
+          -0.025,
+          -0.015
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "right2",
+        "pos": [
+          0.0475,
+          0.0,
+          -0.015
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "right3",
+        "pos": [
+          0.0475,
+          0.025,
+          -0.015
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
       }
     ]
   },

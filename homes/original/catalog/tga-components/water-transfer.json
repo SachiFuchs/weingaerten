@@ -7,5 +7,6 @@
   "params": {
     "terminal_type": "transfer",
     "mounting": "free"
-  }
+  },
+  "catalog_material": "material:water-transfer"
 }

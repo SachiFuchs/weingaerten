@@ -1,0 +1,33 @@
+{
+  "id": "el-eg-bad-rohr-west-sued",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "M20-Hohlrohr waagerecht in Westwand nach Norden bis Steigachse (u=1,44)",
+  "position": [
+    4.417,
+    1.99,
+    1.025
+  ],
+  "axes": {
+    "x": [
+      0,
+      -1,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "length": 0.182,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "connections": {
+    "a": "el-eg-bad-bogen-sw-ecke.b",
+    "b": "el-eg-bad-bogen-west-hoch.a"
+  }
+}

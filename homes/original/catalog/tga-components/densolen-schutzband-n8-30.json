@@ -1,0 +1,11 @@
+{
+  "id": "densolen-schutzband-n8-30",
+  "name": "Schutzband Densolen N 8 30 mm",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "tape"
+  },
+  "catalog_material": "material:densolen-schutzband-n8-30"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pflanztopf-geli-standard-kunststoff-32-cm-h-26-5-1577986",
+  "name": "Pflanztopf geli Standard Kunststoff Ø 32 cm H 26,5 cm terracotta",
+  "category": "Baustoffe",
+  "description": "Pflanztopf geli Standard Kunststoff Ø 32 cm H 26,5 cm terracotta",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Pflanztopf geli Standard Kunststoff Ø 32 cm H 26,5 cm terracotta",
+    "article_no": "1577986",
+    "url": "https://www.hornbach.de/p/bostik-block-n531-multi-fiber-faserverstaerkte-dichtungsmasse-500-ml/10715687/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 6.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-28",
+        "source": "Auftragsbestätigung 55505812405280239273, Pos. 7, je Stk",
+        "document": "document:2024-05-28-hornbach-55505812405280239273-allit-werkzeugtrage-rot"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

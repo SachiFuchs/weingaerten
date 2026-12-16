@@ -30,7 +30,7 @@
   "vat_amount": 0.0,
   "total_gross": 28.0,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-03-01-Stadt Goeppingen-Rechnung Baustelle.pdf",
   "imported_from": "imported_documents/2023-02-06-stadt-goeppingen-5-2378-234333-8-gebuehr-verkehrsrecht.json",
   "source_sha256": "a9496fb6fdf08415dc95387c7f3f2a29646456bc3039f9f1354175888422b8f7",
   "original_filename": "2023-03-01-Stadt Goeppingen-Rechnung Baustelle.pdf"

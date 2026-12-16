@@ -8,31 +8,31 @@
   "customer_number": "12769W01",
   "category": "wasser-abwasser",
   "object": "weingaerten-8",
-  "project": "Anlagenstandort: Weingärten 8, 73037 Göppingen (Wartungsprotokoll vom 22.10.2025)",
-  "description": "Rechnung der ECO Water Solution GmbH über die Herbstwartung der Kleinkläranlage in Weingärten 8 am 22.10.2025 inklusive CSB- und NH4-N-Abwasseranalyse. Zahlbar innerhalb von 14 Tagen rein netto.",
+  "project": "Wartung der Kläranlage laut Vertrag (Wartungsprotokoll vom 22.10.2025)",
+  "description": "Wartung der Kleinkläranlage inkl. Laboranalyse (CSB, NH4-N).",
   "prices_are_net": true,
   "items": [
     {
       "position": "1",
-      "description": "Wartung der Kläranlage laut Vertrag",
+      "description": "Wartung",
       "quantity": 1.0,
-      "unit": "Stk",
+      "unit": "psch",
       "unit_price": 150.0,
       "total_price": 150.0
     },
     {
       "position": "2",
-      "description": "Laboranalyse CSB",
+      "description": "CSB",
       "quantity": 1.0,
-      "unit": "Stk",
+      "unit": "psch",
       "unit_price": 36.0,
       "total_price": 36.0
     },
     {
       "position": "3",
-      "description": "Laboranalyse NH4-N",
+      "description": "NH4-N",
       "quantity": 1.0,
-      "unit": "Stk",
+      "unit": "psch",
       "unit_price": 34.0,
       "total_price": 34.0
     }
@@ -45,8 +45,5 @@
   "vat_amount": 41.8,
   "total_gross": 261.8,
   "currency": "EUR",
-  "pdf": null,
-  "imported_from": "imported_documents/2025-10-26-ecowatersolution-25-10-0926-wartung-klaeranlage.json",
-  "source_sha256": "9d5f4441fd78ad32ced2688af622aa9756c16df8590b7cbda03974b95962736e",
-  "original_filename": "20251026_12769W01_EcoRechnung.pdf"
+  "pdf": null
 }

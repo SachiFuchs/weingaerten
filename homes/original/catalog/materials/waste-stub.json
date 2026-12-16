@@ -1,0 +1,8 @@
+{
+  "id": "waste-stub",
+  "name": "Anschlussstutzen verschlossen",
+  "category": "Entwässerung",
+  "appearance": {
+    "color": "#9AA0A6"
+  }
+}

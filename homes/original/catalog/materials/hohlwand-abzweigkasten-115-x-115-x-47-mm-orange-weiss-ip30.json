@@ -1,0 +1,79 @@
+{
+  "id": "hohlwand-abzweigkasten-115-x-115-x-47-mm-orange-weiss-ip30",
+  "name": "Hohlwand-Abzweigkasten 115 x 115 x 47 mm Orange - Weiß IP30",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "weight": {
+      "value": 0.07,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4333613",
+      "raw": "Gewicht: 70 g"
+    },
+    "height": {
+      "value": 0.115,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4333613",
+      "raw": "Höhe: 11,5 cm"
+    },
+    "width": {
+      "value": 0.115,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4333613",
+      "raw": "Breite: 11,5 cm"
+    },
+    "depth": {
+      "value": 0.047,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4333613",
+      "raw": "Tiefe: 4,7 cm"
+    }
+  },
+  "photos": [
+    "4008297183921_1.webp",
+    "4008297183921_2.webp"
+  ],
+  "imported_from": [
+    "ean-4008297183921_hohlwand-abzweigkasten-115-x-115-x-47-mm-orange-weiss-ip30"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Hohlwand-Abzweigkasten 115 x 115 x 47 mm Orange - Weiß IP30",
+    "article_no": "4333613",
+    "ean": "4008297183921",
+    "url": "https://www.obi.de/p/4333613",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "70 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "11,5 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "11,5 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "4,7 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 4.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-11-14",
+        "source": "Kassenbon 2026-11-14, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
+      }
+    ]
+  }
+}

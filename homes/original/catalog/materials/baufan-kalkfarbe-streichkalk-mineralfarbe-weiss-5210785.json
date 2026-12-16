@@ -1,0 +1,50 @@
+{
+  "id": "baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-5210785",
+  "name": "Baufan Kalkfarbe Streichkalk Mineralfarbe weiß 10 l",
+  "category": "Baustoffe",
+  "description": "Baufan Kalkfarbe Streichkalk Mineralfarbe weiß 10 l",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Baufan Kalkfarbe Streichkalk Mineralfarbe weiß 10 l",
+    "article_no": "5210785",
+    "url": "https://www.hornbach.de/p/baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-10-l/5210785/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 20.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-20",
+        "source": "Auftragsbestätigung 55505822607200229387, Pos. 2, je Stk",
+        "document": "document:2026-07-20-hornbach-55505822607200229387-regentonne-garantia-mit-deckel-u"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 19.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-28",
+        "source": "Auftragsbestätigung 55505822602280220778, Pos. 5, je Stk",
+        "document": "document:2026-02-28-hornbach-55505822602280220778-malereimer-leergebinde-mischeime"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 19.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-26",
+        "source": "Auftragsbestätigung 55505822602260245998, Pos. 2, je Stk",
+        "document": "document:2026-02-26-hornbach-55505822602260245998-metylan-tapeziereimer-kleisterei"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5210785_1.jpg"
+  ]
+}

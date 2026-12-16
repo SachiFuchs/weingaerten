@@ -1,0 +1,43 @@
+{
+  "id": "2026-02-16-hornbach-55505822602160244980-baumit-kalkin-kalkputz-weiss-25",
+  "name": "HORNBACH 55505822602160244980 – Baumit Kalkin® Kalkputz weiß 25 kg",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-02-16",
+  "number": "55505822602160244980",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822602160244980 vom 2026-02-16 (Gesamtbetrag 12.14 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Baumit Kalkin® Kalkputz weiß 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.15,
+      "total_price": 10.15,
+      "ref": "material:baumit-kalkin-kalkputz-weiss-25-kg-8404913"
+    },
+    {
+      "position": "2",
+      "description": "Steckzwiebeln r 250",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.99,
+      "total_price": 1.99,
+      "ref": "material:steckzwiebeln-r-250-2902537"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 10.2,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 10.2,
+  "vat_rate": 19.0,
+  "vat_amount": 1.94,
+  "total_gross": 12.14,
+  "currency": "EUR",
+  "pdf": null
+}

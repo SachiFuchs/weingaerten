@@ -1,0 +1,32 @@
+{
+  "id": "kuehlerlangzeitschutz-konzentrat-nigrin-1000-ml-7094361",
+  "name": "Kühlerlangzeitschutz Konzentrat Nigrin 1000 ml",
+  "category": "Baustoffe",
+  "description": "Kühlerlangzeitschutz Konzentrat Nigrin 1000 ml",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kühlerlangzeitschutz Konzentrat Nigrin 1000 ml",
+    "article_no": "7094361",
+    "url": "https://www.hornbach.de/p/kuehlerlangzeitschutz-konzentrat-nigrin-1000-ml/7094361/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-03",
+        "source": "Auftragsbestätigung 55505822609030231268, Pos. 4, je Stk",
+        "document": "document:2026-09-03-hornbach-55505822609030231268-installationsrohr-m20-starr-lich"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7094361_1.jpg"
+  ]
+}

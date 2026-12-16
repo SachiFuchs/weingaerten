@@ -6,9 +6,9 @@
     "wall": "w-dg-east",
     "face": "inside"
   },
-  "u": 2.961,
+  "u": 3.04,
   "z": 0.3,
-  "depth": 0.05,
+  "depth": 0.173,
   "rot": {
     "plane": 90.0
   },

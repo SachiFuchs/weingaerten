@@ -1,0 +1,50 @@
+{
+  "id": "duschvorhang-msv-textil-180-x-200-cm-blau-10582230",
+  "name": "Duschvorhang MSV Textil 180 x 200 cm blau",
+  "category": "Baustoffe",
+  "description": "Duschvorhang MSV Textil 180 x 200 cm blau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Duschvorhang MSV Textil 180 x 200 cm blau",
+    "article_no": "10582230",
+    "url": "https://www.hornbach.de/p/duschvorhang-msv-textil-180-x-200-cm-blau/10582230/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 8.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 5, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 8.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-09-07",
+        "source": "Auftragsbestätigung 55506202409070048171, Pos. 7, je Stk",
+        "document": "document:2024-09-07-hornbach-55506202409070048171-form-style-duschkabinenabzieher"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 9.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-03-23",
+        "source": "Auftragsbestätigung 55506202403230235923, Pos. 10, je Stk",
+        "document": "document:2024-03-23-hornbach-55506202403230235923-moltofill-spachtelpulver-innen-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10582230_1.jpg"
+  ]
+}

@@ -30,7 +30,7 @@
   "vat_amount": 29.08,
   "total_gross": 182.14,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-08-15-Koch Holzwerke-Rechnung.pdf",
   "imported_from": "imported_documents/2024-08-15-koch-401482-nord-fichte-nut-feder.json",
   "source_sha256": "c452d93b55fb10a361d5a68a92c2feb2add91d12af4d9b53927fd15368750b9f",
   "original_filename": "2024-08-15-Koch Holzwerke-Rechnung.pdf"

@@ -1,0 +1,32 @@
+{
+  "id": "protektor-gewebeeckwinkel-hart-pvc-fuer-fassaden-8858790",
+  "name": "PROTEKTOR Gewebeeckwinkel Hart-PVC für Fassadendämmung und WDV-System...",
+  "category": "Baustoffe",
+  "description": "PROTEKTOR Gewebeeckwinkel Hart-PVC für Fassadendämmung und WDV-System 2500 mm x 100 mm x 150 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "PROTEKTOR Gewebeeckwinkel Hart-PVC für Fassadendämmung und WDV-System...",
+    "article_no": "8858790",
+    "url": "https://www.hornbach.de/p/winterbohnenkraut-floraself-satureja-montana-h-10-13-cm-co-1-2-l/4610248/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-12",
+        "source": "Auftragsbestätigung 55505822504120245058, Pos. 6, je Stk",
+        "document": "document:2025-04-12-hornbach-55505822504120245058-vliesfilterbeutel-kaercher-kfi-3"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8858790_1.jpg"
+  ]
+}

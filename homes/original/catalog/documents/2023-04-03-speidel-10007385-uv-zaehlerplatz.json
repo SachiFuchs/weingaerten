@@ -37,7 +37,7 @@
       "unit_price": 216.0,
       "total_price": 216.0,
       "unit_raw": "St.",
-      "ref": "tga-component:spelsberg-ak-56"
+      "ref": "material:spelsberg-ak-56"
     },
     {
       "position": "005",
@@ -47,7 +47,7 @@
       "unit_price": 53.0,
       "total_price": 53.0,
       "unit_raw": "St.",
-      "ref": "tga-component:hager-hauptschalter-63a"
+      "ref": "material:hager-hauptschalter-63a"
     },
     {
       "position": "006",
@@ -57,7 +57,7 @@
       "unit_price": 43.0,
       "total_price": 43.0,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      "ref": "material:siemens-fi-ls-b16-30ma"
     },
     {
       "position": "007",
@@ -67,7 +67,7 @@
       "unit_price": 4.06,
       "total_price": 12.18,
       "unit_raw": "St.",
-      "ref": "tga-component:sicherung-nh00-50a"
+      "ref": "material:sicherung-nh00-50a"
     },
     {
       "position": "008",
@@ -76,7 +76,7 @@
       "unit": "m",
       "unit_price": 3.34,
       "total_price": 3.34,
-      "ref": "tga-component:pvc-rohr-m32"
+      "ref": "material:pvc-rohr-m32"
     },
     {
       "position": "009",
@@ -86,7 +86,7 @@
       "unit_price": 0.5,
       "total_price": 1.5,
       "unit_raw": "St.",
-      "ref": "tga-component:pvc-schelle-m32"
+      "ref": "material:pvc-schelle-m32"
     },
     {
       "position": "009",
@@ -113,7 +113,7 @@
       "unit": "m",
       "unit_price": 11.65,
       "total_price": 524.25,
-      "ref": "tga-component:cable-nym-j-5x16"
+      "ref": "material:cable-nym-j-5x16"
     },
     {
       "position": "012",
@@ -122,7 +122,7 @@
       "unit": "m",
       "unit_price": 1.37,
       "total_price": 68.5,
-      "ref": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m"
+      "ref": "material:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m"
     },
     {
       "position": "013",
@@ -131,7 +131,7 @@
       "unit": "m",
       "unit_price": 2.15,
       "total_price": 17.2,
-      "ref": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m"
+      "ref": "material:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m"
     },
     {
       "position": "014",
@@ -140,7 +140,8 @@
       "unit": "Stk",
       "unit_price": 22.64,
       "total_price": 22.64,
-      "unit_raw": "St."
+      "unit_raw": "St.",
+      "ref": "material:cellpack-trassenwarnband-145862"
     }
   ],
   "subtotal_net": 1421.71,
@@ -151,7 +152,7 @@
   "vat_amount": 270.12,
   "total_gross": 1691.83,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-03-16-Speidel-Rechnung.pdf",
   "imported_from": "imported_documents/2023-04-03-speidel-10007385-uv-zaehlerplatz.json",
   "source_sha256": "92b08db581b3abcdd0bb79cab1aadf692072a2ff708b870fd18f10bdbe936157",
   "original_filename": "2023-03-16-Speidel-Rechnung.pdf"

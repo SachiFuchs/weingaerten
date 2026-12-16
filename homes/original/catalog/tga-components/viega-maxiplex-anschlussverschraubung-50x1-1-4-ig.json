@@ -1,0 +1,11 @@
+{
+  "id": "viega-maxiplex-anschlussverschraubung-50x1-1-4-ig",
+  "name": "Viega Maxiplex Anschlussverschraubung 50 mm x 1 1/4\" IG Rotguss",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:viega-maxiplex-anschlussverschraubung-50x1-1-4-ig"
+}

@@ -95,13 +95,17 @@ class StoreyBuilder:
         roof_structure = RoofStructureBuilder(self._model, self._issues).build(storey_ref, storey, z0, roof, walls)
         walls_out = [WallSerializer.to_json(wall, z0) for wall in walls]
         wall_heating = WallHeatingBuilder(self._model, self._issues).build(storey_ref, storey, z0, rooms, walls_out, roof)
+        structure = StructureBuilder(self._model, self._issues).build(storey_ref, storey, z0, height)
+        ceilings = CeilingBuilder(self._model, self._issues).build(
+            storey_ref, storey, z0, height, largest, walls_out=walls_out, structure=structure
+        )
 
         return {"id": storey.get("id"), "ref": storey_ref, "name": storey.get("name"), "elevation": z0,
                 "height": height, "roof": roof.to_json() if roof else None, "outline": rings,
                 "walls": walls_out, "rooms": rooms,
                 "floors": floors, "heating": heating, "wall_heating": wall_heating,
-                "ceilings": CeilingBuilder(self._model, self._issues).build(storey_ref, storey, z0, height, largest),
-                "structure": StructureBuilder(self._model, self._issues).build(storey_ref, storey, z0, height),
+                "ceilings": ceilings,
+                "structure": structure,
                 "outdoor_areas": OutdoorAreaBuilder(self._issues).build(storey_ref, storey),
                 "stairs": StairBuilder(self._model, self._issues).build(storey_ref, storey, z0),
                 "light_wells": LightWellBuilder(self._model, self._issues).build(storey_ref, storey, walls_out),

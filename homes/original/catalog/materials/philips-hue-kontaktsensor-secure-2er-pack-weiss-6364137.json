@@ -1,0 +1,33 @@
+{
+  "id": "philips-hue-kontaktsensor-secure-2er-pack-weiss-6364137",
+  "name": "Philips Hue Kontaktsensor Secure 2er-Pack Weiß",
+  "category": "Elektro/Elektronik",
+  "description": "Philips Hue Kontaktsensor Secure 2er-Pack Weiß",
+  "conductivity": null,
+  "values_source": "aus OBI-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:philips-hue",
+    "model": "Philips Hue Kontaktsensor Secure 2er-Pack Weiß",
+    "article_no": "6364137",
+    "url": "https://www.obi.de/p/6364137/philips-hue-kontaktsensor-secure-2er-pack-weiss",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 69.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-06-26",
+        "source": "Rechnung 1110478986-01, Pos. 1, je Stk",
+        "document": "document:2025-06-26-obi-1110478986-01-philips-hue-kontaktsensor-secure"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "6364137_1.jpg"
+  ]
+}

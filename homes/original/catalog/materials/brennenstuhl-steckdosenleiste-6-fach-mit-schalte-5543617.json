@@ -1,0 +1,32 @@
+{
+  "id": "brennenstuhl-steckdosenleiste-6-fach-mit-schalte-5543617",
+  "name": "Brennenstuhl Steckdosenleiste 6-fach mit Schalter weiß 3,0 m",
+  "category": "Baustoffe",
+  "description": "Brennenstuhl Steckdosenleiste 6-fach mit Schalter weiß 3,0 m",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Brennenstuhl Steckdosenleiste 6-fach mit Schalter weiß 3,0 m",
+    "article_no": "5543617",
+    "url": "https://www.hornbach.de/p/brennenstuhl-steckdosenleiste-6-fach-mit-schalter-weiss-3-0-m/5543617/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 12.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 4, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5543617_1.jpg"
+  ]
+}

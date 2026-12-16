@@ -29,7 +29,7 @@
   "vat_amount": 52.42,
   "total_gross": 328.34,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-10-12-Rechnung-Hubrig.pdf",
   "imported_from": "imported_documents/2023-10-12-hubrig-20230794-schlussrg-restgeruest.json",
   "source_sha256": "a654f04f0cb5066074e33a8959313fbeb9eec3985be7865e5b7db7b49d520ce0",
   "original_filename": "2023-10-12-Rechnung-Hubrig.pdf",

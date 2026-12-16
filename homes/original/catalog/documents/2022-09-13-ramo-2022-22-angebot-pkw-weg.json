@@ -30,7 +30,7 @@
   "vat_amount": 1140.0,
   "total_gross": 7140.0,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2022-09-13-Angebot-Ramo Weg.pdf",
   "imported_from": "imported_documents/2022-09-13-ramo-2022-22-angebot-pkw-weg.json",
   "source_sha256": "ce8043ca84df2448af7bd372c381228a96a8fda712e7cb2c4c6dc7d3bfc384ab",
   "original_filename": "2022-09-13-Angebot-Ramo Weg.pdf",

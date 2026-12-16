@@ -1,0 +1,11 @@
+{
+  "id": "viega-maxiplex-t-stueck-50x50x50",
+  "name": "Viega Maxiplex T-Stück 50x50x50 mm Rotguss",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:viega-maxiplex-t-stueck-50x50x50"
+}

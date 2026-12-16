@@ -1,0 +1,32 @@
+{
+  "id": "winterbohnenkraut-floraself-satureja-montana-h-1-4610248",
+  "name": "Winterbohnenkraut FloraSelf Satureja montana H 10-13 cm Co 1,2 L",
+  "category": "Baustoffe",
+  "description": "Winterbohnenkraut FloraSelf Satureja montana H 10-13 cm Co 1,2 L",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Winterbohnenkraut FloraSelf Satureja montana H 10-13 cm Co 1,2 L",
+    "article_no": "4610248",
+    "url": "https://www.hornbach.de/p/vliesfilterbeutel-kaercher-kfi-357-4er-pack/10532131/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.29,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-12",
+        "source": "Auftragsbestätigung 55505822504120245058, Pos. 2, je Stk",
+        "document": "document:2025-04-12-hornbach-55505822504120245058-vliesfilterbeutel-kaercher-kfi-3"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "4610248_1.jpg"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "2026-07-20-hornbach-55505822607200101196-baumit-estrich-ct-c25-f4-25-kg",
+  "name": "HORNBACH 55505822607200101196 – Baumit Estrich CT-C25-F4 25 kg",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-07-20",
+  "number": "55505822607200101196",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822607200101196 vom 2026-07-20 (Gesamtbetrag 10.95 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Baumit Estrich CT-C25-F4 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.65,
+      "total_price": 3.65,
+      "ref": "material:baumit-estrich-ct-c25-f4-25-kg-7798655"
+    },
+    {
+      "position": "2",
+      "description": "Baumit Estrich CT-C25-F4 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.65,
+      "total_price": 3.65,
+      "ref": "material:baumit-estrich-ct-c25-f4-25-kg-7798655"
+    },
+    {
+      "position": "3",
+      "description": "Baumit Estrich CT-C25-F4 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.65,
+      "total_price": 3.65,
+      "ref": "material:baumit-estrich-ct-c25-f4-25-kg-7798655"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 9.2,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 9.2,
+  "vat_rate": 19.0,
+  "vat_amount": 1.75,
+  "total_gross": 10.95,
+  "currency": "EUR",
+  "pdf": null
+}

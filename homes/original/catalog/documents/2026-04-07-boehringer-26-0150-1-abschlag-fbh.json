@@ -29,7 +29,7 @@
   "vat_amount": 570.0,
   "total_gross": 3570.0,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-04-07 Boehringer - Rechnung_26-0150.pdf",
   "imported_from": "imported_documents/2026-04-07-boehringer-26-0150-1-abschlag-fbh.json",
   "source_sha256": "dfe6c6ee1093a6b0195830077a3dc9934713ca1f120fbdb4f2606b1da3126fa1",
   "original_filename": "2026-04-07 Boehringer - Rechnung_26-0150.pdf",

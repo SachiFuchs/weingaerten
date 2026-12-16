@@ -1,0 +1,32 @@
+{
+  "id": "schlauchleitung-h03vv-f-3-x-0-75-weiss-10-m",
+  "name": "Schlauchleitung H03VV-F 3 x 0,75 Weiß 10 m",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "photos": [
+    "4008297705161_1.webp"
+  ],
+  "imported_from": [
+    "ean-4008297705161_schlauchleitung-h03vv-f-3-x-0-75-weiss-10-m"
+  ],
+  "product": {
+    "manufacturer": "company:rev-ritter",
+    "model": "Schlauchleitung H03VV-F 3 x 0,75 Weiß 10 m",
+    "article_no": "7619356",
+    "ean": "4008297705161",
+    "url": "https://www.obi.de/p/7619356",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 5.29,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-03-23",
+        "source": "Kassenbon 2023-03-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  }
+}

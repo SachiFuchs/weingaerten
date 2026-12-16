@@ -4,11 +4,38 @@
   "category": "Metall",
   "description": "Freistehende Kühl-Gefrierkombination, 336 l Gesamtvolumen, 35 dB, EEK A, NoFrost Plus, CrispZone mit HumidityControl, FastFreeze, Inverter-Kompressor, B × H × T: 59,5 × 201,7 × 57,9 cm",
   "conductivity": null,
-  "values_source": "aus Beleg; Kennwerte sonst offen",
+  "values_source": "Amazon-Produktseite & Beleg",
+  "properties": {
+    "weight": {
+      "value": 91.0,
+      "unit": "kg",
+      "source": "shop:https://www.amazon.de/dp/B0D5VLHZXL",
+      "raw": "Artikelgewicht: 91 Kilograms"
+    },
+    "height": {
+      "value": 2.02,
+      "unit": "m",
+      "source": "shop:https://www.amazon.de/dp/B0D5VLHZXL",
+      "raw": "202H cm"
+    },
+    "width": {
+      "value": 0.595,
+      "unit": "m",
+      "source": "shop:https://www.amazon.de/dp/B0D5VLHZXL",
+      "raw": "59,5B cm"
+    },
+    "depth": {
+      "value": 0.579,
+      "unit": "m",
+      "source": "shop:https://www.amazon.de/dp/B0D5VLHZXL",
+      "raw": "57,9T cm"
+    }
+  },
   "product": {
     "manufacturer": "company:gorenje",
     "model": "NRK620AA1XL4",
     "article_no": "B0D5VLHZXL",
+    "ean": "03838782774591",
     "url": "https://www.amazon.de/dp/B0D5VLHZXL",
     "offers": [
       {
@@ -20,11 +47,35 @@
         "source": "Auftragsbestätigung 306-9085213-1785131, Pos. 1, je Stk",
         "document": "document:2026-05-17-amazon-306-9085213-1785131-kuehl-gefrierkombination-gorenje"
       }
-    ]
+    ],
+    "details": {
+      "product_data": [
+        { "label": "Marke", "value": "Gorenje" },
+        { "label": "Modellname / Modellnummer", "value": "NRK620AA1XL4" },
+        { "label": "GTIN", "value": "03838782774591" },
+        { "label": "ASIN", "value": "B0D5VLHZXL" },
+        { "label": "Herkunftsland", "value": "China" },
+        { "label": "Integrierte Komponente", "value": "Bedienungsanleitung, Eierablage, Eiswürfelbehälter" },
+        { "label": "Garantie", "value": "2 Jahre Herstellergarantie" },
+        { "label": "Fassungsvermögen / Nettokapazität", "value": "336 Liter" },
+        { "label": "Kapazität der Gefriereinheit", "value": "98 Liter" },
+        { "label": "Kapazität des Frischefachs", "value": "178 Liter" },
+        { "label": "Jährlicher Energieverbrauch", "value": "109 kWh pro Jahr" },
+        { "label": "Amazon Bestseller-Rang", "value": "Nr. 749 in Elektro-Großgeräte / Nr. 28 in Kühl-Gefrier-Kombinationen" }
+      ],
+      "dimensions_weight": [
+        { "label": "Artikel Abmessungen T × B × H", "value": "57,9 × 59,5 × 202 cm" },
+        { "label": "Artikelgewicht", "value": "91 kg" }
+      ]
+    }
   },
   "appearance": {
     "color": "#5C4033",
     "roughness": 0.4,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "gorenje-nrk620aa1xl4-kuehl-gefrierkombination_1.jpg",
+    "gorenje-nrk620aa1xl4-kuehl-gefrierkombination_2.jpg"
+  ]
 }

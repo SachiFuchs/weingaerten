@@ -29,7 +29,7 @@
       "unit_price": 43.0,
       "total_price": 172.0,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      "ref": "material:siemens-fi-ls-b16-30ma"
     },
     {
       "position": "003",
@@ -38,7 +38,8 @@
       "unit": "Stk",
       "unit_price": 48.2,
       "total_price": 48.2,
-      "unit_raw": "St."
+      "unit_raw": "St.",
+      "ref": "material:siemens-ls-3pol"
     },
     {
       "position": "004",
@@ -47,7 +48,7 @@
       "unit": "m",
       "unit_price": 2.15,
       "total_price": 10.75,
-      "ref": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m"
+      "ref": "material:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m"
     }
   ],
   "subtotal_net": 486.95,
@@ -58,7 +59,7 @@
   "vat_amount": 92.52,
   "total_gross": 579.47,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-04-30-Rechnung-Speidel.pdf",
   "imported_from": "imported_documents/2023-04-20-speidel-10100108-uv-nachruestung.json",
   "source_sha256": "db6dab7f79f8870b53d356b59cf6a87e17125ed0121af75ef265afcd102d8986",
   "original_filename": "2023-04-30-Rechnung-Speidel.pdf"

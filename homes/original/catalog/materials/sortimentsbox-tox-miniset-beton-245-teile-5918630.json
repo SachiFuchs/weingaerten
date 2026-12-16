@@ -1,0 +1,32 @@
+{
+  "id": "sortimentsbox-tox-miniset-beton-245-teile-5918630",
+  "name": "Sortimentsbox Tox Miniset Beton, 245 Teile",
+  "category": "Baustoffe",
+  "description": "Sortimentsbox Tox Miniset Beton, 245 Teile",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Sortimentsbox Tox Miniset Beton, 245 Teile",
+    "article_no": "5918630",
+    "url": "https://www.hornbach.de/p/duschvorhang-msv-textil-120-x-200-cm-weiss/10593616/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 8.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-03-23",
+        "source": "Auftragsbestätigung 55506202403230235923, Pos. 4, je Stk",
+        "document": "document:2024-03-23-hornbach-55506202403230235923-moltofill-spachtelpulver-innen-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5918630_1.jpg"
+  ]
+}

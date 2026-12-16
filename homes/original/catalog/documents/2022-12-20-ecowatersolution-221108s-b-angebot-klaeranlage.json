@@ -28,7 +28,7 @@
       "unit": "Stk",
       "unit_price": 5322.6,
       "total_price": 5322.6,
-      "ref": "tga-component:biotopp-ok-4-ew"
+      "ref": "material:biotopp-ok-4-ew"
     },
     {
       "position": "3",
@@ -38,7 +38,7 @@
       "unit_price": 893.5,
       "total_price": 893.5,
       "unit_raw": "Pausch",
-      "ref": "tga-component:biotopp-vererdung-4-6-ew"
+      "ref": "material:biotopp-vererdung-4-6-ew"
     },
     {
       "position": "5",
@@ -47,7 +47,7 @@
       "unit": "Stk",
       "unit_price": 472.0,
       "total_price": 472.0,
-      "ref": "tga-component:biotopp-pe-aussensaeule"
+      "ref": "material:biotopp-pe-aussensaeule"
     },
     {
       "position": "6",
@@ -76,7 +76,7 @@
   "vat_amount": 2833.7,
   "total_gross": 17747.91,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/221108S-b BioTopp OK4-VE mit Anschlussmaterial__Angebot.pdf",
   "imported_from": "imported_documents/2022-12-20-ecowatersolution-221108S-b-angebot-klaeranlage.json",
   "source_sha256": "c18f9f10785805d0027f72533c46ba6ee6ba8fc18db06758b3261fa5d6200dd5",
   "original_filename": "221108S-b BioTopp OK4-VE mit Anschlussmaterial__Angebot.pdf",

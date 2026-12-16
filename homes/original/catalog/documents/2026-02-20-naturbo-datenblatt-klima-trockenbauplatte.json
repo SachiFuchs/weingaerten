@@ -20,7 +20,7 @@
   "vat_amount": null,
   "total_gross": null,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/Datenblatt_naturbo_Klima-Trockenbauplatte.pdf",
   "original_filename": "Datenblatt_naturbo_Klima-Trockenbauplatte.pdf",
   "related": [
     "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",

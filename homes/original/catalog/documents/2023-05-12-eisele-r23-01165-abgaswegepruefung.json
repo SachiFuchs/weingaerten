@@ -29,7 +29,7 @@
   "vat_amount": 12.05,
   "total_gross": 75.49,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-05-12-Kaminfeger Eisele-Rechnung.pdf",
   "imported_from": "imported_documents/2023-05-12-eisele-R23-01165-abgaswegepruefung.json",
   "source_sha256": "f35371907db11b8d0696f33a27d51c47b91248b1e2c8d42524da0969ad1707fc",
   "original_filename": "2023-05-12-Kaminfeger Eisele-Rechnung.pdf"

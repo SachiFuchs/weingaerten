@@ -106,5 +106,6 @@
       "in",
       "on"
     ]
-  }
+  },
+  "catalog_material": "material:ht-plug-50"
 }

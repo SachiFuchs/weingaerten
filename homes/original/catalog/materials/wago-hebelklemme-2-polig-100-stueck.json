@@ -1,0 +1,25 @@
+{
+  "id": "wago-hebelklemme-2-polig-100-stueck",
+  "name": "Wago Hebelklemme 2-polig 100 Stück",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Wago 221, 2-polig, Leiter 0,2–4 mm², innen und außen. Packung 100 Stück.",
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Wago Hebelklemme 2-polig 100 Stck",
+    "article_no": "5360516",
+    "url": "https://www.obi.de/p/5360516",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 29.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-11-21",
+        "source": "obi.de Online-Preis 2026-11-21, Packung 100 Stück inkl. MwSt."
+      }
+    ]
+  }
+}

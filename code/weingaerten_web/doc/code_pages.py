@@ -1,7 +1,7 @@
 """Fills the `{{code:<kind> <package>}}` lines of /techdoku: diagrams, class tables, scripts and their nodes."""
 import logging
 import os
-from typing import Any, Callable, Dict, List
+from typing import Any, Callable, Dict, List, Optional
 
 from ..rendering.html_tools import HtmlTools
 from .class_diagram_svg import ROOT_GROUP, ClassDiagramSvg
@@ -39,6 +39,7 @@ class CodePages:
         self._home = home
         self._node_url = node_url
         self._module_ids: Dict[str, str] = {}
+        self._packages: Dict[str, List[Dict[str, Any]]] = {}
 
     def generate(self, node: DocNode, kind: str, argument: str) -> str:
         """Return the HTML of one generated part; `classes` and `js` add child nodes to node."""
@@ -56,18 +57,27 @@ class CodePages:
             return TestHistoryPage(self._home).render()
         if kind == "exceptions":
             return ProjectFacts(self._home).exceptions()
+        if kind == "quantities":
+            return self._quantities()
         if kind == "imports":
-            modules = [m for package in PACKAGES.values() for m in self._inspector.package(os.path.join(self._code_dir, package))]
+            modules = [m for key in PACKAGES for m in self._package(key)]
             return ProjectFacts.imports(modules, {f: self._node_url + n for f, n in self._module_ids.items()})
         if kind == "js" and argument == "web":
             return self._javascript(node)
-        if argument not in PACKAGES or kind not in ("diagram", "classes"):
+        if argument not in PACKAGES or kind not in ("diagram", "classes", "modules"):
             return '<p class="note">Unbekannter Platzhalter code:%s %s</p>' % (HtmlTools.escape(kind), HtmlTools.escape(argument))
-        modules = self._inspector.package(os.path.join(self._code_dir, PACKAGES[argument]))
+        modules = self._package(argument)
         if kind == "classes":
             return self._classes(node, modules)
+        if kind == "modules":
+            return self._modules_table(node, modules)
         # the diagram usually comes before the class nodes, so the ids are predicted the same way as in _classes
         return '<div class="tdsvg">%s</div>' % ClassDiagramSvg(self._predicted_link(node, argument)).render(modules)
+
+    def _package(self, argument: str) -> List[Dict[str, Any]]:
+        if argument not in self._packages:
+            self._packages[argument] = self._inspector.package(os.path.join(self._code_dir, PACKAGES[argument]))
+        return self._packages[argument]
 
     def _predicted_link(self, node: DocNode, argument: str) -> Any:
         prefix = node.node_id + "-klassen-"
@@ -76,6 +86,51 @@ class CodePages:
             known = self._module_ids.get(module["file"])
             return self._node_url + (known or prefix + self._group_slug(module) + "-" + InlineMarkup.slug(self._title(module)))
         return link
+
+    @staticmethod
+    def _group_rows(prefix: str, modules: List[Dict[str, Any]], part: Optional[str] = None) -> List[str]:
+        groups: Dict[str, List[Dict[str, Any]]] = {}
+        for module in modules:
+            groups.setdefault(module["group"] or ROOT_GROUP, []).append(module)
+        rows = []
+        part_cell = "<td>%s</td>" % HtmlTools.escape(part) if part is not None else ""
+        for title, members in groups.items():
+            url = prefix + InlineMarkup.slug(title)
+            classes = sum(len(m["classes"]) for m in members)
+            lines = sum(m["lines"] for m in members)
+            rows.append('<tr>%s<td><a href="%s">%s</a></td><td class="n">%d</td><td class="n">%d</td><td class="n">%d</td></tr>'
+                        % (part_cell, HtmlTools.escape(url), HtmlTools.escape(title), len(members), classes, lines))
+        return rows
+
+    def _modules_table(self, node: DocNode, modules: List[Dict[str, Any]]) -> str:
+        """Return the summary table of sub packages: file count, class count and line count."""
+        rows = self._group_rows(self._node_url + node.node_id + "-klassen-", modules)
+        total_classes = sum(len(m["classes"]) for m in modules)
+        total_lines = sum(m["lines"] for m in modules)
+        return ('<table><tr><th>Module</th><th class="n">no of files</th><th class="n">no of classes</th>'
+                '<th class="n">no of lines</th></tr>%s<tr class="sum"><td>total</td><td class="n">%d</td>'
+                '<td class="n">%d</td><td class="n">%d</td></tr></table>'
+                % ("".join(rows), len(modules), total_classes, total_lines))
+
+    def _quantities(self) -> str:
+        """Return the combined quantities table across core, web and scripts."""
+        core_mods = self._package("core")
+        web_mods = self._package("web")
+        scripts = self._inspector.scripts(os.path.join(self._home, "scripts"), ".py")
+        rows = self._group_rows(self._node_url + "code-core-klassen-", core_mods, "core")
+        rows.extend(self._group_rows(self._node_url + "code-web-klassen-", web_mods, "web"))
+        s_classes = sum(len(s["classes"]) for s in scripts)
+        s_lines = sum(s["lines"] for s in scripts)
+        rows.append('<tr><td>scripts</td><td><a href="%scode-scripte">scripts\\</a></td>'
+                    '<td class="n">%d</td><td class="n">%d</td><td class="n">%d</td></tr>'
+                    % (self._node_url, len(scripts), s_classes, s_lines))
+        total_files = len(core_mods) + len(web_mods) + len(scripts)
+        total_classes = sum(len(m["classes"]) for m in core_mods + web_mods) + s_classes
+        total_lines = sum(m["lines"] for m in core_mods + web_mods) + s_lines
+        return ('<table><tr><th>Part</th><th>Module</th><th class="n">no of files</th>'
+                '<th class="n">no of classes</th><th class="n">no of lines</th></tr>%s'
+                '<tr class="sum"><td>total</td><td></td><td class="n">%d</td><td class="n">%d</td>'
+                '<td class="n">%d</td></tr></table>' % ("".join(rows), total_files, total_classes, total_lines))
 
     def _classes(self, node: DocNode, modules: List[Dict[str, Any]]) -> str:
         # pass 1: every node, so all links are known; pass 2 (lazy, only for the shown node): the page contents

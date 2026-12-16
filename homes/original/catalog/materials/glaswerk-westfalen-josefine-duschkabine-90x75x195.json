@@ -9,6 +9,7 @@
     "manufacturer": "company:glaswerk-westfalen",
     "model": "Josefine 90x75x195cm Eck Duschkabine klar Eckeinstieg",
     "article_no": "BL-407-9075",
+    "url": "https://www.glaswerk-westfalen.de/Glaswerk-Westfalen-Josefine-90x75x195cm-Eck-Duschkabine-klar-Eckeinstieg",
     "offers": [
       {
         "supplier": "company:glaswerk-westfalen",
@@ -25,5 +26,13 @@
     "color": "#A9D6EE",
     "roughness": 0.05,
     "hatch": "none"
-  }
+  },
+  "photos": [
+    "glaswerk-westfalen-josefine-90x75x195-1.webp",
+    "glaswerk-westfalen-josefine-90x75x195-2.webp",
+    "glaswerk-westfalen-josefine-90x75x195-3.webp",
+    "glaswerk-westfalen-josefine-90x75x195-4.webp",
+    "glaswerk-westfalen-josefine-90x75x195-5.webp",
+    "glaswerk-westfalen-josefine-90x75x195-6.webp"
+  ]
 }

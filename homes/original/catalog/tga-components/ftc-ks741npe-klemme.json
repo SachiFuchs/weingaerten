@@ -1,0 +1,11 @@
+{
+  "id": "ftc-ks741npe-klemme",
+  "name": "Klemme FTC KS741NPE",
+  "class": "tga-class:install-part",
+  "din276": "444",
+  "system_type": "Elektro",
+  "params": {
+    "part_type": "terminal"
+  },
+  "catalog_material": "material:ftc-ks741npe-klemme"
+}

@@ -38,51 +38,6 @@
       "raw": "Tiefe: 7,2 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Merten AQUASTAR Schutzkontakt-Steckdose",
-    "article_no": "8449910",
-    "ean": "4042811222277",
-    "url": "https://www.obi.de/p/8449910",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "125 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "5,8 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "8,3 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "7,2 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 7.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2022-08-06",
-        "source": "Kassenbon 2022-08-06, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 7.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-08",
-        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "accepts": [
@@ -95,5 +50,6 @@
     "4042811222277_1.webp",
     "4042811222277_2.webp",
     "4042811222277_3.webp"
-  ]
+  ],
+  "catalog_material": "material:merten-aquastar-schutzkontakt-steckdose"
 }

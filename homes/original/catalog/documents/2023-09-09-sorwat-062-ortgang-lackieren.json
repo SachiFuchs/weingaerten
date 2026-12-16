@@ -39,7 +39,7 @@
   "vat_amount": 72.2,
   "total_gross": 452.2,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-09-09-Rechung Ortgang-Sorwat.pdf",
   "imported_from": "imported_documents/2023-09-09-sorwat-062-ortgang-lackieren.json",
   "source_sha256": "28f6347452834d7d4cfc33404ead1f814feec9c37a68ebafe5febb35933cd9c5",
   "original_filename": "2023-09-09-Rechung Ortgang-Sorwat.pdf",

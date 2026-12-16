@@ -1,0 +1,28 @@
+{
+  "id": "steckzwiebeln-r-250-2902537",
+  "name": "Steckzwiebeln r 250",
+  "category": "Baustoffe",
+  "description": "Steckzwiebeln r 250",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Steckzwiebeln r 250",
+    "article_no": "2902537",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-16",
+        "source": "Auftragsbestätigung 55505822602160244980, Pos. 2, je Stk",
+        "document": "document:2026-02-16-hornbach-55505822602160244980-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

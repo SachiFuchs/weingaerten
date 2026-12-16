@@ -1,0 +1,8 @@
+{
+  "id": "philips-hue",
+  "name": "Philips Hue",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller aus OBI-Bestellung"
+}

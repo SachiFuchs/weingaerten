@@ -1,0 +1,22 @@
+{
+  "id": "conel-clic-schienenkonsole-27-18-250",
+  "name": "CONEL CLIC Schienenkonsole 27/18 250 mm",
+  "category": "Metall",
+  "appearance": {
+    "color": "#8C9298",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "CLIC 27/18 250mm",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 20.0,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:conel"
+  }
+}

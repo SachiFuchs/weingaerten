@@ -134,5 +134,6 @@
       ],
       "symbol": "cable"
     }
-  }
+  },
+  "catalog_material": "material:cable-nym-3x15"
 }

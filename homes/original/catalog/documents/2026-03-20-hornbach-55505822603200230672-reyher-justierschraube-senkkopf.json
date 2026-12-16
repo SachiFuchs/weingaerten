@@ -1,0 +1,97 @@
+{
+  "id": "2026-03-20-hornbach-55505822603200230672-reyher-justierschraube-senkkopf",
+  "name": "HORNBACH 55505822603200230672 – Reyher Justierschraube Senkkopf TX 6,0x130 mm ga",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-03-20",
+  "number": "55505822603200230672",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822603200230672 vom 2026-03-20 (Gesamtbetrag 104.86 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Reyher Justierschraube Senkkopf TX 6,0x130 mm galv.verzinkt 100 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 30.78,
+      "total_price": 4.0,
+      "ref": "material:reyher-justierschraube-senkkopf-tx-6-0x130-mm-ga-3840868"
+    },
+    {
+      "position": "2",
+      "description": "JD Plus Universalsch",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 18.34,
+      "total_price": 2.71,
+      "ref": "material:jd-plus-universalsch-6531135"
+    },
+    {
+      "position": "3",
+      "description": "Soudal 2K Zargenschaum B2 hellgrün 400 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.85,
+      "total_price": 12.85,
+      "ref": "material:soudal-2k-zargenschaum-b2-hellgruen-400-ml-5125627"
+    },
+    {
+      "position": "4",
+      "description": "Stapelbox Eurobox 40 l 600x200x400 mm grau",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 10.45,
+      "total_price": 20.9,
+      "ref": "material:stapelbox-eurobox-40-l-600x200x400-mm-grau-7703105"
+    },
+    {
+      "position": "5",
+      "description": "Deckel für Stapelbox/Stapelkorb Eurobox 600x20x400 mm grau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.95,
+      "total_price": 5.95,
+      "ref": "material:deckel-fuer-stapelbox-stapelkorb-eurobox-600x20x-7703107"
+    },
+    {
+      "position": "6",
+      "description": "Stapelbox Eurobox 20 l 400x220x300 mm grau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 7.25,
+      "total_price": 7.25,
+      "ref": "material:stapelbox-eurobox-20-l-400x220x300-mm-grau-8273758"
+    },
+    {
+      "position": "7",
+      "description": "Leimholzplatte Fichte A/B 2500 x 300 x 18 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 35.95,
+      "total_price": 35.95,
+      "ref": "material:leimholzplatte-fichte-a-b-2500-x-300-x-18-mm-5065238"
+    },
+    {
+      "position": "8",
+      "description": "Leimholzplatte Fichte A/B 1200 x 300 x 18 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 15.25,
+      "total_price": 15.25,
+      "ref": "material:leimholzplatte-fichte-a-b-1200-x-300-x-18-mm-1061058"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 88.12,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 88.12,
+  "vat_rate": 19.0,
+  "vat_amount": 16.74,
+  "total_gross": 104.86,
+  "currency": "EUR",
+  "pdf": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "syr-drufi-universal-flansch-1",
+  "name": "SYR Drufi Universal-Flansch 1\"",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#B59410",
+    "roughness": 0.35,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Universal-Flansch Drufi 1\"",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 76.43,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:syr"
+  }
+}

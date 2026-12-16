@@ -1,0 +1,32 @@
+{
+  "id": "leimholzplatte-fichte-a-b-1200-x-300-x-18-mm-1061058",
+  "name": "Leimholzplatte Fichte A/B 1200 x 300 x 18 mm",
+  "category": "Baustoffe",
+  "description": "Leimholzplatte Fichte A/B 1200 x 300 x 18 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Leimholzplatte Fichte A/B 1200 x 300 x 18 mm",
+    "article_no": "1061058",
+    "url": "https://www.hornbach.de/p/leimholzplatte-fichte-a-b-1200-x-300-x-18-mm/1061058/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 15.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-03-20",
+        "source": "Auftragsbestätigung 55505822603200230672, Pos. 8, je Stk",
+        "document": "document:2026-03-20-hornbach-55505822603200230672-reyher-justierschraube-senkkopf"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "1061058_1.jpg"
+  ]
+}

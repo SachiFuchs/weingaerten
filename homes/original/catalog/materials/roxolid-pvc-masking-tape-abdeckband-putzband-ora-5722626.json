@@ -1,0 +1,32 @@
+{
+  "id": "roxolid-pvc-masking-tape-abdeckband-putzband-ora-5722626",
+  "name": "ROXOLID PVC Masking Tape Abdeckband Putzband Orange 50 mm x 33 m",
+  "category": "Baustoffe",
+  "description": "ROXOLID PVC Masking Tape Abdeckband Putzband Orange 50 mm x 33 m",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "ROXOLID PVC Masking Tape Abdeckband Putzband Orange 50 mm x 33 m",
+    "article_no": "5722626",
+    "url": "https://www.hornbach.de/p/roxolid-pvc-masking-tape-abdeckband-putzband-orange-50-mm-x-33-m/5722626/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-26",
+        "source": "Auftragsbestätigung 55505822602260245998, Pos. 7, je Stk",
+        "document": "document:2026-02-26-hornbach-55505822602260245998-metylan-tapeziereimer-kleisterei"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5722626_1.jpg"
+  ]
+}

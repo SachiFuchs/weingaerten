@@ -1,0 +1,13 @@
+{
+  "id": "kermi-x-net-verteiler-4",
+  "name": "Kermi x-net Verteiler 4 Heizkreise (Aufputzschrank)",
+  "category": "Heizung",
+  "appearance": {
+    "color": "#C8A14B"
+  },
+  "description": "4-fach Heizkreisverteiler im Aufputz-Verteilerschrank mit 4× Vor-/Rücklauf (16 mm) sowie 2× Primäranschluss (16 mm) Richtung Wärmepumpe/Keller.",
+  "product": {
+    "manufacturer": "company:kermi",
+    "model": "Kermi x-net Verteiler 1\" Komfort, 4 Heizkreise (Aufputz)"
+  }
+}

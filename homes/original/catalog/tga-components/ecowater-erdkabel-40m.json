@@ -1,0 +1,11 @@
+{
+  "id": "ecowater-erdkabel-40m",
+  "name": "Anschlusskabel (ECO Water)",
+  "class": "tga-class:install-part",
+  "din276": "444",
+  "system_type": "Elektro",
+  "params": {
+    "part_type": "cable"
+  },
+  "catalog_material": "material:ecowater-erdkabel-40m"
+}

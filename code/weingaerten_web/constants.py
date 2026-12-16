@@ -12,14 +12,14 @@ EDIT_RE = re.compile(r"^(material|assembly|class|component|company|tga-class|tga
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CATALOG_TYPES = ("material", "assembly", "class", "component", "company", "document")
 
-PLANUNG_URLS = ("/grundriss", "/waende", "/raeume", "/fotos")
+PLANUNG_URLS = ("/grundriss", "/waende", "/raeume", "/decken", "/fotos")
 AUSWERTUNGEN_URLS = ("/mengen",)
 ADMIN_URLS = ("/homes", "/ifc")
 
 # (label, url, is sub entry)
 MENU = [("Haus 3D", "/haus3d", 0),
         ("Planung", "/planung", 0),
-        ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1), ("Fotos", "/fotos", 1),
+        ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1), ("Decken", "/decken", 1), ("Fotos", "/fotos", 1),
         ("Katalog", "/katalog", 0),
         ("Materialien", "/katalog/materialien", 1), ("Aufbauten", "/katalog/aufbauten", 1),
         ("Bauteile", "/katalog/bauteile", 1),
@@ -54,6 +54,8 @@ API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve"
                 "/api/lining/save": "LINING_SAVE", "/api/lining/delete": "LINING_DELETE",
                 "/api/walls/save": "WALLS_SAVE", "/api/room/save": "ROOM_SAVE", "/api/room/delete": "ROOM_DELETE",
                 "/api/part/save": "PART_SAVE", "/api/part/delete": "PART_DELETE",
+                "/api/ceiling/floor": "CEILING_FLOOR_SAVE", "/api/ceiling/check": "CEILING_CHECK",
+                "/api/ceiling/joists": "CEILING_JOISTS_SAVE",
                 "/api/ifc/list": "IFC_LIST", "/api/ifc/export": "IFC_EXPORT",
                 "/api/ifc/upload": "IFC_UPLOAD", "/api/ifc/preview": "IFC_PREVIEW",
                 "/api/ifc/import": "IFC_IMPORT", "/api/ifc/check": "IFC_CHECK",
@@ -61,4 +63,5 @@ API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve"
 
 MAX_BODY_BYTES = 65536
 MAX_IFC_BODY_BYTES = 32 * 1024 * 1024
-LARGE_BODY_ROUTES = ("/api/ifc/upload", "/api/ifc/preview", "/api/photos/upload", "/api/photos/thumb")
+LARGE_BODY_ROUTES = ("/api/ifc/upload", "/api/ifc/preview", "/api/photos/upload", "/api/photos/thumb",
+                     "/api/ceiling/joists", "/api/ceiling/check")

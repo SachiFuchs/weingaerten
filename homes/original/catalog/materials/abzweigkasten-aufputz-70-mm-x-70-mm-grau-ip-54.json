@@ -1,0 +1,78 @@
+{
+  "id": "abzweigkasten-aufputz-70-mm-x-70-mm-grau-ip-54",
+  "name": "Abzweigkasten Aufputz 70 mm x 70 mm Grau IP 54",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Abzweigkasten 80x80)",
+  "properties": {
+    "weight": {
+      "value": 0.037,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7562770",
+      "raw": "Gewicht: 37 g"
+    },
+    "height": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7562770",
+      "raw": "Höhe: 7,0 cm"
+    },
+    "width": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7562770",
+      "raw": "Breite: 7,0 cm"
+    },
+    "depth": {
+      "value": 0.038,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7562770",
+      "raw": "Tiefe: 3,8 cm"
+    }
+  },
+  "photos": [
+    "4007873915345_1.webp"
+  ],
+  "imported_from": [
+    "ean-4007873915345_abzweigkasten-aufputz-70-mm-x-70-mm-grau-ip-54"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Abzweigkasten Aufputz 70 mm x 70 mm Grau IP 54",
+    "article_no": "7562770",
+    "ean": "4007873915345",
+    "url": "https://www.obi.de/p/7562770",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "37 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "7,0 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "7,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "3,8 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 1.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-04-08",
+        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
+      }
+    ]
+  }
+}

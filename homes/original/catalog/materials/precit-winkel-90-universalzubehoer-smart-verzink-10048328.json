@@ -1,0 +1,32 @@
+{
+  "id": "precit-winkel-90-universalzubehoer-smart-verzink-10048328",
+  "name": "PRECIT Winkel 90° Universalzubehör Smart verzinkter Stahl 1000 mm x 5...",
+  "category": "Baustoffe",
+  "description": "PRECIT Winkel 90° Universalzubehör Smart verzinkter Stahl 1000 mm x 50 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "PRECIT Winkel 90° Universalzubehör Smart verzinkter Stahl 1000 mm x 5...",
+    "article_no": "10048328",
+    "url": "https://www.hornbach.de/p/precit-winkel-90-universalzubehoer-smart-verzinkter-stahl-1000-mm-x-50-mm/10048328/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.65,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-21",
+        "source": "Auftragsbestätigung 55505822608210241581, Pos. 3, je Stk",
+        "document": "document:2026-08-21-hornbach-55505822608210241581-ersatz-saegeblatt-heckenrose-300"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10048328_1.jpg"
+  ]
+}

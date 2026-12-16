@@ -1,0 +1,124 @@
+{
+  "id": "2026-06-26-hornbach-55505822606260026910-comfort-flex-schlauch-gardena-1",
+  "name": "HORNBACH 55505822606260026910 – Comfort Flex Schlauch GARDENA 1/2\", 20 m",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-06-26",
+  "number": "55505822606260026910",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822606260026910 vom 2026-06-26 (Gesamtbetrag 79.51 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Comfort Flex Schlauch GARDENA 1/2\", 20 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 26.99,
+      "total_price": 26.99,
+      "ref": "material:comfort-flex-schlauch-gardena-1-2-20-m-5481019"
+    },
+    {
+      "position": "2",
+      "description": "Gebo Rohrnippel 3/4\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.95,
+      "total_price": 2.95,
+      "ref": "material:gebo-rohrnippel-3-4-6636316"
+    },
+    {
+      "position": "3",
+      "description": "Winkelverschraubung ¾\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:winkelverschraubung-34-1391282"
+    },
+    {
+      "position": "4",
+      "description": "GARDENA Regulierventil 13 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.99,
+      "total_price": 10.99,
+      "ref": "material:gardena-regulierventil-13-mm-10642831"
+    },
+    {
+      "position": "5",
+      "description": "veporit. Trinkwasser-Kugelhahn 3/4\" IG x AG, DVGW geprüft",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.05,
+      "total_price": 10.05,
+      "ref": "material:veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-g-10328064"
+    },
+    {
+      "position": "6",
+      "description": "Schlauchverbinder GARDENA 13 mm (1/2\") – 15 mm (5/8\")",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:schlauchverbinder-gardena-13-mm-1-2-15-mm-5-8-5643323"
+    },
+    {
+      "position": "7",
+      "description": "Winkelverschraubung ¾\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:winkelverschraubung-34-1391282"
+    },
+    {
+      "position": "8",
+      "description": "Schlauchverbinder GARDENA 13 mm (1/2\") – 15 mm (5/8\")",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:schlauchverbinder-gardena-13-mm-1-2-15-mm-5-8-5643323"
+    },
+    {
+      "position": "9",
+      "description": "Hahnverbinder GARDENA 26,5 mm G 19 mm (3/4\")",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.09,
+      "total_price": 3.09,
+      "ref": "material:hahnverbinder-gardena-26-5-mm-g-19-mm-3-4-10509569"
+    },
+    {
+      "position": "10",
+      "description": "Gebo Rohrnippel 3/4\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.55,
+      "total_price": 2.55,
+      "ref": "material:gebo-rohrnippel-3-4-6636315"
+    },
+    {
+      "position": "11",
+      "description": "Hahnverbinder GARDENA 26,5 mm G 19 mm (3/4\")",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.09,
+      "total_price": 3.09,
+      "ref": "material:hahnverbinder-gardena-26-5-mm-g-19-mm-3-4-10509569"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 66.82,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 66.82,
+  "vat_rate": 19.0,
+  "vat_amount": 12.69,
+  "total_gross": 79.51,
+  "currency": "EUR",
+  "pdf": null
+}

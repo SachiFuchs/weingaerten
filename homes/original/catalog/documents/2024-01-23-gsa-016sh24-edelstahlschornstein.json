@@ -20,7 +20,7 @@
       "unit_price": 184.1,
       "total_price": 184.1,
       "unit_raw": "Stck",
-      "ref": "tga-component:gsa-fl150-stuetzfuss"
+      "ref": "material:gsa-fl150-stuetzfuss"
     },
     {
       "position": "2",
@@ -110,7 +110,7 @@
       "unit_price": 18.0,
       "total_price": 54.0,
       "unit_raw": "Stck",
-      "ref": "tga-component:gsa-fl150-klemmband"
+      "ref": "material:gsa-fl150-klemmband"
     },
     {
       "position": "11",
@@ -120,7 +120,7 @@
       "unit_price": 40.9,
       "total_price": 81.8,
       "unit_raw": "Stck",
-      "ref": "tga-component:gsa-fl150-wandhalter-60"
+      "ref": "material:gsa-fl150-wandhalter-60"
     },
     {
       "position": "12",
@@ -130,7 +130,7 @@
       "unit_price": 59.0,
       "total_price": 118.0,
       "unit_raw": "Stck",
-      "ref": "tga-component:gsa-fl150-wandhalter-verl-250"
+      "ref": "material:gsa-fl150-wandhalter-verl-250"
     },
     {
       "position": "13",
@@ -178,7 +178,7 @@
   "vat_amount": 374.7,
   "total_gross": 2346.8,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-01-23 Kaminrohr GSA - 016SH24-Angebot.pdf",
   "imported_from": "imported_documents/2024-01-23-gsa-016SH24-edelstahlschornstein.json",
   "source_sha256": "19470b8e64ea087f5f8cccd7446b7dfb78d930684821cfa43240669cfcaa1d33",
   "original_filename": "2024-01-23 Kaminrohr GSA - 016SH24-Angebot.pdf"

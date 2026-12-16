@@ -5,5 +5,12 @@
   "class": "tga-class:pipe",
   "din276": "420",
   "system_type": "Heizung",
-  "params": { "nominal_size_dn": 12, "outer_diameter": 0.016, "pressure_bar": 3, "insulation": 0, "medium": "heating_supply" }
+  "params": {
+    "nominal_size_dn": 12,
+    "outer_diameter": 0.016,
+    "pressure_bar": 3,
+    "insulation": 0,
+    "medium": "heating_supply"
+  },
+  "catalog_material": "material:pipe-mlcp-16"
 }

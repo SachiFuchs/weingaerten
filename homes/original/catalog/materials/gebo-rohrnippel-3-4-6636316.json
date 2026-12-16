@@ -1,0 +1,28 @@
+{
+  "id": "gebo-rohrnippel-3-4-6636316",
+  "name": "Gebo Rohrnippel 3/4\"",
+  "category": "Baustoffe",
+  "description": "Gebo Rohrnippel 3/4\"",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Gebo Rohrnippel 3/4\"",
+    "article_no": "6636316",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-26",
+        "source": "Auftragsbestätigung 55505822606260026910, Pos. 2, je Stk",
+        "document": "document:2026-06-26-hornbach-55505822606260026910-comfort-flex-schlauch-gardena-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

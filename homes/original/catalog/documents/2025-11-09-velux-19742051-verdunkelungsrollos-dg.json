@@ -31,7 +31,7 @@
   "vat_amount": 39.52,
   "total_gross": 247.52,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-11-09 Bestellung Velux Rollos DG Fenster.pdf",
   "imported_from": "imported_documents/2025-11-09-velux-19742051-verdunkelungsrollos-dg.json",
   "source_sha256": "d16a7d2e62106c0b32852c5e81206e39a81eaa9920d577bec84607e3fc750214",
   "original_filename": "2025-11-09 Bestellung Velux Rollos DG Fenster.pdf"

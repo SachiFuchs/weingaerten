@@ -1,0 +1,11 @@
+{
+  "id": "bismat-rohrschelle-31-35",
+  "name": "Rohrschelle Bismat 31-35 mm",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "mount"
+  },
+  "catalog_material": "material:bismat-rohrschelle-31-35"
+}

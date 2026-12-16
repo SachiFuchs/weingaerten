@@ -1,0 +1,32 @@
+{
+  "id": "regentonne-garantia-mit-deckel-und-auslaufhahn-r-7614871",
+  "name": "Regentonne GARANTIA mit Deckel und Auslaufhahn rund 210 l grün",
+  "category": "Baustoffe",
+  "description": "Regentonne GARANTIA mit Deckel und Auslaufhahn rund 210 l grün",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Regentonne GARANTIA mit Deckel und Auslaufhahn rund 210 l grün",
+    "article_no": "7614871",
+    "url": "https://www.hornbach.de/p/regentonne-garantia-mit-deckel-und-auslaufhahn-rund-210-l-gruen/7614871/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 18.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-20",
+        "source": "Auftragsbestätigung 55505822607200229387, Pos. 1, je Stk",
+        "document": "document:2026-07-20-hornbach-55505822607200229387-regentonne-garantia-mit-deckel-u"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7614871_1.jpg"
+  ]
+}

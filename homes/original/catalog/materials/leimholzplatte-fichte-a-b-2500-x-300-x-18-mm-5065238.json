@@ -1,0 +1,32 @@
+{
+  "id": "leimholzplatte-fichte-a-b-2500-x-300-x-18-mm-5065238",
+  "name": "Leimholzplatte Fichte A/B 2500 x 300 x 18 mm",
+  "category": "Baustoffe",
+  "description": "Leimholzplatte Fichte A/B 2500 x 300 x 18 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Leimholzplatte Fichte A/B 2500 x 300 x 18 mm",
+    "article_no": "5065238",
+    "url": "https://www.hornbach.de/p/leimholzplatte-fichte-a-b-2500-x-300-x-18-mm/5065238/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 35.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-03-20",
+        "source": "Auftragsbestätigung 55505822603200230672, Pos. 7, je Stk",
+        "document": "document:2026-03-20-hornbach-55505822603200230672-reyher-justierschraube-senkkopf"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5065238_1.jpg"
+  ]
+}

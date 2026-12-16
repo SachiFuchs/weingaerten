@@ -1,0 +1,49 @@
+{
+  "id": "hornbach-silikat-fassadenfarbe-im-wunschfarbton-10718151",
+  "name": "HORNBACH Silikat Fassadenfarbe im Wunschfarbton mischen lassen 10 l",
+  "category": "Baustoffe",
+  "description": "HORNBACH Silikat Fassadenfarbe im Wunschfarbton mischen lassen 10 l",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HORNBACH Silikat Fassadenfarbe im Wunschfarbton mischen lassen 10 l",
+    "article_no": "10718151",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 66.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-04",
+        "source": "Auftragsbestätigung 55505822609040018081, Pos. 1, je Stk",
+        "document": "document:2026-09-04-hornbach-55505822609040018081-hornbach-silikat-fassadenfarbe-i"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 66.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254508, Pos. 8, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254508-raendelmutter-hoch-din-466-m5-ga"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 66.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254507, Pos. 8, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254507-raendelmutter-hoch-din-466-m5-ga"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10718151_1.jpg"
+  ]
+}

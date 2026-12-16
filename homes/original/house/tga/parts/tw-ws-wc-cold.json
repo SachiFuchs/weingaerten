@@ -6,7 +6,7 @@
     "wall": "w-east",
     "face": "inside"
   },
-  "u": 0.65,
+  "u": 0.8,
   "z": 0.5,
   "depth": 0.05,
   "open_ok": [

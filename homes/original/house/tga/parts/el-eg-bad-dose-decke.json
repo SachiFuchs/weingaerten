@@ -1,0 +1,30 @@
+{
+  "id": "el-eg-bad-dose-decke",
+  "component": "tga-component:verteilerdose-up-3x-wago-3-polig",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "UP-Verteilerdose Bad EG unter Betondecke Raummitte (3 × 3-fach WAGO)",
+  "position": [
+    5.62,
+    1.158,
+    2.548
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "connections": {
+    "left2": "el-eg-bad-rohr-decke.b"
+  }
+}

@@ -61,7 +61,7 @@ class RoofCoveringBuilder:
             self._finish(face, info, rafter_height, [o for o in openings if o["slope"] == face["id"]])
         for opening in openings:
             if opening["kind"] == "chimney":
-                opening["z0"] = z0
+                opening["z0"] = self._chimney_base_z(opening, storey, z0, roof.axis)
         edges = RoofCoveringEdges.measure(faces, roof.ridge, self._cos)
         items = RoofCoveringEdges(self._model, self._issues).items(where, spec.get("items"), edges)
         invoice = spec.get("invoice") if isinstance(spec.get("invoice"), dict) else {}
@@ -93,7 +93,10 @@ class RoofCoveringBuilder:
         slopes = (storey.get("roof_structure") or {}).get("slopes")
         if not isinstance(slopes, list) or not slopes or not all(
                 isinstance(s, dict) and s.get("side") in SIDES and isinstance(s.get("range"), list)
-                and len(s["range"]) == 2 and all(JsonValues.is_number(v) for v in s["range"]) for s in slopes):
+                and len(s["range"]) == 2 and all(JsonValues.is_number(v) for v in s["range"])
+                and (s.get("eaves_overhang") is None
+                     or (JsonValues.is_number(s.get("eaves_overhang")) and s["eaves_overhang"] >= 0))
+                for s in slopes):
             self._issues.error(where, "Dachflächen fehlen (roof_structure.slopes)")
             return None
         return AssemblyInfo.of(self._model, spec["assembly"])
@@ -107,7 +110,8 @@ class RoofCoveringBuilder:
                                                                                  float(s["range"][1])) for s in slopes)
             along = (a if joins(a) else a - verge_o, b if joins(b) else b + verge_o)
             end = float(slope.get("end", roof.ridge))
-            across = (roof.eaves[0] - eaves_o, end) if side == "west" else (end, roof.eaves[1] + eaves_o)
+            slope_eaves_o = float(slope["eaves_overhang"]) if slope.get("eaves_overhang") is not None else eaves_o
+            across = (roof.eaves[0] - slope_eaves_o, end) if side == "west" else (end, roof.eaves[1] + slope_eaves_o)
             faces.append({"id": slope.get("id") or side, "side": side, "name": "Dachfläche %s" % SIDE_NAMES[side],
                           "across": list(across), "along": list(along), "end": end})
         return faces
@@ -144,3 +148,20 @@ class RoofCoveringBuilder:
                            "area": face["area_net"], "volume": face["area_net"] * layer["thickness"],
                            "color": (material.get("appearance") or {}).get("color")})
         face["layers"] = layers
+
+    @staticmethod
+    def _chimney_base_z(opening: Dict[str, Any], storey: Dict[str, Any], z0: float, axis: int) -> float:
+        """Return base z for a roof chimney, starting above an overlapping storey chimney to avoid z-fighting."""
+        ox, oy = (opening["across"], opening["along"]) if axis == 0 else (opening["along"], opening["across"])
+        for item in storey.get("structure") or []:
+            if not isinstance(item, dict) or item.get("kind") != "chimney":
+                continue
+            pos, w, d = item.get("position"), item.get("width"), item.get("depth")
+            if not (isinstance(pos, list) and len(pos) == 2 and all(JsonValues.is_number(v) for v in (*pos, w, d))):
+                continue
+            sx0, sx1 = float(pos[0]) - float(w) / 2.0, float(pos[0]) + float(w) / 2.0
+            sy0, sy1 = float(pos[1]) - float(d) / 2.0, float(pos[1]) + float(d) / 2.0
+            if ox[0] < sx1 and sx0 < ox[1] and oy[0] < sy1 and sy0 < oy[1]:
+                top = float(item["z1"]) if JsonValues.is_number(item.get("z1")) else float(storey.get("height") or 0.0)
+                return z0 + top
+        return z0

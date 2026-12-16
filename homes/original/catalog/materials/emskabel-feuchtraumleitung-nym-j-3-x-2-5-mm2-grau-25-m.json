@@ -1,0 +1,41 @@
+{
+  "id": "emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "name": "Emskabel Feuchtraumleitung NYM-J 3 x 2,5 mm² Grau 25 m",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "photos": [
+    "4010480903490_1.webp",
+    "4010480903490_2.webp"
+  ],
+  "imported_from": [
+    "ean-4010480903490_emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m"
+  ],
+  "product": {
+    "manufacturer": "company:emskabel",
+    "model": "Emskabel Feuchtraumleitung NYM-J 3 x 2,5 mm² Grau 25 m",
+    "article_no": "9053547",
+    "ean": "4010480903490",
+    "url": "https://www.obi.de/p/9053547",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 27.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-06-19",
+        "source": "Kassenbon 2024-06-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 27.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-06-22",
+        "source": "Kassenbon 2024-06-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  }
+}

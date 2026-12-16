@@ -1,0 +1,32 @@
+{
+  "id": "weihnachtsstern-floraself-euphorbia-pulcherima-h-8854592",
+  "name": "Weihnachtsstern FloraSelf Euphorbia pulcherima H 30-35 cm Ø 12 cm Top...",
+  "category": "Baustoffe",
+  "description": "Weihnachtsstern FloraSelf Euphorbia pulcherima H 30-35 cm Ø 12 cm Topf rot",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Weihnachtsstern FloraSelf Euphorbia pulcherima H 30-35 cm Ø 12 cm Top...",
+    "article_no": "8854592",
+    "url": "https://www.hornbach.de/p/weihnachtsstern-floraself-euphorbia-pulcherima-h-30-35-cm-o-12-cm-topf-rot/8854592/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 14, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8854592_1.jpg"
+  ]
+}

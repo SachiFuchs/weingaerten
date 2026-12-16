@@ -1,0 +1,21 @@
+{
+  "id": "wasserzaehler-anschlussgarnitur-q3-4-1x1",
+  "name": "Wasserzähler-Anschlussgarnitur Q3 4 1\" x 1\" verzinkt verstellbar",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#8C9298",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Wasserzähler-Anschlussgarnitur Q3 4 1\" x 1\"",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 119.0,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

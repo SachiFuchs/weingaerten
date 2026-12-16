@@ -1,0 +1,33 @@
+{
+  "id": "el-dg-bad-1-rohr-kg",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "basement",
+  "host": null,
+  "position": [
+    5.885,
+    5.25,
+    -0.37
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "length": 0.8525,
+  "connections": {
+    "a": "el-dg-bad-1-kabel-kg.b",
+    "b": "el-dg-bad-1-bogen-kg-h.a"
+  },
+  "system": "electrical-dg-bad",
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "circuit": "DG Bad 1",
+  "estimated": true,
+  "note": "M20-Hohlrohr waagerecht unter Kellerdecke (DG Bad 1) Richtung Schacht"
+}

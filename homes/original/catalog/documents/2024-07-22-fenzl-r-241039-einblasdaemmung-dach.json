@@ -40,7 +40,7 @@
   "vat_amount": 379.37,
   "total_gross": 2376.07,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-07-22 Fenzl Einblassdaemmung - Suri.R-241039.pdf",
   "imported_from": "imported_documents/2024-07-22-fenzl-R-241039-einblasdaemmung-dach.json",
   "source_sha256": "508b7ec9ee2933660ff6bd93b08b46111a0d164008f17d9f705d414342b65a73",
   "original_filename": "2024-07-22 Fenzl Einblassdaemmung - Suri.R-241039.pdf"

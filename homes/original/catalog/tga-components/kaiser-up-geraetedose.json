@@ -14,21 +14,6 @@
   "imported_from": [
     "hornbach-6060645_kaiser-up-geraetedose"
   ],
-  "product": {
-    "model": "Kaiser UP Gerätedose",
-    "article_no": "6060645",
-    "ean": "4260484710024",
-    "offers": [
-      {
-        "supplier": "company:hornbach",
-        "price": 1.51,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2025-11-22",
-        "source": "Kassenbon 2025-11-22, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 2×"
-      }
-    ]
-  },
   "install": {
     "trade": "electrical",
     "group": "Dosen",
@@ -147,5 +132,6 @@
       "in"
     ],
     "estimated": true
-  }
+  },
+  "catalog_material": "material:kaiser-up-geraetedose"
 }

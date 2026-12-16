@@ -1,0 +1,97 @@
+{
+  "id": "2026-01-05-hornbach-55505822601050240724-cargo-point-umzugskarton-hornbac",
+  "name": "HORNBACH 55505822601050240724 – Cargo Point Umzugskarton HORNBACH 650 x 370 x 35",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-01-05",
+  "number": "55505822601050240724",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822601050240724 vom 2026-01-05 (Gesamtbetrag 157.79 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Cargo Point Umzugskarton HORNBACH 650 x 370 x 350 mm Pappe 84 l bis 30 kg",
+      "quantity": 4.0,
+      "unit": "Stk",
+      "unit_price": 2.25,
+      "total_price": 9.0,
+      "ref": "material:cargo-point-umzugskarton-hornbach-650-x-370-x-35-7027792"
+    },
+    {
+      "position": "2",
+      "description": "Maurerlob Reibebrett Schwammgummi 20 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 8.9,
+      "total_price": 17.8,
+      "ref": "material:maurerlob-reibebrett-schwammgummi-20-mm-910134"
+    },
+    {
+      "position": "3",
+      "description": "BrilliantShine GlasKlar Epoxid Kunstharz Gießharz 1,5 l",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 59.75,
+      "total_price": 59.75,
+      "ref": "material:brilliantshine-glasklar-epoxid-kunstharz-giessha-10360508"
+    },
+    {
+      "position": "4",
+      "description": "Zylindrischer Tür-Ha",
+      "quantity": 5.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 5.0,
+      "ref": "material:zylindrischer-tuer-ha-4632475"
+    },
+    {
+      "position": "5",
+      "description": "Jung LS 1520 WW Steckdose alpinweiß LS990/LS-Design",
+      "quantity": 5.0,
+      "unit": "Stk",
+      "unit_price": 5.25,
+      "total_price": 26.25,
+      "ref": "material:jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-de-5628540"
+    },
+    {
+      "position": "6",
+      "description": "Jung LS 961 Z5 WW Zwischenrahmen alpinweiß LS990 LS-Design",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.05,
+      "total_price": 4.05,
+      "ref": "material:jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls99-7790524"
+    },
+    {
+      "position": "7",
+      "description": "Jung LS 982 WW Abdeckrahmen 2-fach alpinweiß LS990",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.49,
+      "total_price": 5.49,
+      "ref": "material:jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls-7790536"
+    },
+    {
+      "position": "8",
+      "description": "Baumit Kalkin® Kalkputz weiß 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.15,
+      "total_price": 30.45,
+      "ref": "material:baumit-kalkin-kalkputz-weiss-25-kg-8404913"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 132.6,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 132.6,
+  "vat_rate": 19.0,
+  "vat_amount": 25.19,
+  "total_gross": 157.79,
+  "currency": "EUR",
+  "pdf": null
+}

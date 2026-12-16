@@ -104,5 +104,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:kg-plug-110"
 }

@@ -1,0 +1,28 @@
+{
+  "id": "ht-b-bogen-67-dn-50-mm-263843",
+  "name": "HT-B Bogen 67° DN 50 mm",
+  "category": "Baustoffe",
+  "description": "HT-B Bogen 67° DN 50 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HT-B Bogen 67° DN 50 mm",
+    "article_no": "263843",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.6,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-15",
+        "source": "Auftragsbestätigung 55505822606150225328, Pos. 3, je Stk",
+        "document": "document:2026-06-15-hornbach-55505822606150225328-kinetixx-arbeitshandschuhe-x-wor"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

@@ -40,7 +40,7 @@
   "vat_amount": 337.25,
   "total_gross": 2112.25,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-05-15-Rechung-Fenzl Material.pdf",
   "imported_from": "imported_documents/2024-05-15-fenzl-R-241019-material-dachausbau.json",
   "source_sha256": "03ca1dac922adaa915c51e55f76b6b85069886b9cb3a7c96bad4e170a896d779",
   "original_filename": "2024-05-15-Rechung-Fenzl Material.pdf"

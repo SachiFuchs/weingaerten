@@ -1,0 +1,37 @@
+{
+  "id": "muttern-3830373",
+  "name": "Muttern",
+  "category": "Baustoffe",
+  "description": "Muttern",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Muttern",
+    "article_no": "3830373",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 43.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254508, Pos. 3, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254508-raendelmutter-hoch-din-466-m5-ga"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 43.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254507, Pos. 3, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254507-raendelmutter-hoch-din-466-m5-ga"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "kabelverschraubung-m20",
+  "name": "Kabelverschraubung M20",
+  "category": "Kunststoff",
+  "appearance": {
+    "color": "#D98C2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Verschraubung 20",
+    "offers": [
+      {
+        "supplier": "company:dussmann-speidel-elektro",
+        "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten",
+        "price": 4.8,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

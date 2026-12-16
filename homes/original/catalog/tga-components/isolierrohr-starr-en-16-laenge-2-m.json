@@ -37,46 +37,10 @@
       "raw": "Tiefe: 2,00 m"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Isolierrohr starr EN 16 Länge 2 m",
-    "article_no": "7550189",
-    "ean": "4008297797210",
-    "url": "https://www.obi.de/p/7550189",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "124 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "1,6 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "1,6 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "2,00 m"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.09,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-06-19",
-        "source": "Kassenbon 2024-06-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
-      }
-    ]
-  },
   "photos": [
     "4008297797210_1.webp",
     "4008297797210_2.webp",
     "4008297797210_3.webp"
-  ]
+  ],
+  "catalog_material": "material:isolierrohr-starr-en-16-laenge-2-m"
 }

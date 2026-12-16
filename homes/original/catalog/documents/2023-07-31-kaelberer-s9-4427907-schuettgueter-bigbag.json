@@ -118,7 +118,7 @@
   "vat_amount": 165.43,
   "total_gross": 1036.12,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-07-27-Rechnung Baustoffe-Kaelberer.pdf",
   "imported_from": "imported_documents/2023-07-31-kaelberer-S9-4427907-schuettgueter-bigbag.json",
   "source_sha256": "7193281463edc184408b70cf6720581459e52d32c6e66029abc2cbb287d0b869",
   "original_filename": "2023-07-27-Rechnung Baustoffe-Kaelberer.pdf"

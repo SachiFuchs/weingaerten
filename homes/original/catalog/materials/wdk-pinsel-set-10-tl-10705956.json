@@ -1,0 +1,28 @@
+{
+  "id": "wdk-pinsel-set-10-tl-10705956",
+  "name": "WDK PINSEL-SET 10-TL",
+  "category": "Baustoffe",
+  "description": "WDK PINSEL-SET 10-TL",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "WDK PINSEL-SET 10-TL",
+    "article_no": "10705956",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.65,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-26",
+        "source": "Auftragsbestätigung 55505822602260245998, Pos. 9, je Stk",
+        "document": "document:2026-02-26-hornbach-55505822602260245998-metylan-tapeziereimer-kleisterei"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

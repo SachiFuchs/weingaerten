@@ -1,0 +1,25 @@
+{
+  "id": "naturbo-alu-verbundrohr-11-6",
+  "name": "Naturbo Alu-Verbundrohr Ø 11,6 mm",
+  "category": "Heizung",
+  "appearance": {
+    "color": "#C8A14B"
+  },
+  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "product": {
+    "manufacturer": "company:naturbo",
+    "model": "Naturbo Alu-Verbundrohr Ø 11,6 mm",
+    "offers": [
+      {
+        "supplier": "company:naturbo",
+        "price": 2.1,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2026-06-16",
+        "source": "Rechnung 13202600675, Pos. 16, je m",
+        "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
+      }
+    ],
+    "article_no": "9200-10"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "wh-dg-hk03-ad-rl",
+  "component": "tga-component:naturbo-presskupplung-11-6-16-90",
+  "storey": "upper",
+  "position": [
+    6.875,
+    3.808,
+    2.756
+  ],
+  "axes": {
+    "x": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "w": [
+      1.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "system": "heating-dg-hk03",
+  "note": "90°-Übergang 11,6/16 mm wh-dg-w05-i"
+}

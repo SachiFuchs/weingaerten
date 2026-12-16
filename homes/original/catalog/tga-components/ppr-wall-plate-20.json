@@ -73,5 +73,6 @@
     "modes": [
       "on"
     ]
-  }
+  },
+  "catalog_material": "material:ppr-wall-plate-20"
 }

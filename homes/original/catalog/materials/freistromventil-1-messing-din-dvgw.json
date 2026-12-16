@@ -1,0 +1,21 @@
+{
+  "id": "freistromventil-1-messing-din-dvgw",
+  "name": "Freistromventil 1\" Messing o. Entleerung DIN-DVGW",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#B59410",
+    "roughness": 0.35,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Freistromventil 1\" DIN-DVGW m. steigender Spindel",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 56.0,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

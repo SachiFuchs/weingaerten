@@ -85,77 +85,6 @@
       "raw": "EAN: 2007007877558, 4013456575776, 4260484710369"
     }
   },
-  "product": {
-    "manufacturer": "company:kaiser",
-    "model": "Kaiser 9263-22 Gerätedose O-range Econ 63 ØxT 68x49 mm 25 Stück",
-    "article_no": "10354113",
-    "ean": "4260484710369",
-    "url": "https://www.hornbach.de/p/kaiser-9263-22-geraetedose-o-range-econ-63-oxt-68x49-mm-25-stueck/10354113/",
-    "details": {
-      "product_data": [
-        {
-          "label": "Artikeltyp",
-          "value": "Schalterdose"
-        },
-        {
-          "label": "Ausführung",
-          "value": "Gerätedose"
-        },
-        {
-          "label": "Bohrdurchmesser",
-          "value": "68 mm"
-        },
-        {
-          "label": "Kabeleinführungen",
-          "value": "2"
-        },
-        {
-          "label": "Montageart",
-          "value": "Hohlwand, Unterputz"
-        },
-        {
-          "label": "Inhalt",
-          "value": "25 Stück"
-        },
-        {
-          "label": "Material",
-          "value": "Kunststoff"
-        },
-        {
-          "label": "Einsatzbereich",
-          "value": "Innen"
-        },
-        {
-          "label": "Farbton",
-          "value": "Orange"
-        },
-        {
-          "label": "EAN",
-          "value": "2007007877558, 4013456575776, 4260484710369"
-        }
-      ],
-      "dimensions_weight": [
-        {
-          "label": "Durchmesser",
-          "value": "68 mm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "49 mm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:hornbach",
-        "price": 34.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-11-21",
-        "source": "hornbach.de Online-Preis 2026-11-21, Packung 25 Stück inkl. MwSt."
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "flush",
@@ -274,5 +203,9 @@
       "in"
     ],
     "estimated": true
-  }
+  },
+  "photos": [
+    "obi-6575203_1.jpg"
+  ],
+  "catalog_material": "material:kaiser-9263-22-geraetedose-o-range-econ-63-68x49-mm-25-stueck"
 }

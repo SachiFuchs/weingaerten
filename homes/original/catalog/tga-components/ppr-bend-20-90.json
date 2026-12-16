@@ -67,5 +67,6 @@
         "gender": "socket"
       }
     ]
-  }
+  },
+  "catalog_material": "material:ppr-bend-20-90"
 }

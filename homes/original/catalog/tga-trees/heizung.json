@@ -49,14 +49,6 @@
             {"id": "naturbo-presskupplung-11-6-16", "ref": "tga-component:naturbo-presskupplung-11-6-16"},
             {"id": "naturbo-presskupplung-11-6-16-90", "ref": "tga-component:naturbo-presskupplung-11-6-16-90"}
           ]
-        },
-        {
-          "id": "zubehoer",
-          "name": "Zubehör & Werkzeug",
-          "nodes": [
-            {"id": "naturbo-pressfenster-einleger", "ref": "tga-component:naturbo-pressfenster-einleger"},
-            {"id": "naturbo-innenkalibrierer", "ref": "tga-component:naturbo-innenkalibrierer"}
-          ]
         }
       ]
     },

@@ -1,0 +1,32 @@
+{
+  "id": "avital-brausegarnitur-nera-graphit-matt-brausest-12038036",
+  "name": "AVITAL Brausegarnitur NERA graphit matt Brausestangenlänge 800 mm",
+  "category": "Baustoffe",
+  "description": "AVITAL Brausegarnitur NERA graphit matt Brausestangenlänge 800 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "AVITAL Brausegarnitur NERA graphit matt Brausestangenlänge 800 mm",
+    "article_no": "12038036",
+    "url": "https://www.hornbach.de/p/avital-brausegarnitur-nera-graphit-matt-brausestangenlaenge-800-mm/12038036/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 49.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-10-02",
+        "source": "Auftragsbestätigung 55505822610020233997, Pos. 3, je Stk",
+        "document": "document:2026-10-02-hornbach-55505822610020233997-avital-therm-duschar"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "12038036_1.jpg"
+  ]
+}

@@ -30,7 +30,7 @@
   "vat_amount": 418.0,
   "total_gross": 2618.0,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-03-27-Rechnung-Ramo.pdf",
   "imported_from": "imported_documents/2023-03-27-ramo-2023-11-kg-rohre-wasserkanal.json",
   "source_sha256": "e41317613af0fa43d2214a708bed61c1a8b566590329764740922138c8d4b372",
   "original_filename": "2023-03-27-Rechnung-Ramo.pdf"

@@ -1,0 +1,33 @@
+{
+  "id": "el-eg-bad-rohr-decke",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "M20-Hohlrohr unter Bad-Betondecke (z=2,533 m) zur Decken-Verteilerdose",
+  "position": [
+    4.477,
+    1.158,
+    2.533
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "length": 1.0955,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "connections": {
+    "a": "el-eg-bad-bogen-decke.b",
+    "b": "el-eg-bad-dose-decke.left2"
+  }
+}

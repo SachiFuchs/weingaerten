@@ -1,0 +1,22 @@
+{
+  "id": "cable-1x10",
+  "name": "Leitung 1 × 10 mm²",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Leitungstyp im Beleg nicht genannt (vermutlich H07V-K)",
+  "product": {
+    "offers": [
+      {
+        "supplier": "company:dussmann-speidel-elektro",
+        "price": 0.98,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2023-10-17",
+        "source": "Rechnung 10101973, Pos. 009, je m",
+        "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
+      }
+    ]
+  }
+}

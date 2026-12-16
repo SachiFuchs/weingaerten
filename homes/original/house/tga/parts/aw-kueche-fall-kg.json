@@ -6,9 +6,9 @@
     "wall": "w-kg-ost",
     "face": "inside"
   },
-  "u": 2.92,
+  "u": 3.01,
   "z": 2.25,
-  "depth": 0.17,
+  "depth": 0.149,
   "rot": {
     "plane": 270.0,
     "turn": 90.0

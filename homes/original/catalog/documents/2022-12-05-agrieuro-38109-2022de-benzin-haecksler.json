@@ -39,7 +39,7 @@
   "vat_amount": 128.76,
   "total_gross": 806.46,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2022-12-06  AgriEuro Haecksler #2043427.pdf",
   "imported_from": "imported_documents/2022-12-05-agrieuro-38109-2022DE-benzin-haecksler.json",
   "source_sha256": "c7b79417f2d9ceac26f411e5849f07757f7c482efa71526da557e305ea3e5572",
   "original_filename": "2022-12-06  AgriEuro Haecksler #2043427.pdf"

@@ -1,0 +1,32 @@
+{
+  "id": "stapelbox-eurobox-20-l-400x220x300-mm-grau-8273758",
+  "name": "Stapelbox Eurobox 20 l 400x220x300 mm grau",
+  "category": "Baustoffe",
+  "description": "Stapelbox Eurobox 20 l 400x220x300 mm grau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Stapelbox Eurobox 20 l 400x220x300 mm grau",
+    "article_no": "8273758",
+    "url": "https://www.hornbach.de/p/stapelbox-eurobox-20-l-400x220x300-mm-grau/8273758/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 7.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-03-20",
+        "source": "Auftragsbestätigung 55505822603200230672, Pos. 6, je Stk",
+        "document": "document:2026-03-20-hornbach-55505822603200230672-reyher-justierschraube-senkkopf"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8273758_1.jpg"
+  ]
+}

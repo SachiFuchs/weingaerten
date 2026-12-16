@@ -1,0 +1,87 @@
+{
+  "id": "geraetedose-mit-membran-68-mm-tiefe",
+  "name": "Gerätedose mit Membran 68 mm Tiefe",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "weight": {
+      "value": 0.05,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/4649208",
+      "raw": "Gewicht: 50 g"
+    },
+    "height": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4649208",
+      "raw": "Höhe: 6,8 cm"
+    },
+    "width": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4649208",
+      "raw": "Breite: 6,8 cm"
+    },
+    "depth": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4649208",
+      "raw": "Tiefe: 6,0 cm"
+    }
+  },
+  "photos": [
+    "4007873155703_1.webp",
+    "4007873155703_2.webp"
+  ],
+  "imported_from": [
+    "ean-4007873155703_geraetedose-mit-membran-68-mm-tiefe"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Gerätedose mit Membran 68 mm Tiefe",
+    "article_no": "4649208",
+    "ean": "4007873155703",
+    "url": "https://www.obi.de/p/4649208",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "50 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "6,8 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "6,8 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "6,0 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 1.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-14",
+        "source": "Kassenbon 2024-05-14, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 1.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-06-19",
+        "source": "Kassenbon 2024-06-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
+      }
+    ]
+  }
+}

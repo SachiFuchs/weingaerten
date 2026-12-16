@@ -33,10 +33,17 @@ class KatalogPage:
         elements = context.all_elements()
         # every element is embedded because the forms need materials and classes of other types
         usage = context.core.ask("USAGE", all=True).get("usage", {})
+        tga_names = {}
+        if element_type == "material":
+            tga_catalog = context.core.ask("TGA_CATALOG") or {}
+            tga_names = {ref: {"name": e.get("name"), "assembly": bool(e.get("assembly"))}
+                         for ref, e in (tga_catalog.get("elements") or {}).items()
+                         if ref.startswith("tga-component:")}
         enums = dict(FORM_ENUMS, material_suitability=CatalogLabels.property_options(context.settings.home(), "suitable_for"))
         data = {"page": element_type, "elements": elements,
                 "usage": {ref: usage.get(ref, []) for ref in elements},
                 "usage_links": self._usage_links(house, elements),
+                "tga_names": tga_names,
                 "enums": enums}
         assets = context.assets
         new_button = '<button class="btn" id="katnew">%s</button>' % HtmlTools.escape(new_label) if new_label else ""

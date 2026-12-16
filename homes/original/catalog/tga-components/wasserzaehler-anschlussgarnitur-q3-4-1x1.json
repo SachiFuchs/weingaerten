@@ -1,0 +1,11 @@
+{
+  "id": "wasserzaehler-anschlussgarnitur-q3-4-1x1",
+  "name": "Wasserzähler-Anschlussgarnitur Q3 4 1\" x 1\" verzinkt verstellbar",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "meter_bracket"
+  },
+  "catalog_material": "material:wasserzaehler-anschlussgarnitur-q3-4-1x1"
+}

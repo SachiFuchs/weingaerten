@@ -1,0 +1,21 @@
+{
+  "id": "kg-bogen-dn110-90",
+  "name": "KG-Bogen DN 110 90°",
+  "category": "Entwässerung",
+  "appearance": {
+    "color": "#D96B27",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "DN 110 KG 90° Bogen",
+    "offers": [
+      {
+        "supplier": "company:eco-water-solution",
+        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp",
+        "price": 5.67,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

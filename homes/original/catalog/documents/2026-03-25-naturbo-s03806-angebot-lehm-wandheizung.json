@@ -62,7 +62,7 @@
   "vat_amount": 820.52,
   "total_gross": 5139.04,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/Angebot - S03806-1.pdf",
   "imported_from": "imported_documents/2026-03-25-naturbo-S03806-angebot-lehm-wandheizung.json",
   "source_sha256": "1c9339942b473a406240f3f04574638e1bfbd75e2796650d9cfe9ce54aaca262",
   "original_filename": "Angebot - S03806-1.pdf",

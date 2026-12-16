@@ -1,0 +1,32 @@
+{
+  "id": "soudal-2k-zargenschaum-b2-hellgruen-400-ml-5125627",
+  "name": "Soudal 2K Zargenschaum B2 hellgrün 400 ml",
+  "category": "Baustoffe",
+  "description": "Soudal 2K Zargenschaum B2 hellgrün 400 ml",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Soudal 2K Zargenschaum B2 hellgrün 400 ml",
+    "article_no": "5125627",
+    "url": "https://www.hornbach.de/p/soudal-2k-zargenschaum-b2-hellgruen-400-ml/5125627/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 12.85,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-03-20",
+        "source": "Auftragsbestätigung 55505822603200230672, Pos. 3, je Stk",
+        "document": "document:2026-03-20-hornbach-55505822603200230672-reyher-justierschraube-senkkopf"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5125627_1.jpg"
+  ]
+}

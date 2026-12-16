@@ -1,0 +1,32 @@
+{
+  "id": "hammerite-metall-schutzlack-spray-matt-weiss-400-10546091",
+  "name": "Hammerite Metall Schutzlack Spray matt weiß 400 ml",
+  "category": "Baustoffe",
+  "description": "Hammerite Metall Schutzlack Spray matt weiß 400 ml",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Hammerite Metall Schutzlack Spray matt weiß 400 ml",
+    "article_no": "10546091",
+    "url": "https://www.hornbach.de/p/hammerite-metall-schutzlack-spray-matt-weiss-400-ml/10546091/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 13.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-06-18",
+        "source": "Auftragsbestätigung 55505822506180232453, Pos. 5, je Stk",
+        "document": "document:2025-06-18-hornbach-55505822506180232453-hornbach-fluessigkunststoff-ral7"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10546091_1.jpg"
+  ]
+}

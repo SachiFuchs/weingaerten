@@ -1,0 +1,178 @@
+{
+  "id": "2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle",
+  "name": "HORNBACH 55505822511220245381 – GEBOL Arbeitshandschuhe Nano Flex grau Gr. 10",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-11-22",
+  "number": "55505822511220245381",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822511220245381 vom 2025-11-22 (Gesamtbetrag 120.82 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 10",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 1.0,
+      "ref": "material:gebol-arbeitshandschuhe-nano-flex-grau-gr-10-8236405"
+    },
+    {
+      "position": "2",
+      "description": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 9",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 1.0,
+      "ref": "material:gebol-arbeitshandschuhe-nano-flex-grau-gr-9-8236404"
+    },
+    {
+      "position": "3",
+      "description": "Dämmstoffdübel Tox Husky 8/120, 50 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 16.2,
+      "total_price": 16.2,
+      "ref": "material:daemmstoffduebel-tox-husky-8-120-50-stueck-8238516"
+    },
+    {
+      "position": "4",
+      "description": "Dämmstoffdübel Tox Husky 8/100, 50 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.7,
+      "total_price": 12.7,
+      "ref": "material:daemmstoffduebel-tox-husky-8-100-50-stueck-8238515"
+    },
+    {
+      "position": "5",
+      "description": "Kaiser UP Gerätedose",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 1.51,
+      "total_price": 3.02,
+      "ref": "material:kaiser-up-geraetedose-6060645"
+    },
+    {
+      "position": "6",
+      "description": "Sägeblatt Bosch NanoBlade Wood Basic 50",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 23.95,
+      "total_price": 23.95,
+      "ref": "material:saegeblatt-bosch-nanoblade-wood-basic-50-6358527"
+    },
+    {
+      "position": "7",
+      "description": "Jung AS 582 WW Abdeckrahmen 2-fach alpinweiß AS500",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.99,
+      "total_price": 2.99,
+      "ref": "material:jung-as-582-ww-abdeckrahmen-2-fach-alpinweiss-as-7041339"
+    },
+    {
+      "position": "8",
+      "description": "Jung A 1520 Steckdose WW alpinweiß AS500",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 3.96,
+      "total_price": 7.92,
+      "ref": "material:jung-a-1520-steckdose-ww-alpinweiss-as500-5628534"
+    },
+    {
+      "position": "9",
+      "description": "ROTH LANGE Kabelkanal BxH 15 x 15 mm reinweiß 2 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.29,
+      "total_price": 1.29,
+      "ref": "material:roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-4685159"
+    },
+    {
+      "position": "10",
+      "description": "Vario Winkelprofil Schulte Schraubsystem 100 x 3,5 x 3,5 cm verzinkt",
+      "quantity": 3.0,
+      "unit": "Stk",
+      "unit_price": 4.0,
+      "total_price": 12.0,
+      "ref": "material:vario-winkelprofil-schulte-schraubsystem-100-x-3-5073279"
+    },
+    {
+      "position": "11",
+      "description": "Kühlerschutz Universal Nigrin 1000 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 8.95,
+      "total_price": 8.95,
+      "ref": "material:kuehlerschutz-universal-nigrin-1000-ml-8719709"
+    },
+    {
+      "position": "12",
+      "description": "Fußluftpumpe Cartrend Doppelzylinder, max. 7 Bar",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.95,
+      "total_price": 12.95,
+      "ref": "material:fussluftpumpe-cartrend-doppelzylinder-max-7-bar-5215707"
+    },
+    {
+      "position": "13",
+      "description": "Blumentopf Noeline Keramik Ø 13,5 cm H 12,6 cm rot",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.99,
+      "total_price": 2.99,
+      "ref": "material:blumentopf-noeline-keramik-13-5-cm-h-12-6-cm-rot-12536725"
+    },
+    {
+      "position": "14",
+      "description": "Weihnachtsstern FloraSelf Euphorbia pulcherima H 30-35 cm Ø 12 cm Topf rot",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.99,
+      "total_price": 3.99,
+      "ref": "material:weihnachtsstern-floraself-euphorbia-pulcherima-h-8854592"
+    },
+    {
+      "position": "15",
+      "description": "Baumheide FloraSelf Erica arborea ‘Albert’s Gold’ Ø 10/ 11 cm Topf",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.39,
+      "total_price": 3.39,
+      "ref": "material:baumheide-floraself-erica-arborea-alberts-gold-1-7754748"
+    },
+    {
+      "position": "16",
+      "description": "Torfmyrte Gaultheria procumbens Ø 10/11 cm Topf",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.49,
+      "total_price": 2.49,
+      "ref": "material:torfmyrte-gaultheria-procumbens-10-11-cm-topf-1920510"
+    },
+    {
+      "position": "17",
+      "description": "Besenheide, Heidekraut FloraSelf Calluna vulgaris 'Beauty Lady Trio' Ø 12 cm Topf",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.99,
+      "total_price": 3.99,
+      "ref": "material:besenheide-heidekraut-floraself-calluna-vulgaris-7758716"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 101.53,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 101.53,
+  "vat_rate": 19.0,
+  "vat_amount": 19.29,
+  "total_gross": 120.82,
+  "currency": "EUR",
+  "pdf": null
+}

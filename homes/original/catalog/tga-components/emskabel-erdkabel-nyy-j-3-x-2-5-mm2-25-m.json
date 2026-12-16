@@ -10,22 +10,6 @@
     "cross_section_mm2": 2.5
   },
   "note": "Erdkabel 0,6/1 kV, schwarz, Ring 25 m.",
-  "product": {
-    "manufacturer": "company:emskabel",
-    "model": "Emskabel Erdkabel NYY-J 3 x 2,5 mm² 25 m Schwarz",
-    "article_no": "3049186",
-    "url": "https://www.obi.de/p/3049186",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 48.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-11-21",
-        "source": "obi.de Online-Preis 2026-11-21, 25 m (1,96 €/m) inkl. MwSt."
-      }
-    ]
-  },
   "connection": {
     "line": "power"
   },
@@ -45,5 +29,6 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "catalog_material": "material:emskabel-erdkabel-nyy-j-3-x-2-5-mm2-25-m"
 }

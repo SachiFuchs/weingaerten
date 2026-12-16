@@ -1,0 +1,9 @@
+{
+  "id": "bosch-hausgeraete",
+  "name": "Bosch Hausgeräte",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller von Haushaltsgeräten (BSH Hausgeräte GmbH)",
+  "web": "https://www.bosch-home.com/de/de/"
+}

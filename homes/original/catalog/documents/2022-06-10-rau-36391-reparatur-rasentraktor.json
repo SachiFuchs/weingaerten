@@ -71,7 +71,7 @@
   "vat_amount": 63.15,
   "total_gross": 395.54,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2022-06-10-Reperatur Traktor-Rau.pdf",
   "imported_from": "imported_documents/2022-06-10-rau-36391-reparatur-rasentraktor.json",
   "source_sha256": "2ccd59f53358867f09ec8e6253bee5f3b0b30cdd99e8d37253d3684fcaf1bead",
   "original_filename": "2022-06-10-Reperatur Traktor-Rau.pdf"

@@ -1,0 +1,21 @@
+{
+  "id": "ftc-ks741npe-klemme",
+  "name": "Klemme FTC KS741NPE",
+  "category": "Metall",
+  "appearance": {
+    "color": "#3A3F45",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "FTC KS741NPE",
+    "offers": [
+      {
+        "supplier": "company:dussmann-speidel-elektro",
+        "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten",
+        "price": 4.3,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

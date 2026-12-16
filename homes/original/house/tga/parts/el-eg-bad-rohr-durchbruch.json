@@ -1,0 +1,33 @@
+{
+  "id": "el-eg-bad-rohr-durchbruch",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "basement",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "M20-Hohlrohr 45° schräg durch Keller-Nordwand/Decke in Bad EG SW-Ecke (mit NYM-J 3×2,5 mm²)",
+  "position": [
+    4.48,
+    2.381,
+    -0.331
+  ],
+  "axes": {
+    "x": [
+      0,
+      -0.707107,
+      0.707107
+    ],
+    "y": [
+      1,
+      0,
+      0
+    ]
+  },
+  "length": 0.4681,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "connections": {
+    "a": "el-eg-bad-kabel-kg.b",
+    "b": "el-eg-bad-muffe-durchbruch.a"
+  }
+}

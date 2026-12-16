@@ -1,0 +1,33 @@
+{
+  "id": "el-dg-bad-2-rohr-steig-o",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    6.7975,
+    5.125,
+    2.05
+  ],
+  "axes": {
+    "x": [
+      0,
+      0,
+      1
+    ],
+    "y": [
+      1,
+      0,
+      0
+    ]
+  },
+  "length": 1.3075,
+  "connections": {
+    "a": "el-dg-bad-2-muffe-steig.b",
+    "b": "el-dg-bad-dose.bot3"
+  },
+  "system": "electrical-dg-bad",
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "circuit": "DG Bad 2",
+  "estimated": true,
+  "note": "M20-Steigrohr oben im Versorgungsschacht (DG Bad 2, EG → DG Bad Verteilerbox)"
+}

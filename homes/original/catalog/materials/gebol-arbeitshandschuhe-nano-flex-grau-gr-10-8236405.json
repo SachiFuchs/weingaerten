@@ -1,0 +1,32 @@
+{
+  "id": "gebol-arbeitshandschuhe-nano-flex-grau-gr-10-8236405",
+  "name": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 10",
+  "category": "Baustoffe",
+  "description": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 10",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 10",
+    "article_no": "8236405",
+    "url": "https://www.hornbach.de/p/gebol-arbeitshandschuhe-nano-flex-grau-gr-10/8236405/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 1, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8236405_1.jpg"
+  ]
+}

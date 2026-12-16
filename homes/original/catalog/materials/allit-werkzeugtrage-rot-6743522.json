@@ -1,0 +1,32 @@
+{
+  "id": "allit-werkzeugtrage-rot-6743522",
+  "name": "Allit Werkzeugtrage, rot",
+  "category": "Baustoffe",
+  "description": "Allit Werkzeugtrage, rot",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Allit Werkzeugtrage, rot",
+    "article_no": "6743522",
+    "url": "https://www.hornbach.de/p/allit-werkzeugtrage-rot/6743522/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-28",
+        "source": "Auftragsbestätigung 55505812405280239273, Pos. 1, je Stk",
+        "document": "document:2024-05-28-hornbach-55505812405280239273-allit-werkzeugtrage-rot"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6743522_1.jpg"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "obo-hohlwanddose-luftdicht-68-mm-x-47-mm-orange",
+  "name": "OBO Hohlwanddose Luftdicht Ø 68 mm x 47 mm Orange",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "weight": {
+      "value": 0.23,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Gewicht: 230 g"
+    },
+    "height": {
+      "value": 0.047,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Höhe: 4,7 cm"
+    },
+    "width": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Breite: 6,8 cm"
+    },
+    "depth": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7378938",
+      "raw": "Tiefe: 6,8 cm"
+    }
+  },
+  "photos": [
+    "4007872529666_1.webp"
+  ],
+  "imported_from": [
+    "ean-4007872529666_obo-hohlwanddose-luftdicht-68-mm-x-47-mm-orange"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "OBO Hohlwanddose Luftdicht Ø 68 mm x 47 mm Orange",
+    "article_no": "7378938",
+    "ean": "4007872529666",
+    "url": "https://www.obi.de/p/7378938",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "230 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "4,7 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "6,8 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "6,8 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 1.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-02",
+        "source": "Kassenbon 2026-09-02, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 5×"
+      }
+    ]
+  }
+}

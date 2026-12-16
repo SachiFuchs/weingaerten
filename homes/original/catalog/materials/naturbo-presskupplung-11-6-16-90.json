@@ -1,0 +1,25 @@
+{
+  "id": "naturbo-presskupplung-11-6-16-90",
+  "name": "Naturbo Presskupplung 11,6 / 16 mm 90°",
+  "category": "Heizung",
+  "appearance": {
+    "color": "#C8A14B"
+  },
+  "description": "aus Beleg (catalog/documents); Pressfitting für naturbo Wandheizung",
+  "product": {
+    "manufacturer": "company:naturbo",
+    "model": "Naturbo Presskupplung 11,6 / 16 mm 90°",
+    "offers": [
+      {
+        "supplier": "company:naturbo",
+        "price": 7.5,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2026-06-16",
+        "source": "Rechnung 13202600675, Pos. 20, je Stk",
+        "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
+      }
+    ],
+    "article_no": "9201-25"
+  }
+}

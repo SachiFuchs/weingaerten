@@ -1,0 +1,41 @@
+{
+  "id": "halbrundkopfschraube-m-innensechskant-iso-7380-1-6834877",
+  "name": "Halbrundkopfschraube m. Innensechskant ISO 7380-1 M3x10 mm galv. verz...",
+  "category": "Baustoffe",
+  "description": "Halbrundkopfschraube m. Innensechskant ISO 7380-1 M3x10 mm galv. verzinkt getempert",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Halbrundkopfschraube m. Innensechskant ISO 7380-1 M3x10 mm galv. verz...",
+    "article_no": "6834877",
+    "url": "https://www.hornbach.de/p/halbrundkopfschraube-m-innensechskant-iso-7380-1-m3x10-mm-galv-verzinkt-getempert/6834877/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.08,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254508, Pos. 4, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254508-raendelmutter-hoch-din-466-m5-ga"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 0.08,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254507, Pos. 4, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254507-raendelmutter-hoch-din-466-m5-ga"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6834877_1.jpg"
+  ]
+}

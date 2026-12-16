@@ -1,0 +1,32 @@
+{
+  "id": "lackierpinselset-4-tlg-3844166",
+  "name": "Lackierpinselset 4 tlg.",
+  "category": "Baustoffe",
+  "description": "Lackierpinselset 4 tlg.",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Lackierpinselset 4 tlg.",
+    "article_no": "3844166",
+    "url": "https://www.hornbach.de/p/lackierpinselset-4-tlg/3844166/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 6.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-26",
+        "source": "Auftragsbestätigung 55505822602260245998, Pos. 10, je Stk",
+        "document": "document:2026-02-26-hornbach-55505822602260245998-metylan-tapeziereimer-kleisterei"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3844166_1.jpg"
+  ]
+}

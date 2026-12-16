@@ -1,0 +1,32 @@
+{
+  "id": "bostik-block-b766-top-tape-bitumenband-kupfer-10-10715654",
+  "name": "Bostik BLOCK B766 TOP TAPE Bitumenband Kupfer 10 m x 7,5 cm",
+  "category": "Baustoffe",
+  "description": "Bostik BLOCK B766 TOP TAPE Bitumenband Kupfer 10 m x 7,5 cm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bostik BLOCK B766 TOP TAPE Bitumenband Kupfer 10 m x 7,5 cm",
+    "article_no": "10715654",
+    "url": "https://www.hornbach.de/p/allit-werkzeugtrage-rot/6743522/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 11.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-28",
+        "source": "Auftragsbestätigung 55505812405280239273, Pos. 2, je Stk",
+        "document": "document:2024-05-28-hornbach-55505812405280239273-allit-werkzeugtrage-rot"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10715654_1.jpg"
+  ]
+}

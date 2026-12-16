@@ -48,6 +48,15 @@
         "price_basis": "gross",
         "date": "2026-02-13",
         "source": "Kassenbon 2026-02-13, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 22.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-12",
+        "source": "Auftragsbestätigung 1115985425-01, Pos. 1, je Stk",
+        "document": "document:2026-02-12-obi-1115985425-01-claytec-lehm-unterputz-mit-stroh"
       }
     ],
     "details": {
@@ -77,6 +86,7 @@
     "hatch": "plaster"
   },
   "photos": [
-    "4042356101105_1.webp"
+    "4042356101105_1.webp",
+    "3554789_1.jpg"
   ]
 }

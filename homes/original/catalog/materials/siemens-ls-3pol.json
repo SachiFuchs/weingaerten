@@ -1,0 +1,21 @@
+{
+  "id": "siemens-ls-3pol",
+  "name": "Siemens 3-poliger Leitungsschutzschalter",
+  "category": "Metall",
+  "appearance": {
+    "color": "#3A3F45",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Siemens 3pol.",
+    "offers": [
+      {
+        "supplier": "company:dussmann-speidel-elektro",
+        "document": "document:2023-04-20-speidel-10100108-uv-nachruestung",
+        "price": 48.2,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

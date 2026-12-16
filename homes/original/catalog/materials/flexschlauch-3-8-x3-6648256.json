@@ -1,0 +1,28 @@
+{
+  "id": "flexschlauch-3-8-x3-6648256",
+  "name": "Flexschlauch 3/8\"x3/",
+  "category": "Baustoffe",
+  "description": "Flexschlauch 3/8\"x3/",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Flexschlauch 3/8\"x3/",
+    "article_no": "6648256",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 7.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-04-25",
+        "source": "Auftragsbestätigung 55505822604250254840, Pos. 4, je Stk",
+        "document": "document:2026-04-25-hornbach-55505822604250254840-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

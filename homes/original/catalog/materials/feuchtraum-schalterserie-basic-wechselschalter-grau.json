@@ -1,0 +1,49 @@
+{
+  "id": "feuchtraum-schalterserie-basic-wechselschalter-grau",
+  "name": "Feuchtraum-Schalterserie Basic Wechselschalter Grau",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "properties": {
+    "weight": {
+      "value": 0.116,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1698141",
+      "raw": "Gewicht: 116 g"
+    }
+  },
+  "photos": [
+    "4007873220333_1.webp",
+    "4007873220333_2.webp"
+  ],
+  "imported_from": [
+    "ean-4007873220333_feuchtraum-schalterserie-basic-wechselschalter-grau"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Feuchtraum-Schalterserie Basic Wechselschalter Grau",
+    "article_no": "1698141",
+    "ean": "4007873220333",
+    "url": "https://www.obi.de/p/1698141",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "116 g"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 3.29,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-04-08",
+        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "syr-drufi-dfr-rueckspuelfilter",
+  "name": "SYR Drufi DFR Rückspülfilter mit Druckminderer",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "filter"
+  },
+  "catalog_material": "material:syr-drufi-dfr-rueckspuelfilter"
+}

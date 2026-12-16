@@ -1,0 +1,33 @@
+{
+  "id": "fliesenzangen-und-mosaikschneider-zange-set-fuer-por-b0fgd9kpft",
+  "name": "Fliesenzangen und Mosaikschneider Zange Set, für Porzellan Glas Spiegel",
+  "category": "Fliesen",
+  "description": "Fliesenzangen und Mosaikschneider Zange Set, für Porzellan Glas Spiegel Buntglas, Fliesen, Keramik, Mosaik,Fliesenzange und Räder, Keramikfliesenschneider, Glaszange, Handglasschneider",
+  "conductivity": null,
+  "values_source": "aus Amazon-Bestellung; Kennwerte offen",
+  "product": {
+    "manufacturer": "company:tiler",
+    "model": "8126A-ON",
+    "article_no": "B0FGD9KPFT",
+    "url": "https://www.amazon.de/dp/B0FGD9KPFT",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 22.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-10",
+        "source": "Auftragsbestätigung 304-1313610-7912359, Pos. 1, je Stk",
+        "document": "document:2026-12-10-amazon-304-1313610-7912359-fliesenzangen-und-mosaikschneide"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B5654A",
+    "roughness": 0.3,
+    "hatch": "none"
+  },
+  "photos": [
+    "B0FGD9KPFT_1.jpg"
+  ]
+}

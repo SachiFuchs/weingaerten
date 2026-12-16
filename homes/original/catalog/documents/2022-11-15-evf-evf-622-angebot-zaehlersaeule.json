@@ -19,7 +19,7 @@
       "unit": "Stk",
       "unit_price": 1580.39,
       "total_price": 1580.39,
-      "ref": "tga-component:evf-zaehleranschlusssaeule"
+      "ref": "material:evf-zaehleranschlusssaeule"
     },
     {
       "position": "1.2",
@@ -47,7 +47,7 @@
   "vat_amount": 429.19,
   "total_gross": 2688.09,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2022-11-15 EVF - Angebot.pdf",
   "imported_from": "imported_documents/2022-11-15-evf-EVF-622-angebot-zaehlersaeule.json",
   "source_sha256": "33a2e95047f7a25d8d6c882f069d3f9737b290d4c40806dd4c413f5d88490ec1",
   "original_filename": "2022-11-15 EVF - Angebot.pdf",

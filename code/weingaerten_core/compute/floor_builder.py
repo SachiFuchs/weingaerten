@@ -3,7 +3,7 @@ import logging
 from typing import Any, Dict, List, Optional
 
 from ..constants import TOLERANCE
-from ..geometry.ortho_polygon import OrthoPolygon
+from ..geometry.rect_ops import RectOps
 from ..json_values import JsonValues
 from ..model.issue_log import IssueLog
 from .assembly_info import AssemblyInfo
@@ -61,26 +61,46 @@ class FloorBuilder:
         info = AssemblyInfo.of(self._model, assembly_ref)
         if info is None:
             return None
+        floor_cutouts = self._parse_cutouts(where, floor.get("cutouts"))
+        all_cutouts = RectOps.union_rects(self._cutout_rects + floor_cutouts)
         floor_rooms = []
         for name in floor.get("rooms") or []:
-            rects = self.room_rects(rooms, name)
-            if not rects:
+            raw_rects = self.room_rects(rooms, name)
+            if not raw_rects:
                 self._issues.error(where, "Raum unbekannt: %s" % name)
                 continue
-            gross = sum(r[2] * r[3] for r in rects)
-            cutout_area = OrthoPolygon.overlap_area(rects, self._cutout_rects)
-            floor_rooms.append({"name": name, "rects": rects, "area": gross - cutout_area, "cutout_area": cutout_area,
-                                "edge_length": self._union_perimeter(rects)})
+            effective_rects = RectOps.subtract_rects(raw_rects, floor_cutouts) if floor_cutouts else raw_rects
+            gross = sum(r[2] * r[3] for r in raw_rects)
+            cutout_area = RectOps.total_area(RectOps.intersect_rects(raw_rects, all_cutouts))
+            floor_rooms.append({"name": name, "rects": effective_rects, "area": gross - cutout_area,
+                                "cutout_area": cutout_area, "edge_length": self._union_perimeter(effective_rects)})
         area = sum(r["area"] for r in floor_rooms)
         bottom = z0 + float(floor["z"] if JsonValues.is_number(floor.get("z")) else 0.0)
         top = bottom + info["thickness"]
         edge_length = sum(r["edge_length"] for r in floor_rooms)
         return {"id": floor.get("id"), "name": floor.get("name"), "assembly": assembly_ref,
                 "estimated": bool(floor.get("estimated")), "note": floor.get("note"),
-                "z_bottom": bottom, "z_top": top, "thickness": info["thickness"], "area": area,
-                "edge_length": edge_length, "rooms": floor_rooms,
+                "cutouts": floor_cutouts, "z_bottom": bottom, "z_top": top, "thickness": info["thickness"],
+                "area": area, "edge_length": edge_length, "rooms": floor_rooms,
                 "layers": self._layers(assembly, info, top, area),
                 "offer": self._offer(where, floor.get("offer"), area, edge_length)}
+
+    def _parse_cutouts(self, where: str, raw: Any) -> List[List[float]]:
+        if raw is None:
+            return []
+        if not isinstance(raw, list):
+            self._issues.error(where, "Aussparung ungültig")
+            return []
+        cutouts: List[List[float]] = []
+        for entry in raw:
+            if (isinstance(entry, list) and len(entry) == 4 and all(JsonValues.is_number(v) for v in entry)
+                    and float(entry[2]) > 0 and float(entry[3]) > 0):
+                cutouts.append([float(v) for v in entry])
+            else:
+                self._issues.error(where, "Aussparung ungültig")
+        if cutouts:
+            logger.debug("%s: %d Bodenaufbau-Aussparung(en) geparst", where, len(cutouts))
+        return cutouts
 
     def _layers(self, assembly: Dict[str, Any], info: Dict[str, Any], top: float, area: float) -> List[Dict[str, Any]]:
         layers = []

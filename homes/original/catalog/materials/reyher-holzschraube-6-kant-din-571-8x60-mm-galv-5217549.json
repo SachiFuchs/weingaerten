@@ -1,0 +1,32 @@
+{
+  "id": "reyher-holzschraube-6-kant-din-571-8x60-mm-galv-5217549",
+  "name": "Reyher Holzschraube 6-Kant DIN 571 8x60 mm galv.verzinkt, 100 Stück",
+  "category": "Baustoffe",
+  "description": "Reyher Holzschraube 6-Kant DIN 571 8x60 mm galv.verzinkt, 100 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Reyher Holzschraube 6-Kant DIN 571 8x60 mm galv.verzinkt, 100 Stück",
+    "article_no": "5217549",
+    "url": "https://www.hornbach.de/p/reyher-holzschraube-6-kant-din-571-8x60-mm-galv-verzinkt-100-stueck/5217549/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.78,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 9, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5217549_1.jpg"
+  ]
+}

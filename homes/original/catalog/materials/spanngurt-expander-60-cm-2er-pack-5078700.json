@@ -1,0 +1,32 @@
+{
+  "id": "spanngurt-expander-60-cm-2er-pack-5078700",
+  "name": "Spanngurt Expander 60 cm 2er Pack",
+  "category": "Baustoffe",
+  "description": "Spanngurt Expander 60 cm 2er Pack",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Spanngurt Expander 60 cm 2er Pack",
+    "article_no": "5078700",
+    "url": "https://www.hornbach.de/p/spanngurt-expander-60-cm-2er-pack/5078700/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 4, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5078700_1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "vario-winkelprofil-schulte-schraubsystem-100-x-3-5073279",
+  "name": "Vario Winkelprofil Schulte Schraubsystem 100 x 3,5 x 3,5 cm verzinkt",
+  "category": "Baustoffe",
+  "description": "Vario Winkelprofil Schulte Schraubsystem 100 x 3,5 x 3,5 cm verzinkt",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Vario Winkelprofil Schulte Schraubsystem 100 x 3,5 x 3,5 cm verzinkt",
+    "article_no": "5073279",
+    "url": "https://www.hornbach.de/p/vario-winkelprofil-schulte-schraubsystem-100-x-3-5-x-3-5-cm-verzinkt/5073279/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 10, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5073279_1.jpg"
+  ]
+}

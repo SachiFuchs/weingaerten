@@ -1,0 +1,115 @@
+{
+  "id": "2024-02-16-hornbach-55505822402160013009-gebol-arbeitshandschuhe-nitril-g",
+  "name": "HORNBACH 55505822402160013009 – GEBOL Arbeitshandschuhe Nitril gelb/weiß Gr. 9",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2024-02-16",
+  "number": "55505822402160013009",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822402160013009 vom 2024-02-16 (Gesamtbetrag 57.35 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "GEBOL Arbeitshandschuhe Nitril gelb/weiß Gr. 9",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.95,
+      "total_price": 1.95,
+      "ref": "material:gebol-arbeitshandschuhe-nitril-gelb-weiss-gr-9-7968750"
+    },
+    {
+      "position": "2",
+      "description": "Meisenkn?del 6er",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 0.85,
+      "total_price": 0.85,
+      "ref": "material:meisenkn-del-6er-2123004"
+    },
+    {
+      "position": "3",
+      "description": "Meisenkn?del 6er",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 0.85,
+      "total_price": 0.85,
+      "ref": "material:meisenkn-del-6er-2123004"
+    },
+    {
+      "position": "4",
+      "description": "Meisenkn?del 6er",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 0.85,
+      "total_price": 0.85,
+      "ref": "material:meisenkn-del-6er-2123004"
+    },
+    {
+      "position": "5",
+      "description": "ROXOLID Duct Tape / Gaffa Tape Gewebeband schwarz 50 mm x 10 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:roxolid-duct-tape-gaffa-tape-gewebeband-schwarz-6517029"
+    },
+    {
+      "position": "6",
+      "description": "ROXOLID Butyl Tape Butyldichtband Dichtungsband selbstverschweißend braun 38 mm x 5 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 6.95,
+      "total_price": 6.95,
+      "ref": "material:roxolid-butyl-tape-butyldichtband-dichtungsband-10457831"
+    },
+    {
+      "position": "7",
+      "description": "Roxolid Profi Duct Tape Gewebeband schwarz 50m x 48mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.95,
+      "total_price": 10.95,
+      "ref": "material:roxolid-profi-duct-tape-gewebeband-schwarz-50m-x-6804171"
+    },
+    {
+      "position": "8",
+      "description": "Herz f?r Wildv?gel S",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.99,
+      "total_price": 10.0,
+      "ref": "material:herz-f-r-wildv-gel-s-10724854"
+    },
+    {
+      "position": "9",
+      "description": "Herz f?r Wildv?gel S",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.99,
+      "total_price": 10.0,
+      "ref": "material:herz-f-r-wildv-gel-s-10724854"
+    },
+    {
+      "position": "10",
+      "description": "Herz f?r Wildv?gel S",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.99,
+      "total_price": 10.0,
+      "ref": "material:herz-f-r-wildv-gel-s-10724854"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 48.19,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 48.19,
+  "vat_rate": 19.0,
+  "vat_amount": 9.16,
+  "total_gross": 57.35,
+  "currency": "EUR",
+  "pdf": null
+}

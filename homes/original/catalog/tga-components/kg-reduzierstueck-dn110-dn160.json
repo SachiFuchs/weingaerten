@@ -1,0 +1,11 @@
+{
+  "id": "kg-reduzierstueck-dn110-dn160",
+  "name": "KG-Reduzierstück DN 110 / DN 160",
+  "class": "tga-class:install-part",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:kg-reduzierstueck-dn110-dn160"
+}

@@ -30,7 +30,7 @@
   "vat_amount": 0.0,
   "total_gross": 200.0,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-08-08 Kai Kause - Rechnung Energieberatung.pdf",
   "imported_from": "imported_documents/2026-08-08-krause-2026-019-energieberatung-bafa-tpn.json",
   "source_sha256": "4d22df67f5824a7d7183d0bd3bf0c5a7ce5f1569f0a9ca61a300d1c528d57819",
   "original_filename": "2026-08-08 Kai Kause - Rechnung Energieberatung.pdf"

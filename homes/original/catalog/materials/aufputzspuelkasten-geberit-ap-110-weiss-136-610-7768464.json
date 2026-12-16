@@ -1,0 +1,32 @@
+{
+  "id": "aufputzspuelkasten-geberit-ap-110-weiss-136-610-7768464",
+  "name": "Aufputzspülkasten Geberit AP 110 weiß 136.610.11.1",
+  "category": "Baustoffe",
+  "description": "Aufputzspülkasten Geberit AP 110 weiß 136.610.11.1",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Aufputzspülkasten Geberit AP 110 weiß 136.610.11.1",
+    "article_no": "7768464",
+    "url": "https://www.hornbach.de/p/bastlerzwinge-50-200-mm/7472825/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 33.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-03-08",
+        "source": "Auftragsbestätigung 55506202503080234356, Pos. 3, je Stk",
+        "document": "document:2025-03-08-hornbach-55506202503080234356-bastlerzwinge-50-200-mm"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7768464_1.jpg"
+  ]
+}

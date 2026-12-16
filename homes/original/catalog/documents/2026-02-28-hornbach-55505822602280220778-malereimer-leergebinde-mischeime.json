@@ -1,0 +1,70 @@
+{
+  "id": "2026-02-28-hornbach-55505822602280220778-malereimer-leergebinde-mischeime",
+  "name": "HORNBACH 55505822602280220778 – Malereimer Leergebinde Mischeimer Oval inkl. Dec",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-02-28",
+  "number": "55505822602280220778",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822602280220778 vom 2026-02-28 (Gesamtbetrag 57.75 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Malereimer Leergebinde Mischeimer Oval inkl. Deckel 5 l",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.35,
+      "total_price": 4.35,
+      "ref": "material:malereimer-leergebinde-mischeimer-oval-inkl-deck-3133219"
+    },
+    {
+      "position": "2",
+      "description": "Abdeckplane Standard 4 x 5 m 20 m² transparent",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 0.95,
+      "total_price": 0.95,
+      "ref": "material:abdeckplane-standard-4-x-5-m-20-m2-transparent-8130620"
+    },
+    {
+      "position": "3",
+      "description": "Einmalhandschuhe Universalgröße weiß 20 Paar",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.65,
+      "total_price": 1.65,
+      "ref": "material:einmalhandschuhe-universalgroesse-weiss-20-paar-6393066"
+    },
+    {
+      "position": "4",
+      "description": "Farbroller Set 3-tlg. 18 cm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 5.45,
+      "total_price": 10.9,
+      "ref": "material:farbroller-set-3-tlg-18-cm-12049958"
+    },
+    {
+      "position": "5",
+      "description": "Baufan Kalkfarbe Streichkalk Mineralfarbe weiß 10 l",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 19.95,
+      "total_price": 39.9,
+      "ref": "material:baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-5210785"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 48.53,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 48.53,
+  "vat_rate": 19.0,
+  "vat_amount": 9.22,
+  "total_gross": 57.75,
+  "currency": "EUR",
+  "pdf": null
+}

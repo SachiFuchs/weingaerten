@@ -1,0 +1,22 @@
+{
+  "id": "geberit-mepla-winkel-32-90-pvdf",
+  "name": "Geberit Mepla Winkel 32 mm 90° PVDF",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#2B2B2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Mepla Winkel 32mm 90 Grad PVDF",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 12.7,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:geberit"
+  }
+}

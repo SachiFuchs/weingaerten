@@ -70,6 +70,8 @@ class RequestHandler(BaseHTTPRequestHandler):
                 return self._send(404, application.pages.render_not_found())
             if path.startswith("/api/ifc/download/"):
                 return self._send_ifc_download(application, path[len("/api/ifc/download/"):])
+            if path.startswith("/imported_documents/"):
+                return self._send_imported_pdf(application, path[len("/imported_documents/"):])
             if application.pages.has(path):
                 return self._send(200, application.pages.render(path, self._query(query_text)))
             self._send(404, application.pages.render_not_found())
@@ -81,6 +83,17 @@ class RequestHandler(BaseHTTPRequestHandler):
                 self._send(500, "internal error", "text/plain; charset=utf-8")
             except _CLIENT_DISCONNECT_ERRORS:
                 pass
+
+    def _send_imported_pdf(self, application, rel_path: str) -> None:
+        """Serve a PDF from the active home's imported_documents directory."""
+        from urllib.parse import unquote
+        name = unquote(rel_path)
+        if not name or "/" in name or "\\" in name or ".." in name or not name.lower().endswith(".pdf"):
+            return self._send(404, application.pages.render_not_found())
+        pdf_path = application.settings.home() / "imported_documents" / name
+        if not pdf_path.is_file():
+            return self._send(404, application.pages.render_not_found())
+        return self._send(200, pdf_path.read_bytes(), "application/pdf", {"Cache-Control": "max-age=3600"})
 
     @staticmethod
     def _query(text: str) -> Dict[str, str]:

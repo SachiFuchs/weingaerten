@@ -40,43 +40,6 @@
       "raw": "Tiefe: 3,6 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "ISO-Abzweigdose Ø 70 mm x 36 mm Schwarz",
-    "article_no": "7501232",
-    "ean": "4008297183709",
-    "url": "https://www.obi.de/p/7501232",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "16 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "7,0 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "7,0 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,6 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 0.23,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-01-03",
-        "source": "Kassenbon 2026-01-03, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "flush",
@@ -198,5 +161,6 @@
   },
   "photos": [
     "4008297183709_1.webp"
-  ]
+  ],
+  "catalog_material": "material:iso-abzweigdose-70-mm-x-36-mm-schwarz"
 }

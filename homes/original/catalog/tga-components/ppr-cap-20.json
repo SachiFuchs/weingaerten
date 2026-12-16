@@ -45,5 +45,6 @@
         "gender": "socket"
       }
     ]
-  }
+  },
+  "catalog_material": "material:ppr-cap-20"
 }

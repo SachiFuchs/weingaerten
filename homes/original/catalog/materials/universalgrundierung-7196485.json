@@ -1,0 +1,29 @@
+{
+  "id": "universalgrundierung-7196485",
+  "name": "UNIVERSALGRUNDIERUNG",
+  "category": "Baustoffe",
+  "description": "UNIVERSALGRUNDIERUNG",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "UNIVERSALGRUNDIERUNG",
+    "article_no": "7196485",
+    "url": "https://www.hornbach.de/p/baumit-kalkin-kalkputz-weiss-25-kg/8404913/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 25.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-08-01",
+        "source": "Auftragsbestätigung 55505822408010234881, Pos. 2, je Stk",
+        "document": "document:2024-08-01-hornbach-55505822408010234881-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "conel-clic-schienenkonsole-27-18-250",
+  "name": "CONEL CLIC Schienenkonsole 27/18 250 mm",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "mount"
+  },
+  "catalog_material": "material:conel-clic-schienenkonsole-27-18-250"
+}

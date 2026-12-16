@@ -1,0 +1,32 @@
+{
+  "id": "abdeckplane-standard-4-x-5-m-20-m2-transparent-8130620",
+  "name": "Abdeckplane Standard 4 x 5 m 20 m² transparent",
+  "category": "Baustoffe",
+  "description": "Abdeckplane Standard 4 x 5 m 20 m² transparent",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Abdeckplane Standard 4 x 5 m 20 m² transparent",
+    "article_no": "8130620",
+    "url": "https://www.hornbach.de/p/abdeckplane-standard-4-x-5-m-20-m-transparent/8130620/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-28",
+        "source": "Auftragsbestätigung 55505822602280220778, Pos. 2, je Stk",
+        "document": "document:2026-02-28-hornbach-55505822602280220778-malereimer-leergebinde-mischeime"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8130620_1.jpg"
+  ]
+}

@@ -19,7 +19,7 @@
       "unit": "Stk",
       "unit_price": 5322.6,
       "total_price": 5322.6,
-      "ref": "tga-component:biotopp-ok-4-ew"
+      "ref": "material:biotopp-ok-4-ew"
     },
     {
       "position": "3",
@@ -28,7 +28,7 @@
       "unit": "Stk",
       "unit_price": 862.5,
       "total_price": 862.5,
-      "ref": "tga-component:biotopp-vererdung-4-6-ew"
+      "ref": "material:biotopp-vererdung-4-6-ew"
     },
     {
       "position": "5",
@@ -37,16 +37,122 @@
       "unit": "Stk",
       "unit_price": 472.0,
       "total_price": 472.0,
-      "ref": "tga-component:biotopp-pe-aussensaeule"
+      "ref": "material:biotopp-pe-aussensaeule"
     },
     {
       "position": "6",
-      "description": "Leitungs-, Elektro- und Montagematerial (M20 Wellrohr, KG-Rohre/Bögen/Muffen DN 110 und DN 160, Fixbeton, Kleinteile, 40 m Kabel, Lageplan; Pos. 6-22, 26-28)",
+      "description": "M20 Wellrohr / Leerrohr grau aus Kunststoff",
+      "quantity": 30.0,
+      "unit": "m",
+      "unit_price": 3.48,
+      "total_price": 104.4,
+      "ref": "material:m20-wellrohr-leerrohr"
+    },
+    {
+      "position": "7",
+      "description": "DN 110 KG-Rohr (2m-Stücke)",
+      "quantity": 7.0,
+      "unit": "Stk",
+      "unit_price": 6.26,
+      "total_price": 43.82,
+      "ref": "material:kg-rohr-dn110-2m"
+    },
+    {
+      "position": "8",
+      "description": "DN 110 KG-Abzweig für Drainagerücklauf, ÜSS-Beschickung",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.0,
+      "total_price": 9.0,
+      "ref": "material:kg-abzweig-dn110"
+    },
+    {
+      "position": "9",
+      "description": "DN 110 KG-15° Bogen",
+      "quantity": 8.0,
+      "unit": "Stk",
+      "unit_price": 3.1,
+      "total_price": 24.8,
+      "ref": "material:kg-bogen-dn110-15"
+    },
+    {
+      "position": "10",
+      "description": "DN 160 KG-15° Bogen",
+      "quantity": 5.0,
+      "unit": "Stk",
+      "unit_price": 7.14,
+      "total_price": 35.7,
+      "ref": "material:kg-bogen-dn160-15"
+    },
+    {
+      "position": "28",
+      "description": "DN 110 KG 90° Bogen",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.67,
+      "total_price": 5.67,
+      "ref": "material:kg-bogen-dn110-90"
+    },
+    {
+      "position": "22",
+      "description": "Lageplan und Übersichtsplan",
       "quantity": 1.0,
       "unit": "psch",
-      "unit_price": 586.85,
-      "total_price": 586.85,
-      "unit_raw": "Pausch"
+      "unit_price": 40.0,
+      "total_price": 40.0
+    },
+    {
+      "position": "11",
+      "description": "DN 160 KG-Rohr (2 Meter Stücke)",
+      "quantity": 8.0,
+      "unit": "Stk",
+      "unit_price": 13.02,
+      "total_price": 104.16,
+      "ref": "material:kg-rohr-dn160-2m"
+    },
+    {
+      "position": "12",
+      "description": "DN110/DN160 Reduzierstück",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 7.14,
+      "total_price": 14.28,
+      "ref": "material:kg-reduzierstueck-dn110-dn160"
+    },
+    {
+      "position": "13",
+      "description": "Fixbeton",
+      "quantity": 2.0,
+      "unit": "Sack",
+      "unit_price": 9.21,
+      "total_price": 18.42,
+      "ref": "material:fixbeton"
+    },
+    {
+      "position": "19",
+      "description": "Muffen DN 160",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 10.8,
+      "total_price": 21.6,
+      "ref": "material:kg-muffe-dn160"
+    },
+    {
+      "position": "26",
+      "description": "Kleinteile",
+      "quantity": 1.0,
+      "unit": "psch",
+      "unit_price": 25.0,
+      "total_price": 25.0
+    },
+    {
+      "position": "27",
+      "description": "Kabel",
+      "quantity": 40.0,
+      "unit": "m",
+      "unit_price": 3.5,
+      "total_price": 140.0,
+      "ref": "material:ecowater-erdkabel-40m"
     },
     {
       "position": "23",
@@ -98,7 +204,7 @@
   "vat_amount": 1648.54,
   "total_gross": 10325.09,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-05-15 ecoWatersolutions - Schlussrechnung 30024A01_Rechnung.pdf",
   "imported_from": "imported_documents/2023-05-15-ecowatersolution-30024A01-schlussrechnung-biotopp.json",
   "source_sha256": "52cbee3d65f4a46c9b9a1f4384055300ac315e2c6aa8064b38e3df1677acdb2d",
   "original_filename": "2023-05-15 ecoWatersolutions - Schlussrechnung 30024A01_Rechnung.pdf"

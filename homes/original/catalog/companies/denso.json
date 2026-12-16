@@ -1,0 +1,9 @@
+{
+  "id": "denso",
+  "name": "DENSO GmbH",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller von Korrosionsschutzbändern (Densolen) und Dichtsystemen.",
+  "web": "https://www.denso-group.com"
+}

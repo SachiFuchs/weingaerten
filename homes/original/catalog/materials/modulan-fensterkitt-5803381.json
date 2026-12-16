@@ -1,0 +1,28 @@
+{
+  "id": "modulan-fensterkitt-5803381",
+  "name": "MODULAN Fensterkitt",
+  "category": "Baustoffe",
+  "description": "MODULAN Fensterkitt",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "MODULAN Fensterkitt",
+    "article_no": "5803381",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 1, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

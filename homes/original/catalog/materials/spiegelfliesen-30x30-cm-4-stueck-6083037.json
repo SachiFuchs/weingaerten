@@ -1,0 +1,28 @@
+{
+  "id": "spiegelfliesen-30x30-cm-4-stueck-6083037",
+  "name": "Spiegelfliesen 30x30 cm 4 Stück",
+  "category": "Baustoffe",
+  "description": "Spiegelfliesen 30x30 cm 4 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Spiegelfliesen 30x30 cm 4 Stück",
+    "article_no": "6083037",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 12.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-08",
+        "source": "Auftragsbestätigung 55505822607080255221, Pos. 1, je Stk",
+        "document": "document:2026-07-08-hornbach-55505822607080255221-spiegelfliesen-30x30-cm-4-stueck"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

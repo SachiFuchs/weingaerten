@@ -1,0 +1,28 @@
+{
+  "id": "din-933-a2-5x20-6834332",
+  "name": "DIN 933 A2 5x20",
+  "category": "Baustoffe",
+  "description": "DIN 933 A2 5x20",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "DIN 933 A2 5x20",
+    "article_no": "6834332",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 43.53,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 8, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

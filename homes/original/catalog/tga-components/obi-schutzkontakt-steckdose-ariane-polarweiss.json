@@ -12,21 +12,6 @@
   "imported_from": [
     "obi-2572816_obi-schutzkontakt-steckdose-ariane-polarweiss"
   ],
-  "product": {
-    "model": "OBI Schutzkontakt Steckdose Ariane Polarweiß",
-    "article_no": "2572816",
-    "url": "https://www.obi.de/p/2572816",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 4.89,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-28",
-        "source": "Kassenbon 2023-04-28, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "accepts": [
@@ -34,5 +19,6 @@
       "N",
       "PE"
     ]
-  }
+  },
+  "catalog_material": "material:obi-schutzkontakt-steckdose-ariane-polarweiss"
 }

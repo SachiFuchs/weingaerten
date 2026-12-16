@@ -1,0 +1,28 @@
+{
+  "id": "gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend-10257140",
+  "name": "Gummi-Ringe 3/4\" 15 x 24 x3 mm Selbstklebend",
+  "category": "Baustoffe",
+  "description": "Gummi-Ringe 3/4\" 15 x 24 x3 mm Selbstklebend",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Gummi-Ringe 3/4\" 15 x 24 x3 mm Selbstklebend",
+    "article_no": "10257140",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-13",
+        "source": "Auftragsbestätigung 55505822607130246727, Pos. 4, je Stk",
+        "document": "document:2026-07-13-hornbach-55505822607130246727-jungborn-duschwanne-cinque-75-x"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

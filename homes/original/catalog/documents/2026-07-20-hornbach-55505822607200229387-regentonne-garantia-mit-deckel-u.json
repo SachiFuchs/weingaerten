@@ -1,0 +1,52 @@
+{
+  "id": "2026-07-20-hornbach-55505822607200229387-regentonne-garantia-mit-deckel-u",
+  "name": "HORNBACH 55505822607200229387 – Regentonne GARANTIA mit Deckel und Auslaufhahn r",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-07-20",
+  "number": "55505822607200229387",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822607200229387 vom 2026-07-20 (Gesamtbetrag 83.83 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Regentonne GARANTIA mit Deckel und Auslaufhahn rund 210 l grün",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 18.99,
+      "total_price": 37.98,
+      "ref": "material:regentonne-garantia-mit-deckel-und-auslaufhahn-r-7614871"
+    },
+    {
+      "position": "2",
+      "description": "Baufan Kalkfarbe Streichkalk Mineralfarbe weiß 10 l",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 20.95,
+      "total_price": 20.95,
+      "ref": "material:baufan-kalkfarbe-streichkalk-mineralfarbe-weiss-5210785"
+    },
+    {
+      "position": "3",
+      "description": "Ponal Parkett & Laminat Fugenfüller eiche 280 ml",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 12.45,
+      "total_price": 24.9,
+      "ref": "material:ponal-parkett-laminat-fugenfueller-eiche-280-ml-7567636"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 70.45,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 70.45,
+  "vat_rate": 19.0,
+  "vat_amount": 13.38,
+  "total_gross": 83.83,
+  "currency": "EUR",
+  "pdf": null
+}

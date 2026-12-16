@@ -6,7 +6,7 @@
     "wall": "w-east",
     "face": "inside"
   },
-  "u": 0.65,
+  "u": 0.8,
   "z": 0.2,
   "depth": 0.05,
   "rot": {
@@ -17,7 +17,7 @@
   "medium": "cold_water",
   "estimated": true,
   "connections": {
-    "a": "tw-eg-cold-4.b",
+    "a": "tw-eg-cold-3.b",
     "b": "tw-wc-cold-r.a"
   }
 }

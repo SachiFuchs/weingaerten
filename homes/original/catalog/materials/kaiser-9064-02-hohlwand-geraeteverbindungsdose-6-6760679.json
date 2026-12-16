@@ -1,0 +1,32 @@
+{
+  "id": "kaiser-9064-02-hohlwand-geraeteverbindungsdose-6-6760679",
+  "name": "Kaiser 9064-02 Hohlwand Geräteverbindungsdose Ø 68 x T 62 mm",
+  "category": "Baustoffe",
+  "description": "Kaiser 9064-02 Hohlwand Geräteverbindungsdose Ø 68 x T 62 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kaiser 9064-02 Hohlwand Geräteverbindungsdose Ø 68 x T 62 mm",
+    "article_no": "6760679",
+    "url": "https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.03,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-30",
+        "source": "Auftragsbestätigung 55506202512300103192, Pos. 8, je Stk",
+        "document": "document:2025-12-30-hornbach-55506202512300103192-scheibenklar-frostschutz-ganzjah"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6760679_1.jpg"
+  ]
+}

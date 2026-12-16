@@ -1,0 +1,32 @@
+{
+  "id": "besenheide-heidekraut-floraself-calluna-vulgaris-7758716",
+  "name": "Besenheide, Heidekraut FloraSelf Calluna vulgaris 'Beauty Lady Trio'...",
+  "category": "Baustoffe",
+  "description": "Besenheide, Heidekraut FloraSelf Calluna vulgaris 'Beauty Lady Trio' Ø 12 cm Topf",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Besenheide, Heidekraut FloraSelf Calluna vulgaris 'Beauty Lady Trio'...",
+    "article_no": "7758716",
+    "url": "https://www.hornbach.de/p/besenheide-heidekraut-floraself-calluna-vulgaris-beauty-lady-trio-o-12-cm-topf/7758716/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 17, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7758716_1.jpg"
+  ]
+}

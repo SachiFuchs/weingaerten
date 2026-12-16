@@ -1,0 +1,32 @@
+{
+  "id": "duschvorhang-msv-textil-120-x-200-cm-weiss-10593616",
+  "name": "Duschvorhang MSV Textil 120 x 200 cm weiß",
+  "category": "Baustoffe",
+  "description": "Duschvorhang MSV Textil 120 x 200 cm weiß",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Duschvorhang MSV Textil 120 x 200 cm weiß",
+    "article_no": "10593616",
+    "url": "https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 8.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-03-23",
+        "source": "Auftragsbestätigung 55506202403230235923, Pos. 2, je Stk",
+        "document": "document:2024-03-23-hornbach-55506202403230235923-moltofill-spachtelpulver-innen-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10593616_1.jpg"
+  ]
+}

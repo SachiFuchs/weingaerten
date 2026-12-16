@@ -1,0 +1,78 @@
+{
+  "id": "hohlwanddose-68-mm-x-35-mm-orange-ip30",
+  "name": "Hohlwanddose Ø 68 mm x 35 mm Orange IP30",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "weight": {
+      "value": 0.027,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/1612670",
+      "raw": "Gewicht: 27 g"
+    },
+    "height": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1612670",
+      "raw": "Höhe: 6,8 cm"
+    },
+    "width": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1612670",
+      "raw": "Breite: 6,8 cm"
+    },
+    "depth": {
+      "value": 0.035,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/1612670",
+      "raw": "Tiefe: 3,5 cm"
+    }
+  },
+  "photos": [
+    "4007873915017_1.webp"
+  ],
+  "imported_from": [
+    "ean-4007873915017_hohlwanddose-68-mm-x-35-mm-orange-ip30"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Hohlwanddose Ø 68 mm x 35 mm Orange IP30",
+    "article_no": "1612670",
+    "ean": "4007873915017",
+    "url": "https://www.obi.de/p/1612670",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "27 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "6,8 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "6,8 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "3,5 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 0.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-25",
+        "source": "Kassenbon 2024-05-25, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  }
+}

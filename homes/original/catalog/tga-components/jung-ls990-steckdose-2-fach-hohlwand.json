@@ -1,0 +1,151 @@
+{
+  "id": "jung-ls990-steckdose-2-fach-hohlwand",
+  "name": "Jung LS990 Steckdose 2-fach Alpinweiß (Kaiser 9252-22 Hohlwand)",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "hollow_wall",
+    "box_function": "device",
+    "size": "152 × 81 × 49 mm"
+  },
+  "assembly": {
+    "main": "tga-component:kaiser-9252-22-geraete-verbindungsdose-o-range-econ-2-fach",
+    "parts": [
+      {
+        "ref": "material:jung-abdeckrahmen-2-fach-ls990-alpinweiss",
+        "count": 1
+      },
+      {
+        "ref": "tga-component:jung-ls-1520-ww-steckdose-alpinweiss-ls9",
+        "count": 2
+      }
+    ],
+    "max_connections": 2
+  },
+  "note": "TGA-Baugruppe 2-fach Steckdose: Kaiser 9252-22 Geräte-Verbindungsdose O-range ECON 2-fach Hohlwand + Jung Abdeckrahmen 2-fach LS990 Alpinweiß + 2× Jung LS 1520 WW Steckdose; 2 Anschlüsse für NYM-J 3-adrig (1,5/2,5 mm², mind. 1 belegt) + 2× Haushaltssteckdose (Schuko) DIN VDE 0620-1",
+  "connection": {
+    "line": "power",
+    "mounting": "hollow_wall",
+    "box_function": "device",
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Steckdosen",
+    "shape": "box",
+    "size": [
+      0.152,
+      0.081,
+      0.049
+    ],
+    "layout": {
+      "points": {
+        "left": 1,
+        "right": 1,
+        "front": 2
+      },
+      "max_connections": 2,
+      "symbol": "socket"
+    },
+    "ports": [
+      {
+        "id": "front1",
+        "pos": [
+          -0.0355,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Haushaltssteckdose 1 (Schuko): DIN VDE 0620-1"
+      },
+      {
+        "id": "front2",
+        "pos": [
+          0.0355,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Haushaltssteckdose 2 (Schuko): DIN VDE 0620-1"
+      },
+      {
+        "id": "left",
+        "pos": [
+          -0.0695,
+          0.0,
+          -0.0245
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "label": "NYM-J 3×1,5 / 2,5 mm²"
+      },
+      {
+        "id": "right",
+        "pos": [
+          0.0695,
+          0.0,
+          -0.0245
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "label": "NYM-J 3×1,5 / 2,5 mm²"
+      }
+    ]
+  },
+  "photos": [
+    "obi-5841507_1.jpg"
+  ]
+}

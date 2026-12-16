@@ -237,6 +237,14 @@ function loadBearingMatch(it){
  return true;
 }
 
+// Check whether a material matches the current TGA filter.
+function tgaMatch(it){
+ const v=state.tga.value;
+ if(v==='yes')return !!it.hasTga;
+ if(v==='no')return !it.hasTga;
+ return true;
+}
+
 // Check whether a material matches the current suitability filter (exact selection or typed search).
 function suitMatch(it){
  const v=state.suit.value();
@@ -250,7 +258,7 @@ function suitMatch(it){
 function catOptions(){
  const counts=new Map();let total=0,none=0;
  Object.values(state.info).forEach(it=>{
-  if(!supMatch(it)||!existingMatch(it)||!loadBearingMatch(it)||!suitMatch(it))return;
+  if(!supMatch(it)||!existingMatch(it)||!loadBearingMatch(it)||!tgaMatch(it)||!suitMatch(it))return;
   total++;
   if(!it.cat)none++;
   else counts.set(it.cat,(counts.get(it.cat)||0)+1);
@@ -267,7 +275,7 @@ function catOptions(){
 function supOptions(){
  const counts=new Map();let total=0,none=0;
  Object.values(state.info).forEach(it=>{
-  if(!catMatch(it)||!existingMatch(it)||!loadBearingMatch(it)||!suitMatch(it))return;
+  if(!catMatch(it)||!existingMatch(it)||!loadBearingMatch(it)||!tgaMatch(it)||!suitMatch(it))return;
   total++;
   if(!it.sups.length)none++;
   else it.sups.forEach(s=>counts.set(s,(counts.get(s)||0)+1));
@@ -286,7 +294,7 @@ function supOptions(){
 function suitOptions(){
  const counts=new Map();let total=0,none=0;
  Object.values(state.info).forEach(it=>{
-  if(!catMatch(it)||!supMatch(it)||!existingMatch(it)||!loadBearingMatch(it))return;
+  if(!catMatch(it)||!supMatch(it)||!existingMatch(it)||!loadBearingMatch(it)||!tgaMatch(it))return;
   total++;
   if(!it.suits.length)none++;
   else it.suits.forEach(s=>counts.set(s,(counts.get(s)||0)+1));
@@ -307,9 +315,10 @@ function filters(tool,apply){
  Object.keys(D.elements).forEach(r=>{
   if(!r.startsWith('material:'))return;
   const e=el(r);
-  info[r]={cat:e.category||'',sups:suppliersOf(r,e),existing:!!e.existing,loadBearing:!!e.load_bearing,suits:suitabilityOf(e)};
+  const hasTga=((D.usage||{})[r]||[]).some(u=>u.startsWith('tga-component:'));
+  info[r]={cat:e.category||'',sups:suppliersOf(r,e),existing:!!e.existing,loadBearing:!!e.load_bearing,hasTga,suits:suitabilityOf(e)};
  });
- state={info,cat:null,sup:null,suit:null,existing:null,loadBearing:null};
+ state={info,cat:null,sup:null,suit:null,existing:null,loadBearing:null,tga:null};
  state.cat=comboBox({id:'matfilter-category',placeholder:'Alle Kategorien',title:'Kategorie filtern',
   allLabel:'Alle Kategorien',getOptions:catOptions,onChange:apply});
  state.sup=comboBox({id:'matfilter-supplier',placeholder:'Alle Lieferanten',title:'Lieferant filtern',
@@ -326,14 +335,19 @@ function filters(tool,apply){
  lbSel.title='Tragfähigkeit filtern';
  lbSel.onchange=apply;
  state.loadBearing=lbSel;
- tool.appendChild(h('div',{id:'matfilter',class:'katfilters'},state.cat.wrap,state.sup.wrap,state.suit.wrap,exSel,lbSel));
+ const tgaSel=sel([['','TGA: Alle'],['yes','Nur TGA'],['no','Ohne TGA']],'');
+ tgaSel.id='matfilter-tga';
+ tgaSel.title='TGA-Verknüpfung filtern';
+ tgaSel.onchange=apply;
+ state.tga=tgaSel;
+ tool.appendChild(h('div',{id:'matfilter',class:'katfilters'},state.cat.wrap,state.sup.wrap,state.suit.wrap,exSel,lbSel,tgaSel));
 }
 
-// Return true if the given list row passes the active material category, supplier, suitability, Bestand, and Tragend filters.
+// Return true if the given list row passes the active material category, supplier, suitability, Bestand, Tragend, and TGA filters.
 function pass(row){
  if(!state)return true;
  const it=state.info[row.dataset.ref];
- return !it||(catMatch(it)&&supMatch(it)&&existingMatch(it)&&loadBearingMatch(it)&&suitMatch(it));
+ return !it||(catMatch(it)&&supMatch(it)&&existingMatch(it)&&loadBearingMatch(it)&&tgaMatch(it)&&suitMatch(it));
 }
 
 return {filters,pass,suppliersOf,suitabilityOf}})();

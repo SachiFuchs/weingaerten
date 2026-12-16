@@ -1,0 +1,19 @@
+{
+  "id": "el-eg-bad-dose-wb-oben",
+  "component": "tga-component:verteilerdose-up-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-west",
+    "face": "left"
+  },
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "UP-Verteilerdose Bad EG Südwand oben (3 × 3-fach WAGO)",
+  "u": 3.85,
+  "z": 1.9,
+  "depth": 0.0,
+  "connections": {
+    "left2": "el-eg-bad-rohr-wb-oben.b"
+  }
+}

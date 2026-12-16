@@ -1,0 +1,32 @@
+{
+  "id": "blumentopf-noeline-keramik-13-5-cm-h-12-6-cm-rot-12536725",
+  "name": "Blumentopf Noeline Keramik Ø 13,5 cm H 12,6 cm rot",
+  "category": "Baustoffe",
+  "description": "Blumentopf Noeline Keramik Ø 13,5 cm H 12,6 cm rot",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Blumentopf Noeline Keramik Ø 13,5 cm H 12,6 cm rot",
+    "article_no": "12536725",
+    "url": "https://www.hornbach.de/p/blumentopf-noeline-keramik-o-13-5-cm-h-12-6-cm-rot/12536725/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 13, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "12536725_1.jpg"
+  ]
+}

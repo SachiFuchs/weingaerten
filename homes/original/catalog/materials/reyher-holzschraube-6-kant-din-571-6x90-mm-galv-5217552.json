@@ -1,0 +1,32 @@
+{
+  "id": "reyher-holzschraube-6-kant-din-571-6x90-mm-galv-5217552",
+  "name": "Reyher Holzschraube 6-Kant DIN 571 6x90 mm galv.verzinkt, 50 Stück",
+  "category": "Baustoffe",
+  "description": "Reyher Holzschraube 6-Kant DIN 571 6x90 mm galv.verzinkt, 50 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Reyher Holzschraube 6-Kant DIN 571 6x90 mm galv.verzinkt, 50 Stück",
+    "article_no": "5217552",
+    "url": "https://www.hornbach.de/p/reyher-holzschraube-6-kant-din-571-6x90-mm-galv-verzinkt-50-stueck/5217552/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 9.47,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-17",
+        "source": "Auftragsbestätigung 55505822608170241147, Pos. 5, je Stk",
+        "document": "document:2026-08-17-hornbach-55505822608170241147-swissporboard-winkelelement-1300"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5217552_1.jpg"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "kugel-schlauchhahn-3-4-mattchrom",
+  "name": "Kugel-Schlauchhahn 3/4\" mattchrom mit Griffhebel",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#8C9298",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Kugel-Schlauchhahn 3/4\" mattchrom",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 13.26,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

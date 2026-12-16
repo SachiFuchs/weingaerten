@@ -37,7 +37,7 @@
   "vat_amount": -11.98,
   "total_gross": -75.01,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-02-22 Rechnungskorrektur-R3320751-1-02-21-2024_1151am.pdf",
   "imported_from": "imported_documents/2024-02-21-fensterversand-R3320751-1-gutschrift-reklamation.json",
   "source_sha256": "8f643dc4c51bc8bb348d063d2ff00b16d275e26582d937216bce62b7e73204ca",
   "original_filename": "2024-02-22 Rechnungskorrektur-R3320751-1-02-21-2024_1151am.pdf",

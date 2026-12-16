@@ -30,7 +30,7 @@
   "vat_amount": 518.7,
   "total_gross": 3248.7,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-05-04-Rechnung-Ramo - Klaerwerk.pdf",
   "imported_from": "imported_documents/2023-05-04-ramo-2023-19-erdbau-klaeranlage.json",
   "source_sha256": "93aaabadeeb584f059f90481b2fd6a6cb86b352b7d10e13c6875f51789a6a824",
   "original_filename": "2023-05-04-Rechnung-Ramo - Klaerwerk.pdf"

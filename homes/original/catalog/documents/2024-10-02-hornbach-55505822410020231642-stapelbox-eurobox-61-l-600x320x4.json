@@ -1,0 +1,52 @@
+{
+  "id": "2024-10-02-hornbach-55505822410020231642-stapelbox-eurobox-61-l-600x320x4",
+  "name": "HORNBACH 55505822410020231642 – Stapelbox Eurobox 61 l 600x320x400 mm grau",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2024-10-02",
+  "number": "55505822410020231642",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822410020231642 vom 2024-10-02 (Gesamtbetrag 285.65 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Stapelbox Eurobox 61 l 600x320x400 mm grau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.45,
+      "total_price": 12.45,
+      "ref": "material:stapelbox-eurobox-61-l-600x320x400-mm-grau-7703103"
+    },
+    {
+      "position": "2",
+      "description": "BONDEX Holzlasur farblos 750 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 13.35,
+      "total_price": 13.35,
+      "ref": "material:bondex-holzlasur-farblos-750-ml-3497083"
+    },
+    {
+      "position": "3",
+      "description": "Auftragszahlung",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 259.85,
+      "total_price": 259.85,
+      "ref": "material:auftragszahlung-artikel"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 240.04,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 240.04,
+  "vat_rate": 19.0,
+  "vat_amount": 45.61,
+  "total_gross": 285.65,
+  "currency": "EUR",
+  "pdf": null
+}

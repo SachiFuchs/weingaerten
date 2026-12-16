@@ -1,0 +1,48 @@
+{
+  "id": "telefonkabel-jy-st-y-2-x-2-x-0-6-grau-10-m",
+  "name": "Telefonkabel JY(ST)Y 2 x 2 x 0,6 Grau 10 m",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "properties": {
+    "weight": {
+      "value": 0.37,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7625379",
+      "raw": "Gewicht: 370 g"
+    }
+  },
+  "photos": [
+    "4008297714767_1.webp"
+  ],
+  "imported_from": [
+    "ean-4008297714767_telefonkabel-jy-st-y-2-x-2-x-0-6-grau-10-m"
+  ],
+  "product": {
+    "manufacturer": "company:rev-ritter",
+    "model": "Telefonkabel JY(ST)Y 2 x 2 x 0,6 Grau 10 m",
+    "article_no": "7625379",
+    "ean": "4008297714767",
+    "url": "https://www.obi.de/p/7625379",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "370 g"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 6.19,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2023-08-12",
+        "source": "Kassenbon 2023-08-12, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  }
+}

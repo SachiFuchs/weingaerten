@@ -9,19 +9,6 @@
     "mounting": "free"
   },
   "note": "Vererdungsbecken mit Trennwand, Beschickung, Drainage, Edelstahltauchpumpe",
-  "product": {
-    "offers": [
-      {
-        "supplier": "company:eco-water-solution",
-        "price": 862.5,
-        "currency": "EUR",
-        "price_basis": "net",
-        "date": "2023-05-15",
-        "source": "Rechnung 30024A01, Pos. 3, je Stk",
-        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp"
-      }
-    ]
-  },
   "placement": {
     "hosts": [
       "floor"
@@ -166,5 +153,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:biotopp-vererdung-4-6-ew"
 }

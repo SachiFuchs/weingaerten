@@ -102,5 +102,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:waste-stub"
 }

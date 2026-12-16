@@ -1,0 +1,29 @@
+{
+  "id": "roxolid-butyl-tape-butyldichtband-dichtungsband-10457831",
+  "name": "ROXOLID Butyl Tape Butyldichtband Dichtungsband selbstverschweißend b...",
+  "category": "Baustoffe",
+  "description": "ROXOLID Butyl Tape Butyldichtband Dichtungsband selbstverschweißend braun 38 mm x 5 m",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "ROXOLID Butyl Tape Butyldichtband Dichtungsband selbstverschweißend b...",
+    "article_no": "10457831",
+    "url": "https://www.hornbach.de/p/roxolid-duct-tape-gaffa-tape-gewebeband-schwarz-50-mm-x-10-m/6517029/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 6.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-02-16",
+        "source": "Auftragsbestätigung 55505822402160013009, Pos. 6, je Stk",
+        "document": "document:2024-02-16-hornbach-55505822402160013009-gebol-arbeitshandschuhe-nitril-g"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

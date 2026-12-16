@@ -1,0 +1,43 @@
+{
+  "id": "2024-11-09-hornbach-55505822411090224847-protektor-anputzleiste-hart-pvc",
+  "name": "HORNBACH 55505822411090224847 – PROTEKTOR Anputzleiste Hart-PVC inkl. Schutzlipp",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2024-11-09",
+  "number": "55505822411090224847",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822411090224847 vom 2024-11-09 (Gesamtbetrag 34.85 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "PROTEKTOR Anputzleiste Hart-PVC inkl. Schutzlippe und Gewebe für Putzstärke 9 mm 2600 mm x 26 mm x 103 mm",
+      "quantity": 3.0,
+      "unit": "Stk",
+      "unit_price": 5.25,
+      "total_price": 15.75,
+      "ref": "material:protektor-anputzleiste-hart-pvc-inkl-schutzlippe-6348552"
+    },
+    {
+      "position": "2",
+      "description": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwerk für innen und aussen 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.55,
+      "total_price": 19.1,
+      "ref": "material:baumit-kalkzementputz-leicht-unter-und-oberputz-7196552"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 29.29,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 29.29,
+  "vat_rate": 19.0,
+  "vat_amount": 5.56,
+  "total_gross": 34.85,
+  "currency": "EUR",
+  "pdf": null
+}

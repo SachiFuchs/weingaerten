@@ -1,0 +1,32 @@
+{
+  "id": "jung-a-1520-steckdose-ww-alpinweiss-as500-5628534",
+  "name": "Jung A 1520 Steckdose WW alpinweiß AS500",
+  "category": "Baustoffe",
+  "description": "Jung A 1520 Steckdose WW alpinweiß AS500",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Jung A 1520 Steckdose WW alpinweiß AS500",
+    "article_no": "5628534",
+    "url": "https://www.hornbach.de/p/jung-a-1520-steckdose-ww-alpinweiss-as500/5628534/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.96,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 8, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5628534_1.jpg"
+  ]
+}

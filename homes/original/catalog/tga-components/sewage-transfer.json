@@ -107,5 +107,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:sewage-transfer"
 }

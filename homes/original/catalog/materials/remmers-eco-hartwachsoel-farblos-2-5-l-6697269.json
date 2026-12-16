@@ -1,0 +1,32 @@
+{
+  "id": "remmers-eco-hartwachsoel-farblos-2-5-l-6697269",
+  "name": "Remmers eco Hartwachsöl farblos 2,5 l",
+  "category": "Baustoffe",
+  "description": "Remmers eco Hartwachsöl farblos 2,5 l",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Remmers eco Hartwachsöl farblos 2,5 l",
+    "article_no": "6697269",
+    "url": "https://www.hornbach.de/p/formstyle-duschkabinenabzieher-23-cm-weiss/10014368/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 73.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-09-07",
+        "source": "Auftragsbestätigung 55506202409070048171, Pos. 3, je Stk",
+        "document": "document:2024-09-07-hornbach-55506202409070048171-form-style-duschkabinenabzieher"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6697269_1.jpg"
+  ]
+}

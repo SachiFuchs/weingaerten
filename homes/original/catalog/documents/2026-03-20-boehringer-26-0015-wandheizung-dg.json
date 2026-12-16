@@ -147,7 +147,7 @@
   "vat_amount": 774.06,
   "total_gross": 4848.06,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-03-20 Angebot_26-0015 Wandheizung DG.pdf",
   "imported_from": "imported_documents/2026-03-20-boehringer-26-0015-wandheizung-dg.json",
   "source_sha256": "132f4522d39c4d5262fad60390f445b1904133e8c40b1ccaf45369c26315d318",
   "original_filename": "2026-03-20 Angebot_26-0015 Wandheizung DG.pdf"

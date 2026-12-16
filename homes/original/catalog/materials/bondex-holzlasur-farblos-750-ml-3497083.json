@@ -1,0 +1,32 @@
+{
+  "id": "bondex-holzlasur-farblos-750-ml-3497083",
+  "name": "BONDEX Holzlasur farblos 750 ml",
+  "category": "Baustoffe",
+  "description": "BONDEX Holzlasur farblos 750 ml",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "BONDEX Holzlasur farblos 750 ml",
+    "article_no": "3497083",
+    "url": "https://www.hornbach.de/p/stapelbox-eurobox-61-l-600x320x400-mm-grau/7703103/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 13.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-10-02",
+        "source": "Auftragsbestätigung 55505822410020231642, Pos. 2, je Stk",
+        "document": "document:2024-10-02-hornbach-55505822410020231642-stapelbox-eurobox-61-l-600x320x4"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3497083_1.jpg"
+  ]
+}

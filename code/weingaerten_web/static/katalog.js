@@ -45,14 +45,20 @@ const bestPrice=e=>{const o=offersOf(e);return o.length?o.reduce((a,b)=>b.price<
 const companies=role=>Object.keys(D.elements).filter(r=>r.startsWith('company:')&&(el(r).roles||[]).includes(role)).sort((a,b)=>(el(a).name||a).localeCompare(el(b).name||b));
 const link=r=>{const t=r.split(':')[0],pg={company:'firmen',component:'bauteile',assembly:'aufbauten',material:'materialien',document:'dokumente'}[t];return h('a',{href:'/katalog/'+pg+'#'+encodeURIComponent(r),text:el(r).name||r})};
 
-function summary(ref,e){const s=h('div',{class:'katrow','data-ref':ref,
-  'data-search':PAGE==='document'?KatDocs.search(e):((e.name||'')+' '+(e.id||'')+' '+(e.category||'')+' '+(e.class||'')+' '+(e.geometry||'')+(PAGE==='material'?' '+KatMat.suitabilityOf(e).join(' '):'')).toLowerCase()});
+function tgaRefsOf(ref){return ((D.usage||{})[ref]||[]).filter(u=>u.startsWith('tga-component:'))}
+function tgaLabel(u){const info=(D.tga_names||{})[u];return info&&info.name?info.name+(info.assembly?' (Baugruppe)':''):u.split(':')[1]}
+
+function summary(ref,e){const tgaRefs=PAGE==='material'?tgaRefsOf(ref):[];
+ const s=h('div',{class:'katrow','data-ref':ref,
+  'data-search':PAGE==='document'?KatDocs.search(e):((e.name||'')+' '+(e.id||'')+' '+(e.category||'')+' '+(e.class||'')+' '+(e.geometry||'')+(PAGE==='material'?' '+KatMat.suitabilityOf(e).join(' ')+(tgaRefs.length?' tga':''):'')).toLowerCase()});
  if(PAGE==='document')KatDocs.row(ref,e,s);
  else if(PAGE==='assembly'){const b=bar(e.layers||[],14);b.style.cssText+=';width:120px;flex:none;margin:0';s.append(b,h('b',{text:e.name||e.id}),
   h('span',{text:CAT[e.category]||e.category||''}),h('span',{text:cmf((e.layers||[]).reduce((a,l)=>a+(+l.thickness||0),0))}))}
  else if(PAGE==='material'){const sw=swatch((e.appearance||{}).color||'#ccc'),tu=matTexUrl(e);
   if(tu){sw.style.backgroundImage='url("'+tu+'")';sw.style.backgroundSize='cover'}
-  s.append(sw,h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),e.existing?h('span',{class:'pill',text:'Bestand'}):'',
+  s.append(sw,h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),
+   tgaRefs.length?h('span',{class:'pill',style:'background:#E3F2FD;color:#1565C0',title:'TGA: '+tgaRefs.map(tgaLabel).join(', '),text:'TGA'}):'',
+   e.existing?h('span',{class:'pill',text:'Bestand'}):'',
    e.load_bearing?h('span',{class:'pill',text:'Tragend'}):'',
    h('span',{text:'λ '+(e.conductivity==null?'–':num(e.conductivity))}),
    bestPrice(e)?h('span',{text:'ab '+eur(bestPrice(e).price,bestPrice(e).currency)}):'');}
@@ -120,8 +126,8 @@ function productForm(e,hint){
   const ok=!pr.offers.some(q=>q.price!=null&&!(typeof q.price==='number'&&q.price>=0));if(!ok)om.textContent='Preis muss ≥ 0 sein (oder leer)';
   x.offers=pr.offers.map(q=>{const y={supplier:q.supplier};if(q.price!=null){y.price=q.price;y.currency=q.currency||'EUR'}['price_basis','date','source','document'].forEach(k=>{if(q[k])y[k]=q[k]});return y});o.product=x;return ok}}}
 
-function tgaRow(ref){const t=(D.usage[ref]||[]).filter(u=>u.startsWith('tga-component:'));if(!t.length)return null;
- return ['TGA-Bauteil',h('span',{},...t.flatMap((u,i)=>[i?', ':'',h('a',{href:'/katalog/tga#'+encodeURIComponent(u),text:u.split(':')[1]})]),
+function tgaRow(ref){const t=tgaRefsOf(ref);if(!t.length)return null;
+ return ['TGA-Verknüpfung',h('span',{},...t.flatMap((u,i)=>[i?', ':'',h('a',{href:'/katalog/tga#'+encodeURIComponent(u),text:tgaLabel(u)})]),
   h('span',{class:'note',text:' – Produkt und Angebote gelten auch dort'}))]}
 function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
  if(PAGE==='document'){KatDocs.view(body,ref,e);btnBox.textContent='';btnBox.style.display='none';return}

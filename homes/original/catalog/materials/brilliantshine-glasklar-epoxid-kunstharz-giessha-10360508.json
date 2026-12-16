@@ -1,0 +1,32 @@
+{
+  "id": "brilliantshine-glasklar-epoxid-kunstharz-giessha-10360508",
+  "name": "BrilliantShine GlasKlar Epoxid Kunstharz Gießharz 1,5 l",
+  "category": "Baustoffe",
+  "description": "BrilliantShine GlasKlar Epoxid Kunstharz Gießharz 1,5 l",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "BrilliantShine GlasKlar Epoxid Kunstharz Gießharz 1,5 l",
+    "article_no": "10360508",
+    "url": "https://www.hornbach.de/p/brilliantshine-glasklar-epoxid-kunstharz-giessharz-1-5-l/10360508/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 59.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-05",
+        "source": "Auftragsbestätigung 55505822601050240724, Pos. 3, je Stk",
+        "document": "document:2026-01-05-hornbach-55505822601050240724-cargo-point-umzugskarton-hornbac"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10360508_1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "swg-universalschraube-senkkopf-tx-6x140-mm-galv-6531121",
+  "name": "SWG Universalschraube Senkkopf TX 6x140 mm galv. verzinkt 100 Stück",
+  "category": "Baustoffe",
+  "description": "SWG Universalschraube Senkkopf TX 6x140 mm galv. verzinkt 100 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "SWG Universalschraube Senkkopf TX 6x140 mm galv. verzinkt 100 Stück",
+    "article_no": "6531121",
+    "url": "https://www.hornbach.de/p/swg-universalschraube-senkkopf-tx-6x140-mm-galv-verzinkt-100-stueck/6531121/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 28.01,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-29",
+        "source": "Auftragsbestätigung 55505822605290240074, Pos. 1, je Stk",
+        "document": "document:2026-05-29-hornbach-55505822605290240074-swg-universalschraube-senkkopf-t"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6531121_1.jpg"
+  ]
+}

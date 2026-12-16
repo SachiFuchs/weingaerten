@@ -1,0 +1,153 @@
+{
+  "id": "miele-w3164-edition-111-waschmaschine",
+  "name": "Miele Waschmaschine W 3164 Edition 111",
+  "description": "Frontlader-Waschautomat (W 3164 WSS Edition 111), freistehend oder unterbaufähig, max. 7 kg Beladung, max. 1.400 U/min, EEK A+ (199 kWh/Jahr), 10.780 l/Jahr Wasserverbrauch, ca. 77 dB(A). Anschlüsse: Elektro (230 V), Frischwasser-Zulauf und Abwasser-Ablauf.",
+  "class": "tga-class:terminal",
+  "din276": "412",
+  "system_type": "Sanitär",
+  "params": {
+    "terminal_type": "sanitary",
+    "mounting": "free",
+    "width": 0.595,
+    "depth": 0.592
+  },
+  "note": "Höhe für install.size mit Standardmaß 0,85 m geschätzt (Angabe nur B × T: ca. 59,5 × 59,2 cm)",
+  "catalog_material": "material:miele-w3164-edition-111-waschmaschine",
+  "properties": {
+    "width": {
+      "value": 0.595,
+      "unit": "m",
+      "source": "manual:Nutzerangabe Miele W 3164 Edition 111",
+      "raw": "Breite: ca. 59,5 cm"
+    },
+    "depth": {
+      "value": 0.592,
+      "unit": "m",
+      "source": "manual:Nutzerangabe Miele W 3164 Edition 111",
+      "raw": "Tiefe: ca. 59,2 cm"
+    },
+    "nominal_voltage": {
+      "value": 230,
+      "unit": "V",
+      "source": "estimate:Standard Haushalts-Waschmaschine 230 V Schuko",
+      "raw": "230 V"
+    }
+  },
+  "connection": {
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ],
+    "note": "Anschlüsse: Elektro (230 V Schuko), Frischwasser-Zulauf (3/4\"), Abwasser-Ablauf"
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "water_supply",
+    "group": "Haushaltsgeräte",
+    "shape": "box",
+    "size": [
+      0.595,
+      0.85,
+      0.592
+    ],
+    "ports": [
+      {
+        "id": "power",
+        "pos": [
+          -0.2,
+          0.15,
+          -0.296
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "label": "Elektro (230 V Schuko)"
+      },
+      {
+        "id": "zulauf",
+        "pos": [
+          0.0,
+          0.15,
+          -0.296
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "thread",
+        "dn": 20,
+        "gender": "socket",
+        "flow": "in",
+        "label": "Zulauf Kaltwasser"
+      },
+      {
+        "id": "ablauf",
+        "pos": [
+          0.2,
+          0.15,
+          -0.296
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out",
+        "label": "Ablauf Abwasser"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.595,
+          "h": 0.85,
+          "stroke": "#37474F",
+          "fill": "#F5F5F5"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": -0.05,
+          "r": 0.19,
+          "stroke": "#263238",
+          "fill": "#E0E0E0"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.3,
+          "text": "WM Miele",
+          "size": 0.06,
+          "stroke": "#263238"
+        }
+      ]
+    }
+  },
+  "photos": [
+    "W3164_1.jpg"
+  ]
+}

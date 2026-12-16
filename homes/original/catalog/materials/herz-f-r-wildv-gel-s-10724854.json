@@ -1,0 +1,29 @@
+{
+  "id": "herz-f-r-wildv-gel-s-10724854",
+  "name": "Herz f?r Wildv?gel S",
+  "category": "Baustoffe",
+  "description": "Herz f?r Wildv?gel S",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Herz f?r Wildv?gel S",
+    "article_no": "10724854",
+    "url": "https://www.hornbach.de/p/roxolid-butyl-tape-butyldichtband-dichtungsband-selbstverschweissend-braun-38-mm-x-5-m/10457831/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 19.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-02-16",
+        "source": "Auftragsbestätigung 55505822402160013009, Pos. 8, je Stk",
+        "document": "document:2024-02-16-hornbach-55505822402160013009-gebol-arbeitshandschuhe-nitril-g"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

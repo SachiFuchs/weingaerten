@@ -1,0 +1,53 @@
+{
+  "id": "el-eg-bad-kabel-kg",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "storey": "basement",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "Zuleitung Bad EG (NYM-J 3×2,5 mm²) vom Sicherungskasten (nym303) unter der Kellerdecke zur Keller-Nordwand oben",
+  "position": [
+    6.0775,
+    5.21,
+    -0.58
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.249
+    ],
+    [
+      0.0,
+      -2.7,
+      0.249
+    ],
+    [
+      -1.5975,
+      -2.7,
+      0.249
+    ],
+    [
+      -1.5975,
+      -2.829,
+      0.249
+    ]
+  ],
+  "connections": {
+    "a": "el-sicherungskasten-kg.nym303",
+    "b": "el-eg-bad-rohr-durchbruch.a"
+  }
+}

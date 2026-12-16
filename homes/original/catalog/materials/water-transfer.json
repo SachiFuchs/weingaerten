@@ -1,0 +1,8 @@
+{
+  "id": "water-transfer",
+  "name": "Übergabe Trinkwasser (offenes Ende)",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#4CAF7A"
+  }
+}

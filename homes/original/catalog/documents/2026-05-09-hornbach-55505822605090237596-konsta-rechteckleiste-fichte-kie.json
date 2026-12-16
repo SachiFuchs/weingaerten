@@ -1,0 +1,79 @@
+{
+  "id": "2026-05-09-hornbach-55505822605090237596-konsta-rechteckleiste-fichte-kie",
+  "name": "HORNBACH 55505822605090237596 – Konsta Rechteckleiste Fichte/Kiefer roh 900 x 30",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-05-09",
+  "number": "55505822605090237596",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822605090237596 vom 2026-05-09 (Gesamtbetrag 65.76 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Konsta Rechteckleiste Fichte/Kiefer roh 900 x 30 x 20 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 3.4,
+      "total_price": 6.8,
+      "ref": "material:konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-5490989"
+    },
+    {
+      "position": "2",
+      "description": "Schnecken-Schutzring FloraSelf H 11,5 cm, Ø unten 14,5 cm, Ø oben 20 cm, 6 Stk",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 15.99,
+      "total_price": 15.99,
+      "ref": "material:schnecken-schutzring-floraself-h-11-5-cm-unten-1-6425361"
+    },
+    {
+      "position": "3",
+      "description": "Citronella Kerze Ø 15 cm Brenndauer 13 h",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.99,
+      "total_price": 5.99,
+      "ref": "material:citronella-kerze-15-cm-brenndauer-13-h-10632782"
+    },
+    {
+      "position": "4",
+      "description": "Zuschnittsrest Platt",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.0,
+      "total_price": 10.0,
+      "ref": "material:zuschnittsrest-platt-7773632"
+    },
+    {
+      "position": "5",
+      "description": "Zuschnittsrest Platt",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.0,
+      "total_price": 5.0,
+      "ref": "material:zuschnittsrest-platt-7773629"
+    },
+    {
+      "position": "6",
+      "description": "Kübelpflanzenerde & Zitruspflanzenerde FloraSelf Select 40 L",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 10.99,
+      "total_price": 21.98,
+      "ref": "material:kuebelpflanzenerde-zitruspflanzenerde-floraself-12178512"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 55.26,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 55.26,
+  "vat_rate": 19.0,
+  "vat_amount": 10.5,
+  "total_gross": 65.76,
+  "currency": "EUR",
+  "pdf": null
+}

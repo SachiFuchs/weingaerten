@@ -1,0 +1,32 @@
+{
+  "id": "ovalleuchte-ip44-pvc-korb-grau-830842",
+  "name": "Ovalleuchte IP44 PVC-Korb grau",
+  "category": "Baustoffe",
+  "description": "Ovalleuchte IP44 PVC-Korb grau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Ovalleuchte IP44 PVC-Korb grau",
+    "article_no": "830842",
+    "url": "https://www.hornbach.de/p/ovalleuchte-ip44-pvc-korb-grau/830842/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Auftragsbestätigung 55505822512230249322, Pos. 11, je Stk",
+        "document": "document:2025-12-23-hornbach-55505822512230249322-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "830842_1.jpg"
+  ]
+}

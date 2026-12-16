@@ -1,0 +1,11 @@
+{
+  "id": "kabelverschraubung-m20",
+  "name": "Kabelverschraubung M20",
+  "class": "tga-class:install-part",
+  "din276": "444",
+  "system_type": "Elektro",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:kabelverschraubung-m20"
+}

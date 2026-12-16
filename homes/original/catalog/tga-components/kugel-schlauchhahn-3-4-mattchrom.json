@@ -1,0 +1,11 @@
+{
+  "id": "kugel-schlauchhahn-3-4-mattchrom",
+  "name": "Kugel-Schlauchhahn 3/4\" mattchrom mit Griffhebel",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "valve"
+  },
+  "catalog_material": "material:kugel-schlauchhahn-3-4-mattchrom"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "geberit-mepla-metallverbundrohr-32x3",
+  "name": "Geberit Mepla Metallverbundrohr 32 x 3,0 mm",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "pipe"
+  },
+  "catalog_material": "material:geberit-mepla-metallverbundrohr-32x3"
+}

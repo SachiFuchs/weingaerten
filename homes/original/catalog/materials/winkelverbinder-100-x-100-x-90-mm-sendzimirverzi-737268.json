@@ -1,0 +1,28 @@
+{
+  "id": "winkelverbinder-100-x-100-x-90-mm-sendzimirverzi-737268",
+  "name": "Winkelverbinder 100 x 100 x 90 mm, sendzimirverzinkt",
+  "category": "Baustoffe",
+  "description": "Winkelverbinder 100 x 100 x 90 mm, sendzimirverzinkt",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Winkelverbinder 100 x 100 x 90 mm, sendzimirverzinkt",
+    "article_no": "737268",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-15",
+        "source": "Auftragsbestätigung 55505822606150225328, Pos. 8, je Stk",
+        "document": "document:2026-06-15-hornbach-55505822606150225328-kinetixx-arbeitshandschuhe-x-wor"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

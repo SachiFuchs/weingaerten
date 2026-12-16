@@ -1,0 +1,19 @@
+{
+  "id": "ceiling-lining-kg1",
+  "name": "Kellerdecke Anstrich weiß (OBI Silikat Innenweiss matt 5 l)",
+  "ifc": { "entity": "IfcCovering", "predefined_type": "CEILING" },
+  "category": "slab",
+  "din276": "354",
+  "description": "Anstrich der Kellerdecke (Betondecke / Bodenplatte Unterseite) mit OBI Silikat Innenweiss matt 5 l.",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:obi-silikat-innenweiss-matt-5-l",
+      "thickness": 0.001
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

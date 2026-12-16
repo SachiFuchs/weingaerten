@@ -1,0 +1,32 @@
+{
+  "id": "flachpinselset-5-teilig-blau-10065210",
+  "name": "Flachpinselset 5-teilig blau",
+  "category": "Baustoffe",
+  "description": "Flachpinselset 5-teilig blau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Flachpinselset 5-teilig blau",
+    "article_no": "10065210",
+    "url": "https://www.hornbach.de/p/gebol-arbeitshandschuhe-nano-flex-grau-gr-9/8236404/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-03-08",
+        "source": "Auftragsbestätigung 55506202503080234356, Pos. 4, je Stk",
+        "document": "document:2025-03-08-hornbach-55506202503080234356-bastlerzwinge-50-200-mm"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10065210_1.jpg"
+  ]
+}

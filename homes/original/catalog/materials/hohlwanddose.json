@@ -1,0 +1,26 @@
+{
+  "id": "hohlwanddose",
+  "name": "Hohlwanddose",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "imported_from": [
+    "obi-6575203_hohlwanddose"
+  ],
+  "product": {
+    "model": "Hohlwanddose",
+    "article_no": "6575203",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 1.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-22",
+        "source": "Kassenbon 2026-09-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
+      }
+    ]
+  }
+}

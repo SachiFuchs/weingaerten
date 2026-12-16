@@ -1,0 +1,32 @@
+{
+  "id": "bandschleifer-worx-950w-76mm-x-533mm-wx661-1-ink-5580541",
+  "name": "Bandschleifer WORX 950W 76mm x 533mm WX661.1, inkl. Zubehör",
+  "category": "Baustoffe",
+  "description": "Bandschleifer WORX 950W 76mm x 533mm WX661.1, inkl. Zubehör",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bandschleifer WORX 950W 76mm x 533mm WX661.1, inkl. Zubehör",
+    "article_no": "5580541",
+    "url": "https://www.hornbach.de/p/bandschleifer-worx-950w-76mm-x-533mm-wx661-1-inkl-zubehoer/5580541/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 99.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-26",
+        "source": "Auftragsbestätigung 55505822605260011442, Pos. 4, je Stk",
+        "document": "document:2026-05-26-hornbach-55505822605260011442-holzpfahl-gespitzt-gefast-7-x-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5580541_1.jpg"
+  ]
+}

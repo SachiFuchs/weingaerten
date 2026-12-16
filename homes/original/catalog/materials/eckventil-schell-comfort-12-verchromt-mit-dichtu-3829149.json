@@ -1,0 +1,32 @@
+{
+  "id": "eckventil-schell-comfort-12-verchromt-mit-dichtu-3829149",
+  "name": "Eckventil SCHELL Comfort ½\" verchromt mit Dichtung",
+  "category": "Baustoffe",
+  "description": "Eckventil SCHELL Comfort ½\" verchromt mit Dichtung",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Eckventil SCHELL Comfort ½\" verchromt mit Dichtung",
+    "article_no": "3829149",
+    "url": "https://www.hornbach.de/p/eckventil-schell-comfort-12-verchromt-mit-dichtung/3829149/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-04-25",
+        "source": "Auftragsbestätigung 55505822604250254840, Pos. 3, je Stk",
+        "document": "document:2026-04-25-hornbach-55505822604250254840-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3829149_1.jpg"
+  ]
+}

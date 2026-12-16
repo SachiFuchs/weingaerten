@@ -1,0 +1,22 @@
+{
+  "id": "geberit-mepla-metallverbundrohr-32x3",
+  "name": "Geberit Mepla Metallverbundrohr 32 x 3,0 mm",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#1F1F1F",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Mepla Metallverbundrohr 32 x 3.00mm",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 13.9,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:geberit"
+  }
+}

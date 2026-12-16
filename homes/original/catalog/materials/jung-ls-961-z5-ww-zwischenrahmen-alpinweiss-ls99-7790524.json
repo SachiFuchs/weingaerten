@@ -1,0 +1,32 @@
+{
+  "id": "jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls99-7790524",
+  "name": "Jung LS 961 Z5 WW Zwischenrahmen alpinweiß LS990 LS-Design",
+  "category": "Baustoffe",
+  "description": "Jung LS 961 Z5 WW Zwischenrahmen alpinweiß LS990 LS-Design",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Jung LS 961 Z5 WW Zwischenrahmen alpinweiß LS990 LS-Design",
+    "article_no": "7790524",
+    "url": "https://www.hornbach.de/p/jung-ls-961-z5-ww-zwischenrahmen-alpinweiss-ls990-ls-design/7790524/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.05,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-05",
+        "source": "Auftragsbestätigung 55505822601050240724, Pos. 6, je Stk",
+        "document": "document:2026-01-05-hornbach-55505822601050240724-cargo-point-umzugskarton-hornbac"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7790524_1.jpg"
+  ]
+}

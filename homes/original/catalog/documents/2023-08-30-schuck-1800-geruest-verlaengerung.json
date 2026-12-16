@@ -29,7 +29,7 @@
   "vat_amount": 179.55,
   "total_gross": 1124.55,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-08-30 Dachdecker Schuck - Nachzahlung Dach Suri1 RE-Nr_ 1800.PDF",
   "imported_from": "imported_documents/2023-08-30-schuck-1800-geruest-verlaengerung.json",
   "source_sha256": "862b1f93dd3f9cd3ee1cd04dfd1432ef96e5325bdaa5ae93333667a6a9360065",
   "original_filename": "2023-08-30 Dachdecker Schuck - Nachzahlung Dach Suri1 RE-Nr_ 1800.PDF",

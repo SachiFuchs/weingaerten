@@ -78,22 +78,6 @@
     }
   },
   "note": "Maße/Kennwerte aus Datenblatt Klima-Dämmplatte (20.02.2026), Rohrführung & Anschlüsse aus Verlegeskizze DG (08.05.2026_B_); Anschlüsse 5 cm vom Eck, 1,8 cm im Pressfenster eingerückt (4 mm Klebelehm-Fuge mit 11,6-mm-Presskupplung); Rechnung 13202600675 Pos. 3",
-  "product": {
-    "manufacturer": "company:naturbo",
-    "model": "Klima-Dämmplatte Typ D (625×1050×70 mm)",
-    "article_no": "1002-73",
-    "offers": [
-      {
-        "supplier": "company:naturbo",
-        "price": 78.62,
-        "currency": "EUR",
-        "price_basis": "net",
-        "date": "2026-06-16",
-        "source": "Rechnung 13202600675, Pos. 3, je Platte",
-        "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
-      }
-    ]
-  },
   "placement": {
     "hosts": [
       "wall"
@@ -739,5 +723,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:naturbo-klima-platte-d"
 }

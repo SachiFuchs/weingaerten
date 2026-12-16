@@ -40,43 +40,6 @@
       "raw": "Tiefe: 2,5 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Abzweigdose Aufputz 55 mm x 60 mm Weiß IP30",
-    "article_no": "1612829",
-    "ean": "4008297184188",
-    "url": "https://www.obi.de/p/1612829",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "30 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "5,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "6,0 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "2,5 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.39,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-03-23",
-        "source": "Kassenbon 2023-03-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 10×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -198,5 +161,6 @@
   },
   "photos": [
     "4008297184188_1.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigdose-aufputz-55-mm-x-60-mm-weiss-ip30"
 }

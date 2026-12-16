@@ -1,0 +1,11 @@
+{
+  "id": "geberit-mepla-winkel-32-90-pvdf",
+  "name": "Geberit Mepla Winkel 32 mm 90° PVDF",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:geberit-mepla-winkel-32-90-pvdf"
+}

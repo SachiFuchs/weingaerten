@@ -63,7 +63,7 @@
   "vat_amount": 342.7,
   "total_gross": 2146.36,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-01-15 Metzger - Parket - Angebot_2048550_3DSJQN.pdf",
   "imported_from": "imported_documents/2026-01-23-metzger-2048550-angebot-landhausdiele.json",
   "source_sha256": "e2474444cd6f7d3165c120b0836873822c5a8e5fc55fafac24abed21ea377bc4",
   "original_filename": "2026-01-15 Metzger - Parket - Angebot_2048550_3DSJQN.pdf"

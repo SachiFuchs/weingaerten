@@ -1,0 +1,52 @@
+{
+  "id": "2026-10-02-hornbach-55505822610020233997-avital-therm-duschar",
+  "name": "HORNBACH 55505822610020233997 – Avital Therm Duschar",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-10-02",
+  "number": "55505822610020233997",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822610020233997 vom 2026-10-02 (Gesamtbetrag 170.40 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Avital Therm Duschar",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 116.1,
+      "total_price": 116.1,
+      "ref": "material:avital-therm-duschar-10119234"
+    },
+    {
+      "position": "2",
+      "description": "Ovalleuchte mit Kunststoffkorb 1-flammig weiß",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.35,
+      "total_price": 4.35,
+      "ref": "material:ovalleuchte-mit-kunststoffkorb-1-flammig-weiss-830808"
+    },
+    {
+      "position": "3",
+      "description": "AVITAL Brausegarnitur NERA graphit matt Brausestangenlänge 800 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 49.95,
+      "total_price": 49.95,
+      "ref": "material:avital-brausegarnitur-nera-graphit-matt-brausest-12038036"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 143.19,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 143.19,
+  "vat_rate": 19.0,
+  "vat_amount": 27.21,
+  "total_gross": 170.4,
+  "currency": "EUR",
+  "pdf": null
+}

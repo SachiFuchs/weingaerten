@@ -1,0 +1,32 @@
+{
+  "id": "schneeball-floraself-viburnum-plicatum-kilimandj-6345065",
+  "name": "Schneeball FloraSelf Viburnum plicatum 'Kilimandjaro Sunrise' H 60-80...",
+  "category": "Baustoffe",
+  "description": "Schneeball FloraSelf Viburnum plicatum 'Kilimandjaro Sunrise' H 60-80 cm Co 3 L",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Schneeball FloraSelf Viburnum plicatum 'Kilimandjaro Sunrise' H 60-80...",
+    "article_no": "6345065",
+    "url": "https://www.hornbach.de/p/vliesfilterbeutel-kaercher-kfi-357-4er-pack/10532131/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 19.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-12",
+        "source": "Auftragsbestätigung 55505822504120245058, Pos. 3, je Stk",
+        "document": "document:2025-04-12-hornbach-55505822504120245058-vliesfilterbeutel-kaercher-kfi-3"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6345065_1.jpg"
+  ]
+}

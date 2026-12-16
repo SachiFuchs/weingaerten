@@ -1,0 +1,89 @@
+{
+  "id": "kaiser-9263-22-hohlwanddose-luftdicht-68-mm",
+  "name": "Kaiser Hohlwanddose 9263-22 Luftdicht Ø 68 mm Orange-Schwarz",
+  "category": "Elektro/Elektronik",
+  "description": "Kaiser Hohlwanddose 9263-22 O-range ECON 63, luft- und winddicht mit elastischer Dichtungsmembran, Ø 68 mm, Tiefe 49 mm, Plattenstärke 7–40 mm, 1 Stück",
+  "conductivity": null,
+  "values_source": "aus Online-Shop (OBI); Kennwerte offen",
+  "product": {
+    "manufacturer": "company:kaiser",
+    "model": "Kaiser Hohlwanddose 9263-22 Luftdicht Ø 68 mm Orange-Schwarz",
+    "article_no": "6575203",
+    "ean": "4017280086101",
+    "url": "https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 1.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-14",
+        "source": "obi.de Online-Preis 2026-12-14, 1 Stück inkl. 19 % MwSt."
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "obi-6575203_1.jpg"
+  ],
+  "properties": {
+    "mounting": {
+      "value": "Hohlwand",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Montageart: Hohlwand"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchträume",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Einsatzbereich: Innen- und Feuchträume"
+    },
+    "colour": {
+      "value": "Orange-Schwarz",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Farbe: Orange / Orange-Schwarz"
+    },
+    "diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Durchmesser: 68 mm"
+    },
+    "depth": {
+      "value": 0.049,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Tiefe: 49 mm"
+    },
+    "suitable_for": {
+      "value": "Plattenstärke 7 mm - 40 mm",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Plattenstärken: 7 mm - 40 mm"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "ean_codes": {
+      "value": "4017280086101",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "EAN: 4017280086101"
+    }
+  }
+}

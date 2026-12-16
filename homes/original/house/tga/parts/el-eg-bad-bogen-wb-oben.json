@@ -1,0 +1,31 @@
+{
+  "id": "el-eg-bad-bogen-wb-oben",
+  "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "Steckbogen M20 zur oberen UP-Verteilerdose Südwand",
+  "position": [
+    4.64,
+    2.05,
+    1.9
+  ],
+  "axes": {
+    "x": [
+      0,
+      0,
+      1
+    ],
+    "y": [
+      1,
+      0,
+      0
+    ]
+  },
+  "connections": {
+    "a": "el-eg-bad-rohr-wb-hoch.b",
+    "b": "el-eg-bad-rohr-wb-oben.a"
+  }
+}

@@ -29,7 +29,7 @@
   "vat_amount": 13.83,
   "total_gross": 86.63,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-04-28-Eisele-Rechnung Schornsteinfeger.pdf",
   "imported_from": "imported_documents/2025-04-28-eisele-R25-00939-abgaswegepruefung.json",
   "source_sha256": "581fe5d3e6966fac10566204b1279f08382ef7b889098258f9bb8244f4e05681",
   "original_filename": "2025-04-28-Eisele-Rechnung Schornsteinfeger.pdf"

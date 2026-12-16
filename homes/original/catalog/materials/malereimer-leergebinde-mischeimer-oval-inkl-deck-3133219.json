@@ -1,0 +1,32 @@
+{
+  "id": "malereimer-leergebinde-mischeimer-oval-inkl-deck-3133219",
+  "name": "Malereimer Leergebinde Mischeimer Oval inkl. Deckel 5 l",
+  "category": "Baustoffe",
+  "description": "Malereimer Leergebinde Mischeimer Oval inkl. Deckel 5 l",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Malereimer Leergebinde Mischeimer Oval inkl. Deckel 5 l",
+    "article_no": "3133219",
+    "url": "https://www.hornbach.de/p/malereimer-leergebinde-mischeimer-oval-inkl-deckel-5-l/3133219/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-28",
+        "source": "Auftragsbestätigung 55505822602280220778, Pos. 1, je Stk",
+        "document": "document:2026-02-28-hornbach-55505822602280220778-malereimer-leergebinde-mischeime"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3133219_1.jpg"
+  ]
+}

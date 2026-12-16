@@ -1,0 +1,11 @@
+{
+  "id": "geberit-mepla-uebergang-32x1-ag-rotguss",
+  "name": "Geberit Mepla Übergang 32 mm x 1\" AG Rotguss",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:geberit-mepla-uebergang-32x1-ag-rotguss"
+}

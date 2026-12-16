@@ -30,8 +30,9 @@ class UsageFinder:
         if isinstance(self._model["house"], dict):
             holders.append(("house", self._model["house"]))
         for storey_ref, storey in self._model["storeys"].items():
-            holders += [("%s.%s" % (storey_ref, wall.get("id")), wall) for wall in storey.get("walls") or []
-                        if isinstance(wall, dict)]
+            for group in ("walls", "ceilings", "floors", "structure"):
+                holders += [("%s.%s" % (storey_ref, item.get("id")), item) for item in storey.get(group) or []
+                            if isinstance(item, dict)]
         for user, value in holders:
             for ref in self.references_in(value):
                 if ref != user:

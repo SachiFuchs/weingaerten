@@ -1,0 +1,33 @@
+{
+  "id": "el-eg-bad-rohr-west-oben-0",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "M20-Hohlrohr waagerecht in Westwand oben in Abzweigdose über Badtür",
+  "position": [
+    4.417,
+    1.688,
+    2.4255
+  ],
+  "axes": {
+    "x": [
+      0,
+      -1,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "length": 0.0925,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "connections": {
+    "a": "el-eg-bad-bogen-tuer-oben.b",
+    "b": "el-eg-bad-dose-tuer-oben.right2"
+  }
+}

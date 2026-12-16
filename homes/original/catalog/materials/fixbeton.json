@@ -1,0 +1,21 @@
+{
+  "id": "fixbeton",
+  "name": "Fixbeton",
+  "category": "Beton",
+  "appearance": {
+    "color": "#A8A39A",
+    "roughness": 0.95,
+    "hatch": "concrete"
+  },
+  "product": {
+    "model": "Fixbeton",
+    "offers": [
+      {
+        "supplier": "company:eco-water-solution",
+        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp",
+        "price": 9.21,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

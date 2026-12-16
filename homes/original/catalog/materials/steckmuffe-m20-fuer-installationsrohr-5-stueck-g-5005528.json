@@ -1,0 +1,32 @@
+{
+  "id": "steckmuffe-m20-fuer-installationsrohr-5-stueck-g-5005528",
+  "name": "Steckmuffe M20 für Installationsrohr 5 Stück grau",
+  "category": "Baustoffe",
+  "description": "Steckmuffe M20 für Installationsrohr 5 Stück grau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Steckmuffe M20 für Installationsrohr 5 Stück grau",
+    "article_no": "5005528",
+    "url": "https://www.hornbach.de/p/steckmuffe-m20-fuer-installationsrohr-5-stueck-grau/5005528/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Auftragsbestätigung 55505822512230249322, Pos. 9, je Stk",
+        "document": "document:2025-12-23-hornbach-55505822512230249322-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5005528_1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "schraub-grundregal-schulte-verzinkt-200x100x35-c-8613486",
+  "name": "Schraub-Grundregal Schulte verzinkt 200x100x35 cm 4 Böden geteilte Wi...",
+  "category": "Baustoffe",
+  "description": "Schraub-Grundregal Schulte verzinkt 200x100x35 cm 4 Böden geteilte Winkelprofile Tragkraft 340 kg",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Schraub-Grundregal Schulte verzinkt 200x100x35 cm 4 Böden geteilte Wi...",
+    "article_no": "8613486",
+    "url": "https://www.hornbach.de/p/schraub-grundregal-schulte-verzinkt-200x100x35-cm-4-boeden-geteilte-winkelprofile-tragkraft-340-kg/8613486/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 44.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-08-15",
+        "source": "Auftragsbestätigung 55505822408150246058, Pos. 1, je Stk",
+        "document": "document:2024-08-15-hornbach-55505822408150246058-schraub-grundregal-schulte-verzi"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8613486_1.jpg"
+  ]
+}

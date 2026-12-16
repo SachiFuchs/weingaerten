@@ -39,7 +39,7 @@
   "vat_amount": 51.78,
   "total_gross": 324.28,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-05-04-Rechnung-Hofele.pdf",
   "imported_from": "imported_documents/2023-05-04-hofele-23431-grubenentleerung-schlamm.json",
   "source_sha256": "453b3bbe755c202a40594c295761fd784b49b2caf8be2a2db673e1dbc68c0854",
   "original_filename": "2023-05-04-Rechnung-Hofele.pdf"

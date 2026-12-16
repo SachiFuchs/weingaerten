@@ -6,7 +6,7 @@
     "wall": "w-east",
     "face": "inside"
   },
-  "u": 2.03,
+  "u": 1.985,
   "z": 0.2,
   "depth": 0.05,
   "rot": {
@@ -19,6 +19,6 @@
   "connections": {
     "a": "tw-eg-cold-2.b",
     "b": "tw-eg-cold-3.a",
-    "c": "tw-wb-cold-h.a"
+    "c": "tw-wb-cold-h1.a"
   }
 }

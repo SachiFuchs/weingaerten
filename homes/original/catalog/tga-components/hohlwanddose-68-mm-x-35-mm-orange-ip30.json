@@ -40,43 +40,6 @@
       "raw": "Tiefe: 3,5 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Hohlwanddose Ø 68 mm x 35 mm Orange IP30",
-    "article_no": "1612670",
-    "ean": "4007873915017",
-    "url": "https://www.obi.de/p/1612670",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "27 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "6,8 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "6,8 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,5 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 0.75,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-05-25",
-        "source": "Kassenbon 2024-05-25, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "hollow_wall",
@@ -198,5 +161,6 @@
   },
   "photos": [
     "4007873915017_1.webp"
-  ]
+  ],
+  "catalog_material": "material:hohlwanddose-68-mm-x-35-mm-orange-ip30"
 }

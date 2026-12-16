@@ -352,7 +352,7 @@
   "vat_amount": 6782.58,
   "total_gross": 42480.38,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-07-17-Endrechnung-Dach Schuck.pdf",
   "imported_from": "imported_documents/2023-07-17-schuck-1783-schlussrechnung-dach.json",
   "source_sha256": "fe790288270ecdc2fc15088c31da3fe37a9321b77e612bf4916c0854d677e64a",
   "original_filename": "2023-07-17-Endrechnung-Dach Schuck.pdf",

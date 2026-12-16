@@ -1,0 +1,79 @@
+{
+  "id": "2025-07-19-hornbach-55505822507190253043-citronella-kerze-15-cm-brenndaue",
+  "name": "HORNBACH 55505822507190253043 – Citronella Kerze Ø 15 cm Brenndauer 13 h",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-07-19",
+  "number": "55505822507190253043",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822507190253043 vom 2025-07-19 (Gesamtbetrag 156.71 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Citronella Kerze Ø 15 cm Brenndauer 13 h",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.99,
+      "total_price": 5.99,
+      "ref": "material:citronella-kerze-15-cm-brenndauer-13-h-10632782"
+    },
+    {
+      "position": "2",
+      "description": "Sprühlack Maston Hammer Metallschutz braun 400 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 1.0,
+      "ref": "material:spruehlack-maston-hammer-metallschutz-braun-400-6005752"
+    },
+    {
+      "position": "3",
+      "description": "Sprühlack Maston Hammer Metallschutz glatt grün 400 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 1.0,
+      "ref": "material:spruehlack-maston-hammer-metallschutz-glatt-grue-6005742"
+    },
+    {
+      "position": "4",
+      "description": "ACHILLEA MILL DEEP R",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 7.99,
+      "total_price": 3.99,
+      "ref": "material:achillea-mill-deep-r-10508123"
+    },
+    {
+      "position": "5",
+      "description": "Gartenerde Universal 50 L",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 4.89,
+      "total_price": 9.78,
+      "ref": "material:gartenerde-universal-50-l-8705831"
+    },
+    {
+      "position": "6",
+      "description": "Akku-Heckenschere WORX 40V (2 x 20V) 60cm WG284E.9, ohne Akku und Ladegerät",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 134.95,
+      "total_price": 134.95,
+      "ref": "material:akku-heckenschere-worx-40v-2-x-20v-60cm-wg284e-9-6583439"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 131.69,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 131.69,
+  "vat_rate": 19.0,
+  "vat_amount": 25.02,
+  "total_gross": 156.71,
+  "currency": "EUR",
+  "pdf": null
+}

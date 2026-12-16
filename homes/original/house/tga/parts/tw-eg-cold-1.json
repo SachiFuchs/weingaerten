@@ -6,14 +6,14 @@
     "wall": "w-1",
     "face": "inside"
   },
-  "u": 2.689,
+  "u": 2.824,
   "z": 0.2,
   "depth": 0.05,
   "rot": {
     "plane": 180.0,
     "tilt": 180.0
   },
-  "length": 0.958,
+  "length": 1.093,
   "system": "water-supply-eg",
   "medium": "cold_water",
   "estimated": true,

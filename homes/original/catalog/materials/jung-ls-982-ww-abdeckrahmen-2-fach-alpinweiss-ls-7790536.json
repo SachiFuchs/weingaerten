@@ -1,0 +1,50 @@
+{
+  "id": "jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls-7790536",
+  "name": "Jung LS 982 WW Abdeckrahmen 2-fach alpinweiß LS990",
+  "category": "Baustoffe",
+  "description": "Jung LS 982 WW Abdeckrahmen 2-fach alpinweiß LS990",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Jung LS 982 WW Abdeckrahmen 2-fach alpinweiß LS990",
+    "article_no": "7790536",
+    "url": "https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-17",
+        "source": "Auftragsbestätigung 55505822608170241147, Pos. 7, je Stk",
+        "document": "document:2026-08-17-hornbach-55505822608170241147-swissporboard-winkelelement-1300"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-05",
+        "source": "Auftragsbestätigung 55505822601050240724, Pos. 7, je Stk",
+        "document": "document:2026-01-05-hornbach-55505822601050240724-cargo-point-umzugskarton-hornbac"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Auftragsbestätigung 55505822512230249322, Pos. 5, je Stk",
+        "document": "document:2025-12-23-hornbach-55505822512230249322-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7790536_1.jpg"
+  ]
+}

@@ -68,7 +68,10 @@ hb = pg["/handbuch"]; chk(all(x in hb for x in ['id="tdtree"', "Erste Schritte",
 _, _, d = get("/techdoku?node=fachliches-modell"); chk(all(x in d for x in ["Referenzkette", "Öffnungen", "Regeln", "IFC-Zuordnung"]), "fachliches modell")
 td = pg["/techdoku"]; chk(all(x in td for x in ['id="tdtree"', 'id="tdmain"', "Einführung", "Dokumentationsdateien", "Sicherheit",
                                               "AAA Security-Checks", "Schnittstellen", "Entwicklungsrichtlinien"]), "techdoku")
-for node, keys in (("code-core", ("<svg", "ModelComputer")), ("code-web-klassen-rendering-pagelayout", ("render", "page_layout.py")),
+for node, keys in (("code-core", ("<svg", "ModelComputer", "no of files", "no of classes", "no of lines", "code-core-klassen-editing", "total")),
+                   ("code-web", ("<svg", "CodePages", "no of files", "no of classes", "no of lines", "code-web-klassen-doc", "total")),
+                   ("code-mengen", ("Part", "Module", "no of files", "no of classes", "no of lines", "core", "web", "scripts", "code-core-klassen-editing", "code-web-klassen-doc", "code-scripte", "total")),
+                   ("code-web-klassen-rendering-pagelayout", ("render", "page_layout.py")),
                    ("code-web-web-parts-katalog-layout-js", ("KatLayout",)), ("code-scripte", ("check_web.py",)),
                    ("../x", ('class="on"',)), ("%3Cscript%3E", ('class="on"',))):
     s, ct, t = get("/techdoku?node=" + node); chk(s == 200 and all(k in t for k in keys) and "<script>alert" not in t, "techdoku " + node)

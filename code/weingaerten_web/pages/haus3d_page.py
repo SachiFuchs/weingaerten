@@ -77,10 +77,10 @@ GUIDE_ROWS = (("Rechte Maustaste ziehen", "bewegen: vor / zurück (Maus vor / zu
               ("Ecke unten rechts ziehen", "Höhe der Ansicht ändern"))
 GUIDE = ('<details class="box3d" id="guide3d" open><summary>Bedienung 3D-Ansicht</summary><table>%s</table></details>'
          % "".join('<tr><td><b>%s</b></td><td>%s</td></tr>' % row for row in GUIDE_ROWS))
-# technical systems of the box "Technik": (checkbox id, label, storey / house / installation trade key)
-TECHNIK = (("heizung3d", "Heizung", "heating"), ("wandheizung3d", "Wandheizung", "wall_heating"),
-           ("abwasser3d", "Abwasser", "waste_water"),
-           ("zuwasser3d", "Zuwasser", "water_supply"), ("elektrik3d", "Elektrik", "electrical"))
+# technical systems of the box "Technik": (checkbox id, label, tuple of storey / house / installation trade keys)
+TECHNIK = (("heizung3d", "Heizung", ("heating", "wall_heating")),
+           ("abwasser3d", "Abwasser", ("waste_water",)),
+           ("zuwasser3d", "Zuwasser", ("water_supply",)), ("elektrik3d", "Elektrik", ("electrical",)))
 
 
 class Haus3dPage:
@@ -152,42 +152,20 @@ class Haus3dPage:
     @staticmethod
     def _storey_fieldset(house: Dict[str, Any]) -> str:
         return ('<fieldset class="opt3d"><legend>Stockwerke</legend>%s'
-                '<label><input type="checkbox" id="decke3d"> Decke</label>%s%s%s%s</fieldset>'
+                '<label><input type="checkbox" id="decke3d"> Decke</label>%s%s</fieldset>'
                 % (Haus3dPage._storey_boxes(house), Haus3dPage._roof_structure_box(house),
-                   Haus3dPage._roof_covering_box(house), Haus3dPage._lining_box(house),
-                   Haus3dPage._optional_box(any(r.get("coverings") for s in house.get("storeys") or [] for r in s["rooms"]),
-                                            "belag3d", "Beläge")))
-
-    @staticmethod
-    def _optional_box(present: bool, box_id: str, label: str) -> str:
-        # active only when the house has such elements
-        if present:
-            return '<label><input type="checkbox" id="%s" checked> %s</label>' % (box_id, label)
-        return '<label title="noch nicht vorhanden"><input type="checkbox" disabled> %s</label>' % label
-
-    @staticmethod
-    def _lining_box(house: Dict[str, Any]) -> str:
-        # active only when a storey has interior linings
-        if any(s.get("linings") for s in house.get("storeys") or []):
-            return '<label><input type="checkbox" id="daemmung3d" checked> Innendämmung</label>'
-        return '<label title="noch nicht vorhanden"><input type="checkbox" disabled> Innendämmung</label>'
-
-    @staticmethod
-    def _part_trade(part: Dict[str, Any]) -> Any:
-        trade = part.get("trade")
-        if trade == "heating" and (part.get("shape") == "panel" or part.get("system_type") == "Wandheizung"):
-            return "wall_heating"
-        return trade
+                   Haus3dPage._roof_covering_box(house)))
 
     @staticmethod
     def _technik_fieldset(house: Dict[str, Any]) -> str:
         # one checkbox per technical system, active when a storey, house block or installed part of that trade exists
         storeys = house.get("storeys") or []
         parts = (house.get("installation") or {}).get("parts") or []
-        part_trades = {Haus3dPage._part_trade(p) for p in parts if p.get("trade")}
+        part_trades = {p.get("trade") for p in parts if p.get("trade")}
         boxes = []
-        for box_id, label, key in TECHNIK:
-            if any(s.get(key) for s in storeys) or Haus3dPage._present(house.get(key)) or key in part_trades:
+        for box_id, label, keys in TECHNIK:
+            if any(any(s.get(key) for s in storeys) or Haus3dPage._present(house.get(key)) or key in part_trades
+                   for key in keys):
                 boxes.append('<label><input type="checkbox" id="%s" checked> %s</label>' % (box_id, label))
             else:
                 boxes.append('<label title="noch nicht vorhanden"><input type="checkbox" disabled> %s</label>' % label)

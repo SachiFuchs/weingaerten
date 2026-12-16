@@ -1,0 +1,11 @@
+{
+  "id": "conel-clic-hammerkopfbefestiger-m8x35",
+  "name": "CONEL CLIC Hammerkopfbefestiger M 8/35 verzinkt für Profil 38/40",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "mount"
+  },
+  "catalog_material": "material:conel-clic-hammerkopfbefestiger-m8x35"
+}

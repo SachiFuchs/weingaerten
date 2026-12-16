@@ -21,39 +21,6 @@
       "raw": "Gewicht: 10,8 kg"
     }
   },
-  "product": {
-    "manufacturer": "company:emskabel",
-    "model": "Emskabel Erdkabel NYY-J 3 x 2,5 mm² 50 m",
-    "article_no": "8042137",
-    "ean": "4010480050682",
-    "url": "https://www.obi.de/p/8042137",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "10,8 kg"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 73.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-05-03",
-        "source": "Kassenbon 2023-05-03, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 71.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-09-22",
-        "source": "Kassenbon 2026-09-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power"
   },
@@ -76,5 +43,6 @@
   },
   "photos": [
     "4010480050682_1.webp"
-  ]
+  ],
+  "catalog_material": "material:emskabel-erdkabel-nyy-j-3-x-2-5-mm2-50-m"
 }

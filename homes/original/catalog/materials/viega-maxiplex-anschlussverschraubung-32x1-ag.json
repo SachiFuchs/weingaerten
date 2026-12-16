@@ -1,0 +1,22 @@
+{
+  "id": "viega-maxiplex-anschlussverschraubung-32x1-ag",
+  "name": "Viega Maxiplex Anschlussverschraubung 32 mm x 1\" AG Rotguss",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#8B5A2B",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Maxiplex Anschlussverschraubung 32mm x 1\" AG",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 47.4,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:viega"
+  }
+}

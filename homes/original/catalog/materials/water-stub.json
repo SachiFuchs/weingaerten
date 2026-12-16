@@ -1,0 +1,8 @@
+{
+  "id": "water-stub",
+  "name": "Anschluss Trinkwasser verschlossen",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#4CAF7A"
+  }
+}

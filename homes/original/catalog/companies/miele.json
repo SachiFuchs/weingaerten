@@ -1,0 +1,9 @@
+{
+  "id": "miele",
+  "name": "Miele",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller von Haushaltsgeräten (Miele & Cie. KG)",
+  "web": "https://www.miele.de/"
+}

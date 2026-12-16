@@ -1,0 +1,32 @@
+{
+  "id": "cargo-point-umzugskarton-hornbach-650-x-370-x-35-7027792",
+  "name": "Cargo Point Umzugskarton HORNBACH 650 x 370 x 350 mm Pappe 84 l bis 3...",
+  "category": "Baustoffe",
+  "description": "Cargo Point Umzugskarton HORNBACH 650 x 370 x 350 mm Pappe 84 l bis 30 kg",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Cargo Point Umzugskarton HORNBACH 650 x 370 x 350 mm Pappe 84 l bis 3...",
+    "article_no": "7027792",
+    "url": "https://www.hornbach.de/p/cargo-point-umzugskarton-hornbach-650-x-370-x-350-mm-pappe-84-l-bis-30-kg/7027792/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-05",
+        "source": "Auftragsbestätigung 55505822601050240724, Pos. 1, je Stk",
+        "document": "document:2026-01-05-hornbach-55505822601050240724-cargo-point-umzugskarton-hornbac"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7027792_1.jpg"
+  ]
+}

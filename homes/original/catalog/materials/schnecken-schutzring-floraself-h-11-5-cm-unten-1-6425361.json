@@ -1,0 +1,32 @@
+{
+  "id": "schnecken-schutzring-floraself-h-11-5-cm-unten-1-6425361",
+  "name": "Schnecken-Schutzring FloraSelf H 11,5 cm, Ø unten 14,5 cm, Ø oben 20...",
+  "category": "Baustoffe",
+  "description": "Schnecken-Schutzring FloraSelf H 11,5 cm, Ø unten 14,5 cm, Ø oben 20 cm, 6 Stk",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Schnecken-Schutzring FloraSelf H 11,5 cm, Ø unten 14,5 cm, Ø oben 20...",
+    "article_no": "6425361",
+    "url": "https://www.hornbach.de/p/schnecken-schutzring-floraself-h-11-5-cm-o-unten-14-5-cm-o-oben-20-cm-6-stk/6425361/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 15.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-09",
+        "source": "Auftragsbestätigung 55505822605090237596, Pos. 2, je Stk",
+        "document": "document:2026-05-09-hornbach-55505822605090237596-konsta-rechteckleiste-fichte-kie"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6425361_1.jpg"
+  ]
+}

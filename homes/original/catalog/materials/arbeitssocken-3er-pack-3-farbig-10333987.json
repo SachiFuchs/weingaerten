@@ -1,0 +1,32 @@
+{
+  "id": "arbeitssocken-3er-pack-3-farbig-10333987",
+  "name": "Arbeitssocken 3er-Pack 3-farbig",
+  "category": "Baustoffe",
+  "description": "Arbeitssocken 3er-Pack 3-farbig",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Arbeitssocken 3er-Pack 3-farbig",
+    "article_no": "10333987",
+    "url": "https://www.hornbach.de/p/arbeitssocken-3er-pack-3-farbig/10333987/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-30",
+        "source": "Auftragsbestätigung 55506202512300103192, Pos. 6, je Stk",
+        "document": "document:2025-12-30-hornbach-55506202512300103192-scheibenklar-frostschutz-ganzjah"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10333987_1.jpg"
+  ]
+}

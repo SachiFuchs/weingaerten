@@ -13,23 +13,6 @@
   "imported_from": [
     "ean-4008297706175_schlauchleitung-h05vv-f-3-g1-0-weiss-25-m"
   ],
-  "product": {
-    "manufacturer": "company:s-c-cableteam-s-r-l",
-    "model": "Schlauchleitung H05VV-F 3 G1,0 Weiß 25 m",
-    "article_no": "7619174",
-    "ean": "4008297706175",
-    "url": "https://www.obi.de/p/7619174",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 18.49,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-04-22",
-        "source": "Kassenbon 2024-04-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power"
   },
@@ -52,5 +35,6 @@
   },
   "photos": [
     "4008297706175_1.webp"
-  ]
+  ],
+  "catalog_material": "material:schlauchleitung-h05vv-f-3-g1-0-weiss-25-m"
 }

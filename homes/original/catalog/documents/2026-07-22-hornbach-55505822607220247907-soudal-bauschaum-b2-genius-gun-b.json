@@ -1,0 +1,52 @@
+{
+  "id": "2026-07-22-hornbach-55505822607220247907-soudal-bauschaum-b2-genius-gun-b",
+  "name": "HORNBACH 55505822607220247907 – Soudal Bauschaum B2 Genius Gun beige 750 ml",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-07-22",
+  "number": "55505822607220247907",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822607220247907 vom 2026-07-22 (Gesamtbetrag 58.42 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Soudal Bauschaum B2 Genius Gun beige 750 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 11.95,
+      "total_price": 11.95,
+      "ref": "material:soudal-bauschaum-b2-genius-gun-beige-750-ml-5125626"
+    },
+    {
+      "position": "2",
+      "description": "PCI Pecitape® Spezial Dichtbandsystem für wasserdichte Eck-und Anschlussfugen Rolle = 50 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 8.26,
+      "total_price": 16.52,
+      "ref": "material:pci-pecitape-spezial-dichtbandsystem-fuer-wasser-10398901"
+    },
+    {
+      "position": "3",
+      "description": "Lugato Duschabdichtung 4 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 29.95,
+      "total_price": 29.95,
+      "ref": "material:lugato-duschabdichtung-4-kg-6738285"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 49.09,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 49.09,
+  "vat_rate": 19.0,
+  "vat_amount": 9.33,
+  "total_gross": 58.42,
+  "currency": "EUR",
+  "pdf": null
+}

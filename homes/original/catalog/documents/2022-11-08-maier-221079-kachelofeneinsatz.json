@@ -72,7 +72,7 @@
   "vat_amount": 100.65,
   "total_gross": 630.41,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2022-11-08-Rechnung Heizung-Maier.pdf",
   "imported_from": "imported_documents/2022-11-08-maier-221079-kachelofeneinsatz.json",
   "source_sha256": "7e5f39c35f06df6130941a7692266f9700630bb0492c7496003b42e7f1a04b8f",
   "original_filename": "2022-11-08-Rechnung Heizung-Maier.pdf"

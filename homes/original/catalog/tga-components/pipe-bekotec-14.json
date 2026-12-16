@@ -14,5 +14,6 @@
   },
   "materials": {
     "pipe": "material:schlueter-bekotec-therm-hr-14x2"
-  }
+  },
+  "catalog_material": "material:pipe-bekotec-14"
 }

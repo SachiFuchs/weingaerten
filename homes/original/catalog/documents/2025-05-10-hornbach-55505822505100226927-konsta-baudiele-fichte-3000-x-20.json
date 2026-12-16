@@ -1,0 +1,43 @@
+{
+  "id": "2025-05-10-hornbach-55505822505100226927-konsta-baudiele-fichte-3000-x-20",
+  "name": "HORNBACH 55505822505100226927 – Konsta Baudiele Fichte 3000 x 200 x 40 mm",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-05-10",
+  "number": "55505822505100226927",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822505100226927 vom 2025-05-10 (Gesamtbetrag 135.42 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Konsta Baudiele Fichte 3000 x 200 x 40 mm",
+      "quantity": 6.0,
+      "unit": "Stk",
+      "unit_price": 16.17,
+      "total_price": 97.02,
+      "ref": "material:konsta-baudiele-fichte-3000-x-200-x-40-mm-1000891"
+    },
+    {
+      "position": "2",
+      "description": "Konsta Kantholz Fichte 2000 x 60 x 60 mm",
+      "quantity": 6.0,
+      "unit": "Stk",
+      "unit_price": 6.4,
+      "total_price": 38.4,
+      "ref": "material:konsta-kantholz-fichte-2000-x-60-x-60-mm-3303922"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 113.8,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 113.8,
+  "vat_rate": 19.0,
+  "vat_amount": 21.62,
+  "total_gross": 135.42,
+  "currency": "EUR",
+  "pdf": null
+}

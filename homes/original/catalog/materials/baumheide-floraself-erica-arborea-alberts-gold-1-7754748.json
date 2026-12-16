@@ -1,0 +1,32 @@
+{
+  "id": "baumheide-floraself-erica-arborea-alberts-gold-1-7754748",
+  "name": "Baumheide FloraSelf Erica arborea ‘Albert’s Gold’ Ø 10/ 11 cm Topf",
+  "category": "Baustoffe",
+  "description": "Baumheide FloraSelf Erica arborea ‘Albert’s Gold’ Ø 10/ 11 cm Topf",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Baumheide FloraSelf Erica arborea ‘Albert’s Gold’ Ø 10/ 11 cm Topf",
+    "article_no": "7754748",
+    "url": "https://www.hornbach.de/p/baumheide-floraself-erica-arborea-alberts-gold-o-10-11-cm-topf/7754748/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 15, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7754748_1.jpg"
+  ]
+}

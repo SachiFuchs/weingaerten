@@ -1,0 +1,41 @@
+{
+  "id": "stapelbox-eurobox-61-l-600x320x400-mm-grau-7703103",
+  "name": "Stapelbox Eurobox 61 l 600x320x400 mm grau",
+  "category": "Baustoffe",
+  "description": "Stapelbox Eurobox 61 l 600x320x400 mm grau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Stapelbox Eurobox 61 l 600x320x400 mm grau",
+    "article_no": "7703103",
+    "url": "https://www.hornbach.de/p/stapelbox-eurobox-61-l-600x320x400-mm-grau/7703103/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 13.7,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-03",
+        "source": "Auftragsbestätigung 55505822609030231268, Pos. 3, je Stk",
+        "document": "document:2026-09-03-hornbach-55505822609030231268-installationsrohr-m20-starr-lich"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 12.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-10-02",
+        "source": "Auftragsbestätigung 55505822410020231642, Pos. 1, je Stk",
+        "document": "document:2024-10-02-hornbach-55505822410020231642-stapelbox-eurobox-61-l-600x320x4"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7703103_1.jpg"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kg-abzweig-dn110",
+  "name": "KG-Abzweig DN 110",
+  "class": "tga-class:install-part",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:kg-abzweig-dn110"
+}

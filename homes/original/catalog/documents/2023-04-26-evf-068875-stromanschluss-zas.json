@@ -41,7 +41,7 @@
   "vat_amount": 429.19,
   "total_gross": 2688.09,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-04-26-Rechnung-EVF Stromanschluss.pdf",
   "imported_from": "imported_documents/2023-04-26-evf-068875-stromanschluss-zas.json",
   "source_sha256": "f1072d615709e7a461772d2c237446d42eb1481c1d69bf9c3deeaa9af60b3274",
   "original_filename": "2023-04-26-Rechnung-EVF Stromanschluss.pdf",

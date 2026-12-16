@@ -1,0 +1,32 @@
+{
+  "id": "ruehrstab-farb-und-lackmixer-set-silber-8-mm-x-4-10296992",
+  "name": "Rührstab Farb- und Lackmixer Set silber 8 mm x 42,5 cm 3-tlg.",
+  "category": "Baustoffe",
+  "description": "Rührstab Farb- und Lackmixer Set silber 8 mm x 42,5 cm 3-tlg.",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Rührstab Farb- und Lackmixer Set silber 8 mm x 42,5 cm 3-tlg.",
+    "article_no": "10296992",
+    "url": "https://www.hornbach.de/p/ruehrstab-farb-und-lackmixer-set-silber-8-mm-x-42-5-cm-3-tlg/10296992/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 7.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-26",
+        "source": "Auftragsbestätigung 55505822602260245998, Pos. 5, je Stk",
+        "document": "document:2026-02-26-hornbach-55505822602260245998-metylan-tapeziereimer-kleisterei"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10296992_1.jpg"
+  ]
+}

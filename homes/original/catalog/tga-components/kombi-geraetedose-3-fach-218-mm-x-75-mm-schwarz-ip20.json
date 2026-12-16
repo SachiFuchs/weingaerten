@@ -8,74 +8,52 @@
     "part_type": "box",
     "mounting": "flush",
     "box_function": "device",
-    "size": "218 × 75 × 47 mm"
+    "size": "218 × 75 × 45 mm"
   },
-  "note": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
-  "imported_from": [
-    "ean-4007873915598_kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20"
-  ],
+  "note": "Unterputz Kombi-Gerätedose 3-fach, 218 × 75 × 45 mm, IP20, für Spreiz- und Schraubenbefestigungen; install-Block geschätzt",
   "properties": {
-    "weight": {
-      "value": 0.052,
-      "unit": "kg",
-      "source": "shop:https://www.obi.de/p/4397014",
-      "raw": "Gewicht: 52 g"
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/4397014/kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20",
+      "raw": "Montageart: Unterputzmontage"
     },
-    "height": {
-      "value": 0.218,
-      "unit": "m",
-      "source": "shop:https://www.obi.de/p/4397014",
-      "raw": "Höhe: 21,8 cm"
+    "protection_rating": {
+      "value": "IP 20",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/4397014/kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20",
+      "raw": "Schutzart: IP20"
+    },
+    "colour": {
+      "value": "Schwarz",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/4397014/kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20",
+      "raw": "Farbe: Schwarz"
     },
     "width": {
+      "value": 0.218,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/4397014/kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20",
+      "raw": "Breite: 218 mm"
+    },
+    "height": {
       "value": 0.075,
       "unit": "m",
-      "source": "shop:https://www.obi.de/p/4397014",
-      "raw": "Breite: 7,5 cm"
+      "source": "shop:https://www.obi.de/p/4397014/kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20",
+      "raw": "Höhe: 75 mm"
     },
     "depth": {
       "value": 0.045,
       "unit": "m",
-      "source": "shop:https://www.obi.de/p/4397014",
-      "raw": "Tiefe: 4,5 cm"
-    }
-  },
-  "product": {
-    "manufacturer": "company:rev-ritter",
-    "model": "Kombi-Gerätedose 3-fach 218 mm x 75 mm Schwarz IP20",
-    "article_no": "4397014",
-    "ean": "4007873915598",
-    "url": "https://www.obi.de/p/4397014",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "52 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "21,8 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "7,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "4,5 cm"
-        }
-      ]
+      "source": "shop:https://www.obi.de/p/4397014/kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20",
+      "raw": "Tiefe: 45 mm"
     },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.19,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-01-03",
-        "source": "Kassenbon 2026-01-03, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
+    "ean_codes": {
+      "value": "4007873915598, 4008297183327",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/4397014/kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20",
+      "raw": "EAN: 4007873915598, 4008297183327"
+    }
   },
   "connection": {
     "line": "power",
@@ -89,7 +67,7 @@
     "size": [
       0.218,
       0.075,
-      0.047
+      0.045
     ],
     "ports": [
       {
@@ -109,49 +87,11 @@
         "gender": "socket"
       },
       {
-        "id": "top",
-        "pos": [
-          0.0,
-          0.0375,
-          -0.0235
-        ],
-        "dir": [
-          0,
-          1,
-          0
-        ],
-        "line": "conduit",
-        "dn": 20,
-        "gender": "any",
-        "cores": [
-          3
-        ]
-      },
-      {
-        "id": "bottom",
-        "pos": [
-          0.0,
-          -0.0375,
-          -0.0235
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
-        "line": "conduit",
-        "dn": 20,
-        "gender": "any",
-        "cores": [
-          3
-        ]
-      },
-      {
         "id": "left",
         "pos": [
           -0.109,
           0.0,
-          -0.0235
+          -0.0225
         ],
         "dir": [
           -1,
@@ -170,7 +110,7 @@
         "pos": [
           0.109,
           0.0,
-          -0.0235
+          -0.0225
         ],
         "dir": [
           1,
@@ -197,6 +137,7 @@
     "estimated": true
   },
   "photos": [
-    "4007873915598_1.webp"
-  ]
+    "obi-4397014_1.jpg"
+  ],
+  "catalog_material": "material:kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20"
 }

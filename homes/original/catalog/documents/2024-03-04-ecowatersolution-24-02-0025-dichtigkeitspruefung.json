@@ -47,7 +47,7 @@
   "vat_amount": 63.57,
   "total_gross": 398.15,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-03-11 ecoWatersolutions-Dichtigkeitspruefung.pdf",
   "imported_from": "imported_documents/2024-03-04-ecowatersolution-24-02-0025-dichtigkeitspruefung.json",
   "source_sha256": "b3c23afed4a2703041770d4b4dcff56a8bbd5c876f2ac5c42474bdc3fedb0e70",
   "original_filename": "2024-03-11 ecoWatersolutions-Dichtigkeitspruefung.pdf"

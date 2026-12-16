@@ -13,23 +13,6 @@
   "imported_from": [
     "ean-4010480903445_schlauchleitung-h03vvh2-f-2-x-0-75-weiss-25-m"
   ],
-  "product": {
-    "manufacturer": "company:s-c-cableteam-s-r-l",
-    "model": "Schlauchleitung H03VVH2-F 2 x 0,75 Weiß 25 m",
-    "article_no": "8525305",
-    "ean": "4010480903445",
-    "url": "https://www.obi.de/p/8525305",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 11.49,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-05-14",
-        "source": "Kassenbon 2024-05-14, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power"
   },
@@ -52,5 +35,6 @@
   },
   "photos": [
     "4010480903445_1.webp"
-  ]
+  ],
+  "catalog_material": "material:schlauchleitung-h03vvh2-f-2-x-0-75-weiss-25-m"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "jung-506-u-wippschalter-universal-aus-wechselsch-3810664",
+  "name": "Jung 506 U Wippschalter Universal Aus-Wechselschalter",
+  "category": "Baustoffe",
+  "description": "Jung 506 U Wippschalter Universal Aus-Wechselschalter",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Jung 506 U Wippschalter Universal Aus-Wechselschalter",
+    "article_no": "3810664",
+    "url": "https://www.hornbach.de/p/jung-506-u-wippschalter-universal-aus-wechselschalter/3810664/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.38,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-17",
+        "source": "Auftragsbestätigung 55505822608170241147, Pos. 6, je Stk",
+        "document": "document:2026-08-17-hornbach-55505822608170241147-swissporboard-winkelelement-1300"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3810664_1.jpg"
+  ]
+}

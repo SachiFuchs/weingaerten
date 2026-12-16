@@ -1,0 +1,29 @@
+{
+  "id": "waldmeister-floraself-galium-odoratum-sterntaler-6258908",
+  "name": "Waldmeister FloraSelf Galium odoratum 'Sterntaler' Ø 12 cm Topf",
+  "category": "Baustoffe",
+  "description": "Waldmeister FloraSelf Galium odoratum 'Sterntaler' Ø 12 cm Topf",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Waldmeister FloraSelf Galium odoratum 'Sterntaler' Ø 12 cm Topf",
+    "article_no": "6258908",
+    "url": "https://www.hornbach.de/p/konsta-konstruktionsvollholz-3000-x-100-x-60-mm-fichte-nsi-nicht-sichtbarer-einbau/8099459/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-04-20",
+        "source": "Auftragsbestätigung 55505822404200019160, Pos. 10, je Stk",
+        "document": "document:2024-04-20-hornbach-55505822404200019160-balkenbohrersatz-3-t"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

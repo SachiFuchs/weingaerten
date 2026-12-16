@@ -14,23 +14,6 @@
   "imported_from": [
     "ean-4007873174087_abzweigkasten-75-mm-x-45-mm-x-40-mm-weiss"
   ],
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Abzweigkasten 75 mm x 45 mm x 40 mm Weiß",
-    "article_no": "8270183",
-    "ean": "4007873174087",
-    "url": "https://www.obi.de/p/8270183",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.29,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-06-19",
-        "source": "Kassenbon 2024-06-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -153,5 +136,6 @@
   },
   "photos": [
     "4007873174087_1.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-75-mm-x-45-mm-x-40-mm-weiss"
 }

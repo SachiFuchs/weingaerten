@@ -1,0 +1,32 @@
+{
+  "id": "farbroller-set-3-tlg-18-cm-12049958",
+  "name": "Farbroller Set 3-tlg. 18 cm",
+  "category": "Baustoffe",
+  "description": "Farbroller Set 3-tlg. 18 cm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Farbroller Set 3-tlg. 18 cm",
+    "article_no": "12049958",
+    "url": "https://www.hornbach.de/p/farbroller-set-3-tlg-18-cm/12049958/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-28",
+        "source": "Auftragsbestätigung 55505822602280220778, Pos. 4, je Stk",
+        "document": "document:2026-02-28-hornbach-55505822602280220778-malereimer-leergebinde-mischeime"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "12049958_1.jpg"
+  ]
+}

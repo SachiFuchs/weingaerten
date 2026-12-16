@@ -1,0 +1,177 @@
+{
+  "id": "jung-abdeckrahmen-1-fach-ls990-alpinweiss",
+  "name": "Jung Abdeckrahmen 1-fach LS990 Alpinweiß",
+  "category": "Elektro/Elektronik",
+  "description": "Jung Abdeckrahmen 1-fach Serie LS990, Alpinweiß, Unterputz, Duroplast, 8,1 × 8,1 cm",
+  "conductivity": null,
+  "values_source": "aus Online-Shop (OBI); Kennwerte offen",
+  "product": {
+    "manufacturer": "company:rev-ritter",
+    "model": "Jung Abdeckrahmen 1-fach LS990 Alpinweiß",
+    "article_no": "5841499",
+    "ean": "4011377114609",
+    "url": "https://www.obi.de/p/5841499/jung-abdeckrahmen-1-fach-ls990-alpinweiss",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 3.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-14",
+        "source": "obi.de Online-Preis 2026-12-14, 1 Stück inkl. 19 % MwSt."
+      },
+      {
+        "supplier": "company:obi",
+        "price": 3.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-10-23",
+        "source": "Kassenbon 2024-10-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 3.29,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-02",
+        "source": "Kassenbon 2026-02-02, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 3.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-11-14",
+        "source": "Kassenbon 2026-11-14, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 3.28,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Kassenbon 2025-12-23, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 3.28,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-03",
+        "source": "Kassenbon 2026-09-03, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 2×"
+      }
+    ],
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Höhe",
+          "value": "8,1 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "8,1 cm"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "obi-5841499_1.jpg",
+    "hornbach-7790532_1.jpg",
+    "4011377114609_1.webp"
+  ],
+  "properties": {
+    "height": {
+      "value": 0.081,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5841499",
+      "raw": "Höhe: 8,1 cm"
+    },
+    "width": {
+      "value": 0.081,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5841499",
+      "raw": "Breite: 8,1 cm"
+    },
+    "series": {
+      "value": "LS990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Serie: LS990"
+    },
+    "manufacturer_article_no": {
+      "value": "LS981WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Herstellerartikelnummer: LS981WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 44",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Schutzart: IP 44"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "article_type": {
+      "value": "Rahmen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Artikeltyp: Rahmen"
+    },
+    "variant": {
+      "value": "1-Fach",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Variante: 1-Fach"
+    },
+    "installation_position": {
+      "value": "Senkrecht, Waagerecht",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Einbau: Senkrecht, Waagerecht"
+    },
+    "notes": {
+      "value": "Schutzgrad IP44 nur mit Dichtungsflansch 551WU",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "Hinweis: Schutzgrad IP44 nur mit Dichtungsflansch 551WU"
+    },
+    "short_article_no": {
+      "value": "HCFP",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "AKN (Artikelkurznummer): HCFP"
+    },
+    "ean_codes": {
+      "value": "4011377114609",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls990/7790532/",
+      "raw": "EAN: 4011377114609"
+    }
+  },
+  "imported_from": [
+    "ean-4011377114609_jung-abdeckrahmen-1-fach-ls990-alpinweiss",
+    "hornbach-7790532_jung-ls-981-ww-abdeckrahmen-1-fach-alpin"
+  ]
+}

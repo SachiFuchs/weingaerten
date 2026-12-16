@@ -1,0 +1,14 @@
+{
+  "id": "wh-dg-hkv",
+  "component": "tga-component:kermi-x-net-verteiler-4",
+  "storey": "upper",
+  "host": {
+    "wall": "iw-dg-durchgang-schlaf",
+    "face": "left"
+  },
+  "u": 6.3975,
+  "z": 0.72,
+  "depth": 0.11,
+  "system": "heating-dg",
+  "note": "Heizkreisverteiler DG Aufputz Bad DG (Fotos 20260809_182655.jpg / 20260809_182642.jpg)"
+}

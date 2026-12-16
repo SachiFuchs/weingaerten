@@ -31,8 +31,12 @@ class IfcArchPartsExporter:
 
     def _export_structure_and_outdoor(self, storey: Dict[str, Any], sref: str, storey_id: int) -> None:
         for el in storey["structure"]:
-            etype = "IFCBEAM" if el["kind"] == "beam" else "IFCCOLUMN"
-            predef = "BEAM" if el["kind"] == "beam" else "COLUMN"
+            if el["kind"] == "beam":
+                etype, predef = "IFCBEAM", "BEAM"
+            elif el["kind"] == "chimney":
+                etype, predef = "IFCCHIMNEY", "NOTDEFINED"
+            else:
+                etype, predef = "IFCCOLUMN", "COLUMN"
             shape = self._g.extruded_polygon(el["footprint"], el["z0"], el["z1"])
             eid = self._add(etype, "struct:%s:%s" % (sref, el["id"]), el.get("name") or el["id"],
                             predef, shape, storey_id, {"Material": el["material"], "Volume": el.get("volume")})

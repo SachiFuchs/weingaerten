@@ -1,0 +1,11 @@
+{
+  "id": "kg-bogen-dn160-15",
+  "name": "KG-Bogen DN 160 15°",
+  "class": "tga-class:install-part",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:kg-bogen-dn160-15"
+}

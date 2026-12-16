@@ -1,0 +1,32 @@
+{
+  "id": "konsta-baudiele-fichte-3000-x-200-x-40-mm-1000891",
+  "name": "Konsta Baudiele Fichte 3000 x 200 x 40 mm",
+  "category": "Baustoffe",
+  "description": "Konsta Baudiele Fichte 3000 x 200 x 40 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Konsta Baudiele Fichte 3000 x 200 x 40 mm",
+    "article_no": "1000891",
+    "url": "https://www.hornbach.de/p/konsta-baudiele-fichte-3000-x-200-x-40-mm/1000891/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 16.17,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-10",
+        "source": "Auftragsbestätigung 55505822505100226927, Pos. 1, je Stk",
+        "document": "document:2025-05-10-hornbach-55505822505100226927-konsta-baudiele-fichte-3000-x-20"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "1000891_1.jpg"
+  ]
+}

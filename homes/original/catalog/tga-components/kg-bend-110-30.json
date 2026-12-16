@@ -177,5 +177,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:kg-bend-110-30"
 }

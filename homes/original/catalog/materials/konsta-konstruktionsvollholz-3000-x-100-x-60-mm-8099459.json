@@ -1,0 +1,32 @@
+{
+  "id": "konsta-konstruktionsvollholz-3000-x-100-x-60-mm-8099459",
+  "name": "Konsta Konstruktionsvollholz 3000 x 100 x 60 mm Fichte NSI (nicht sic...",
+  "category": "Baustoffe",
+  "description": "Konsta Konstruktionsvollholz 3000 x 100 x 60 mm Fichte NSI (nicht sichtbarer Einbau)",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Konsta Konstruktionsvollholz 3000 x 100 x 60 mm Fichte NSI (nicht sic...",
+    "article_no": "8099459",
+    "url": "https://www.hornbach.de/p/holzbohrer-alpen-o-4-mm/4049437/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 14.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-04-20",
+        "source": "Auftragsbestätigung 55505822404200019160, Pos. 4, je Stk",
+        "document": "document:2024-04-20-hornbach-55505822404200019160-balkenbohrersatz-3-t"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8099459_1.jpg"
+  ]
+}

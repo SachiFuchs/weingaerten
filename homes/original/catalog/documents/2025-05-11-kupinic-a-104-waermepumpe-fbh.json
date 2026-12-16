@@ -54,7 +54,7 @@
   "vat_amount": 8169.13,
   "total_gross": 51164.56,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/_Angebot_A-104_2025-05-11_pdfa-Suri.pdf",
   "imported_from": "imported_documents/2025-05-11-kupinic-A-104-waermepumpe-fbh.json",
   "source_sha256": "9e48836fe1fdd475a2e3c7449d59433de48b41832d489ba558b59ea021a7791e",
   "original_filename": "_Angebot_A-104_2025-05-11_pdfa-Suri.pdf"

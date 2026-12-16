@@ -41,51 +41,6 @@
       "raw": "Tiefe: 3,8 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Abzweigkasten mit Klemmleiste Aufputz 85 mm x 85 mm Grau IP54",
-    "article_no": "7532286",
-    "ean": "4007873915413",
-    "url": "https://www.obi.de/p/7532286",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "35 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "8,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "8,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,8 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 2.19,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-08",
-        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 2.19,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-28",
-        "source": "Kassenbon 2023-04-28, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -207,5 +162,6 @@
   },
   "photos": [
     "4007873915413_1.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-mit-klemmleiste-aufputz-85-mm-x-85-mm-grau"
 }

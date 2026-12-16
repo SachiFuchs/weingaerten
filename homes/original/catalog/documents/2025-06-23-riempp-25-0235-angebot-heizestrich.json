@@ -81,7 +81,7 @@
   "vat_amount": 924.9,
   "total_gross": 5792.8,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-06-23 Riempp-Angebot 25-0235.pdf",
   "imported_from": "imported_documents/2025-06-23-riempp-25-0235-angebot-heizestrich.json",
   "source_sha256": "96ba77a6727764fe57996fa1a391dc89f5a5352bd89bcca08b5c0013b884e50f",
   "original_filename": "2025-06-23 Riempp-Angebot 25-0235.pdf",

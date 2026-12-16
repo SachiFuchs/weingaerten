@@ -1,0 +1,88 @@
+{
+  "id": "2026-09-03-hornbach-55505822609030231268-installationsrohr-m20-starr-lich",
+  "name": "HORNBACH 55505822609030231268 – Installationsrohr M20 starr lichtgrau Druckfesti",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-09-03",
+  "number": "55505822609030231268",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822609030231268 vom 2026-09-03 (Gesamtbetrag 56.04 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Installationsrohr M20 starr lichtgrau Druckfestigkeit 320N/5cm 3m",
+      "quantity": 3.0,
+      "unit": "Stk",
+      "unit_price": 1.77,
+      "total_price": 5.31,
+      "ref": "material:installationsrohr-m20-starr-lichtgrau-druckfesti-5715556"
+    },
+    {
+      "position": "2",
+      "description": "Stapelbox Eurobox 40 l 600x200x400 mm grau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 11.5,
+      "total_price": 11.5,
+      "ref": "material:stapelbox-eurobox-40-l-600x200x400-mm-grau-7703105"
+    },
+    {
+      "position": "3",
+      "description": "Stapelbox Eurobox 61 l 600x320x400 mm grau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 13.7,
+      "total_price": 13.7,
+      "ref": "material:stapelbox-eurobox-61-l-600x320x400-mm-grau-7703103"
+    },
+    {
+      "position": "4",
+      "description": "Kühlerlangzeitschutz Konzentrat Nigrin 1000 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.75,
+      "total_price": 5.75,
+      "ref": "material:kuehlerlangzeitschutz-konzentrat-nigrin-1000-ml-7094361"
+    },
+    {
+      "position": "5",
+      "description": "Arbeitshandschuhe Hammer Workwear Cold Gr. 9",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.45,
+      "total_price": 5.45,
+      "ref": "material:arbeitshandschuhe-hammer-workwear-cold-gr-9-4674976"
+    },
+    {
+      "position": "6",
+      "description": "Jung LS 981 WW Abdeckrahmen 1-fach alpinweiß LS990",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 3.28,
+      "total_price": 6.56,
+      "ref": "material:jung-ls-981-ww-abdeckrahmen-1-fach-alpinweiss-ls-7790532"
+    },
+    {
+      "position": "7",
+      "description": "Steckbogen M20 für Installationsrohr 2 Stück grau",
+      "quantity": 3.0,
+      "unit": "Stk",
+      "unit_price": 2.59,
+      "total_price": 7.77,
+      "ref": "material:steckbogen-m20-fuer-installationsrohr-2-stueck-g-5005533"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 47.09,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 47.09,
+  "vat_rate": 19.0,
+  "vat_amount": 8.95,
+  "total_gross": 56.04,
+  "currency": "EUR",
+  "pdf": null
+}

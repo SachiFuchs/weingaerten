@@ -1,0 +1,32 @@
+{
+  "id": "kappe-3-8-messing-verchromt-1395535",
+  "name": "Kappe 3/8\" messing verchromt",
+  "category": "Baustoffe",
+  "description": "Kappe 3/8\" messing verchromt",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kappe 3/8\" messing verchromt",
+    "article_no": "1395535",
+    "url": "https://www.hornbach.de/p/kappe-3-8-messing-verchromt/1395535/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 1, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "1395535_1.jpg"
+  ]
+}

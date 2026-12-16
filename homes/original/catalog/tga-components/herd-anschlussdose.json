@@ -126,5 +126,6 @@
       "in"
     ],
     "estimated": true
-  }
+  },
+  "catalog_material": "material:herd-anschlussdose"
 }

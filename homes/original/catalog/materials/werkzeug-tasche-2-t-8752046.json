@@ -1,0 +1,32 @@
+{
+  "id": "werkzeug-tasche-2-t-8752046",
+  "name": "Werkzeug-Tasche, 2-t",
+  "category": "Baustoffe",
+  "description": "Werkzeug-Tasche, 2-t",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Werkzeug-Tasche, 2-t",
+    "article_no": "8752046",
+    "url": "https://www.hornbach.de/p/bostik-block-b766-top-tape-bitumenband-kupfer-10-m-x-7-5-cm/10715654/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 25.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-05-28",
+        "source": "Auftragsbestätigung 55505812405280239273, Pos. 5, je Stk",
+        "document": "document:2024-05-28-hornbach-55505812405280239273-allit-werkzeugtrage-rot"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8752046_1.jpg"
+  ]
+}

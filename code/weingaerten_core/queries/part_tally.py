@@ -23,6 +23,7 @@ class PartTally:
         """
         self._totals = totals
         self._elements = (model.get("tga") or {}).get("elements") or {}
+        self._materials = model.get("elements") or {}
         self._products = TgaProducts(model)
 
     def block(self, installation: Optional[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
@@ -34,23 +35,25 @@ class PartTally:
         rows: Dict[str, Dict[str, Any]] = {}
         cables: Dict[str, Dict[str, Any]] = {}
         for part in parts:
-            # an assembly is bought as its main object plus its parts (clamps below, other parts as extras)
-            key = part.get("assembly_main") or part["component"]
-            row = rows.setdefault(key, {
-                "component": key, "name": self._name(key) if part.get("assembly_main") else part["component_name"],
-                "trade": part["trade"], "shape": part["shape"], "count": 0, "length": None,
-                "unit_price": self._price(key), "price": None, "estimated": False})
-            row["count"] += 1
-            row["estimated"] = row["estimated"] or part["estimated"]
-            if part["length"] is not None:
-                row["length"] = (row["length"] or 0.0) + part["length"]
-                cutter.cut(part["component"], part["length"])
-                if part["cable"]:
-                    cable = cables.setdefault(part["cable"], {"cable": part["cable"], "name": self._name(part["cable"]),
-                                                              "length": 0.0, "parts": 0})
-                    cable["length"] += part["length"]
-                    cable["parts"] += 1
+            # an assembly is bought as its main object (if any) plus its parts (clamps, extras, internal cables)
+            if not (part.get("is_assembly") and not part.get("assembly_main")):
+                key = part.get("assembly_main") or part["component"]
+                row = rows.setdefault(key, {
+                    "component": key, "name": self._name(key) if part.get("assembly_main") else part["component_name"],
+                    "trade": part["trade"], "shape": part["shape"], "count": 0, "length": None,
+                    "unit_price": self._price(key), "price": None, "estimated": False})
+                row["count"] += 1
+                row["estimated"] = row["estimated"] or part["estimated"]
+                if part["length"] is not None:
+                    row["length"] = (row["length"] or 0.0) + part["length"]
+                    cutter.cut(part["component"], part["length"])
+                    if part["cable"]:
+                        cable = cables.setdefault(part["cable"], {"cable": part["cable"], "name": self._name(part["cable"]),
+                                                                  "length": 0.0, "parts": 0})
+                        cable["length"] += part["length"]
+                        cable["parts"] += 1
             self._assembly_rows(rows, part)
+            self._assembly_cables(cables, part)
             for clamp in part.get("clamp_list") or []:
                 # one clamp per conductor and box (the wires share it)
                 row = rows.setdefault(clamp["clamp"], {
@@ -71,12 +74,21 @@ class PartTally:
                 "penetrations": installation["penetrations"], "open_ports": installation["open_ports"]}
 
     def _assembly_rows(self, rows: Dict[str, Dict[str, Any]], part: Dict[str, Any]) -> None:
-        # parts of an assembly without a conductor role (the clamps come from clamp_list)
+        # parts of an assembly without a conductor role (TGA parts or pure materials; clamps come from clamp_list)
         for extra in part.get("assembly_extras") or []:
+            shape = "material" if str(extra["ref"]).startswith("material:") else "part"
             row = rows.setdefault(extra["ref"], {
-                "component": extra["ref"], "name": self._name(extra["ref"]), "trade": part["trade"], "shape": "part",
+                "component": extra["ref"], "name": self._name(extra["ref"]), "trade": part["trade"], "shape": shape,
                 "count": 0, "length": None, "unit_price": self._price(extra["ref"]), "price": None, "estimated": False})
             row["count"] += extra["count"]
+
+    def _assembly_cables(self, cables: Dict[str, Dict[str, Any]], part: Dict[str, Any]) -> None:
+        # internal bridging cables defined on assembly.connections (e.g. looping 3 sockets)
+        for item in part.get("assembly_cables") or []:
+            ref = item["ref"]
+            cable = cables.setdefault(ref, {"cable": ref, "name": self._name(ref), "length": 0.0, "parts": 0})
+            cable["length"] += float(item["length"])
+            cable["parts"] += 1
 
     def _pipes(self, parts: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
         # stock lengths: the pipe's `stock.lengths`, else a conduit's `stock_length` parameter
@@ -103,10 +115,16 @@ class PartTally:
             row["price"] = row["unit_price"] * count if count is not None else None
 
     def _price(self, ref: str) -> Optional[float]:
-        offers = self._products.offers_of(ref)
-        prices = [o["price"] for o in offers if isinstance(o, dict) and JsonValues.is_number(o.get("price"))
+        if isinstance(ref, str) and ref.startswith("material:"):
+            product = (self._materials.get(ref) or {}).get("product")
+            offers = product.get("offers") if isinstance(product, dict) else []
+        else:
+            offers = self._products.offers_of(ref)
+        prices = [o["price"] for o in offers or [] if isinstance(o, dict) and JsonValues.is_number(o.get("price"))
                   and (o.get("currency") or "EUR") == "EUR"]
         return min(prices) if prices else None
 
     def _name(self, ref: str) -> Optional[str]:
+        if isinstance(ref, str) and ref.startswith("material:"):
+            return (self._materials.get(ref) or {}).get("name")
         return (self._elements.get(ref) or {}).get("name")

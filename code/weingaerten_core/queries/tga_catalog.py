@@ -40,7 +40,7 @@ class TgaCatalog:
         issues = [dict(i, level=level) for level in ("errors", "warnings") for i in self._model[level]
                   if str(i.get("where", "")).startswith(("tga-", "catalog/tga-"))]
         tree = TgaTree(tga.get("elements") or {})
-        assembly = TgaAssembly(tga.get("elements") or {})
+        assembly = TgaAssembly(tga.get("elements") or {}, self._model.get("elements") or {})
         abstracts = {ref: tree.abstract_of(ref) for ref, e in (tga.get("elements") or {}).items() if e.get("abstract")}
         assemblies = {ref: assembly.summary(e) for ref, e in (tga.get("elements") or {}).items()
                       if TgaAssembly.is_assembly(e)}

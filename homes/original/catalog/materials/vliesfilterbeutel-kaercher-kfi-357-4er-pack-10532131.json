@@ -1,0 +1,32 @@
+{
+  "id": "vliesfilterbeutel-kaercher-kfi-357-4er-pack-10532131",
+  "name": "Vliesfilterbeutel Kärcher KFI 357, 4er Pack",
+  "category": "Baustoffe",
+  "description": "Vliesfilterbeutel Kärcher KFI 357, 4er Pack",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Vliesfilterbeutel Kärcher KFI 357, 4er Pack",
+    "article_no": "10532131",
+    "url": "https://www.hornbach.de/p/vliesfilterbeutel-kaercher-kfi-357-4er-pack/10532131/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 11.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-12",
+        "source": "Auftragsbestätigung 55505822504120245058, Pos. 1, je Stk",
+        "document": "document:2025-04-12-hornbach-55505822504120245058-vliesfilterbeutel-kaercher-kfi-3"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10532131_1.jpg"
+  ]
+}

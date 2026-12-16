@@ -82,7 +82,7 @@
   "vat_amount": 213.98,
   "total_gross": 1340.16,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-07-11 RE-WKP-1243133.pdf",
   "imported_from": "imported_documents/2025-07-16-wohnklimaplatte-RE-WKP-1243133-kalziumsilikatplatten.json",
   "source_sha256": "3ca84a5eba7939cb304ce737d59a1a9990992f3b15650ad9b42d2cadc7484600",
   "original_filename": "2025-07-11 RE-WKP-1243133.pdf",

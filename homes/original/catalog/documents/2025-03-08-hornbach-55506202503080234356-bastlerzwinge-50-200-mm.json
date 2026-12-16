@@ -1,0 +1,61 @@
+{
+  "id": "2025-03-08-hornbach-55506202503080234356-bastlerzwinge-50-200-mm",
+  "name": "HORNBACH 55506202503080234356 – Bastlerzwinge 50-200 mm",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-03-08",
+  "number": "55506202503080234356",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH München-Freiham) 55506202503080234356 vom 2025-03-08 (Gesamtbetrag 49.65 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Bastlerzwinge 50-200 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 4.85,
+      "total_price": 9.7,
+      "ref": "material:bastlerzwinge-50-200-mm-7472825"
+    },
+    {
+      "position": "2",
+      "description": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 9",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 2.0,
+      "ref": "material:gebol-arbeitshandschuhe-nano-flex-grau-gr-9-8236404"
+    },
+    {
+      "position": "3",
+      "description": "Aufputzspülkasten Geberit AP 110 weiß 136.610.11.1",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 33.0,
+      "total_price": 33.0,
+      "ref": "material:aufputzspuelkasten-geberit-ap-110-weiss-136-610-7768464"
+    },
+    {
+      "position": "4",
+      "description": "Flachpinselset 5-teilig blau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:flachpinselset-5-teilig-blau-10065210"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 41.72,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 41.72,
+  "vat_rate": 19.0,
+  "vat_amount": 7.93,
+  "total_gross": 49.65,
+  "currency": "EUR",
+  "pdf": null
+}

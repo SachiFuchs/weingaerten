@@ -5,5 +5,10 @@
   "class": "tga-class:duct",
   "din276": "430",
   "system_type": "Wohnraumlüftung",
-  "params": { "profile": "round", "width": 0.125, "insulated": false }
+  "params": {
+    "profile": "round",
+    "width": 0.125,
+    "insulated": false
+  },
+  "catalog_material": "material:duct-round-125"
 }

@@ -206,7 +206,7 @@
       "unit_price": 0.0,
       "total_price": 0.0,
       "unit_raw": "Stück",
-      "ref": "tga-component:naturbo-pressfenster-einleger"
+      "ref": "material:naturbo-pressfenster-einleger"
     },
     {
       "position": "22",
@@ -216,7 +216,7 @@
       "unit_price": 19.0,
       "total_price": 19.0,
       "unit_raw": "Stück",
-      "ref": "tga-component:naturbo-innenkalibrierer"
+      "ref": "material:naturbo-innenkalibrierer"
     },
     {
       "position": "23",
@@ -236,7 +236,7 @@
   "vat_amount": 1096.05,
   "total_gross": 6864.72,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-06-19 Naturbo - Lehmputz Rechnung -13202600675.pdf",
   "imported_from": "imported_documents/2026-06-16-naturbo-13202600675-lehmplatten-wandhzg.json",
   "source_sha256": "eeca58799f51ddf9e53b8ee74a0a02860d5e3796d171e6fb31148e4f69d1612c",
   "original_filename": "2026-06-19 Naturbo - Lehmputz Rechnung -13202600675.pdf",

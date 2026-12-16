@@ -1,0 +1,22 @@
+{
+  "id": "viega-maxiplex-anschlussverschraubung-50x1-1-4-ig",
+  "name": "Viega Maxiplex Anschlussverschraubung 50 mm x 1 1/4\" IG Rotguss",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#8B5A2B",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Maxiplex Anschlussverschraubung 50mm x 1 1/4\" IG",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 113.4,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:viega"
+  }
+}

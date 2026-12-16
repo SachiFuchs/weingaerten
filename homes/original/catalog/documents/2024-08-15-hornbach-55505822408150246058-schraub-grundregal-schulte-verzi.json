@@ -1,0 +1,52 @@
+{
+  "id": "2024-08-15-hornbach-55505822408150246058-schraub-grundregal-schulte-verzi",
+  "name": "HORNBACH 55505822408150246058 – Schraub-Grundregal Schulte verzinkt 200x100x35 c",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2024-08-15",
+  "number": "55505822408150246058",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822408150246058 vom 2024-08-15 (Gesamtbetrag 79.40 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Schraub-Grundregal Schulte verzinkt 200x100x35 cm 4 Böden geteilte Winkelprofile Tragkraft 340 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 44.95,
+      "total_price": 44.95,
+      "ref": "material:schraub-grundregal-schulte-verzinkt-200x100x35-c-8613486"
+    },
+    {
+      "position": "2",
+      "description": "Baumit Kalkin® Kalkputz weiß 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.15,
+      "total_price": 30.45,
+      "ref": "material:baumit-kalkin-kalkputz-weiss-25-kg-8404913"
+    },
+    {
+      "position": "3",
+      "description": "Baueimer 12l",
+      "quantity": 4.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 4.0,
+      "ref": "material:baueimer-12l-10581734"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 66.72,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 66.72,
+  "vat_rate": 19.0,
+  "vat_amount": 12.68,
+  "total_gross": 79.4,
+  "currency": "EUR",
+  "pdf": null
+}

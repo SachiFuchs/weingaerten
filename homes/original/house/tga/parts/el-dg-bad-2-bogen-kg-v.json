@@ -1,0 +1,31 @@
+{
+  "id": "el-dg-bad-2-bogen-kg-v",
+  "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
+  "storey": "basement",
+  "host": null,
+  "position": [
+    6.7975,
+    5.125,
+    -0.41
+  ],
+  "axes": {
+    "x": [
+      0,
+      -1,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "connections": {
+    "a": "el-dg-bad-2-rohr-kg-y.b",
+    "b": "el-dg-bad-2-rohr-steig-u.a"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad 2",
+  "estimated": true,
+  "note": "Steckbogen M20 senkrecht nach oben (DG Bad 2) in den Versorgungsschacht"
+}

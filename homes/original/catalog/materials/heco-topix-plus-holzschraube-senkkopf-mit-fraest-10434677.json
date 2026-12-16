@@ -1,0 +1,32 @@
+{
+  "id": "heco-topix-plus-holzschraube-senkkopf-mit-fraest-10434677",
+  "name": "HECO-TOPIX-plus Holzschraube Senkkopf mit Frästaschen TX Teilgewinde...",
+  "category": "Baustoffe",
+  "description": "HECO-TOPIX-plus Holzschraube Senkkopf mit Frästaschen TX Teilgewinde 5x70 mm blau verzinkt 200 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HECO-TOPIX-plus Holzschraube Senkkopf mit Frästaschen TX Teilgewinde...",
+    "article_no": "10434677",
+    "url": "https://www.hornbach.de/p/heco-topix-plus-holzschraube-senkkopf-mit-fraestaschen-tx-teilgewinde-5x70-mm-blau-verzinkt-200-stueck/10434677/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 24.68,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-10-12",
+        "source": "Auftragsbestätigung 55505822610120016146, Pos. 7, je Stk",
+        "document": "document:2026-10-12-hornbach-55505822610120016146-tarrox-transport-geraete-lenkrol"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10434677_1.jpg"
+  ]
+}

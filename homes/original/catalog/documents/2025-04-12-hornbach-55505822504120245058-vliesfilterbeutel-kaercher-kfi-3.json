@@ -1,0 +1,79 @@
+{
+  "id": "2025-04-12-hornbach-55505822504120245058-vliesfilterbeutel-kaercher-kfi-3",
+  "name": "HORNBACH 55505822504120245058 – Vliesfilterbeutel Kärcher KFI 357, 4er Pack",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-04-12",
+  "number": "55505822504120245058",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822504120245058 vom 2025-04-12 (Gesamtbetrag 106.95 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Vliesfilterbeutel Kärcher KFI 357, 4er Pack",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 11.75,
+      "total_price": 11.75,
+      "ref": "material:vliesfilterbeutel-kaercher-kfi-357-4er-pack-10532131"
+    },
+    {
+      "position": "2",
+      "description": "Winterbohnenkraut FloraSelf Satureja montana H 10-13 cm Co 1,2 L",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.29,
+      "total_price": 3.29,
+      "ref": "material:winterbohnenkraut-floraself-satureja-montana-h-1-4610248"
+    },
+    {
+      "position": "3",
+      "description": "Schneeball FloraSelf Viburnum plicatum 'Kilimandjaro Sunrise' H 60-80 cm Co 3 L",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.95,
+      "total_price": 19.95,
+      "ref": "material:schneeball-floraself-viburnum-plicatum-kilimandj-6345065"
+    },
+    {
+      "position": "4",
+      "description": "Distelstecher WOLF-Garten IW-F gegen Unkraut, zur Unkrautbekämpfung",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.9,
+      "total_price": 19.9,
+      "ref": "material:distelstecher-wolf-garten-iw-f-gegen-unkraut-zur-5164571"
+    },
+    {
+      "position": "5",
+      "description": "Pfahl gespitzt gefast 8 x 150 cm braun",
+      "quantity": 4.0,
+      "unit": "Stk",
+      "unit_price": 7.99,
+      "total_price": 31.96,
+      "ref": "material:pfahl-gespitzt-gefast-8-x-150-cm-braun-8063440"
+    },
+    {
+      "position": "6",
+      "description": "PROTEKTOR Gewebeeckwinkel Hart-PVC für Fassadendämmung und WDV-System 2500 mm x 100 mm x 150 mm",
+      "quantity": 6.0,
+      "unit": "Stk",
+      "unit_price": 3.35,
+      "total_price": 20.1,
+      "ref": "material:protektor-gewebeeckwinkel-hart-pvc-fuer-fassaden-8858790"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 89.87,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 89.87,
+  "vat_rate": 19.0,
+  "vat_amount": 17.08,
+  "total_gross": 106.95,
+  "currency": "EUR",
+  "pdf": null
+}

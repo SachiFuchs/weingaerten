@@ -46,7 +46,7 @@
   "vat_amount": 43.53,
   "total_gross": 272.6,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-07-29 Woelpert - Auftrage Steico Innendaemmung.pdf",
   "imported_from": "imported_documents/2025-07-01-woelpert-29010060-steico-werkzeug.json",
   "source_sha256": "38e57d7cfa21d8f161e28783e9bb8a3f8c76d972d06a6baf8cdaf98307e780c9",
   "original_filename": "2025-07-29 Woelpert - Auftrage Steico Innendaemmung.pdf"

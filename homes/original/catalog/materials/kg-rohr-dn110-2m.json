@@ -1,0 +1,21 @@
+{
+  "id": "kg-rohr-dn110-2m",
+  "name": "KG-Rohr DN 110 (2 m)",
+  "category": "Entwässerung",
+  "appearance": {
+    "color": "#D96B27",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "DN 110 KG-Rohr 2m",
+    "offers": [
+      {
+        "supplier": "company:eco-water-solution",
+        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp",
+        "price": 6.26,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "lugato-duschabdichtung-4-kg-6738285",
+  "name": "Lugato Duschabdichtung 4 kg",
+  "category": "Baustoffe",
+  "description": "Lugato Duschabdichtung 4 kg",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Lugato Duschabdichtung 4 kg",
+    "article_no": "6738285",
+    "url": "https://www.hornbach.de/p/lugato-duschabdichtung-4-kg/6738285/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 29.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-22",
+        "source": "Auftragsbestätigung 55505822607220247907, Pos. 3, je Stk",
+        "document": "document:2026-07-22-hornbach-55505822607220247907-soudal-bauschaum-b2-genius-gun-b"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6738285_1.jpg"
+  ]
+}

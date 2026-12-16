@@ -1,0 +1,11 @@
+{
+  "id": "syr-drufi-universal-flansch-1",
+  "name": "SYR Drufi Universal-Flansch 1\"",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:syr-drufi-universal-flansch-1"
+}

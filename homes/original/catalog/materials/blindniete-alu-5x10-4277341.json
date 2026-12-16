@@ -1,0 +1,28 @@
+{
+  "id": "blindniete-alu-5x10-4277341",
+  "name": "Blindniete Alu 5x10",
+  "category": "Baustoffe",
+  "description": "Blindniete Alu 5x10",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Blindniete Alu 5x10",
+    "article_no": "4277341",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.65,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-06-18",
+        "source": "Auftragsbestätigung 55505822506180232453, Pos. 3, je Stk",
+        "document": "document:2025-06-18-hornbach-55505822506180232453-hornbach-fluessigkunststoff-ral7"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

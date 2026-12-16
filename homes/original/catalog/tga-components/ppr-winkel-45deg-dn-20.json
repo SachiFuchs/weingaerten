@@ -41,43 +41,6 @@
       "raw": "Tiefe: 3,0 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "PPR-Winkel 45° DN 20",
-    "article_no": "4135448",
-    "ean": "4007874149091",
-    "url": "https://www.obi.de/p/4135448",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "16 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "4,0 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "4,0 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,0 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.49,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-04-27",
-        "source": "Kassenbon 2026-04-27, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
-      }
-    ]
-  },
   "estimated": true,
   "install": {
     "trade": "water_supply",
@@ -146,5 +109,6 @@
       "in",
       "on"
     ]
-  }
+  },
+  "catalog_material": "material:ppr-winkel-45deg-dn-20"
 }

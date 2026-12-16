@@ -1,0 +1,21 @@
+{
+  "id": "kg-abzweig-dn110",
+  "name": "KG-Abzweig DN 110",
+  "category": "Entwässerung",
+  "appearance": {
+    "color": "#D96B27",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "DN 110 KG-Abzweig",
+    "offers": [
+      {
+        "supplier": "company:eco-water-solution",
+        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp",
+        "price": 9.0,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

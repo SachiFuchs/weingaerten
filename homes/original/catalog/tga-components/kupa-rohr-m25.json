@@ -1,0 +1,11 @@
+{
+  "id": "kupa-rohr-m25",
+  "name": "Kunststoff-Panzerrohr KUPA M25",
+  "class": "tga-class:install-part",
+  "din276": "444",
+  "system_type": "Elektro",
+  "params": {
+    "part_type": "conduit"
+  },
+  "catalog_material": "material:kupa-rohr-m25"
+}

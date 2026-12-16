@@ -1,0 +1,61 @@
+{
+  "id": "2026-08-21-hornbach-55505822608210241581-ersatz-saegeblatt-heckenrose-300",
+  "name": "HORNBACH 55505822608210241581 – Ersatz-Sägeblatt Heckenrose 300 mm",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-08-21",
+  "number": "55505822608210241581",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822608210241581 vom 2026-08-21 (Gesamtbetrag 42.15 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Ersatz-Sägeblatt Heckenrose 300 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:ersatz-saegeblatt-heckenrose-300-mm-3852903"
+    },
+    {
+      "position": "2",
+      "description": "Metallsägeblatt Heckenrose 300 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.95,
+      "total_price": 5.95,
+      "ref": "material:metallsaegeblatt-heckenrose-300-mm-3852919"
+    },
+    {
+      "position": "3",
+      "description": "PRECIT Winkel 90° Universalzubehör Smart verzinkter Stahl 1000 mm x 50 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 5.65,
+      "total_price": 11.3,
+      "ref": "material:precit-winkel-90-universalzubehoer-smart-verzink-10048328"
+    },
+    {
+      "position": "4",
+      "description": "swissporBOARD Winkelelement 1300 mm x 200 mm x 200 mm x 20 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.95,
+      "total_price": 19.95,
+      "ref": "material:swissporboard-winkelelement-1300-mm-x-200-mm-x-2-10601588"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 35.42,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 35.42,
+  "vat_rate": 19.0,
+  "vat_amount": 6.73,
+  "total_gross": 42.15,
+  "currency": "EUR",
+  "pdf": null
+}

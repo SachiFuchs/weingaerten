@@ -1,0 +1,32 @@
+{
+  "id": "ersatz-saegeblatt-heckenrose-300-mm-3852903",
+  "name": "Ersatz-Sägeblatt Heckenrose 300 mm",
+  "category": "Baustoffe",
+  "description": "Ersatz-Sägeblatt Heckenrose 300 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Ersatz-Sägeblatt Heckenrose 300 mm",
+    "article_no": "3852903",
+    "url": "https://www.hornbach.de/p/ersatz-saegeblatt-heckenrose-300-mm/3852903/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-21",
+        "source": "Auftragsbestätigung 55505822608210241581, Pos. 1, je Stk",
+        "document": "document:2026-08-21-hornbach-55505822608210241581-ersatz-saegeblatt-heckenrose-300"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3852903_1.jpg"
+  ]
+}

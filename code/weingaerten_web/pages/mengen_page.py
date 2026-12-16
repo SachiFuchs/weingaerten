@@ -24,7 +24,7 @@ COUNT_LABELS = [("Materialien", "materials"), ("Aufbauten", "assemblies"), ("Kla
                 ("Bauteile", "components"), ("Firmen", "companies"), ("Geschosse", "storeys"), ("Wände", "walls"),
                 ("Öffnungen", "openings"), ("Räume", "rooms"), ("Beläge", "coverings"),
                 ("Einbauteile", "parts")]
-STRUCTURE_KINDS = {"beam": "Unterzug", "post": "Stütze"}
+STRUCTURE_KINDS = {"beam": "Unterzug", "post": "Stütze", "chimney": "Kamin"}
 NUMBER = "<td class=n>%s</td>"
 
 escape = HtmlTools.escape

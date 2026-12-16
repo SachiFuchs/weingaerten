@@ -1,0 +1,32 @@
+{
+  "id": "torfmyrte-gaultheria-procumbens-10-11-cm-topf-1920510",
+  "name": "Torfmyrte Gaultheria procumbens Ø 10/11 cm Topf",
+  "category": "Baustoffe",
+  "description": "Torfmyrte Gaultheria procumbens Ø 10/11 cm Topf",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Torfmyrte Gaultheria procumbens Ø 10/11 cm Topf",
+    "article_no": "1920510",
+    "url": "https://www.hornbach.de/p/torfmyrte-gaultheria-procumbens-o-10-11-cm-topf/1920510/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 16, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "1920510_1.jpg"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "jung-abdeckrahmen-2-fach-ls990-alpinweiss",
+  "name": "Jung Abdeckrahmen 2-fach LS990 Alpinweiß",
+  "category": "Elektro/Elektronik",
+  "description": "Jung Abdeckrahmen 2-fach Serie LS990, Alpinweiß, Unterputz, waagerechte/senkrechte Montage, 15,2 × 8,1 cm",
+  "conductivity": null,
+  "values_source": "aus Online-Shop (OBI); Kennwerte offen",
+  "product": {
+    "manufacturer": "company:rev-ritter",
+    "model": "Jung Abdeckrahmen 2-fach LS990 Alpinweiß",
+    "article_no": "5841507",
+    "ean": "4011377117501",
+    "url": "https://www.obi.de/p/5841507/jung-abdeckrahmen-2-fach-ls990-alpinweiss",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 5.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-14",
+        "source": "obi.de Online-Preis 2026-12-14, 1 Stück inkl. 19 % MwSt."
+      },
+      {
+        "supplier": "company:obi",
+        "price": 5.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-29",
+        "source": "Kassenbon 2026-01-29, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 5.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-30",
+        "source": "Kassenbon 2026-05-30, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 5.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-25",
+        "source": "Kassenbon 2026-07-25, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 5.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-02",
+        "source": "Kassenbon 2026-09-02, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
+      },
+      {
+        "supplier": "company:obi",
+        "price": 5.69,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-22",
+        "source": "Kassenbon 2026-09-22, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Kassenbon 2025-12-23, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 2×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-05",
+        "source": "Kassenbon 2026-01-05, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-17",
+        "source": "Kassenbon 2026-08-17, HORNBACH Göppingen, Ulmer Straße 95-97, 73037 Göppingen, 1×"
+      }
+    ],
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Höhe",
+          "value": "15,2 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "8,1 cm"
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "obi-5841507_1.jpg",
+    "hornbach-7790536_1.jpg",
+    "hornbach-7790536_2.jpg",
+    "4011377117501_1.webp"
+  ],
+  "properties": {
+    "height": {
+      "value": 0.152,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5841507",
+      "raw": "Höhe: 15,2 cm"
+    },
+    "width": {
+      "value": 0.081,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/5841507",
+      "raw": "Breite: 8,1 cm"
+    },
+    "series": {
+      "value": "LS990",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Serie: LS990"
+    },
+    "manufacturer_article_no": {
+      "value": "LS982WW",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Herstellerartikelnummer: LS982WW"
+    },
+    "mounting": {
+      "value": "Unterputz",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Montageart: Unterputz"
+    },
+    "protection_rating": {
+      "value": "IP 44",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Schutzart: IP 44"
+    },
+    "colour": {
+      "value": "Alpinweiß",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Farbton: Alpinweiß"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchtraum",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Einsatzbereich: Innen, Feuchtraum"
+    },
+    "article_type": {
+      "value": "Rahmen",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Artikeltyp: Rahmen"
+    },
+    "variant": {
+      "value": "2-Fach",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Variante: 2-Fach"
+    },
+    "installation_position": {
+      "value": "Senkrecht, Waagerecht",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Einbau: Senkrecht, Waagerecht"
+    },
+    "notes": {
+      "value": "Schutzgrad IP44 nur mit Dichtungsflansch 551WU",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "Hinweis: Schutzgrad IP44 nur mit Dichtungsflansch 551WU"
+    },
+    "short_article_no": {
+      "value": "6FXG",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "AKN (Artikelkurznummer): 6FXG"
+    },
+    "ean_codes": {
+      "value": "4011377117501",
+      "unit": null,
+      "source": "shop:https://www.hornbach.de/p/jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls990/7790536/",
+      "raw": "EAN: 4011377117501"
+    }
+  },
+  "imported_from": [
+    "ean-4011377117501_jung-abdeckrahmen-2-fach-ls990-alpinweiss",
+    "hornbach-7790536_jung-ls-982-ww-abdeckrahmen-2-fach-alpin"
+  ]
+}

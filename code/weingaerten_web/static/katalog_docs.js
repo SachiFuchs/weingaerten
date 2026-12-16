@@ -31,7 +31,7 @@ const KatDocs={
  view(body,ref,e){const c=e.currency,m=v=>KatDocs.money(v,c);
   body.append(kv([['Typ',KatDocs.TYPE_DE[e.doc_type]||e.doc_type],['Firma',e.supplier?link(e.supplier):'–'],['Datum',KatDocs.date(e.date)],
    ['Nummer',e.number],['Kundennr.',e.customer_number],['Kategorie',KatDocs.CAT_DE[e.category]||e.category],['Projekt',e.project],
-   ['Beschreibung',e.description],['PDF',e.pdf||'nicht vorhanden'],
+   ['Beschreibung',e.description],['PDF',e.pdf?h('a',{href:'/'+encodeURI(e.pdf),target:'_blank',text:e.pdf}):'nicht vorhanden'],
    ['Import',e.imported_from],['Originaldatei',e.original_filename],['Datei',e.file]]),
    h('h4',{text:'Positionen'}),table(['Pos.','Beschreibung','Menge','Einheit','EP','GP','Katalog'],(e.items||[]).map(i=>[i.position,i.description,
     i.quantity==null?'–':num(i.quantity),i.unit_raw&&i.unit_raw!==i.unit?i.unit+' ('+i.unit_raw+')':i.unit,m(i.unit_price),m(i.total_price),

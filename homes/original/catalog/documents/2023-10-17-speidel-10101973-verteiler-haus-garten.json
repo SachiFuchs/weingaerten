@@ -38,7 +38,7 @@
       "unit_price": 55.28,
       "total_price": 165.84,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      "ref": "material:siemens-fi-ls-b16-30ma"
     },
     {
       "position": "004",
@@ -48,7 +48,7 @@
       "unit_price": 75.1,
       "total_price": 75.1,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-fi-4p-40a-30ma"
+      "ref": "material:siemens-fi-4p-40a-30ma"
     },
     {
       "position": "005",
@@ -58,7 +58,7 @@
       "unit_price": 33.93,
       "total_price": 67.86,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-ls-b16-3p"
+      "ref": "material:siemens-ls-b16-3p"
     },
     {
       "position": "006",
@@ -68,7 +68,7 @@
       "unit_price": 4.55,
       "total_price": 9.1,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-ls-b16-1p"
+      "ref": "material:siemens-ls-b16-1p"
     },
     {
       "position": "007",
@@ -78,7 +78,7 @@
       "unit_price": 12.2,
       "total_price": 12.2,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-bruecke"
+      "ref": "material:siemens-bruecke"
     },
     {
       "position": "008",
@@ -88,7 +88,7 @@
       "unit_price": 12.2,
       "total_price": 12.2,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-bruecke-fi-ls"
+      "ref": "material:siemens-bruecke-fi-ls"
     },
     {
       "position": "009",
@@ -97,7 +97,7 @@
       "unit": "m",
       "unit_price": 0.98,
       "total_price": 3.43,
-      "ref": "tga-component:cable-1x10"
+      "ref": "material:cable-1x10"
     },
     {
       "position": "010",
@@ -106,7 +106,8 @@
       "unit": "Stk",
       "unit_price": 4.8,
       "total_price": 4.8,
-      "unit_raw": "St."
+      "unit_raw": "St.",
+      "ref": "material:kabelverschraubung-m20"
     },
     {
       "position": "011",
@@ -115,7 +116,8 @@
       "unit": "Stk",
       "unit_price": 4.65,
       "total_price": 13.95,
-      "unit_raw": "St."
+      "unit_raw": "St.",
+      "ref": "material:hlak25-1-2-m2-grau"
     },
     {
       "position": "012",
@@ -124,7 +126,8 @@
       "unit": "Stk",
       "unit_price": 4.3,
       "total_price": 4.3,
-      "unit_raw": "St."
+      "unit_raw": "St.",
+      "ref": "material:ftc-ks741npe-klemme"
     },
     {
       "position": "013",
@@ -144,7 +147,7 @@
   "vat_amount": 145.29,
   "total_gross": 909.97,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-10-17-Rechnung-Dussmann.pdf",
   "imported_from": "imported_documents/2023-10-17-speidel-10101973-verteiler-haus-garten.json",
   "source_sha256": "932d93a59b04295aded9edd9f23455fe5827d69e31f478c4030a48c15732e1a5",
   "original_filename": "2023-10-17-Rechnung-Dussmann.pdf"

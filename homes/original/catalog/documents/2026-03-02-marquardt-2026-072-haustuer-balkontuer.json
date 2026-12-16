@@ -97,7 +97,7 @@
   "vat_amount": 966.15,
   "total_gross": 6051.15,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-03-03 Marquardt - Rechung Tueren - CCE_001544.pdf",
   "imported_from": "imported_documents/2026-03-02-marquardt-2026-072-haustuer-balkontuer.json",
   "source_sha256": "19d40a21e2c0648d262b14fd2d1b28ffa19ef4fa9df02602f212bc2f16466660",
   "original_filename": "2026-03-03 Marquardt - Rechung Tueren - CCE_001544.pdf"

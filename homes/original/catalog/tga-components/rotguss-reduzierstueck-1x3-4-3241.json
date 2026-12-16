@@ -1,0 +1,11 @@
+{
+  "id": "rotguss-reduzierstueck-1x3-4-3241",
+  "name": "Rotguss Reduzierstück 1\" x 3/4\" (3241)",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:rotguss-reduzierstueck-1x3-4-3241"
+}

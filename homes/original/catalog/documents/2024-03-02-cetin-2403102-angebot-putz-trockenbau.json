@@ -57,7 +57,7 @@
   "vat_amount": 3458.25,
   "total_gross": 21659.55,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/Angebot 2403102 Ihnen Sanierung mit Putz Und Trockenbau.pdf",
   "imported_from": "imported_documents/2024-03-02-cetin-2403102-angebot-putz-trockenbau.json",
   "source_sha256": "2de9763845777f0871a6a501df4788cc525949517410828b8f6450395971d129",
   "original_filename": "Angebot 2403102 Ihnen Sanierung mit Putz Und Trockenbau.pdf",

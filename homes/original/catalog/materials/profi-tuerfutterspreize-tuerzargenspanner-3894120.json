@@ -1,0 +1,32 @@
+{
+  "id": "profi-tuerfutterspreize-tuerzargenspanner-3894120",
+  "name": "Profi Türfutterspreize Türzargenspanner",
+  "category": "Baustoffe",
+  "description": "Profi Türfutterspreize Türzargenspanner",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Profi Türfutterspreize Türzargenspanner",
+    "article_no": "3894120",
+    "url": "https://www.hornbach.de/p/profi-tuerfutterspreize-tuerzargenspanner/3894120/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 18.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-09-28",
+        "source": "Auftragsbestätigung 55506202409280226998, Pos. 1, je Stk",
+        "document": "document:2024-09-28-hornbach-55506202409280226998-profi-tuerfutterspreize-tuerzarg"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3894120_1.jpg"
+  ]
+}

@@ -4,12 +4,16 @@ import logging
 from typing import Any, Dict, Optional
 
 from .constants import READ_COMMANDS, REF_RE, WRITE_COMMANDS
+from .editing.ceiling_check_service import CeilingCheckService
+from .editing.ceiling_floor_editor import CeilingFloorEditor
+from .editing.ceiling_joists_editor import CeilingJoistsEditor
 from .editing.element_editor import ElementEditor
 from .editing.lining_editor import LiningEditor
 from .editing.opening_editor import OpeningEditor
 from .editing.part_editor import PartEditor
 from .editing.room_editor import RoomEditor
 from .editing.walls_editor import WallsEditor
+from .ifc.ceiling_ifc_guard import CeilingIfcGuard
 from .ifc.ifc_command_service import IfcCommandService
 from .json_values import JsonValues
 from .model.model_cache import ModelCache
@@ -40,6 +44,8 @@ class CommandHandler:
         self._walls = WallsEditor(cache)
         self._rooms = RoomEditor(cache)
         self._parts = PartEditor(cache)
+        self._ceiling_floor = CeilingFloorEditor(cache)
+        self._ceiling_joists = CeilingJoistsEditor(cache)
         self._ifc = IfcCommandService(cache)
 
     def handle(self, command_json: str) -> str:
@@ -61,8 +67,12 @@ class CommandHandler:
                 return self._dump({"error": HOME_MISSING})
             logger.debug("command %s", command)
             if command.startswith("IFC_"):
-                if command == "IFC_EXPORT" and self._has_active_timber_frame(model):
-                    return self._dump({"error": "IFC-Export für aktive Fachwerkwände wird nicht unterstützt"})
+                if command == "IFC_EXPORT":
+                    if self._has_active_timber_frame(model):
+                        return self._dump({"error": "IFC-Export für aktive Fachwerkwände wird nicht unterstützt"})
+                    ceil_block = CeilingIfcGuard.blocker(model)
+                    if ceil_block:
+                        return self._dump({"error": ceil_block})
                 return self._dump(self._ifc.handle(command, request, model))
             if command in WRITE_COMMANDS:
                 return self._dump(self._write(command, request))
@@ -107,6 +117,10 @@ class CommandHandler:
             return JsonValues.rounded(self._parts.save(request))
         if command == "PART_DELETE":
             return self._parts.delete(request)
+        if command == "CEILING_FLOOR_SAVE":
+            return self._ceiling_floor.save(request)
+        if command == "CEILING_JOISTS_SAVE":
+            return self._ceiling_joists.save(request)
         return JsonValues.rounded(self._walls.save(request))
 
     @staticmethod
@@ -114,7 +128,14 @@ class CommandHandler:
         if command == "CATALOG":
             return CatalogLister(model).catalog(request.get("type"), bool(request.get("full")))
         if command == "HOUSE":
-            return JsonValues.rounded(HouseSummary(model).build())
+            summary = HouseSummary(model).build()
+            rounded = JsonValues.rounded(summary)
+            # keep full precision on ceilings for the interactive editor
+            for out_s, raw_s in zip(rounded.get("storeys") or [], summary.get("storeys") or []):
+                out_s["ceilings"] = raw_s.get("ceilings") or []
+            return rounded
+        if command == "CEILING_CHECK":
+            return CeilingCheckService.check(model, request)
         if command == "BOM":
             return BillOfMaterials(model).build()
         if command == "TGA_CATALOG":

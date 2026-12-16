@@ -1,0 +1,115 @@
+{
+  "id": "2025-05-15-hornbach-55505822505150254507-raendelmutter-hoch-din-466-m5-ga",
+  "name": "HORNBACH 55505822505150254507 – Rändelmutter hoch DIN 466 M5 galv. verzinkt",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-05-15",
+  "number": "55505822505150254507",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822505150254507 vom 2025-05-15 (Gesamtbetrag 127.34 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Rändelmutter hoch DIN 466 M5 galv. verzinkt",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 0.83,
+      "total_price": 1.66,
+      "ref": "material:raendelmutter-hoch-din-466-m5-galv-verzinkt-8699807"
+    },
+    {
+      "position": "2",
+      "description": "Reyher Flügelmutter Amerik.Form M5 galv. verzinkt",
+      "quantity": 5.0,
+      "unit": "Stk",
+      "unit_price": 0.24,
+      "total_price": 1.2,
+      "ref": "material:reyher-fluegelmutter-amerik-form-m5-galv-verzink-3830520"
+    },
+    {
+      "position": "3",
+      "description": "Muttern",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 43.0,
+      "total_price": 0.04,
+      "ref": "material:muttern-3830373"
+    },
+    {
+      "position": "4",
+      "description": "Halbrundkopfschraube m. Innensechskant ISO 7380-1 M3x10 mm galv. verzinkt getempert",
+      "quantity": 4.0,
+      "unit": "Stk",
+      "unit_price": 0.08,
+      "total_price": 0.32,
+      "ref": "material:halbrundkopfschraube-m-innensechskant-iso-7380-1-6834877"
+    },
+    {
+      "position": "5",
+      "description": "Reyher Senkkopfschraube m. Kreuzschlitz DIN 965 M3x16 mm galv.verzinkt",
+      "quantity": 3.0,
+      "unit": "Stk",
+      "unit_price": 0.07,
+      "total_price": 0.21,
+      "ref": "material:reyher-senkkopfschraube-m-kreuzschlitz-din-965-m-3831220"
+    },
+    {
+      "position": "6",
+      "description": "Soudal Soudaseal Fensterdichtstoff aussen weiß 290 ml",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 6.95,
+      "total_price": 13.9,
+      "ref": "material:soudal-soudaseal-fensterdichtstoff-aussen-weiss-10131310"
+    },
+    {
+      "position": "7",
+      "description": "Gartenschlauch for_q Komfort 19 mm 3/4\", Meterware",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 6.79,
+      "total_price": 6.79,
+      "ref": "material:gartenschlauch-for-q-komfort-19-mm-3-4-meterware-10172895"
+    },
+    {
+      "position": "8",
+      "description": "HORNBACH Silikat Fassadenfarbe im Wunschfarbton mischen lassen 10 l",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 66.95,
+      "total_price": 66.95,
+      "ref": "material:hornbach-silikat-fassadenfarbe-im-wunschfarbton-10718151"
+    },
+    {
+      "position": "9",
+      "description": "Floratorf Floragard 100 L",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 14.99,
+      "total_price": 29.98,
+      "ref": "material:floratorf-floragard-100-l-4610887"
+    },
+    {
+      "position": "10",
+      "description": "Gartenerde Lehrlingserde FloraSelf 45 L",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 6.29,
+      "total_price": 6.29,
+      "ref": "material:gartenerde-lehrlingserde-floraself-45-l-12081011"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 107.01,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 107.01,
+  "vat_rate": 19.0,
+  "vat_amount": 20.33,
+  "total_gross": 127.34,
+  "currency": "EUR",
+  "pdf": null
+}

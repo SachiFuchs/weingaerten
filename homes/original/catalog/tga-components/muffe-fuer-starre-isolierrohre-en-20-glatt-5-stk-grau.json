@@ -37,46 +37,10 @@
       "raw": "Tiefe: 4,0 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Muffe für starre Isolierrohre EN 20 Glatt 5 Stk. Grau",
-    "article_no": "5372040",
-    "ean": "4007873916823",
-    "url": "https://www.obi.de/p/5372040",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "10 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "12,0 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "24,0 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "4,0 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 2.39,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-01",
-        "source": "Kassenbon 2023-04-01, OBI München-Westend, Westendstr. 221, 80686 München, 1×"
-      }
-    ]
-  },
   "photos": [
     "4007873916823_1.webp",
     "4007873916823_2.webp",
     "4007873916823_3.webp"
-  ]
+  ],
+  "catalog_material": "material:muffe-fuer-starre-isolierrohre-en-20-glatt-5-stk-grau"
 }

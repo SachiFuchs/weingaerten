@@ -1,0 +1,44 @@
+{
+  "id": "jung-abdeckrahmen-3-fach-ls990-alpinweiss",
+  "name": "Jung Abdeckrahmen 3-fach LS990 Alpinweiß",
+  "category": "Elektro/Elektronik",
+  "description": "Jung Abdeckrahmen 3-fach Serie LS990, Alpinweiß, Unterputz, waagerechte oder senkrechte Montage",
+  "conductivity": null,
+  "values_source": "aus Online-Shop (OBI); Kennwerte offen",
+  "product": {
+    "manufacturer": "company:albrecht-jung",
+    "model": "Jung Abdeckrahmen 3-fach LS990 Alpinweiß",
+    "article_no": "5841515",
+    "ean": "4008297479307",
+    "url": "https://www.obi.de/p/5841515/jung-abdeckrahmen-3-fach-ls990-alpinweiss",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 10.39,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-14",
+        "source": "obi.de Online-Preis 2026-12-14, 1 Stück inkl. 19 % MwSt."
+      },
+      {
+        "supplier": "company:obi",
+        "price": 9.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-03-13",
+        "source": "Kassenbon 2026-03-13, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "obi-5841515_1.jpg"
+  ],
+  "imported_from": [
+    "ean-4008297479307_jung-abdeckrahmen-3-fach-ls990-alpinweiss"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "conel-clic-hammerkopfbefestiger-m8x35",
+  "name": "CONEL CLIC Hammerkopfbefestiger M 8/35 verzinkt für Profil 38/40",
+  "category": "Metall",
+  "appearance": {
+    "color": "#8C9298",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "CLIC M 8/35 Profil 38/40",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 2.14,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:conel"
+  }
+}

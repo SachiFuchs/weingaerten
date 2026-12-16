@@ -1,0 +1,22 @@
+{
+  "id": "syr-drufi-dfr-rueckspuelfilter",
+  "name": "SYR Drufi DFR Rückspülfilter mit Druckminderer",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#B59410",
+    "roughness": 0.35,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Drufi DFR",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 208.5,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:syr"
+  }
+}

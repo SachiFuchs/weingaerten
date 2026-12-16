@@ -1,0 +1,32 @@
+{
+  "id": "konsta-kantholz-fichte-2000-x-60-x-60-mm-3303922",
+  "name": "Konsta Kantholz Fichte 2000 x 60 x 60 mm",
+  "category": "Baustoffe",
+  "description": "Konsta Kantholz Fichte 2000 x 60 x 60 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Konsta Kantholz Fichte 2000 x 60 x 60 mm",
+    "article_no": "3303922",
+    "url": "https://www.hornbach.de/p/konsta-kantholz-fichte-2000-x-60-x-60-mm/3303922/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 6.4,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-10",
+        "source": "Auftragsbestätigung 55505822505100226927, Pos. 2, je Stk",
+        "document": "document:2025-05-10-hornbach-55505822505100226927-konsta-baudiele-fichte-3000-x-20"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3303922_1.jpg"
+  ]
+}

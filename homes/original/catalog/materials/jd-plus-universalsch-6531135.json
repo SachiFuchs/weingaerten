@@ -1,0 +1,28 @@
+{
+  "id": "jd-plus-universalsch-6531135",
+  "name": "JD Plus Universalsch",
+  "category": "Baustoffe",
+  "description": "JD Plus Universalsch",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "JD Plus Universalsch",
+    "article_no": "6531135",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 18.34,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-03-20",
+        "source": "Auftragsbestätigung 55505822603200230672, Pos. 2, je Stk",
+        "document": "document:2026-03-20-hornbach-55505822603200230672-reyher-justierschraube-senkkopf"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

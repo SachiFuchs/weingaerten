@@ -1,0 +1,28 @@
+{
+  "id": "hahnverbinder-gardena-26-5-mm-g-19-mm-3-4-10509569",
+  "name": "Hahnverbinder GARDENA 26,5 mm G 19 mm (3/4\")",
+  "category": "Baustoffe",
+  "description": "Hahnverbinder GARDENA 26,5 mm G 19 mm (3/4\")",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Hahnverbinder GARDENA 26,5 mm G 19 mm (3/4\")",
+    "article_no": "10509569",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.09,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-26",
+        "source": "Auftragsbestätigung 55505822606260026910, Pos. 9, je Stk",
+        "document": "document:2026-06-26-hornbach-55505822606260026910-comfort-flex-schlauch-gardena-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

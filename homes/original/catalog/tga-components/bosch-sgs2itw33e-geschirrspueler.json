@@ -1,0 +1,166 @@
+{
+  "id": "bosch-sgs2itw33e-geschirrspueler",
+  "name": "Bosch Serie 2 Geschirrspüler SGS2ITW33E",
+  "description": "Freistehender Geschirrspüler (60 cm, Weiß, mit Unterbaumöglichkeit), 12 Maßgedecke, EEK E, 48 dB(A), AquaStop. Anschlüsse: Elektro (2400 W, 220–240 V, 10 A, Schuko), Frischwasser-Zulauf und Abwasser-Ablauf.",
+  "class": "tga-class:terminal",
+  "din276": "412",
+  "system_type": "Sanitär",
+  "params": {
+    "terminal_type": "sanitary",
+    "mounting": "free",
+    "width": 0.6,
+    "height": 0.845,
+    "depth": 0.6
+  },
+  "catalog_material": "material:bosch-sgs2itw33e-geschirrspueler",
+  "properties": {
+    "width": {
+      "value": 0.6,
+      "unit": "m",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Breite: 600 mm"
+    },
+    "height": {
+      "value": 0.845,
+      "unit": "m",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Höhe: 845 mm"
+    },
+    "depth": {
+      "value": 0.6,
+      "unit": "m",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Tiefe: 600 mm"
+    },
+    "weight": {
+      "value": 45.6,
+      "unit": "kg",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Nettogewicht: 45,6 kg"
+    },
+    "nominal_voltage": {
+      "value": 230,
+      "unit": "V",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Spannung: 220-240 V"
+    }
+  },
+  "connection": {
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ],
+    "note": "Anschlüsse: Elektro (2400 W / 230 V / 10 A Schuko, Kabellänge 1,75 m), Frischwasser-Zulauf (AquaStop, 1,65 m), Abwasser-Ablauf (1,90 m)"
+  },
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "water_supply",
+    "group": "Haushaltsgeräte",
+    "shape": "box",
+    "size": [
+      0.6,
+      0.845,
+      0.6
+    ],
+    "ports": [
+      {
+        "id": "power",
+        "pos": [
+          -0.2,
+          0.15,
+          -0.3
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "label": "Elektro (230 V Schuko, 2400 W)"
+      },
+      {
+        "id": "zulauf",
+        "pos": [
+          0.0,
+          0.15,
+          -0.3
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "thread",
+        "dn": 20,
+        "gender": "socket",
+        "flow": "in",
+        "label": "Zulauf Kaltwasser (AquaStop)"
+      },
+      {
+        "id": "ablauf",
+        "pos": [
+          0.2,
+          0.15,
+          -0.3
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "ht",
+        "dn": 50,
+        "gender": "spigot",
+        "flow": "out",
+        "label": "Ablauf Abwasser"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.6,
+          "h": 0.845,
+          "stroke": "#37474F",
+          "fill": "#F5F5F5"
+        },
+        {
+          "kind": "line",
+          "x": -0.3,
+          "y": 0.3,
+          "x2": 0.3,
+          "y2": 0.3,
+          "stroke": "#90A4AE"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0,
+          "text": "GS Bosch",
+          "size": 0.06,
+          "stroke": "#263238"
+        }
+      ]
+    }
+  },
+  "photos": [
+    "SGS2ITW33E_1.webp",
+    "SGS2ITW33E_dimensions.webp"
+  ]
+}

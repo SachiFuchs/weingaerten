@@ -40,43 +40,6 @@
       "raw": "Tiefe: 3,7 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:rev-ritter",
-    "model": "Abzweigkasten Aufputz 75 mm x 75 mm Grau IP54",
-    "article_no": "7510944",
-    "ean": "4007873915369",
-    "url": "https://www.obi.de/p/7510944",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "25 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "7,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "7,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,7 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.59,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-09-09",
-        "source": "Kassenbon 2023-09-09, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -198,5 +161,6 @@
   },
   "photos": [
     "4007873915369_1.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-aufputz-75-mm-x-75-mm-grau-ip54"
 }

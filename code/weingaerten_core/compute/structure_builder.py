@@ -10,7 +10,7 @@ from ..validation.class_validator import ClassValidator
 
 logger = logging.getLogger(__name__)
 
-STRUCTURE_KINDS = ("beam", "post")
+STRUCTURE_KINDS = ("beam", "post", "chimney")
 # a beam needs a real line; shorter ones are treated as start = end
 MIN_LENGTH = 1e-6
 
@@ -55,6 +55,7 @@ class StructureBuilder:
         if not ClassValidator.is_material(self._model, material_ref):
             self._issues.error(where, "unbekannt: %s" % material_ref)
             return None
+        # post and chimney share the width × depth rectangular footprint centred at position
         shape = self._beam(item, height) if kind == "beam" else self._post(item, height)
         if shape is None:
             self._issues.error(where, "Maße ungültig")

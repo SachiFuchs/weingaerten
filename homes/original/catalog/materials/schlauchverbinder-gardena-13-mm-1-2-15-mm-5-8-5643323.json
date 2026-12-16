@@ -1,0 +1,28 @@
+{
+  "id": "schlauchverbinder-gardena-13-mm-1-2-15-mm-5-8-5643323",
+  "name": "Schlauchverbinder GARDENA 13 mm (1/2\") – 15 mm (5/8\")",
+  "category": "Baustoffe",
+  "description": "Schlauchverbinder GARDENA 13 mm (1/2\") – 15 mm (5/8\")",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Schlauchverbinder GARDENA 13 mm (1/2\") – 15 mm (5/8\")",
+    "article_no": "5643323",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-26",
+        "source": "Auftragsbestätigung 55505822606260026910, Pos. 6, je Stk",
+        "document": "document:2026-06-26-hornbach-55505822606260026910-comfort-flex-schlauch-gardena-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

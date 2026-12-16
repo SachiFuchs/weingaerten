@@ -1,0 +1,33 @@
+{
+  "id": "el-eg-bad-rohr-wb-zuleitung",
+  "component": "tga-component:installationsrohr-m20-starr-lichtgrau-dr",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "M20-Hohlrohr waagerecht in Südwand in 1. UP-Verteilerdose",
+  "position": [
+    4.54,
+    2.05,
+    1.05
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "length": 0.0525,
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "connections": {
+    "a": "el-eg-bad-bogen-wb-unten.b",
+    "b": "el-eg-bad-dose-wb-unten.left2"
+  }
+}

@@ -39,43 +39,6 @@
       "raw": "Tiefe: 23,5 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:emskabel",
-    "model": "Mantelleitung NYM-J 3 x 1,5 Grau 25 m",
-    "article_no": "7619059",
-    "ean": "4008297717072",
-    "url": "https://www.obi.de/p/7619059",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "2,75 kg"
-        },
-        {
-          "label": "Höhe",
-          "value": "7,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "23,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "23,5 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 18.89,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-05-02",
-        "source": "Kassenbon 2023-05-02, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power"
   },
@@ -98,5 +61,6 @@
   },
   "photos": [
     "4008297717072_1.webp"
-  ]
+  ],
+  "catalog_material": "material:mantelleitung-nym-j-3-x-1-5-grau-25-m"
 }

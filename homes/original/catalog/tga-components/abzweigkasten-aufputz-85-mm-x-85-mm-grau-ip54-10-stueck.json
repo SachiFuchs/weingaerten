@@ -40,51 +40,6 @@
       "raw": "Tiefe: 3,7 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:rev-ritter",
-    "model": "Abzweigkasten Aufputz 85 mm x 85 mm Grau IP54 10 Stück",
-    "article_no": "5371174",
-    "ean": "4008297184287",
-    "url": "https://www.obi.de/p/5371174",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "484 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "8,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "8,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,7 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 10.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-08-23",
-        "source": "Kassenbon 2023-08-23, OBI München-Westend, Westendstr. 221, 80686 München, 1×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 9.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-06-19",
-        "source": "Kassenbon 2024-06-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -207,5 +162,6 @@
   "photos": [
     "4008297184287_1.webp",
     "4008297184287_2.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-aufputz-85-mm-x-85-mm-grau-ip54-10-stueck"
 }

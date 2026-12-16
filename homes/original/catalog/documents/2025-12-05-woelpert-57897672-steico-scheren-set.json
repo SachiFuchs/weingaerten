@@ -38,7 +38,7 @@
   "vat_amount": 86.49,
   "total_gross": 541.71,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-12-01-Rechnung-Woelpert Steico Platten.pdf",
   "imported_from": "imported_documents/2025-12-05-woelpert-57897672-steico-scheren-set.json",
   "source_sha256": "1122d1afa6b1ad32a3cea523877b0c8b68c56636b8e56d2f2feade6a85da6cc8",
   "original_filename": "2025-12-01-Rechnung-Woelpert Steico Platten.pdf"

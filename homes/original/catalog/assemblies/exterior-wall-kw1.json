@@ -1,15 +1,19 @@
 {
   "id": "exterior-wall-kw1",
-  "name": "Kelleraußenwand Beton 30 cm",
+  "name": "Kelleraußenwand Beton 30 cm, innen weiß gestrichen",
   "ifc": { "entity": "IfcWall", "predefined_type": "STANDARD" },
   "category": "exterior_wall",
   "din276": "330",
-  "description": "Kellerwand Beton 30 cm, ohne Dämmung und Putz (Bestand, Dicke aus Skizze geschätzt)",
+  "description": "Kellerwand Beton 30 cm, innen weiß gestrichen (OBI Silikat Innenweiss matt 5 l), ohne Dämmung und Putz (Bestand, Dicke aus Skizze geschätzt)",
   "layer_order": "outside_in",
   "layers": [
     {
       "material": "material:concrete-c25",
       "thickness": 0.3
+    },
+    {
+      "material": "material:obi-silikat-innenweiss-matt-5-l",
+      "thickness": 0.001
     }
   ],
   "visualization": {

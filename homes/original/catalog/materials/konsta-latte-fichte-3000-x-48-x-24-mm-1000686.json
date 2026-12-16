@@ -1,0 +1,28 @@
+{
+  "id": "konsta-latte-fichte-3000-x-48-x-24-mm-1000686",
+  "name": "Konsta Latte Fichte 3000 x 48 x 24 mm",
+  "category": "Baustoffe",
+  "description": "Konsta Latte Fichte 3000 x 48 x 24 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Konsta Latte Fichte 3000 x 48 x 24 mm",
+    "article_no": "1000686",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.52,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-09",
+        "source": "Auftragsbestätigung 55505822607090087404, Pos. 1, je Stk",
+        "document": "document:2026-07-09-hornbach-55505822607090087404-konsta-latte-fichte-3000-x-48-x"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

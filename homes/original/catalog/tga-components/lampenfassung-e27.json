@@ -40,6 +40,23 @@
         "cores": [
           3
         ]
+      },
+      {
+        "id": "front",
+        "pos": [
+          0,
+          0,
+          0.02
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "e27",
+        "dn": 1,
+        "gender": "socket",
+        "label": "Birnenfassung E27"
       }
     ]
   },
@@ -60,5 +77,6 @@
       "in"
     ],
     "estimated": true
-  }
+  },
+  "catalog_material": "material:lampenfassung-e27"
 }

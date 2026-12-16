@@ -51,7 +51,15 @@
         "direction": "west_east",
         "estimated": true,
         "note": "Bestands-Deckenbalken, Maße geschätzt (Fotos Nov 2026); Lattung unten angeschraubt"
-      }
+      },
+      "cutouts": [
+        [
+          4.412,
+          4.785,
+          0.5,
+          0.5
+        ]
+      ]
     },
     {
       "id": "c-flachdach",
@@ -352,6 +360,20 @@
       ],
       "z0": 0.85,
       "z1": 1.07
+    },
+    {
+      "id": "kamin-eg",
+      "name": "Kamin",
+      "kind": "chimney",
+      "material": "material:hollow-brick",
+      "width": 0.5,
+      "depth": 0.5,
+      "position": [
+        4.662,
+        5.035
+      ],
+      "z0": 0,
+      "z1": 2.7
     }
   ],
   "outdoor_areas": [
@@ -782,7 +804,7 @@
         {
           "id": "o-durchgang-kueche",
           "component": "component:passage-80x200",
-          "offset": 1.85,
+          "offset": 1.05,
           "sill": 0,
           "joint": 0.01,
           "reveal_material": "material:interior-plaster"

@@ -1,0 +1,32 @@
+{
+  "id": "hornbach-fluessigkunststoff-ral7030-steingrau-2-10703356",
+  "name": "HORNBACH Flüssigkunststoff RAL7030 steingrau 2,5 l",
+  "category": "Baustoffe",
+  "description": "HORNBACH Flüssigkunststoff RAL7030 steingrau 2,5 l",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HORNBACH Flüssigkunststoff RAL7030 steingrau 2,5 l",
+    "article_no": "10703356",
+    "url": "https://www.hornbach.de/p/hornbach-fluessigkunststoff-ral7030-steingrau-2-5-l/10703356/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 34.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-06-18",
+        "source": "Auftragsbestätigung 55505822506180232453, Pos. 1, je Stk",
+        "document": "document:2025-06-18-hornbach-55505822506180232453-hornbach-fluessigkunststoff-ral7"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10703356_1.jpg"
+  ]
+}

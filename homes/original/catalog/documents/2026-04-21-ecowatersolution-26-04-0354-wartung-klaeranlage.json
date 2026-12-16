@@ -45,7 +45,7 @@
   "vat_amount": 44.92,
   "total_gross": 281.32,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/20260421_12769W01_EcoRechnung.pdf",
   "imported_from": "imported_documents/2026-04-21-ecowatersolution-26-04-0354-wartung-klaeranlage.json",
   "source_sha256": "33d07ad1c8a06d0a7366c3816350ceb2627ba24b9ec893ad8cfd80e1ea526075",
   "original_filename": "20260421_12769W01_EcoRechnung.pdf"

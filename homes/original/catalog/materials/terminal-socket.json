@@ -1,0 +1,9 @@
+{
+  "id": "terminal-socket",
+  "name": "Schutzkontaktsteckdose UP",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Beispiel (Muster, kein reales System): Unterputz-Steckdose in Gerätedose"
+}

@@ -1,15 +1,23 @@
 {
   "id": "interior-wall-kw2",
-  "name": "Kellerinnenwand Beton 12 cm",
+  "name": "Kellerinnenwand Beton 12 cm, beidseitig weiß gestrichen",
   "ifc": { "entity": "IfcWall", "predefined_type": "PARTITIONING" },
   "category": "interior_wall",
   "din276": "340",
-  "description": "Beton 12 cm, Schutzwände vor dem Öltank (Bestand, Dicke geschätzt)",
+  "description": "Beton 12 cm, beidseitig weiß gestrichen (OBI Silikat Innenweiss matt 5 l), Schutzwände vor dem Öltank (Bestand, Dicke geschätzt)",
   "layer_order": "left_right",
   "layers": [
     {
+      "material": "material:obi-silikat-innenweiss-matt-5-l",
+      "thickness": 0.001
+    },
+    {
       "material": "material:concrete-c25",
       "thickness": 0.12
+    },
+    {
+      "material": "material:obi-silikat-innenweiss-matt-5-l",
+      "thickness": 0.001
     }
   ],
   "visualization": {

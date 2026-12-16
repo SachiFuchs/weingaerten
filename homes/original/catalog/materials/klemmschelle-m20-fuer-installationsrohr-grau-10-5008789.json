@@ -1,0 +1,32 @@
+{
+  "id": "klemmschelle-m20-fuer-installationsrohr-grau-10-5008789",
+  "name": "Klemmschelle M20 für Installationsrohr grau 10 Stück",
+  "category": "Baustoffe",
+  "description": "Klemmschelle M20 für Installationsrohr grau 10 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Klemmschelle M20 für Installationsrohr grau 10 Stück",
+    "article_no": "5008789",
+    "url": "https://www.hornbach.de/p/klemmschelle-m20-fuer-installationsrohr-grau-10-stueck/5008789/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.15,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Auftragsbestätigung 55505822512230249322, Pos. 6, je Stk",
+        "document": "document:2025-12-23-hornbach-55505822512230249322-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5008789_1.jpg"
+  ]
+}

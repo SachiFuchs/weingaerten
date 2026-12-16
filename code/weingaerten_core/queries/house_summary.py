@@ -3,6 +3,7 @@ import logging
 from typing import Any, Dict, List, Optional, Set
 
 from ..compute.assembly_info import AssemblyInfo
+from ..model.model_revision import ModelRevision
 
 logger = logging.getLogger(__name__)
 
@@ -21,7 +22,9 @@ class HouseSummary:
         model = self._model
         house = model["house"] if isinstance(model["house"], dict) else {}
         used_materials, used_assemblies, used_components = self._used_refs()
-        return {"id": house.get("id"), "name": house.get("name"), "unit": "m", "valid": not model["errors"],
+        return {"id": house.get("id"), "name": house.get("name"), "unit": "m",
+                "revision": ModelRevision.compute(model),
+                "valid": not model["errors"],
                 "errors": model["errors"], "bbox": self._bbox(), "foundation": model["foundation"],
                 "storeys": model["storeys_out"], "materials": self._materials(used_materials),
                 "assemblies": self._assemblies(used_assemblies), "components": self._components(used_components),
@@ -56,6 +59,20 @@ class HouseSummary:
                 materials.update(layer["material"] for layer in ceiling["layers"])
                 if ceiling["joists"]:
                     materials.add(ceiling["joists"]["material"])
+                    for beam in ceiling["joists"].get("beams") or []:
+                        if beam.get("material"):
+                            materials.add(beam["material"])
+                for conc in ceiling.get("concrete_areas") or []:
+                    if conc.get("material"):
+                        materials.add(conc["material"])
+                for girder in ceiling.get("girders") or []:
+                    if girder.get("material"):
+                        materials.add(girder["material"])
+                for inf in ceiling.get("infill") or []:
+                    if inf.get("boards"):
+                        materials.add(inf["boards"])
+                    if inf.get("fill"):
+                        materials.add(inf["fill"])
             materials.update(element["material"] for element in storey["structure"])
             materials.update(stair["material"] for stair in storey["stairs"])
             materials.update(part["material"] for well in storey.get("light_wells") or [] for part in well["parts"])

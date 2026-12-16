@@ -1,0 +1,28 @@
+{
+  "id": "blindniete-a-4-x-8-a-4277338",
+  "name": "BLINDNIETE A 4 X 8 A",
+  "category": "Baustoffe",
+  "description": "BLINDNIETE A 4 X 8 A",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "BLINDNIETE A 4 X 8 A",
+    "article_no": "4277338",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.85,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-06-18",
+        "source": "Auftragsbestätigung 55505822506180232453, Pos. 2, je Stk",
+        "document": "document:2025-06-18-hornbach-55505822506180232453-hornbach-fluessigkunststoff-ral7"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

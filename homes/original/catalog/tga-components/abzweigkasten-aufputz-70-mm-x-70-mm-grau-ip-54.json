@@ -40,43 +40,6 @@
       "raw": "Tiefe: 3,8 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Abzweigkasten Aufputz 70 mm x 70 mm Grau IP 54",
-    "article_no": "7562770",
-    "ean": "4007873915345",
-    "url": "https://www.obi.de/p/7562770",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "37 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "7,0 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "7,0 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,8 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.39,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-08",
-        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -198,5 +161,6 @@
   },
   "photos": [
     "4007873915345_1.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-aufputz-70-mm-x-70-mm-grau-ip-54"
 }

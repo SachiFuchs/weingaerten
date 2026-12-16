@@ -1,0 +1,133 @@
+{
+  "id": "2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt",
+  "name": "HORNBACH 55505822510180025441 – Kappe 3/8\" messing verchromt",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-10-18",
+  "number": "55505822510180025441",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822510180025441 vom 2025-10-18 (Gesamtbetrag 85.66 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Kappe 3/8\" messing verchromt",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 2.75,
+      "total_price": 5.5,
+      "ref": "material:kappe-3-8-messing-verchromt-1395535"
+    },
+    {
+      "position": "2",
+      "description": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwerk für innen und aussen 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.55,
+      "total_price": 9.55,
+      "ref": "material:baumit-kalkzementputz-leicht-unter-und-oberputz-7196552"
+    },
+    {
+      "position": "3",
+      "description": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwerk für innen und aussen 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.55,
+      "total_price": 9.55,
+      "ref": "material:baumit-kalkzementputz-leicht-unter-und-oberputz-7196552"
+    },
+    {
+      "position": "4",
+      "description": "Brennenstuhl Steckdosenleiste 6-fach mit Schalter weiß 3,0 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.95,
+      "total_price": 12.95,
+      "ref": "material:brennenstuhl-steckdosenleiste-6-fach-mit-schalte-5543617"
+    },
+    {
+      "position": "5",
+      "description": "Duschvorhang MSV Textil 180 x 200 cm blau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 8.95,
+      "total_price": 8.95,
+      "ref": "material:duschvorhang-msv-textil-180-x-200-cm-blau-10582230"
+    },
+    {
+      "position": "6",
+      "description": "Dichtungssortiment für Geruchverschluss1 1/4\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.75,
+      "total_price": 2.75,
+      "ref": "material:dichtungssortiment-fuer-geruchverschluss1-1-4-10257155"
+    },
+    {
+      "position": "7",
+      "description": "Allzweck Rahmendübel Tox Apollo 8/100, 50 Stück",
+      "quantity": 6.0,
+      "unit": "Stk",
+      "unit_price": 0.8,
+      "total_price": 4.8,
+      "ref": "material:allzweck-rahmenduebel-tox-apollo-8-100-50-stueck-8229642"
+    },
+    {
+      "position": "8",
+      "description": "DIN 933 A2 5x20",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 43.53,
+      "total_price": 2.52,
+      "ref": "material:din-933-a2-5x20-6834332"
+    },
+    {
+      "position": "9",
+      "description": "HT-B Bogen 30° DN 50 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 0.59,
+      "total_price": 0.59,
+      "ref": "material:ht-b-bogen-30-dn-50-mm-263229"
+    },
+    {
+      "position": "10",
+      "description": "SDS Plus Bohrer Set Alpen 5-tlg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 17.9,
+      "total_price": 17.9,
+      "ref": "material:sds-plus-bohrer-set-alpen-5-tlg-4049539"
+    },
+    {
+      "position": "11",
+      "description": "Duschvorhangringe Spirella Bubble chrom 12 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.95,
+      "total_price": 9.95,
+      "ref": "material:duschvorhangringe-spirella-bubble-chrom-12-stuec-6131459"
+    },
+    {
+      "position": "12",
+      "description": "HT-M Muffenstopfen DN 50 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 0.65,
+      "total_price": 0.65,
+      "ref": "material:ht-m-muffenstopfen-dn-50-mm-266397"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 71.98,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 71.98,
+  "vat_rate": 19.0,
+  "vat_amount": 13.68,
+  "total_gross": 85.66,
+  "currency": "EUR",
+  "pdf": null
+}

@@ -41,51 +41,6 @@
       "raw": "Tiefe: 3,7 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Abzweigkasten Aufputz 100 mm x 100 mm Grau IP54",
-    "article_no": "3600418",
-    "ean": "4008297184430",
-    "url": "https://www.obi.de/p/3600418",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "108 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "10,0 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "10,0 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,7 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 4.39,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-05-02",
-        "source": "Kassenbon 2023-05-02, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 4.39,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-09-26",
-        "source": "Kassenbon 2026-09-26, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -208,5 +163,6 @@
   "photos": [
     "4008297184430_1.webp",
     "4008297184430_2.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-aufputz-100-mm-x-100-mm-grau-ip54"
 }

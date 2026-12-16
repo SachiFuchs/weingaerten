@@ -1,0 +1,32 @@
+{
+  "id": "konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-5490989",
+  "name": "Konsta Rechteckleiste Fichte/Kiefer roh 900 x 30 x 20 mm",
+  "category": "Baustoffe",
+  "description": "Konsta Rechteckleiste Fichte/Kiefer roh 900 x 30 x 20 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Konsta Rechteckleiste Fichte/Kiefer roh 900 x 30 x 20 mm",
+    "article_no": "5490989",
+    "url": "https://www.hornbach.de/p/konsta-rechteckleiste-fichte-kiefer-roh-900-x-30-x-20-mm/5490989/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.4,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-09",
+        "source": "Auftragsbestätigung 55505822605090237596, Pos. 1, je Stk",
+        "document": "document:2026-05-09-hornbach-55505822605090237596-konsta-rechteckleiste-fichte-kie"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5490989_1.jpg"
+  ]
+}

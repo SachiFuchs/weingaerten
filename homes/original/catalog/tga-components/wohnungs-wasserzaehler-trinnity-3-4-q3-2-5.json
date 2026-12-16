@@ -1,0 +1,11 @@
+{
+  "id": "wohnungs-wasserzaehler-trinnity-3-4-q3-2-5",
+  "name": "Wohnungs-Wasserzähler TRINNITY 3/4\" Kaltwasser Q3=2,5 m³/h 130 mm funkvorb.",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "meter"
+  },
+  "catalog_material": "material:wohnungs-wasserzaehler-trinnity-3-4-q3-2-5"
+}

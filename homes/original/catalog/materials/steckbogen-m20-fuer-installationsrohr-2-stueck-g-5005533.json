@@ -1,0 +1,32 @@
+{
+  "id": "steckbogen-m20-fuer-installationsrohr-2-stueck-g-5005533",
+  "name": "Steckbogen M20 für Installationsrohr 2 Stück grau",
+  "category": "Baustoffe",
+  "description": "Steckbogen M20 für Installationsrohr 2 Stück grau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Steckbogen M20 für Installationsrohr 2 Stück grau",
+    "article_no": "5005533",
+    "url": "https://www.hornbach.de/p/steckbogen-m20-fuer-installationsrohr-2-stueck-grau/5005533/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.59,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-09-03",
+        "source": "Auftragsbestätigung 55505822609030231268, Pos. 7, je Stk",
+        "document": "document:2026-09-03-hornbach-55505822609030231268-installationsrohr-m20-starr-lich"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5005533_1.jpg"
+  ]
+}

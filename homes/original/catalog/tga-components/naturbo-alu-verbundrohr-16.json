@@ -16,19 +16,19 @@
     "ends": [
       {
         "id": "a",
-        "dn": 16.0,
+        "dn": 16,
         "gender": "spigot"
       },
       {
         "id": "b",
-        "dn": 16.0,
+        "dn": 16,
         "gender": "spigot"
       }
     ]
   },
   "cut": {
-    "max_length": 25.0,
-    "default_length": 1.0
+    "max_length": 25,
+    "default_length": 1
   },
   "placement": {
     "hosts": [
@@ -46,8 +46,8 @@
     "shape": "pipe",
     "outer_diameter": 0.016,
     "stretch": {
-      "max_length": 25.0,
-      "default_length": 1.0
+      "max_length": 25,
+      "default_length": 1
     },
     "ports": [
       {
@@ -63,7 +63,7 @@
           0
         ],
         "line": "alu_composite",
-        "dn": 16.0,
+        "dn": 16,
         "gender": "spigot",
         "angle": "right",
         "label": "Rohrende a"
@@ -82,14 +82,33 @@
         ],
         "at_length": true,
         "line": "alu_composite",
-        "dn": 16.0,
+        "dn": 16,
         "gender": "spigot",
         "angle": "right",
         "label": "Rohrende b"
       }
     ],
     "layout": {
-      "symbol": "pipe"
+      "symbol": "pipe",
+      "shapes": [
+        {
+          "kind": "cable",
+          "from": "b",
+          "to": "a",
+          "points": [],
+          "ends": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
     }
-  }
+  },
+  "catalog_material": "material:naturbo-alu-verbundrohr-16"
 }

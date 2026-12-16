@@ -150,5 +150,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:kg-pipe-110"
 }

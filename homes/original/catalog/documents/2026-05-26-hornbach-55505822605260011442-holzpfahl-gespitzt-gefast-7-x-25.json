@@ -1,0 +1,70 @@
+{
+  "id": "2026-05-26-hornbach-55505822605260011442-holzpfahl-gespitzt-gefast-7-x-25",
+  "name": "HORNBACH 55505822605260011442 – Holzpfahl gespitzt gefast 7 x 250 cm kesseldruck",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-05-26",
+  "number": "55505822605260011442",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822605260011442 vom 2026-05-26 (Gesamtbetrag 236.97 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Holzpfahl gespitzt gefast 7 x 250 cm kesseldruckimprägniert braun",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.99,
+      "total_price": 12.99,
+      "ref": "material:holzpfahl-gespitzt-gefast-7-x-250-cm-kesseldruck-8063444"
+    },
+    {
+      "position": "2",
+      "description": "Holzpfahl gespitzt gefast 7 x 250 cm kesseldruckimprägniert braun",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.99,
+      "total_price": 12.99,
+      "ref": "material:holzpfahl-gespitzt-gefast-7-x-250-cm-kesseldruck-8063444"
+    },
+    {
+      "position": "3",
+      "description": "Holzpfahl gespitzt gefast 7 x 250 cm kesseldruckimprägniert braun",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.99,
+      "total_price": 12.99,
+      "ref": "material:holzpfahl-gespitzt-gefast-7-x-250-cm-kesseldruck-8063444"
+    },
+    {
+      "position": "4",
+      "description": "Bandschleifer WORX 950W 76mm x 533mm WX661.1, inkl. Zubehör",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 99.0,
+      "total_price": 99.0,
+      "ref": "material:bandschleifer-worx-950w-76mm-x-533mm-wx661-1-ink-5580541"
+    },
+    {
+      "position": "5",
+      "description": "Auftragszahlung",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 99.0,
+      "total_price": 99.0,
+      "ref": "material:auftragszahlung-artikel"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 199.13,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 199.13,
+  "vat_rate": 19.0,
+  "vat_amount": 37.84,
+  "total_gross": 236.97,
+  "currency": "EUR",
+  "pdf": null
+}

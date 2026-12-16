@@ -1,0 +1,137 @@
+{
+  "id": "jung-ls990-steckdose-1-fach-hohlwand",
+  "name": "Jung LS990 Steckdose 1-fach Alpinweiß (Kaiser 9263-22 Hohlwand)",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "hollow_wall",
+    "box_function": "device",
+    "size": "81 × 81 × 49 mm"
+  },
+  "assembly": {
+    "main": "tga-component:kaiser-9263-22-hohlwanddose-luftdicht-68-mm",
+    "parts": [
+      {
+        "ref": "material:jung-abdeckrahmen-1-fach-ls990-alpinweiss",
+        "count": 1
+      },
+      {
+        "ref": "tga-component:jung-ls-1520-ww-steckdose-alpinweiss-ls9",
+        "count": 1
+      },
+      {
+        "ref": "tga-component:kaiser-9064-02-hohlwand-geraeteverbindun"
+      }
+    ],
+    "max_connections": 2
+  },
+  "note": "TGA-Baugruppe 1-fach Steckdose: Kaiser Hohlwanddose 9263-22 + Jung Abdeckrahmen 1-fach LS990 Alpinweiß + 1× Jung LS 1520 WW Steckdose; 2 Anschlüsse für NYM-J 3-adrig (1,5/2,5 mm², mind. 1 belegt) + 1× Haushaltssteckdose (Schuko) DIN VDE 0620-1",
+  "connection": {
+    "line": "power",
+    "mounting": "hollow_wall",
+    "box_function": "device",
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Steckdosen",
+    "shape": "box",
+    "size": [
+      0.081,
+      0.081,
+      0.049
+    ],
+    "layout": {
+      "points": {
+        "left": 1,
+        "right": 1,
+        "front": 1
+      },
+      "max_connections": 2,
+      "symbol": "socket"
+    },
+    "ports": [
+      {
+        "id": "front1",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Haushaltssteckdose (Schuko): DIN VDE 0620-1"
+      },
+      {
+        "id": "left",
+        "pos": [
+          -0.034,
+          0,
+          -0.0245
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "label": "NYM-J 3×1,5 / 2,5 mm²"
+      },
+      {
+        "id": "right",
+        "pos": [
+          0.034,
+          0,
+          -0.0245
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "label": "NYM-J 3×1,5 / 2,5 mm²"
+      }
+    ]
+  },
+  "photos": [
+    "obi-5841432_1.jpg"
+  ]
+}

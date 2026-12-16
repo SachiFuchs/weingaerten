@@ -29,7 +29,7 @@
   "vat_amount": 170.24,
   "total_gross": 1066.24,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-01-ecoWatersolutions 2030024P01A0123-01-0025_Rechnung.pdf",
   "imported_from": "imported_documents/2023-01-19-ecowatersolution-23-01-0025-planung-wasserrecht.json",
   "source_sha256": "15f2392f437a877281cffc81d2329f15864abfd1fa25875b1851d1e06674f956",
   "original_filename": "2023-01-ecoWatersolutions 2030024P01A0123-01-0025_Rechnung.pdf",

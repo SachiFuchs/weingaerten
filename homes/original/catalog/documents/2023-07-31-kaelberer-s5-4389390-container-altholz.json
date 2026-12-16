@@ -39,7 +39,7 @@
   "vat_amount": 33.86,
   "total_gross": 212.06,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-07-28-Rechnung-Kaelberer Container.pdf",
   "imported_from": "imported_documents/2023-07-31-kaelberer-S5-4389390-container-altholz.json",
   "source_sha256": "c07d9321c695c44a6fdb84b02539c338f5ac33e7da3eb90b91295ff1d3929ad0",
   "original_filename": "2023-07-28-Rechnung-Kaelberer Container.pdf"

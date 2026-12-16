@@ -19,5 +19,6 @@
       "N",
       "PE"
     ]
-  }
+  },
+  "catalog_material": "material:terminal-socket"
 }

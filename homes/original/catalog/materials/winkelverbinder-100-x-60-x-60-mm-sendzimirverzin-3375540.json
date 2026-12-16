@@ -1,0 +1,32 @@
+{
+  "id": "winkelverbinder-100-x-60-x-60-mm-sendzimirverzin-3375540",
+  "name": "Winkelverbinder 100 x 60 x 60 mm, sendzimirverzinkt",
+  "category": "Baustoffe",
+  "description": "Winkelverbinder 100 x 60 x 60 mm, sendzimirverzinkt",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Winkelverbinder 100 x 60 x 60 mm, sendzimirverzinkt",
+    "article_no": "3375540",
+    "url": "https://www.hornbach.de/p/winkelverbinder-100-x-60-x-60-mm-sendzimirverzinkt/3375540/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 6, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3375540_1.jpg"
+  ]
+}

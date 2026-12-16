@@ -1,0 +1,29 @@
+{
+  "id": "jd-plus-universalsch-6531162",
+  "name": "JD Plus Universalsch",
+  "category": "Baustoffe",
+  "description": "JD Plus Universalsch",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "JD Plus Universalsch",
+    "article_no": "6531162",
+    "url": "https://www.hornbach.de/p/konsta-konstruktionsvollholz-3000-x-100-x-60-mm-fichte-nsi-nicht-sichtbarer-einbau/8099459/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 14.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-04-20",
+        "source": "Auftragsbestätigung 55505822404200019160, Pos. 11, je Stk",
+        "document": "document:2024-04-20-hornbach-55505822404200019160-balkenbohrersatz-3-t"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

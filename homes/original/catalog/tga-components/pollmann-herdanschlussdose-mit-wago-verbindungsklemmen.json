@@ -40,43 +40,6 @@
       "raw": "Tiefe: 2,5 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Pollmann Herdanschlussdose mit Wago Verbindungsklemmen",
-    "article_no": "4571931",
-    "ean": "4042811212155",
-    "url": "https://www.obi.de/p/4571931",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "134 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "8,4 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "8,4 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "2,5 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 10.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-09-19",
-        "source": "Kassenbon 2023-09-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "flush",
@@ -194,5 +157,6 @@
   },
   "photos": [
     "4042811212155_1.webp"
-  ]
+  ],
+  "catalog_material": "material:pollmann-herdanschlussdose-mit-wago-verbindungsklemmen"
 }

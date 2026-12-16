@@ -1,0 +1,41 @@
+{
+  "id": "swissporboard-winkelelement-1300-mm-x-200-mm-x-2-10601588",
+  "name": "swissporBOARD Winkelelement 1300 mm x 200 mm x 200 mm x 20 mm",
+  "category": "Baustoffe",
+  "description": "swissporBOARD Winkelelement 1300 mm x 200 mm x 200 mm x 20 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "swissporBOARD Winkelelement 1300 mm x 200 mm x 200 mm x 20 mm",
+    "article_no": "10601588",
+    "url": "https://www.hornbach.de/p/swissporboard-winkelelement-1300-mm-x-200-mm-x-200-mm-x-20-mm/10601588/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 19.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-21",
+        "source": "Auftragsbestätigung 55505822608210241581, Pos. 4, je Stk",
+        "document": "document:2026-08-21-hornbach-55505822608210241581-ersatz-saegeblatt-heckenrose-300"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 19.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-17",
+        "source": "Auftragsbestätigung 55505822608170241147, Pos. 1, je Stk",
+        "document": "document:2026-08-17-hornbach-55505822608170241147-swissporboard-winkelelement-1300"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10601588_1.jpg"
+  ]
+}

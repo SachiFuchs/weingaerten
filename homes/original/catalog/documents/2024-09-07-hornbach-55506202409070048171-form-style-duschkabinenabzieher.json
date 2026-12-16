@@ -1,0 +1,97 @@
+{
+  "id": "2024-09-07-hornbach-55506202409070048171-form-style-duschkabinenabzieher",
+  "name": "HORNBACH 55506202409070048171 – form&style Duschkabinenabzieher 23 cm weiß",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2024-09-07",
+  "number": "55506202409070048171",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH München-Freiham) 55506202409070048171 vom 2024-09-07 (Gesamtbetrag 187.94 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "form&style Duschkabinenabzieher 23 cm weiß",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 6.95,
+      "total_price": 6.95,
+      "ref": "material:form-style-duschkabinenabzieher-23-cm-weiss-10014368"
+    },
+    {
+      "position": "2",
+      "description": "ROTH LANGE 102502150 Steckdose 2-fach Aufputz Standard arktisweiß",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.35,
+      "total_price": 4.35,
+      "ref": "material:roth-lange-102502150-steckdose-2-fach-aufputz-st-6245231"
+    },
+    {
+      "position": "3",
+      "description": "Remmers eco Hartwachsöl farblos 2,5 l",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 73.95,
+      "total_price": 73.95,
+      "ref": "material:remmers-eco-hartwachsoel-farblos-2-5-l-6697269"
+    },
+    {
+      "position": "4",
+      "description": "Remmers eco Hartwachsöl farblos 2,5 l",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 73.95,
+      "total_price": 73.95,
+      "ref": "material:remmers-eco-hartwachsoel-farblos-2-5-l-6697269"
+    },
+    {
+      "position": "5",
+      "description": "ROTH LANGE 102502150 Steckdose 2-fach Aufputz Standard arktisweiß",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.35,
+      "total_price": 4.35,
+      "ref": "material:roth-lange-102502150-steckdose-2-fach-aufputz-st-6245231"
+    },
+    {
+      "position": "6",
+      "description": "Teelichter 6h 50 Stück Flatpack",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.99,
+      "total_price": 3.99,
+      "ref": "material:teelichter-6h-50-stueck-flatpack-10291250"
+    },
+    {
+      "position": "7",
+      "description": "Duschvorhang MSV Textil 180 x 200 cm blau",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 8.95,
+      "total_price": 8.95,
+      "ref": "material:duschvorhang-msv-textil-180-x-200-cm-blau-10582230"
+    },
+    {
+      "position": "8",
+      "description": "HORNBACH Farbwalze Lack,25 cm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 11.45,
+      "total_price": 11.45,
+      "ref": "material:hornbach-farbwalze-lack-25-cm-12036009"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 157.93,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 157.93,
+  "vat_rate": 19.0,
+  "vat_amount": 30.01,
+  "total_gross": 187.94,
+  "currency": "EUR",
+  "pdf": null
+}

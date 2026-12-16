@@ -1,0 +1,11 @@
+{
+  "id": "cellpack-trassenwarnband-145862",
+  "name": "Cellpack Trassenwarnband 145862",
+  "class": "tga-class:install-part",
+  "din276": "444",
+  "system_type": "Elektro",
+  "params": {
+    "part_type": "tape"
+  },
+  "catalog_material": "material:cellpack-trassenwarnband-145862"
+}

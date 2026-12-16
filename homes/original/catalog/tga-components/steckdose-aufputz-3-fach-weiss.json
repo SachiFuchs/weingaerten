@@ -38,43 +38,6 @@
       "raw": "Tiefe: 6,0 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Steckdose Aufputz 3-Fach Weiß",
-    "article_no": "1698174",
-    "ean": "4007873220197",
-    "url": "https://www.obi.de/p/1698174",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "175 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "16,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "4,0 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "6,0 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 6.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-03-23",
-        "source": "Kassenbon 2023-03-23, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "accepts": [
@@ -85,5 +48,11 @@
   },
   "photos": [
     "4007873220197_1.webp"
-  ]
+  ],
+  "placement": {
+    "hosts": [
+      "wall"
+    ]
+  },
+  "catalog_material": "material:steckdose-aufputz-3-fach-weiss"
 }

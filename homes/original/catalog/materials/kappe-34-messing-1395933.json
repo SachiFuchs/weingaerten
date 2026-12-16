@@ -1,0 +1,28 @@
+{
+  "id": "kappe-34-messing-1395933",
+  "name": "Kappe ¾\" messing",
+  "category": "Baustoffe",
+  "description": "Kappe ¾\" messing",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kappe ¾\" messing",
+    "article_no": "1395933",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.2,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-27",
+        "source": "Auftragsbestätigung 55505822606270253907, Pos. 2, je Stk",
+        "document": "document:2026-06-27-hornbach-55505822606270253907-kappe-12-messing"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "pci-pecitape-spezial-dichtbandsystem-fuer-wasser-10398901",
+  "name": "PCI Pecitape® Spezial Dichtbandsystem für wasserdichte Eck-und Anschl...",
+  "category": "Baustoffe",
+  "description": "PCI Pecitape® Spezial Dichtbandsystem für wasserdichte Eck-und Anschlussfugen Rolle = 50 m",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "PCI Pecitape® Spezial Dichtbandsystem für wasserdichte Eck-und Anschl...",
+    "article_no": "10398901",
+    "url": "https://www.hornbach.de/p/pci-pecitape-spezial-dichtbandsystem-fuer-wasserdichte-eck-und-anschlussfugen-rolle-50-m/10398901/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 8.26,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-22",
+        "source": "Auftragsbestätigung 55505822607220247907, Pos. 2, je Stk",
+        "document": "document:2026-07-22-hornbach-55505822607220247907-soudal-bauschaum-b2-genius-gun-b"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10398901_1.jpg"
+  ]
+}

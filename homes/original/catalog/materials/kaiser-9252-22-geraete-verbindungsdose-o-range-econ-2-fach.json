@@ -1,0 +1,65 @@
+{
+  "id": "kaiser-9252-22-geraete-verbindungsdose-o-range-econ-2-fach",
+  "name": "Kaiser 9252-22 Geräte-Verbindungsdose O-range ECON 2-fach Hohlwand",
+  "category": "Elektro/Elektronik",
+  "description": "2-fach Hohlwand-Geräte-Verbindungsdose O-range ECON, luftdicht mit Dichtungsmembranen, werkzeuglose Leitungs- und Rohreinführung, Kunststoff, Orange/Schwarz",
+  "conductivity": null,
+  "values_source": "aus Online-Shop (Amazon.de); Kennwerte offen",
+  "product": {
+    "manufacturer": "company:kaiser",
+    "model": "Kaiser 9252-22 Geräte-Verbindungsdose O-range ECON 2-fach Hohlwand",
+    "article_no": "B08WPYVYC3",
+    "ean": "4013456550889",
+    "url": "https://www.amazon.de/Kaiser-Hohlwand-Verbindungsdose-range-9252-22/dp/B08WPYVYC3",
+    "offers": [
+      {
+        "supplier": "company:amazon",
+        "price": 6.04,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-14",
+        "source": "amazon.de Online-Preis 2026-12-14, 1 Stück inkl. USt. (zzgl. 5,69 EUR Versand, Verkäufer elanto24)"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#3A5A78",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "photos": [
+    "B08WPYVYC3_1.jpg"
+  ],
+  "properties": {
+    "mounting": {
+      "value": "Hohlwand",
+      "unit": null,
+      "source": "shop:https://www.amazon.de/dp/B08WPYVYC3",
+      "raw": "Montageart: Hohlwand (Einschrauben)"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.amazon.de/dp/B08WPYVYC3",
+      "raw": "Material: Kunststoff"
+    },
+    "colour": {
+      "value": "Orange-Schwarz",
+      "unit": null,
+      "source": "shop:https://www.amazon.de/dp/B08WPYVYC3",
+      "raw": "Farbe: Mehrfarbig (Orange/Schwarz)"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.amazon.de/dp/B08WPYVYC3",
+      "raw": "Anzahl der Artikel: 1"
+    },
+    "ean_codes": {
+      "value": "4013456550889",
+      "unit": null,
+      "source": "shop:https://www.amazon.de/dp/B08WPYVYC3",
+      "raw": "GTIN/EAN: 4013456550889"
+    }
+  }
+}

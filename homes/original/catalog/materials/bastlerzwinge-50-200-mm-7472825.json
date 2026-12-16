@@ -1,0 +1,32 @@
+{
+  "id": "bastlerzwinge-50-200-mm-7472825",
+  "name": "Bastlerzwinge 50-200 mm",
+  "category": "Baustoffe",
+  "description": "Bastlerzwinge 50-200 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bastlerzwinge 50-200 mm",
+    "article_no": "7472825",
+    "url": "https://www.hornbach.de/p/bastlerzwinge-50-200-mm/7472825/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.85,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-03-08",
+        "source": "Auftragsbestätigung 55506202503080234356, Pos. 1, je Stk",
+        "document": "document:2025-03-08-hornbach-55506202503080234356-bastlerzwinge-50-200-mm"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7472825_1.jpg"
+  ]
+}

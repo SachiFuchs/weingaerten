@@ -1,0 +1,61 @@
+{
+  "id": "2026-07-13-hornbach-55505822607130246727-jungborn-duschwanne-cinque-75-x",
+  "name": "HORNBACH 55505822607130246727 – Jungborn Duschwanne CINQUE 75 x 90 x 2.5 cm weiß",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-07-13",
+  "number": "55505822607130246727",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822607130246727 vom 2026-07-13 (Gesamtbetrag 233.85 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Jungborn Duschwanne CINQUE 75 x 90 x 2.5 cm weiß glänzend 6037000",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 199.0,
+      "total_price": 199.0,
+      "ref": "material:jungborn-duschwanne-cinque-75-x-90-x-2-5-cm-weis-12000531"
+    },
+    {
+      "position": "2",
+      "description": "veporit Duschablauf für Dusche 90 mm H: 60 mm Ablauf waagerecht chrom",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 29.95,
+      "total_price": 29.95,
+      "ref": "material:veporit-duschablauf-fuer-dusche-90-mm-h-60-mm-ab-12187229"
+    },
+    {
+      "position": "3",
+      "description": "GF-Kappe verzinkt Nr. 300 1/2\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.55,
+      "total_price": 2.55,
+      "ref": "material:gf-kappe-verzinkt-nr-300-1-2-6074340"
+    },
+    {
+      "position": "4",
+      "description": "Gummi-Ringe 3/4\" 15 x 24 x3 mm Selbstklebend",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.35,
+      "total_price": 2.35,
+      "ref": "material:gummi-ringe-3-4-15-x-24-x3-mm-selbstklebend-10257140"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 196.51,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 196.51,
+  "vat_rate": 19.0,
+  "vat_amount": 37.34,
+  "total_gross": 233.85,
+  "currency": "EUR",
+  "pdf": null
+}

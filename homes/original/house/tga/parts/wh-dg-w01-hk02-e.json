@@ -14,9 +14,6 @@
   "rot": {
     "plane": 90.0
   },
-  "open_ok": [
-    "a"
-  ],
   "connections": {
     "b": "wh-dg-w01-hk02-c1.a"
   }

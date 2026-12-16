@@ -1,0 +1,32 @@
+{
+  "id": "gebol-arbeitshandschuhe-nitril-gelb-weiss-gr-9-7968750",
+  "name": "GEBOL Arbeitshandschuhe Nitril gelb/weiß Gr. 9",
+  "category": "Baustoffe",
+  "description": "GEBOL Arbeitshandschuhe Nitril gelb/weiß Gr. 9",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "GEBOL Arbeitshandschuhe Nitril gelb/weiß Gr. 9",
+    "article_no": "7968750",
+    "url": "https://www.hornbach.de/p/gebol-arbeitshandschuhe-nitril-gelb-weiss-gr-9/7968750/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-02-16",
+        "source": "Auftragsbestätigung 55505822402160013009, Pos. 1, je Stk",
+        "document": "document:2024-02-16-hornbach-55505822402160013009-gebol-arbeitshandschuhe-nitril-g"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7968750_1.jpg"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "veporit-trinkwasser-kugelhahn-3-4-ig-x-ag-dvgw-g-10328064",
+  "name": "veporit. Trinkwasser-Kugelhahn 3/4\" IG x AG, DVGW geprüft",
+  "category": "Baustoffe",
+  "description": "veporit. Trinkwasser-Kugelhahn 3/4\" IG x AG, DVGW geprüft",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "veporit. Trinkwasser-Kugelhahn 3/4\" IG x AG, DVGW geprüft",
+    "article_no": "10328064",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 10.05,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-26",
+        "source": "Auftragsbestätigung 55505822606260026910, Pos. 5, je Stk",
+        "document": "document:2026-06-26-hornbach-55505822606260026910-comfort-flex-schlauch-gardena-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

@@ -4,6 +4,7 @@ import logging
 from typing import Any, Dict, List
 
 from ..json_values import JsonValues
+from .ceiling_tally import CeilingTally
 from .covering_tally import CoveringTally
 from .floor_heating_tally import FloorHeatingTally
 from .lining_tally import LiningTally
@@ -46,10 +47,11 @@ class BillOfMaterials:
         self._linings = LiningTally(self._materials, self._totals)
         self._coverings = CoveringTally(self._materials, self._totals)
         self._railings = RailingTally(self._materials, self._totals)
+        self._ceilings = CeilingTally(self._materials, self._totals)
 
     def build(self) -> Dict[str, Any]:
         """Return `{materials, walls, components, rooms, ceilings, structure, outdoor_areas, railings, totals}` (3 decimals)."""
-        blocker = self._timber_blocker()
+        blocker = self._timber_blocker() or CeilingTally.blocker(self._model)
         if blocker:
             return {"error": blocker}
         walls, rooms, ceilings, structure, outdoor_areas, roof_structure, roof_covering = [], [], [], [], [], [], []
@@ -59,7 +61,10 @@ class BillOfMaterials:
             floors += self._floor_heating.floors(storey)
             heating += self._floor_heating.heating(storey)
             wall_heating += self._wall_heating.rows(storey)
-            ceilings += [self._ceiling(storey, ceiling) for ceiling in storey["ceilings"]]
+            for ceiling in storey["ceilings"]:
+                c_row, girder_rows = self._ceilings.tally(storey, ceiling)
+                ceilings.append(c_row)
+                structure.extend(girder_rows)
             walls += [self._wall(wall) for wall in storey["walls"]]
             rooms += [self._coverings.room(storey, r) for r in storey["rooms"]]
             structure += [self._structure(storey, element) for element in storey["structure"]]
@@ -182,24 +187,6 @@ class BillOfMaterials:
         self._totals["structure_volume"] += element["volume"]
         return {"structure": element["id"], "storey": storey["id"], "name": element["name"], "kind": element["kind"],
                 "material": element["material"], "length": element["length"], "volume": element["volume"]}
-
-    def _ceiling(self, storey: Dict[str, Any], ceiling: Dict[str, Any]) -> Dict[str, Any]:
-        volume = 0.0
-        for layer in ceiling["layers"]:
-            self._materials.add(layer["material"], "volume", layer["volume"])
-            volume += layer["volume"]
-        # the underside of the lowest layer is the visible ceiling surface
-        self._materials.add(ceiling["layers"][-1]["material"], "area_inside", ceiling["area"])
-        self._totals["ceiling_volume"] += volume
-        joists = ceiling["joists"]
-        joist_summary = None
-        if joists:
-            self._materials.add(joists["material"], "volume", joists["volume"])
-            self._totals["joist_volume"] += joists["volume"]
-            joist_summary = {"material": joists["material"], "count": joists["count"], "length": joists["length"],
-                             "volume": joists["volume"], "estimated": joists["estimated"]}
-        return {"ceiling": ceiling["id"], "storey": storey["id"], "name": ceiling["name"],
-                "assembly": ceiling["assembly"], "area": ceiling["area"], "volume": volume, "joists": joist_summary}
 
     def _timber_blocker(self) -> Any:
         active = set()

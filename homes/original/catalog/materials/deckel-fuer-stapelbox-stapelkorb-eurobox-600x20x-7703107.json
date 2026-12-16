@@ -1,0 +1,32 @@
+{
+  "id": "deckel-fuer-stapelbox-stapelkorb-eurobox-600x20x-7703107",
+  "name": "Deckel für Stapelbox/Stapelkorb Eurobox 600x20x400 mm grau",
+  "category": "Baustoffe",
+  "description": "Deckel für Stapelbox/Stapelkorb Eurobox 600x20x400 mm grau",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Deckel für Stapelbox/Stapelkorb Eurobox 600x20x400 mm grau",
+    "article_no": "7703107",
+    "url": "https://www.hornbach.de/p/deckel-fuer-stapelbox-stapelkorb-eurobox-600x20x400-mm-grau/7703107/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-03-20",
+        "source": "Auftragsbestätigung 55505822603200230672, Pos. 5, je Stk",
+        "document": "document:2026-03-20-hornbach-55505822603200230672-reyher-justierschraube-senkkopf"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7703107_1.jpg"
+  ]
+}

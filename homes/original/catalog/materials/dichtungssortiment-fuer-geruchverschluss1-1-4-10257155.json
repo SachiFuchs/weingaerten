@@ -1,0 +1,32 @@
+{
+  "id": "dichtungssortiment-fuer-geruchverschluss1-1-4-10257155",
+  "name": "Dichtungssortiment für Geruchverschluss1 1/4\"",
+  "category": "Baustoffe",
+  "description": "Dichtungssortiment für Geruchverschluss1 1/4\"",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Dichtungssortiment für Geruchverschluss1 1/4\"",
+    "article_no": "10257155",
+    "url": "https://www.hornbach.de/p/dichtungssortiment-fuer-geruchverschluss1-1-4/10257155/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 6, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10257155_1.jpg"
+  ]
+}

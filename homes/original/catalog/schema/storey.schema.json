@@ -288,6 +288,11 @@
               "end": {
                 "type": "number",
                 "description": "Sparrenende quer zum First (fehlt = First)"
+              },
+              "eaves_overhang": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Optionaler Traufüberstand dieser Dachfläche (m, überschreibt roof_covering.eaves_overhang)"
               }
             }
           }
@@ -902,7 +907,7 @@
       }
     },
     "ceilings": {
-      "description": "VORSCHLAG (noch nicht ausgewertet): Decken über diesem Geschoss, KG 350",
+      "description": "Decken über diesem Geschoss, KG 350",
       "type": "array",
       "items": {
         "type": "object",
@@ -925,10 +930,10 @@
           },
           "z": {
             "type": "number",
-            "description": "Unterkante relativ zum Geschossboden; Default = height"
+            "description": "Bezugshöhe relativ zum Geschossboden; Default = height"
           },
           "outline": {
-            "description": "\"storey\" = Außenumriss des Geschosses, sonst Polygon [[x,y], …]",
+            "description": "\"storey\" = innerer Umriss des Geschosses, sonst Polygon [[x,y], …]",
             "oneOf": [
               {
                 "const": "storey"
@@ -938,13 +943,35 @@
                 "items": {
                   "$ref": "#/$defs/point"
                 },
-                "minItems": 3
+                "minItems": 4
               }
             ]
           },
+          "floor_ref": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "required": [
+              "storey",
+              "floor"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "storey": {
+                "$ref": "#/$defs/id"
+              },
+              "floor": {
+                "$ref": "#/$defs/id"
+              }
+            }
+          },
           "joists": {
             "description": "Deckenbalken als eigenes Bauteil (KG 351), nicht Teil des Aufbaus; Unterkante Balken = z",
-            "type": "object",
+            "type": [
+              "object",
+              "null"
+            ],
             "required": [
               "material",
               "width",
@@ -984,12 +1011,87 @@
               },
               "note": {
                 "type": "string"
+              },
+              "beams": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "polygon",
+                    "material",
+                    "width",
+                    "height"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "polygon": {
+                      "$ref": "#/$defs/ortho_polygon"
+                    },
+                    "material": {
+                      "type": "string",
+                      "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "width": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "height": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "z_offset": {
+                      "type": "number"
+                    },
+                    "estimated": {
+                      "type": "boolean"
+                    },
+                    "supports": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": {
+                        "type": [
+                          "object",
+                          "null"
+                        ],
+                        "required": [
+                          "kind",
+                          "id"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "wall",
+                              "girder"
+                            ]
+                          },
+                          "id": {
+                            "$ref": "#/$defs/id"
+                          }
+                        }
+                      }
+                    },
+                    "free_ends": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                }
               }
             }
           },
           "cutouts": {
             "type": "array",
-            "description": "Aussparungen in der Decke (IfcOpeningElement via IfcRelVoidsElement, z. B. Treppen- oder Leitungsöffnung), je [x, y, w, h]",
+            "description": "Bestands-Aussparungen in der Decke (IfcOpeningElement via IfcRelVoidsElement), je [x, y, w, h]",
             "items": {
               "type": "array",
               "items": {
@@ -997,6 +1099,277 @@
               },
               "minItems": 4,
               "maxItems": 4
+            }
+          },
+          "openings": {
+            "type": "array",
+            "description": "Neue rechteckige Deckenöffnungen/-aussparungen",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "polygon"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "$ref": "#/$defs/id"
+                },
+                "polygon": {
+                  "$ref": "#/$defs/ortho_polygon"
+                },
+                "area": {
+                  "$ref": "#/$defs/id"
+                }
+              }
+            }
+          },
+          "layer_overrides": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Lokale Schichtanpassungen nur für diese Decke",
+            "items": {
+              "type": "object",
+              "required": [
+                "material",
+                "thickness"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "material": {
+                  "type": "string",
+                  "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "thickness": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "role": {
+                  "enum": [
+                    "lining",
+                    "structure"
+                  ]
+                }
+              }
+            }
+          },
+          "base_structure": {
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "existing",
+                  "wood",
+                  "concrete"
+                ]
+              },
+              "material": {
+                "type": "string",
+                "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "thickness": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "concrete"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "material",
+                "thickness"
+              ]
+            }
+          },
+          "areas": {
+            "type": "array",
+            "description": "Rechteckige Deckenbereiche mit eigener Tragwerksart und Bezugshöhe",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "polygon",
+                "type",
+                "z",
+                "beams",
+                "spacing",
+                "orientation"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "$ref": "#/$defs/id"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "polygon": {
+                  "$ref": "#/$defs/ortho_polygon"
+                },
+                "type": {
+                  "enum": [
+                    "wood",
+                    "concrete"
+                  ]
+                },
+                "z": {
+                  "type": "number"
+                },
+                "beams": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/id"
+                  }
+                },
+                "spacing": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "orientation": {
+                  "enum": [
+                    "longitudinal",
+                    "transverse"
+                  ]
+                },
+                "concrete": {
+                  "type": "object",
+                  "required": [
+                    "material",
+                    "thickness"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "material": {
+                      "type": "string",
+                      "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "thickness": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    }
+                  }
+                },
+                "infill": {
+                  "type": "object",
+                  "required": [
+                    "boards",
+                    "fill",
+                    "board_thickness",
+                    "thickness"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "boards": {
+                      "type": "string",
+                      "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "fill": {
+                      "type": "string",
+                      "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "board_thickness": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "thickness": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "girders": {
+            "type": "array",
+            "description": "Deckeneigene Unterzüge",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "polygon",
+                "material",
+                "width",
+                "height",
+                "z_top",
+                "walls"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "$ref": "#/$defs/id"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "polygon": {
+                  "$ref": "#/$defs/ortho_polygon"
+                },
+                "material": {
+                  "type": "string",
+                  "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "width": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "z_top": {
+                  "type": "number"
+                },
+                "walls": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "$ref": "#/$defs/id"
+                  }
+                }
+              }
+            }
+          },
+          "infill": {
+            "type": "object",
+            "required": [
+              "boards",
+              "fill",
+              "board_thickness",
+              "thickness"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "boards": {
+                "type": "string",
+                "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "fill": {
+                "type": "string",
+                "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "board_thickness": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "thickness": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
             }
           }
         }
@@ -1037,6 +1410,18 @@
               "minLength": 1
             },
             "description": "Raumnamen; alle Rechtecke mit diesem Namen bilden einen Raum"
+          },
+          "cutouts": {
+            "type": "array",
+            "description": "Aussparungen im Fußbodenaufbau (z. B. Dusche), je [x, y, w, h]",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            }
           },
           "estimated": {
             "type": "boolean"
@@ -1548,7 +1933,8 @@
           "kind": {
             "enum": [
               "beam",
-              "post"
+              "post",
+              "chimney"
             ]
           },
           "material": {

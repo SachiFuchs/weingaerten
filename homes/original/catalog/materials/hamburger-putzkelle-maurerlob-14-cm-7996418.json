@@ -1,0 +1,32 @@
+{
+  "id": "hamburger-putzkelle-maurerlob-14-cm-7996418",
+  "name": "Hamburger Putzkelle Maurerlob 14 cm",
+  "category": "Baustoffe",
+  "description": "Hamburger Putzkelle Maurerlob 14 cm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Hamburger Putzkelle Maurerlob 14 cm",
+    "article_no": "7996418",
+    "url": "https://www.hornbach.de/p/hamburger-putzkelle-maurerlob-14-cm/7996418/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 6.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Auftragsbestätigung 55505822512230249322, Pos. 14, je Stk",
+        "document": "document:2025-12-23-hornbach-55505822512230249322-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7996418_1.jpg"
+  ]
+}

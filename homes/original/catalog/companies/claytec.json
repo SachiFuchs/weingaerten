@@ -1,0 +1,8 @@
+{
+  "id": "claytec",
+  "name": "Claytec",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller aus OBI-Bestellung"
+}

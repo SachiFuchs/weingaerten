@@ -232,5 +232,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:kg-branch-110-110-45"
 }

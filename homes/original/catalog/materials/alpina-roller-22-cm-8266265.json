@@ -1,0 +1,32 @@
+{
+  "id": "alpina-roller-22-cm-8266265",
+  "name": "Alpina Roller 22 cm",
+  "category": "Baustoffe",
+  "description": "Alpina Roller 22 cm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Alpina Roller 22 cm",
+    "article_no": "8266265",
+    "url": "https://www.hornbach.de/p/alpina-roller-22-cm/8266265/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 11.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-26",
+        "source": "Auftragsbestätigung 55505822602260245998, Pos. 3, je Stk",
+        "document": "document:2026-02-26-hornbach-55505822602260245998-metylan-tapeziereimer-kleisterei"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8266265_1.jpg"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "2026-08-17-hornbach-55505822608170241147-swissporboard-winkelelement-1300",
+  "name": "HORNBACH 55505822608170241147 – swissporBOARD Winkelelement 1300 mm x 200 mm x 2",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-08-17",
+  "number": "55505822608170241147",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822608170241147 vom 2026-08-17 (Gesamtbetrag 77.28 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "swissporBOARD Winkelelement 1300 mm x 200 mm x 200 mm x 20 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.95,
+      "total_price": 19.95,
+      "ref": "material:swissporboard-winkelelement-1300-mm-x-200-mm-x-2-10601588"
+    },
+    {
+      "position": "2",
+      "description": "Baumit Kalkin® Kalkputz weiß 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.15,
+      "total_price": 20.3,
+      "ref": "material:baumit-kalkin-kalkputz-weiss-25-kg-8404913"
+    },
+    {
+      "position": "3",
+      "description": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwerk für innen und aussen 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.55,
+      "total_price": 19.1,
+      "ref": "material:baumit-kalkzementputz-leicht-unter-und-oberputz-7196552"
+    },
+    {
+      "position": "4",
+      "description": "Parallel-Spreizdübel Tox Bizeps 8/90, 50 Stück",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 0.24,
+      "total_price": 0.48,
+      "ref": "material:parallel-spreizduebel-tox-bizeps-8-90-50-stueck-8229585"
+    },
+    {
+      "position": "5",
+      "description": "Reyher Holzschraube 6-Kant DIN 571 6x90 mm galv.verzinkt, 50 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.47,
+      "total_price": 1.33,
+      "ref": "material:reyher-holzschraube-6-kant-din-571-6x90-mm-galv-5217552"
+    },
+    {
+      "position": "6",
+      "description": "Jung 506 U Wippschalter Universal Aus-Wechselschalter",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.38,
+      "total_price": 5.38,
+      "ref": "material:jung-506-u-wippschalter-universal-aus-wechselsch-3810664"
+    },
+    {
+      "position": "7",
+      "description": "Jung LS 982 WW Abdeckrahmen 2-fach alpinweiß LS990",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.49,
+      "total_price": 5.49,
+      "ref": "material:jung-ls-982-ww-abdeckrahmen-2-fach-alpinweiss-ls-7790536"
+    },
+    {
+      "position": "8",
+      "description": "Jung LS 1520 WW Steckdose alpinweiß LS990/LS-Design",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.25,
+      "total_price": 5.25,
+      "ref": "material:jung-ls-1520-ww-steckdose-alpinweiss-ls990-ls-de-5628540"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 64.94,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 64.94,
+  "vat_rate": 19.0,
+  "vat_amount": 12.34,
+  "total_gross": 77.28,
+  "currency": "EUR",
+  "pdf": null
+}

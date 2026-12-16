@@ -1,0 +1,106 @@
+{
+  "id": "2026-10-12-hornbach-55505822610120016146-tarrox-transport-geraete-lenkrol",
+  "name": "HORNBACH 55505822610120016146 – Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-10-12",
+  "number": "55505822610120016146",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822610120016146 vom 2026-10-12 (Gesamtbetrag 34.79 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50 x 73 x 20 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.85,
+      "total_price": 3.5,
+      "ref": "material:tarrox-transport-geraete-lenkrolle-bis-40-kg-50-6644717"
+    },
+    {
+      "position": "2",
+      "description": "Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50 x 73 x 20 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.85,
+      "total_price": 3.5,
+      "ref": "material:tarrox-transport-geraete-lenkrolle-bis-40-kg-50-6644717"
+    },
+    {
+      "position": "3",
+      "description": "Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50 x 73 x 20 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.85,
+      "total_price": 3.5,
+      "ref": "material:tarrox-transport-geraete-lenkrolle-bis-40-kg-50-6644717"
+    },
+    {
+      "position": "4",
+      "description": "Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50 x 73 x 20 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.85,
+      "total_price": 3.5,
+      "ref": "material:tarrox-transport-geraete-lenkrolle-bis-40-kg-50-6644717"
+    },
+    {
+      "position": "5",
+      "description": "Parallel-Spreizdübel Tox Bizeps 10/90, 25 Stück",
+      "quantity": 8.0,
+      "unit": "Stk",
+      "unit_price": 0.4,
+      "total_price": 3.2,
+      "ref": "material:parallel-spreizduebel-tox-bizeps-10-90-25-stueck-8229586"
+    },
+    {
+      "position": "6",
+      "description": "HECO-TOPIX-plus Holzschraube Senkkopf mit Frästaschen TX Teilgewinde 8x240 mm blau verzinkt 50 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 24.88,
+      "total_price": 3.91,
+      "ref": "material:heco-topix-plus-holzschraube-senkkopf-mit-fraest-10434522"
+    },
+    {
+      "position": "7",
+      "description": "HECO-TOPIX-plus Holzschraube Senkkopf mit Frästaschen TX Teilgewinde 5x70 mm blau verzinkt 200 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 24.68,
+      "total_price": 3.68,
+      "ref": "material:heco-topix-plus-holzschraube-senkkopf-mit-fraest-10434677"
+    },
+    {
+      "position": "8",
+      "description": "JD Plus Universalschraube Senkkopf TX 6x240 mm galv. verzinkt 100 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 54.81,
+      "total_price": 8.77,
+      "ref": "material:jd-plus-universalschraube-senkkopf-tx-6x240-mm-g-6531127"
+    },
+    {
+      "position": "9",
+      "description": "Rahmendübel Tox Tetrafix XL 10/100, 25 Stück",
+      "quantity": 3.0,
+      "unit": "Stk",
+      "unit_price": 0.41,
+      "total_price": 1.23,
+      "ref": "material:rahmenduebel-tox-tetrafix-xl-10-100-25-stueck-6069726"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 29.24,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 29.24,
+  "vat_rate": 19.0,
+  "vat_amount": 5.55,
+  "total_gross": 34.79,
+  "currency": "EUR",
+  "pdf": null
+}

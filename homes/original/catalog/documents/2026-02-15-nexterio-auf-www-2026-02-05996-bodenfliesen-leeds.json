@@ -56,7 +56,7 @@
   "vat_amount": 120.66,
   "total_gross": 755.73,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-02-15 Fliesen Nexterio_ABAUFWWW20260205996.pdf",
   "imported_from": "imported_documents/2026-02-15-nexterio-AUF-WWW-2026-02-05996-bodenfliesen-leeds.json",
   "source_sha256": "8f2c0c6738df4ed3d24aae7984113cfbef11fa7e9e879d5a825f32afcb5c09d5",
   "original_filename": "2026-02-15 Fliesen Nexterio_ABAUFWWW20260205996.pdf"

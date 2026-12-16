@@ -1,0 +1,21 @@
+{
+  "id": "rotguss-reduzierstueck-1x3-4-3241",
+  "name": "Rotguss Reduzierstück 1\" x 3/4\" (3241)",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#8B5A2B",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Reduzierstück Rotguss 1\" x 3/4\" 3241",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 7.14,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

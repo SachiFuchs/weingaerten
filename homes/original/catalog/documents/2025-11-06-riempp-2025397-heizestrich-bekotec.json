@@ -90,7 +90,7 @@
   "vat_amount": 747.58,
   "total_gross": 4682.19,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-11-06 Riempp Estrich - Rechnung 2025397.pdf",
   "imported_from": "imported_documents/2025-11-06-riempp-2025397-heizestrich-bekotec.json",
   "source_sha256": "d7f1bdd6380e95a9fcd08d445cb9dfad2b8f23e585d86415648695ea13af7f0c",
   "original_filename": "2025-11-06 Riempp Estrich - Rechnung 2025397.pdf",

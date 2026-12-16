@@ -1,0 +1,29 @@
+{
+  "id": "baueimer-12l-10581734",
+  "name": "Baueimer 12l",
+  "category": "Baustoffe",
+  "description": "Baueimer 12l",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Baueimer 12l",
+    "article_no": "10581734",
+    "url": "https://www.hornbach.de/p/schraub-grundregal-schulte-verzinkt-200x100x35-cm-4-boeden-geteilte-winkelprofile-tragkraft-340-kg/8613486/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.0,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-08-15",
+        "source": "Auftragsbestätigung 55505822408150246058, Pos. 3, je Stk",
+        "document": "document:2024-08-15-hornbach-55505822408150246058-schraub-grundregal-schulte-verzi"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

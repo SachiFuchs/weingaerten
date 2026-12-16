@@ -40,51 +40,6 @@
       "raw": "Tiefe: 3,5 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Abzweigkasten Aufputz 85 mm x 85 mm Grau IP54",
-    "article_no": "1758481",
-    "ean": "4007873915390",
-    "url": "https://www.obi.de/p/1758481",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "45 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "8,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "8,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "3,5 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.79,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-08",
-        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 1.79,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-28",
-        "source": "Kassenbon 2023-04-28, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 5×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -206,5 +161,6 @@
   },
   "photos": [
     "4007873915390_1.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-aufputz-85-mm-x-85-mm-grau-ip54"
 }

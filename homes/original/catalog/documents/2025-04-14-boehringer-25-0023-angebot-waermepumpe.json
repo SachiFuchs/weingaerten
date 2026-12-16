@@ -505,7 +505,7 @@
   "vat_amount": 7185.82,
   "total_gross": 45005.94,
   "currency": "EUR",
-  "pdf": "imported_documents/HZ_Tausch/2025-09-11-Boehringer-Angebot-25-0023.pdf",
+  "pdf": "imported_documents/2025-09-11-Boehringer-Angebot-25-0023.pdf",
   "imported_from": "imported_documents/2025-04-14-boehringer-25-0023-angebot-waermepumpe.json",
   "source_sha256": "b8c9fcd4731739a529b67386e829807f3cda3e5d13f5553eca0c4df57eb4ed4c",
   "original_filename": "2025-09-11-Boehringer-Angebot-25-0023.pdf",

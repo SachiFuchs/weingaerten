@@ -1,0 +1,32 @@
+{
+  "id": "wildvogelfutter-mr-corn-meisenknoedel-100-stueck-12040620",
+  "name": "Wildvogelfutter Mr. Corn Meisenknödel 100 Stück ohne Netz im Karton G...",
+  "category": "Baustoffe",
+  "description": "Wildvogelfutter Mr. Corn Meisenknödel 100 Stück ohne Netz im Karton Ganzjahresvogelfutter Ambrosia kontrolliert, Made in Germany",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Wildvogelfutter Mr. Corn Meisenknödel 100 Stück ohne Netz im Karton G...",
+    "article_no": "12040620",
+    "url": "https://www.hornbach.de/p/wildvogelfutter-mr-corn-meisenknoedel-100-stueck-ohne-netz-im-karton-ganzjahresvogelfutter-ambrosia-kontrolliert-made-in-germany/12040620/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 19.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-24",
+        "source": "Auftragsbestätigung 55505822601240243081, Pos. 2, je Stk",
+        "document": "document:2026-01-24-hornbach-55505822601240243081-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "12040620_1.jpg"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "zfer-ho-mix-silikat-10718039",
+  "name": "ZFER HO Mix Silikat-",
+  "category": "Baustoffe",
+  "description": "ZFER HO Mix Silikat-",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "ZFER HO Mix Silikat-",
+    "article_no": "10718039",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 26.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 11, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

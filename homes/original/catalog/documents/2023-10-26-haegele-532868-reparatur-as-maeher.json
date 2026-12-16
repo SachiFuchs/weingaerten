@@ -80,7 +80,7 @@
   "vat_amount": 22.92,
   "total_gross": 143.54,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-10-23 Rechnung Haegele - AS Maeher RE_266422.pdf",
   "imported_from": "imported_documents/2023-10-26-haegele-532868-reparatur-as-maeher.json",
   "source_sha256": "0c41c20ffc11d655e4bd8db2865cf247fe6f16ff69f19e10f7afcb82f097c842",
   "original_filename": "2023-10-23 Rechnung Haegele - AS Maeher RE_266422.pdf"

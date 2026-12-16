@@ -54,10 +54,16 @@
       },
       "cutouts": [
         [
-          6.55,
-          4.85,
-          0.242,
+          6.462,
+          4.985,
+          0.35,
           0.3
+        ],
+        [
+          4.412,
+          4.785,
+          0.5,
+          0.5
         ]
       ]
     },
@@ -131,6 +137,14 @@
         "Kammer",
         "Wohnzimmer",
         "Winterraum"
+      ],
+      "cutouts": [
+        [
+          5.912,
+          1.135,
+          0.9,
+          0.9
+        ]
       ],
       "note": "Altbelag Dielen 3 cm / Kork 0,5 cm / Laminat grau 0,2 cm bleibt liegen; darauf Schlüter Bekotec EN 23F (Riempp). Oberbelag noch offen.",
       "offer": {
@@ -325,6 +339,12 @@
           2.35,
           2.9
         ],
+        "cutout": [
+          6.462,
+          4.485,
+          0.3,
+          0.75
+        ],
         "pattern": "spiral",
         "spacing": 0.15,
         "entry": "nw",
@@ -350,10 +370,10 @@
           1.64
         ],
         "cutout": [
-          6.452,
-          1.255,
-          0.33,
-          0.76
+          5.912,
+          1.135,
+          0.87,
+          0.88
         ],
         "pattern": "spiral",
         "spacing": 0.1,
@@ -426,6 +446,20 @@
       ],
       "z0": 0,
       "z1": 2.5
+    },
+    {
+      "id": "kamin-eg",
+      "name": "Kamin",
+      "kind": "chimney",
+      "material": "material:hollow-brick",
+      "width": 0.5,
+      "depth": 0.5,
+      "position": [
+        4.662,
+        5.035
+      ],
+      "z0": 0,
+      "z1": 2.7
     }
   ],
   "outdoor_areas": [
@@ -921,7 +955,7 @@
         {
           "id": "o-durchgang-kueche",
           "component": "component:passage-80x200",
-          "offset": 1.85,
+          "offset": 1.05,
           "sill": 0,
           "joint": 0.01,
           "reveal_material": "material:interior-plaster"
@@ -1197,7 +1231,32 @@
           "id": "bel-2",
           "surface": "floor",
           "assembly": "assembly:covering-fliese-boden",
-          "area": "room",
+          "area": [
+            [
+              4.432,
+              0.308
+            ],
+            [
+              6.812,
+              0.308
+            ],
+            [
+              6.812,
+              1.135
+            ],
+            [
+              5.912,
+              1.135
+            ],
+            [
+              5.912,
+              2.035
+            ],
+            [
+              4.432,
+              2.035
+            ]
+          ],
           "name": "Bodenfliese Leeds Blue 33 × 33"
         }
       ]

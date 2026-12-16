@@ -1,0 +1,21 @@
+{
+  "id": "kg-bogen-dn160-15",
+  "name": "KG-Bogen DN 160 15°",
+  "category": "Entwässerung",
+  "appearance": {
+    "color": "#D96B27",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "DN 160 KG-15° Bogen",
+    "offers": [
+      {
+        "supplier": "company:eco-water-solution",
+        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp",
+        "price": 7.14,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kfr-ventil-1-messing-din-dvgw",
+  "name": "KFR-Ventil 1\" Messing o. Entleerung DIN-DVGW",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "valve"
+  },
+  "catalog_material": "material:kfr-ventil-1-messing-din-dvgw"
+}

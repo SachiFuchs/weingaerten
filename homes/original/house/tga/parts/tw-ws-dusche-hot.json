@@ -3,10 +3,10 @@
   "component": "tga-component:ppr-wall-plate-20",
   "storey": "ground",
   "host": {
-    "wall": "w-east",
-    "face": "inside"
+    "wall": "iw-alt-nord-west",
+    "face": "left"
   },
-  "u": 1.63,
+  "u": 5.27,
   "z": 1.1,
   "depth": 0.05,
   "open_ok": [

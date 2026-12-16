@@ -100,85 +100,6 @@
       "raw": "EAN: 4260484710307"
     }
   },
-  "product": {
-    "manufacturer": "company:kaiser",
-    "model": "Kaiser 9064-02 Hohlwand Geräteverbindungsdose Ø 68 x T 62 mm",
-    "article_no": "6760679",
-    "ean": "4260484710307",
-    "url": "https://www.hornbach.de/p/kaiser-9064-02-hohlwand-geraeteverbindungsdose-o-68-x-t-62-mm/6760679/",
-    "details": {
-      "product_data": [
-        {
-          "label": "Artikeltyp",
-          "value": "Schalterdose"
-        },
-        {
-          "label": "Ausführung",
-          "value": "Hohlwanddose"
-        },
-        {
-          "label": "Bohrdurchmesser",
-          "value": "68 mm"
-        },
-        {
-          "label": "Ausstattung",
-          "value": "Schrauben"
-        },
-        {
-          "label": "Befestigung der Geräte",
-          "value": "Schrauben"
-        },
-        {
-          "label": "Geeignet für",
-          "value": "Plattenstärke 7 mm - 40 mm"
-        },
-        {
-          "label": "Montageart",
-          "value": "Hohlwand"
-        },
-        {
-          "label": "Inhalt",
-          "value": "1 Stück"
-        },
-        {
-          "label": "Material",
-          "value": "Kunststoff"
-        },
-        {
-          "label": "Einsatzbereich",
-          "value": "Innen, Feuchtraum"
-        },
-        {
-          "label": "AKN (Artikelkurznummer)",
-          "value": "SP65"
-        },
-        {
-          "label": "EAN",
-          "value": "4260484710307"
-        }
-      ],
-      "dimensions_weight": [
-        {
-          "label": "Durchmesser",
-          "value": "68 mm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "62 mm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:hornbach",
-        "price": 1.03,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2025-12-30",
-        "source": "Kassenbon 2025-12-30, HORNBACH München-Freiham, 1×"
-      }
-    ]
-  },
   "photos": [
     "hornbach-6760679_1.jpg",
     "hornbach-6760679_2.jpg",
@@ -302,5 +223,6 @@
       "in"
     ],
     "estimated": true
-  }
+  },
+  "catalog_material": "material:kaiser-9064-02-hohlwand-geraeteverbindun"
 }

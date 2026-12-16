@@ -1,0 +1,78 @@
+{
+  "id": "iso-abzweigdose-70-mm-x-36-mm-schwarz",
+  "name": "ISO-Abzweigdose Ø 70 mm x 36 mm Schwarz",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen; install-Block geschätzt (Maße aus dem Namen, Einführungen wie Kaiser UP Gerätedose)",
+  "properties": {
+    "weight": {
+      "value": 0.016,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7501232",
+      "raw": "Gewicht: 16 g"
+    },
+    "height": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7501232",
+      "raw": "Höhe: 7,0 cm"
+    },
+    "width": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7501232",
+      "raw": "Breite: 7,0 cm"
+    },
+    "depth": {
+      "value": 0.036,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/7501232",
+      "raw": "Tiefe: 3,6 cm"
+    }
+  },
+  "photos": [
+    "4008297183709_1.webp"
+  ],
+  "imported_from": [
+    "ean-4008297183709_iso-abzweigdose-70-mm-x-36-mm-schwarz"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "ISO-Abzweigdose Ø 70 mm x 36 mm Schwarz",
+    "article_no": "7501232",
+    "ean": "4008297183709",
+    "url": "https://www.obi.de/p/7501232",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "16 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "7,0 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "7,0 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "3,6 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 0.23,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-01-03",
+        "source": "Kassenbon 2026-01-03, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
+      }
+    ]
+  }
+}

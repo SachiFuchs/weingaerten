@@ -1,0 +1,24 @@
+{
+  "id": "tw-tee-dusche-hot",
+  "component": "tga-component:ppr-tee-20",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-west",
+    "face": "left"
+  },
+  "u": 5.27,
+  "z": 0.25,
+  "depth": 0.05,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0
+  },
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-wb-hot-h0.b",
+    "b": "tw-wb-hot-h0b.a",
+    "c": "tw-dusche-hot-r.a"
+  }
+}

@@ -29,7 +29,7 @@
   "vat_amount": 6.55,
   "total_gross": 41.04,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-08-17 Angebot Verlaengerung Geruest - Fa Hubrig 20230651.PDF",
   "imported_from": "imported_documents/2023-08-17-hubrig-20230651-angebot-restgeruest.json",
   "source_sha256": "80cf0963785ad62945845ab2031282b7e88d294dd425b68626c1df362aa81606",
   "original_filename": "2023-08-17 Angebot Verlaengerung Geruest - Fa Hubrig 20230651.PDF",

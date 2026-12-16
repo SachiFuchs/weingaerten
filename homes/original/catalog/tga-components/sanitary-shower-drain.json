@@ -108,5 +108,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:sanitary-shower-drain"
 }

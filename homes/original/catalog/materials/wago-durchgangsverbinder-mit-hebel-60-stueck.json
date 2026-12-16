@@ -1,0 +1,25 @@
+{
+  "id": "wago-durchgangsverbinder-mit-hebel-60-stueck",
+  "name": "Wago Durchgangsverbinder mit Hebel 60 Stück",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Durchgangsverbinder mit Hebel, bis 4 mm², für alle Leiterarten, transparent/orange. Packung 60 Stück.",
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Wago Durchgangsverbinder mit Hebel 60 Stück",
+    "article_no": "6046403",
+    "url": "https://www.obi.de/p/6046403",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 22.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-11-21",
+        "source": "obi.de Online-Preis 2026-11-21, Packung 60 Stück inkl. MwSt."
+      }
+    ]
+  }
+}

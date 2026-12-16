@@ -29,7 +29,7 @@
   "vat_amount": 475.29,
   "total_gross": 2976.79,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-04-17-Blessing-Rechnung Oel.pdf",
   "imported_from": "imported_documents/2023-04-17-blessing-20230000670-heizoel-3003-liter.json",
   "source_sha256": "6690656e2fe01e4d2e68b7fd9a5ecc661e193b451c87cc20ba92f11ebcb8ac12",
   "original_filename": "2023-04-17-Blessing-Rechnung Oel.pdf"

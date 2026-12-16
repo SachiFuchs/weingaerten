@@ -1,0 +1,40 @@
+{
+  "id": "wh-dg-wp-rl",
+  "component": "tga-component:naturbo-alu-verbundrohr-16",
+  "storey": "upper",
+  "position": [
+    6.7325,
+    5.23,
+    3.145
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "w": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -3.895
+    ]
+  ],
+  "system": "heating-dg",
+  "medium": "heating_supply",
+  "note": "Primärleitung durch Schacht in den Keller (wprl)",
+  "open_ok": [
+    "b"
+  ]
+}

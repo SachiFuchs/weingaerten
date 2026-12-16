@@ -1,0 +1,32 @@
+{
+  "id": "kreppband-gelb-30-mm-x-50-m-10402929",
+  "name": "Kreppband gelb 30 mm x 50 m",
+  "category": "Baustoffe",
+  "description": "Kreppband gelb 30 mm x 50 m",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kreppband gelb 30 mm x 50 m",
+    "article_no": "10402929",
+    "url": "https://www.hornbach.de/p/kreppband-gelb-30-mm-x-50-m/10402929/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-26",
+        "source": "Auftragsbestätigung 55505822602260245998, Pos. 6, je Stk",
+        "document": "document:2026-02-26-hornbach-55505822602260245998-metylan-tapeziereimer-kleisterei"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10402929_1.jpg"
+  ]
+}

@@ -13,23 +13,6 @@
   "imported_from": [
     "ean-4010480018514_mantelleitung-nym-j-5-x-2-5-grau-5-m"
   ],
-  "product": {
-    "manufacturer": "company:emskabel",
-    "model": "Mantelleitung NYM-J 5 x 2,5 Grau 5 m",
-    "article_no": "7618945",
-    "ean": "4010480018514",
-    "url": "https://www.obi.de/p/7618945",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 11.59,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-09-19",
-        "source": "Kassenbon 2023-09-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power"
   },
@@ -52,5 +35,6 @@
   },
   "photos": [
     "4010480018514_1.webp"
-  ]
+  ],
+  "catalog_material": "material:mantelleitung-nym-j-5-x-2-5-grau-5-m"
 }

@@ -19,6 +19,6 @@
   "estimated": true,
   "connections": {
     "a": "tw-tee-spuele-hot.b",
-    "b": "tw-tee-wb-hot.a"
+    "b": "tw-bogen-bad-hot.a"
   }
 }

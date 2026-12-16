@@ -109,7 +109,7 @@
   "vat_amount": 1648.25,
   "total_gross": 10323.25,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/Rechnung 2407115 Ihnen Sanierung mit Putz Und Trockenbau.pdf",
   "imported_from": "imported_documents/2024-07-24-cetin-2407115-innensanierung-putz-dg.json",
   "source_sha256": "5571d0cc6333578f86a07d20c5d85a647a86bb04ee9c44a52a5214f2d9cc67f6",
   "original_filename": "Rechnung 2407115 Ihnen Sanierung mit Putz Und Trockenbau.pdf",

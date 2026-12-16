@@ -1,0 +1,32 @@
+{
+  "id": "saegeblatt-bosch-nanoblade-wood-basic-50-6358527",
+  "name": "Sägeblatt Bosch NanoBlade Wood Basic 50",
+  "category": "Baustoffe",
+  "description": "Sägeblatt Bosch NanoBlade Wood Basic 50",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Sägeblatt Bosch NanoBlade Wood Basic 50",
+    "article_no": "6358527",
+    "url": "https://www.hornbach.de/p/saegeblatt-bosch-nanoblade-wood-basic-50/6358527/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 23.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 6, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6358527_1.jpg"
+  ]
+}

@@ -32,9 +32,38 @@ class ApiArguments:
             return ApiArguments._room_item(path, request)
         if path in ("/api/part/save", "/api/part/delete"):
             return ApiArguments._parts(path, request)
+        if path.startswith("/api/ceiling/"):
+            return ApiArguments._ceiling(path, request)
         if path.startswith("/api/ifc/"):
             return ApiArguments._ifc(path, request)
         return {}
+
+    @staticmethod
+    def _ceiling(path: str, request: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        storey_id, ceiling_id = request.get("storey"), request.get("ceiling")
+        if not (ApiArguments._is_id(storey_id) and ApiArguments._is_id(ceiling_id)):
+            return None
+        if path == "/api/ceiling/floor":
+            if "expected" not in request or "floor_ref" not in request:
+                return None
+            return {"storey": storey_id, "ceiling": ceiling_id,
+                    "expected": request.get("expected"), "floor_ref": request.get("floor_ref")}
+        if path == "/api/ceiling/check":
+            if not all(isinstance(request.get(k), list) for k in ("areas", "beams", "openings")):
+                return None
+            return {"storey": storey_id, "ceiling": ceiling_id,
+                    "areas": request["areas"], "beams": request["beams"], "openings": request["openings"]}
+        if path == "/api/ceiling/joists":
+            expected = request.get("expected")
+            if not isinstance(expected, str) or not expected or "joists" not in request:
+                return None
+            out: Dict[str, Any] = {"storey": storey_id, "ceiling": ceiling_id,
+                                   "expected": expected, "joists": request.get("joists")}
+            for opt in ("openings", "layers", "z", "areas", "girders", "infill", "base_structure"):
+                if opt in request:
+                    out[opt] = request[opt]
+            return out
+        return None
 
     @staticmethod
     def _parts(path: str, request: Dict[str, Any]) -> Optional[Dict[str, Any]]:

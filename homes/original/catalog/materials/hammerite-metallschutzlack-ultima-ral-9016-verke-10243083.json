@@ -1,0 +1,32 @@
+{
+  "id": "hammerite-metallschutzlack-ultima-ral-9016-verke-10243083",
+  "name": "Hammerite Metallschutzlack Ultima Ral 9016 verkehrsweiß matt 750 ml",
+  "category": "Baustoffe",
+  "description": "Hammerite Metallschutzlack Ultima Ral 9016 verkehrsweiß matt 750 ml",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Hammerite Metallschutzlack Ultima Ral 9016 verkehrsweiß matt 750 ml",
+    "article_no": "10243083",
+    "url": "https://www.hornbach.de/p/hammerite-metallschutzlack-ultima-ral-9016-verkehrsweiss-matt-750-ml/10243083/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 24.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 7, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10243083_1.jpg"
+  ]
+}

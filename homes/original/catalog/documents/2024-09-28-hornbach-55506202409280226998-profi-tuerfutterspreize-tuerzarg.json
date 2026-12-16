@@ -1,0 +1,52 @@
+{
+  "id": "2024-09-28-hornbach-55506202409280226998-profi-tuerfutterspreize-tuerzarg",
+  "name": "HORNBACH 55506202409280226998 – Profi Türfutterspreize Türzargenspanner",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2024-09-28",
+  "number": "55506202409280226998",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH München-Freiham) 55506202409280226998 vom 2024-09-28 (Gesamtbetrag 57.95 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Profi Türfutterspreize Türzargenspanner",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 18.95,
+      "total_price": 37.9,
+      "ref": "material:profi-tuerfutterspreize-tuerzargenspanner-3894120"
+    },
+    {
+      "position": "2",
+      "description": "PROTEKTOR Anputzleiste Hart-PVC inkl. Schutzlippe und Gewebe für Putzstärke 9 mm 2600 mm x 26 mm x 103 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 5.25,
+      "total_price": 10.5,
+      "ref": "material:protektor-anputzleiste-hart-pvc-inkl-schutzlippe-6348552"
+    },
+    {
+      "position": "3",
+      "description": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwerk für innen und aussen 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 9.55,
+      "total_price": 9.55,
+      "ref": "material:baumit-kalkzementputz-leicht-unter-und-oberputz-7196552"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 48.7,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 48.7,
+  "vat_rate": 19.0,
+  "vat_amount": 9.25,
+  "total_gross": 57.95,
+  "currency": "EUR",
+  "pdf": null
+}

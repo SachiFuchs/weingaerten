@@ -29,7 +29,7 @@
       "unit_price": 59.69,
       "total_price": 59.69,
       "unit_raw": "St.",
-      "ref": "tga-component:siemens-fi-ls-5su1354-6kk16"
+      "ref": "material:siemens-fi-ls-5su1354-6kk16"
     },
     {
       "position": "003",
@@ -38,7 +38,8 @@
       "unit": "Stk",
       "unit_price": 1.19,
       "total_price": 1.19,
-      "unit_raw": "St."
+      "unit_raw": "St.",
+      "ref": "material:kupa-rohr-m25"
     },
     {
       "position": "004",
@@ -67,7 +68,7 @@
   "vat_amount": 34.16,
   "total_gross": 213.94,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-05-08-Rechung-Speidel Anschluss Klaerwerk.pdf",
   "imported_from": "imported_documents/2023-05-05-speidel-10100184-fi-ls-verteiler.json",
   "source_sha256": "032ff205d82fa51e9a1d8f6d40f7597bca10ddd8d111c6f8f65a4b80b3b3e5ae",
   "original_filename": "2023-05-08-Rechung-Speidel Anschluss Klaerwerk.pdf"

@@ -1,0 +1,41 @@
+{
+  "id": "kappe-12-messing-1395739",
+  "name": "Kappe ½\" messing",
+  "category": "Baustoffe",
+  "description": "Kappe ½\" messing",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kappe ½\" messing",
+    "article_no": "1395739",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.75,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-27",
+        "source": "Auftragsbestätigung 55505822606270253907, Pos. 1, je Stk",
+        "document": "document:2026-06-27-hornbach-55505822606270253907-kappe-12-messing"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 3.5,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-29",
+        "source": "Auftragsbestätigung 55505822605290240074, Pos. 2, je Stk",
+        "document": "document:2026-05-29-hornbach-55505822605290240074-swg-universalschraube-senkkopf-t"
+      }
+    ],
+    "url": "https://www.hornbach.de/p/kappe-12-messing/1395739/"
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "1395739_1.jpg"
+  ]
+}

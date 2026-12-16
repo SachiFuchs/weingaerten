@@ -1,0 +1,32 @@
+{
+  "id": "kaiser-1184-90-signaldeckel-92-mm-6060672",
+  "name": "Kaiser 1184-90 Signaldeckel 92 mm",
+  "category": "Baustoffe",
+  "description": "Kaiser 1184-90 Signaldeckel 92 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kaiser 1184-90 Signaldeckel 92 mm",
+    "article_no": "6060672",
+    "url": "https://www.hornbach.de/p/kaiser-1184-90-signaldeckel-92-mm/6060672/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.79,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-30",
+        "source": "Auftragsbestätigung 55506202512300103192, Pos. 4, je Stk",
+        "document": "document:2025-12-30-hornbach-55506202512300103192-scheibenklar-frostschutz-ganzjah"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6060672_1.jpg"
+  ]
+}

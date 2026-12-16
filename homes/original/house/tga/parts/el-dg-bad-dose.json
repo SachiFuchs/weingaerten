@@ -1,0 +1,20 @@
+{
+  "id": "el-dg-bad-dose",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-5-polig",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-east",
+    "face": "inside"
+  },
+  "u": 3.02,
+  "z": 0.7,
+  "depth": 0.155,
+  "connections": {
+    "bot1": "el-dg-bad-1-rohr-steig-o.b",
+    "bot3": "el-dg-bad-2-rohr-steig-o.b"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Verteilerbox DG Bad (AP 85 × 85 mm, 3 × WAGO 5-polig) auf Schacht-Flucht zwischen Wandheizung I/K und HKV"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "el-eg-bad-dose-tuer-oben",
+  "component": "tga-component:verteilerdose-up-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-flur-bad",
+    "face": "left"
+  },
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "UP-Abzweigdose Westwand oben links der Badtür (3 × 3-fach WAGO)",
+  "u": 1.24,
+  "z": 2.4255,
+  "depth": 0.0,
+  "connections": {
+    "right2": "el-eg-bad-rohr-west-oben-0.b",
+    "bot2": "el-eg-bad-rohr-tuer-abgang.a",
+    "left2": "el-eg-bad-rohr-west-oben-1.a"
+  }
+}

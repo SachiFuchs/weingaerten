@@ -1,0 +1,28 @@
+{
+  "id": "gardena-regulierventil-13-mm-10642831",
+  "name": "GARDENA Regulierventil 13 mm",
+  "category": "Baustoffe",
+  "description": "GARDENA Regulierventil 13 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "GARDENA Regulierventil 13 mm",
+    "article_no": "10642831",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 10.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-26",
+        "source": "Auftragsbestätigung 55505822606260026910, Pos. 4, je Stk",
+        "document": "document:2026-06-26-hornbach-55505822606260026910-comfort-flex-schlauch-gardena-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

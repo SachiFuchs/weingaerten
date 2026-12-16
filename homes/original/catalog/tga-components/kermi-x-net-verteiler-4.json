@@ -1,0 +1,310 @@
+{
+  "id": "kermi-x-net-verteiler-4",
+  "name": "Kermi x-net Verteiler 4 Heizkreise (Aufputzschrank)",
+  "description": "4-fach Heizkreisverteiler im Aufputz-Verteilerschrank mit 4× Vor-/Rücklauf (16 mm) sowie 2× Primäranschluss (16 mm) Richtung Wärmepumpe/Keller.",
+  "class": "tga-class:terminal",
+  "din276": "420",
+  "system_type": "Wandheizung",
+  "params": {
+    "terminal_type": "manifold",
+    "mounting": "surface",
+    "circuits": 4
+  },
+  "note": "aus Fotos 20260809_182655.jpg / 20260809_182642.jpg: 4-fach Verteiler im Aufputzschrank mit 2×4 Heizkreis-Anschlüssen (16 mm) und 2 Primär-Anschlüssen (16 mm) Richtung Keller",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "alu_composite",
+    "ends": [
+      {
+        "id": "wpvl",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "wprl",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "vl1",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "rl1",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "vl2",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "rl2",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "vl3",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "rl3",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "vl4",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "rl4",
+        "dn": 16.0,
+        "gender": "socket"
+      }
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Heizkreisverteiler",
+    "shape": "box",
+    "size": [
+      0.535,
+      0.55,
+      0.11
+    ],
+    "ports": [
+      {
+        "id": "wpvl",
+        "pos": [
+          0.2,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Vorlauf Wärmepumpe (16 mm)"
+      },
+      {
+        "id": "wprl",
+        "pos": [
+          0.15,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Rücklauf Wärmepumpe (16 mm)"
+      },
+      {
+        "id": "vl1",
+        "pos": [
+          0.05,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 01 Vorlauf (16 mm)"
+      },
+      {
+        "id": "rl1",
+        "pos": [
+          0.015,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 01 Rücklauf (16 mm)"
+      },
+      {
+        "id": "vl2",
+        "pos": [
+          -0.02,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 02 Vorlauf (16 mm)"
+      },
+      {
+        "id": "rl2",
+        "pos": [
+          -0.055,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 02 Rücklauf (16 mm)"
+      },
+      {
+        "id": "vl3",
+        "pos": [
+          -0.09,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 03 Vorlauf (16 mm)"
+      },
+      {
+        "id": "rl3",
+        "pos": [
+          -0.125,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 03 Rücklauf (16 mm)"
+      },
+      {
+        "id": "vl4",
+        "pos": [
+          -0.16,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 04 Vorlauf (16 mm)"
+      },
+      {
+        "id": "rl4",
+        "pos": [
+          -0.195,
+          -0.275,
+          -0.055
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "HK 04 Rücklauf (16 mm)"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.535,
+          "h": 0.55,
+          "stroke": "#455A64",
+          "fill": "#ECEFF1"
+        },
+        {
+          "kind": "rect",
+          "x": -0.04,
+          "y": 0.09,
+          "w": 0.34,
+          "h": 0.04,
+          "stroke": "#1E88E5",
+          "fill": "#90CAF9"
+        },
+        {
+          "kind": "rect",
+          "x": -0.04,
+          "y": -0.08,
+          "w": 0.34,
+          "h": 0.04,
+          "stroke": "#E53935",
+          "fill": "#EF9A9A"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.21,
+          "text": "HKV 4×",
+          "size": 0.06,
+          "stroke": "#263238"
+        }
+      ]
+    }
+  },
+  "catalog_material": "material:kermi-x-net-verteiler-4"
+}

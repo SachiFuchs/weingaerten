@@ -23,12 +23,221 @@
     },
     {
       "position": "2",
-      "description": "Viega Maxiplex und Geberit Mepla Rotguss-Verschraubungen, Übergänge, Ventile (Freistrom/KFR), Wasserzähler-Anschlussgarnitur, Kaltwasserzähler, Rückspülfilter Syr-Drufi DFR mit Druckminderer und Flansch sowie Befestigungsmaterial (Pos. 2 bis 23)",
+      "description": "T-Stueck 50x50x50mm Viega Maxiplex Rotguss Wasser",
       "quantity": 1.0,
-      "unit": "psch",
-      "unit_price": 1473.18,
-      "total_price": 1473.18,
-      "unit_raw": "Pausch"
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 339.36,
+      "total_price": 339.36,
+      "ref": "material:viega-maxiplex-t-stueck-50x50x50"
+    },
+    {
+      "position": "3",
+      "description": "Anschlussverschraubung 50mmx1 1/4\"IG Viega Maxiplex Rotguss Wasser",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 113.4,
+      "total_price": 113.4,
+      "ref": "material:viega-maxiplex-anschlussverschraubung-50x1-1-4-ig"
+    },
+    {
+      "position": "4",
+      "description": "Anschlussverschraubung 32mmx1\"AG Viega Maxiplex Rotguss Wasser",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 47.4,
+      "total_price": 47.4,
+      "ref": "material:viega-maxiplex-anschlussverschraubung-32x1-ag"
+    },
+    {
+      "position": "5",
+      "description": "Winkelverschraubung 32mmx1\" Viega Maxiplex Rotguss Wasser",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 62.91,
+      "total_price": 62.91,
+      "ref": "material:viega-maxiplex-winkelverschraubung-32x1"
+    },
+    {
+      "position": "6",
+      "description": "Winkel Mepla 32mm 90 Grad PVDF Geberit",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 12.7,
+      "total_price": 12.7,
+      "ref": "material:geberit-mepla-winkel-32-90-pvdf"
+    },
+    {
+      "position": "7",
+      "description": "Uebergang Mepla 32mm x 1\" IG aus Rotguss Geberit",
+      "quantity": 4.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 20.3,
+      "total_price": 81.2,
+      "ref": "material:geberit-mepla-uebergang-32x1-ig-rotguss"
+    },
+    {
+      "position": "8",
+      "description": "Uebergang Mepla 32mm x 1\" AG aus Rotguss Geberit",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 21.5,
+      "total_price": 43.0,
+      "ref": "material:geberit-mepla-uebergang-32x1-ag-rotguss"
+    },
+    {
+      "position": "9",
+      "description": "Metallverbundrohr Mepla 32 x 3.00mm Geberit",
+      "quantity": 1.0,
+      "unit": "m",
+      "unit_price": 13.9,
+      "total_price": 13.9,
+      "ref": "material:geberit-mepla-metallverbundrohr-32x3"
+    },
+    {
+      "position": "10",
+      "description": "Reduzierstueck Rotguss 1 1/4\" x 1\" 3241",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 10.62,
+      "total_price": 10.62,
+      "ref": "material:rotguss-reduzierstueck-1-1-4x1-3241"
+    },
+    {
+      "position": "11",
+      "description": "Reduzierstueck Rotguss 1\" x 3/4\" 3241",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 7.14,
+      "total_price": 7.14,
+      "ref": "material:rotguss-reduzierstueck-1x3-4-3241"
+    },
+    {
+      "position": "12",
+      "description": "Freistromventil 1\" messing o.Entl. DIN-DVGW m.steigender Spindel",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 56.0,
+      "total_price": 56.0,
+      "ref": "material:freistromventil-1-messing-din-dvgw"
+    },
+    {
+      "position": "13",
+      "description": "KFR-Ventil 1\" messing o. Entleerung DIN-DVGW m.steigender Spindel",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 69.2,
+      "total_price": 69.2,
+      "ref": "material:kfr-ventil-1-messing-din-dvgw"
+    },
+    {
+      "position": "14",
+      "description": "Wasserzaehler-Anschlussgarnitur Q3 4 1\" x 1\" verzinkt verstellbar",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 119.0,
+      "total_price": 119.0,
+      "ref": "material:wasserzaehler-anschlussgarnitur-q3-4-1x1"
+    },
+    {
+      "position": "15",
+      "description": "Wohnungs-Wasserzähler TRINNITY 3/4\" Kaltw. Q3=2.5m3/h 130mm funkvorb.",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 58.0,
+      "total_price": 58.0,
+      "ref": "material:wohnungs-wasserzaehler-trinnity-3-4-q3-2-5"
+    },
+    {
+      "position": "16",
+      "description": "Konformitätsentgelt (MID) Kaltw.zähler bis Q3 10 3/4\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 9.9,
+      "total_price": 9.9
+    },
+    {
+      "position": "17",
+      "description": "Rückspülfilter Syr-Drufi DFR mit Druckminderer",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 208.5,
+      "total_price": 208.5,
+      "ref": "material:syr-drufi-dfr-rueckspuelfilter"
+    },
+    {
+      "position": "18",
+      "description": "Universal-Flansch Syr-Drufi 1\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 76.43,
+      "total_price": 76.43,
+      "ref": "material:syr-drufi-universal-flansch-1"
+    },
+    {
+      "position": "19",
+      "description": "Kugel-Schlauchhahn 3/4\" mattchrom mit Griffhebel",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 13.26,
+      "total_price": 13.26,
+      "ref": "material:kugel-schlauchhahn-3-4-mattchrom"
+    },
+    {
+      "position": "20",
+      "description": "Schienenkonsole CLIC 27/18 250mm CONEL",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 20.0,
+      "total_price": 40.0,
+      "ref": "material:conel-clic-schienenkonsole-27-18-250"
+    },
+    {
+      "position": "21",
+      "description": "Hammerkopfbefestiger CLIC M 8/35 CONEL verzinkt fuer Profil 38/40",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 2.14,
+      "total_price": 2.14,
+      "ref": "material:conel-clic-hammerkopfbefestiger-m8x35"
+    },
+    {
+      "position": "22",
+      "description": "Rohrschelle Bismat 31-35 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_raw": "St",
+      "unit_price": 3.36,
+      "total_price": 6.72,
+      "ref": "material:bismat-rohrschelle-31-35"
+    },
+    {
+      "position": "23",
+      "description": "Schutzband Densolen N 8 30mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_raw": "Ro",
+      "unit_price": 41.2,
+      "total_price": 82.4,
+      "ref": "material:densolen-schutzband-n8-30"
     },
     {
       "position": "24",
@@ -79,7 +288,7 @@
   "vat_amount": 554.01,
   "total_gross": 3469.87,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-03-27-Rechnung-Huber Wasser.pdf",
   "imported_from": "imported_documents/2023-03-27-huber-RE23-201-wasserleitung-anschluss.json",
   "source_sha256": "78b646b893476cf6473dd6e83f6523468da74047887fce871ad778dda408aa77",
   "original_filename": "2023-03-27-Rechnung-Huber Wasser.pdf"

@@ -92,7 +92,7 @@
   "vat_amount": 958.36,
   "total_gross": 6002.36,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-06-21 Angebot -Dachducker Schuck Dachfenster - Suri Do-Nr_ 2305-signed.pdf",
   "imported_from": "imported_documents/2023-06-21-schuck-2305-nachtrag-dachfenster.json",
   "source_sha256": "9291461c526f97b9fb561ed26dbb56c8eef57e9b66f366a78482bbc02272be9d",
   "original_filename": "2023-06-21 Angebot -Dachducker Schuck Dachfenster - Suri Do-Nr_ 2305-signed.pdf",

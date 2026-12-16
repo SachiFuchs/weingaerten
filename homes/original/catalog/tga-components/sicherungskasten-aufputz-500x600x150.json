@@ -206,8 +206,7 @@
         ],
         "cable_types": [
           "NYM-J"
-        ],
-        "cross_section": 1.5
+        ]
       },
       {
         "id": "nym304",
@@ -367,8 +366,7 @@
         ],
         "cable_types": [
           "NYM-J"
-        ],
-        "cross_section": 1.5
+        ]
       },
       {
         "id": "nym311",
@@ -413,8 +411,7 @@
         ],
         "cable_types": [
           "NYM-J"
-        ],
-        "cross_section": 1.5
+        ]
       }
     ]
   },
@@ -426,5 +423,6 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "catalog_material": "material:sicherungskasten-aufputz-500x600x150"
 }

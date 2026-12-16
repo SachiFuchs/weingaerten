@@ -1,0 +1,32 @@
+{
+  "id": "schlangenbohrer-l180-plt-4-0-10210889",
+  "name": "Schlangenbohrer, L180, PLT, Ø 4.0",
+  "category": "Baustoffe",
+  "description": "Schlangenbohrer, L180, PLT, Ø 4.0",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Schlangenbohrer, L180, PLT, Ø 4.0",
+    "article_no": "10210889",
+    "url": "https://www.hornbach.de/p/schlangenbohrer-l180-plt-o-4-0/10210889/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 8.6,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-04-20",
+        "source": "Auftragsbestätigung 55505822404200019160, Pos. 2, je Stk",
+        "document": "document:2024-04-20-hornbach-55505822404200019160-balkenbohrersatz-3-t"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "10210889_1.jpg"
+  ]
+}

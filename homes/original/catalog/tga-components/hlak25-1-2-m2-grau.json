@@ -1,0 +1,11 @@
+{
+  "id": "hlak25-1-2-m2-grau",
+  "name": "Hauptleitungsabzweigklemme HLAK25 1/2 M2 grau",
+  "class": "tga-class:install-part",
+  "din276": "444",
+  "system_type": "Elektro",
+  "params": {
+    "part_type": "terminal"
+  },
+  "catalog_material": "material:hlak25-1-2-m2-grau"
+}

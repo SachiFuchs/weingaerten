@@ -29,7 +29,7 @@
   "vat_amount": 638.4,
   "total_gross": 3998.4,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-08-04 Nieswald - Angebot Mauerarbeiten.PDF",
   "imported_from": "imported_documents/2025-08-04-nieswandt-25031-angebot-tueroeffnungen.json",
   "source_sha256": "4a2a81a56591d36742ad693dd2ac4a2c92ca7aef4d6bcde8f65cb798d23ce4af",
   "original_filename": "2025-08-04 Nieswald - Angebot Mauerarbeiten.PDF",

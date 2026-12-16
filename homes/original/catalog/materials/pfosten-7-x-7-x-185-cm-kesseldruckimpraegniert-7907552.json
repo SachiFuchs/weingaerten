@@ -1,0 +1,32 @@
+{
+  "id": "pfosten-7-x-7-x-185-cm-kesseldruckimpraegniert-7907552",
+  "name": "Pfosten 7 x 7 x 185 cm, kesseldruckimprägniert",
+  "category": "Baustoffe",
+  "description": "Pfosten 7 x 7 x 185 cm, kesseldruckimprägniert",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Pfosten 7 x 7 x 185 cm, kesseldruckimprägniert",
+    "article_no": "7907552",
+    "url": "https://www.hornbach.de/p/pfosten-7-x-7-x-185-cm-kesseldruckimpraegniert/7907552/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 9.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 8, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7907552_1.jpg"
+  ]
+}

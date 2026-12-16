@@ -1,0 +1,41 @@
+{
+  "id": "reyher-senkkopfschraube-m-kreuzschlitz-din-965-m-3831220",
+  "name": "Reyher Senkkopfschraube m. Kreuzschlitz DIN 965 M3x16 mm galv.verzinkt",
+  "category": "Baustoffe",
+  "description": "Reyher Senkkopfschraube m. Kreuzschlitz DIN 965 M3x16 mm galv.verzinkt",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Reyher Senkkopfschraube m. Kreuzschlitz DIN 965 M3x16 mm galv.verzinkt",
+    "article_no": "3831220",
+    "url": "https://www.hornbach.de/p/reyher-senkkopfschraube-m-kreuzschlitz-din-965-m3x16-mm-galv-verzinkt/3831220/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.07,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254508, Pos. 5, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254508-raendelmutter-hoch-din-466-m5-ga"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 0.07,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-05-15",
+        "source": "Auftragsbestätigung 55505822505150254507, Pos. 5, je Stk",
+        "document": "document:2025-05-15-hornbach-55505822505150254507-raendelmutter-hoch-din-466-m5-ga"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3831220_1.jpg"
+  ]
+}

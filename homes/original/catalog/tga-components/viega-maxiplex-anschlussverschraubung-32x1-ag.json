@@ -1,0 +1,11 @@
+{
+  "id": "viega-maxiplex-anschlussverschraubung-32x1-ag",
+  "name": "Viega Maxiplex Anschlussverschraubung 32 mm x 1\" AG Rotguss",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:viega-maxiplex-anschlussverschraubung-32x1-ag"
+}

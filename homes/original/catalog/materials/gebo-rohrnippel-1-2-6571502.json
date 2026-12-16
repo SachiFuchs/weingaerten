@@ -1,0 +1,28 @@
+{
+  "id": "gebo-rohrnippel-1-2-6571502",
+  "name": "Gebo Rohrnippel 1/2\"",
+  "category": "Baustoffe",
+  "description": "Gebo Rohrnippel 1/2\"",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Gebo Rohrnippel 1/2\"",
+    "article_no": "6571502",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 11.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-10-16",
+        "source": "Auftragsbestätigung 55505822610160247266, Pos. 1, je Stk",
+        "document": "document:2026-10-16-hornbach-55505822610160247266-gebo-rohrnippel-1-2"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

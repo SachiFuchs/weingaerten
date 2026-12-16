@@ -1,0 +1,43 @@
+{
+  "id": "2026-01-24-hornbach-55505822601240243081-baumit-kalkin-kalkputz-weiss-25",
+  "name": "HORNBACH 55505822601240243081 – Baumit Kalkin® Kalkputz weiß 25 kg",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-01-24",
+  "number": "55505822601240243081",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822601240243081 vom 2026-01-24 (Gesamtbetrag 50.44 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Baumit Kalkin® Kalkputz weiß 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.15,
+      "total_price": 30.45,
+      "ref": "material:baumit-kalkin-kalkputz-weiss-25-kg-8404913"
+    },
+    {
+      "position": "2",
+      "description": "Wildvogelfutter Mr. Corn Meisenknödel 100 Stück ohne Netz im Karton Ganzjahresvogelfutter Ambrosia kontrolliert, Made in Germany",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 19.99,
+      "total_price": 19.99,
+      "ref": "material:wildvogelfutter-mr-corn-meisenknoedel-100-stueck-12040620"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 42.39,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 42.39,
+  "vat_rate": 19.0,
+  "vat_amount": 8.05,
+  "total_gross": 50.44,
+  "currency": "EUR",
+  "pdf": null
+}

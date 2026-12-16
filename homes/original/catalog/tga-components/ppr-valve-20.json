@@ -64,5 +64,6 @@
         "gender": "socket"
       }
     ]
-  }
+  },
+  "catalog_material": "material:ppr-valve-20"
 }

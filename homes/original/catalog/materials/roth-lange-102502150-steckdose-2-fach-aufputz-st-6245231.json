@@ -1,0 +1,32 @@
+{
+  "id": "roth-lange-102502150-steckdose-2-fach-aufputz-st-6245231",
+  "name": "ROTH LANGE 102502150 Steckdose 2-fach Aufputz Standard arktisweiß",
+  "category": "Baustoffe",
+  "description": "ROTH LANGE 102502150 Steckdose 2-fach Aufputz Standard arktisweiß",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "ROTH LANGE 102502150 Steckdose 2-fach Aufputz Standard arktisweiß",
+    "article_no": "6245231",
+    "url": "https://www.hornbach.de/p/formstyle-duschkabinenabzieher-23-cm-weiss/10014368/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 4.35,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-09-07",
+        "source": "Auftragsbestätigung 55506202409070048171, Pos. 2, je Stk",
+        "document": "document:2024-09-07-hornbach-55506202409070048171-form-style-duschkabinenabzieher"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6245231_1.jpg"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "kloben-typ-d-i-30-x-90-mm-galv-verzinkt-dickschi-2881336",
+  "name": "Kloben Typ D I 30 x 90 mm galv. verzinkt, dickschichtpassiviert",
+  "category": "Baustoffe",
+  "description": "Kloben Typ D I 30 x 90 mm galv. verzinkt, dickschichtpassiviert",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kloben Typ D I 30 x 90 mm galv. verzinkt, dickschichtpassiviert",
+    "article_no": "2881336",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-06-15",
+        "source": "Auftragsbestätigung 55505822606150225328, Pos. 2, je Stk",
+        "document": "document:2026-06-15-hornbach-55505822606150225328-kinetixx-arbeitshandschuhe-x-wor"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

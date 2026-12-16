@@ -1,0 +1,11 @@
+{
+  "id": "kg-rohr-dn160-2m",
+  "name": "KG-Rohr DN 160 (2 m)",
+  "class": "tga-class:install-part",
+  "din276": "411",
+  "system_type": "Abwasser",
+  "params": {
+    "part_type": "pipe"
+  },
+  "catalog_material": "material:kg-rohr-dn160-2m"
+}

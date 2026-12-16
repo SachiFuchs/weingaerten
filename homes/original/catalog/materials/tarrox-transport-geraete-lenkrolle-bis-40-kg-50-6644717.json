@@ -1,0 +1,32 @@
+{
+  "id": "tarrox-transport-geraete-lenkrolle-bis-40-kg-50-6644717",
+  "name": "Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50 x 73 x 20 mm",
+  "category": "Baustoffe",
+  "description": "Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50 x 73 x 20 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Tarrox Transport-Geräte-Lenkrolle, bis 40 kg, 50 x 73 x 20 mm",
+    "article_no": "6644717",
+    "url": "https://www.hornbach.de/p/tarrox-transport-geraete-lenkrolle-bis-40-kg-50-x-73-x-20-mm/6644717/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.85,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-10-12",
+        "source": "Auftragsbestätigung 55505822610120016146, Pos. 1, je Stk",
+        "document": "document:2026-10-12-hornbach-55505822610120016146-tarrox-transport-geraete-lenkrol"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6644717_1.jpg"
+  ]
+}

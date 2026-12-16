@@ -41,20 +41,36 @@
     },
     "assembly": {
       "type": "object",
-      "description": "TGA-Baugruppe: Hauptobjekt (Träger, z. B. Dose) mit Bestandteilen (z. B. 3 WAGO-Klemmen); Einbau, Eignung und Verbindungsdaten kommen vom Hauptobjekt, Bestandteile mit role sind die Klemmen je Leiter",
-      "required": ["main", "parts"],
+      "description": "TGA-Baugruppe: optionales Hauptobjekt (Träger, z. B. Dose) mit Bestandteilen (TGA-Teile und/oder Materialien) sowie optionalen internen Verbindungen; ohne Hauptobjekt definiert die Baugruppe ihre Darstellung und Anschlusspunkte selbst",
+      "required": ["parts"],
       "additionalProperties": false,
       "properties": {
         "main":  { "type": "string", "pattern": "^tga-component:[a-z0-9]+(-[a-z0-9]+)*$" },
-        "max_connections": { "type": "integer", "minimum": 1, "description": "Anzahl Anschlusspunkte des Hauptobjekts, die in dieser Baugruppe verwendet werden dürfen (zusätzlich begrenzt durch die Polzahl der Klemmen)" },
+        "max_connections": { "type": "integer", "minimum": 1, "description": "Anzahl äußerer Anschlusspunkte, die in dieser Baugruppe verwendet werden dürfen (zusätzlich begrenzt durch die Polzahl der Klemmen)" },
         "parts": {
           "type": "array",
           "items": {
             "type": "object", "required": ["ref"], "additionalProperties": false,
             "properties": {
-              "ref":   { "type": "string", "pattern": "^tga-component:[a-z0-9]+(-[a-z0-9]+)*$" },
+              "id":    { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "optionale Instanz-ID innerhalb der Baugruppe (für interne Verbindungen, count=1)" },
+              "ref":   { "type": "string", "pattern": "^(tga-component|material):[a-z0-9]+(-[a-z0-9]+)*$" },
               "count": { "type": "integer", "minimum": 1, "description": "Anzahl (Standard 1)" },
-              "role":  { "enum": ["L", "L1", "L2", "L3", "N", "PE"], "description": "Klemme: Leiter, den sie klemmt (count 1)" }
+              "role":  { "enum": ["L", "L1", "L2", "L3", "N", "PE"], "description": "Klemme: Leiter, den sie klemmt (count 1, nur TGA-Klemmen)" }
+            }
+          }
+        },
+        "connections": {
+          "type": "array",
+          "description": "Interne Verbindungen zwischen Bestandteilen der Baugruppe (z. B. Durchschleifen mehrerer Steckdosen)",
+          "items": {
+            "type": "object", "required": ["from", "to"], "additionalProperties": false,
+            "properties": {
+              "from":       { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(\\.[a-z0-9]+(-[a-z0-9]+)*)?$", "description": "Quell-Instanz-ID (optional mit .port)" },
+              "to":         { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(\\.[a-z0-9]+(-[a-z0-9]+)*)?$", "description": "Ziel-Instanz-ID (optional mit .port)" },
+              "conductors": { "type": "array", "minItems": 1, "items": { "enum": ["L", "L1", "L2", "L3", "N", "PE"] }, "uniqueItems": true },
+              "cable":      { "type": "string", "pattern": "^tga-component:[a-z0-9]+(-[a-z0-9]+)*$", "description": "optionales internes Brückenkabel für die Stückliste" },
+              "length":     { "type": "number", "exclusiveMinimum": 0, "description": "Länge des Brückenkabels in m" },
+              "note":       { "type": "string" }
             }
           }
         }

@@ -38,51 +38,6 @@
       "raw": "Tiefe: 4,5 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Lampenfassung GZ10/GU10 für Hochvolt-Halogenleuchtmittel",
-    "article_no": "8333973",
-    "ean": "4008297030065",
-    "url": "https://www.obi.de/p/8333973",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "30 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "15,0 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "4,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "4,5 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 4.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-05-26",
-        "source": "Kassenbon 2026-05-26, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 2×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 4.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2026-05-29",
-        "source": "Kassenbon 2026-05-29, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "accepts": [
@@ -93,5 +48,56 @@
   },
   "photos": [
     "4008297030065_1.webp"
-  ]
+  ],
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "shape": "box",
+    "size": [
+      0.07,
+      0.07,
+      0.04
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0.035,
+          -0.02
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any"
+      },
+      {
+        "id": "front",
+        "pos": [
+          0,
+          0,
+          0.02
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "gu10",
+        "dn": 1,
+        "gender": "socket",
+        "label": "GZ10/GU10"
+      }
+    ]
+  },
+  "catalog_material": "material:lampenfassung-gz10-gu10-fuer-hochvolt-halogenleuchtmittel"
 }

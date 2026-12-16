@@ -1,0 +1,28 @@
+{
+  "id": "achillea-mill-deep-r-10508123",
+  "name": "ACHILLEA MILL DEEP R",
+  "category": "Baustoffe",
+  "description": "ACHILLEA MILL DEEP R",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "ACHILLEA MILL DEEP R",
+    "article_no": "10508123",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 7.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-07-19",
+        "source": "Auftragsbestätigung 55505822507190253043, Pos. 4, je Stk",
+        "document": "document:2025-07-19-hornbach-55505822507190253043-citronella-kerze-15-cm-brenndaue"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

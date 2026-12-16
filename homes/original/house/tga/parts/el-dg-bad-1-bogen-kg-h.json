@@ -1,0 +1,31 @@
+{
+  "id": "el-dg-bad-1-bogen-kg-h",
+  "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
+  "storey": "basement",
+  "host": null,
+  "position": [
+    6.7975,
+    5.25,
+    -0.37
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "connections": {
+    "a": "el-dg-bad-1-rohr-kg.b",
+    "b": "el-dg-bad-1-rohr-kg-y.a"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad 1",
+  "estimated": true,
+  "note": "Steckbogen M20 waagerecht im Keller (DG Bad 1) in den Schacht"
+}

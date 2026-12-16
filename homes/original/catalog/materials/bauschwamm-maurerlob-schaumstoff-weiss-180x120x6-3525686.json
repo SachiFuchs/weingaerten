@@ -1,0 +1,32 @@
+{
+  "id": "bauschwamm-maurerlob-schaumstoff-weiss-180x120x6-3525686",
+  "name": "Bauschwamm Maurerlob Schaumstoff weiß 180x120x60 mm",
+  "category": "Baustoffe",
+  "description": "Bauschwamm Maurerlob Schaumstoff weiß 180x120x60 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Bauschwamm Maurerlob Schaumstoff weiß 180x120x60 mm",
+    "article_no": "3525686",
+    "url": "https://www.hornbach.de/p/bauschwamm-maurerlob-schaumstoff-weiss-180x120x60-mm/3525686/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 2.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-23",
+        "source": "Auftragsbestätigung 55505822512230249322, Pos. 12, je Stk",
+        "document": "document:2025-12-23-hornbach-55505822512230249322-baumit-kalkin-kalkputz-weiss-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "3525686_1.jpg"
+  ]
+}

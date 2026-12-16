@@ -1,0 +1,21 @@
+{
+  "id": "wohnungs-wasserzaehler-trinnity-3-4-q3-2-5",
+  "name": "Wohnungs-Wasserzähler TRINNITY 3/4\" Kaltwasser Q3=2,5 m³/h 130 mm funkvorb.",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#B59410",
+    "roughness": 0.35,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "TRINNITY 3/4\" Kaltw. Q3=2.5m3/h 130mm",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 58.0,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

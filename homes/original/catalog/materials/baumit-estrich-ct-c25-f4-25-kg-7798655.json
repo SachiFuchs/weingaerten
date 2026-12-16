@@ -1,0 +1,32 @@
+{
+  "id": "baumit-estrich-ct-c25-f4-25-kg-7798655",
+  "name": "Baumit Estrich CT-C25-F4 25 kg",
+  "category": "Baustoffe",
+  "description": "Baumit Estrich CT-C25-F4 25 kg",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Baumit Estrich CT-C25-F4 25 kg",
+    "article_no": "7798655",
+    "url": "https://www.hornbach.de/p/baumit-estrich-ct-c25-f4-25-kg/7798655/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.65,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-07-20",
+        "source": "Auftragsbestätigung 55505822607200101196, Pos. 1, je Stk",
+        "document": "document:2026-07-20-hornbach-55505822607200101196-baumit-estrich-ct-c25-f4-25-kg"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7798655_1.jpg"
+  ]
+}

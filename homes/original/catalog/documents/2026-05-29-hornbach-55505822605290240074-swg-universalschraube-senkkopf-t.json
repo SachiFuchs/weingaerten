@@ -1,0 +1,52 @@
+{
+  "id": "2026-05-29-hornbach-55505822605290240074-swg-universalschraube-senkkopf-t",
+  "name": "HORNBACH 55505822605290240074 – SWG Universalschraube Senkkopf TX 6x140 mm galv.",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-05-29",
+  "number": "55505822605290240074",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822605290240074 vom 2026-05-29 (Gesamtbetrag 60.01 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "SWG Universalschraube Senkkopf TX 6x140 mm galv. verzinkt 100 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 28.01,
+      "total_price": 6.61,
+      "ref": "material:swg-universalschraube-senkkopf-tx-6x140-mm-galv-6531121"
+    },
+    {
+      "position": "2",
+      "description": "Kappe ½\" messing",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.5,
+      "total_price": 3.5,
+      "ref": "material:kappe-12-messing-1395739"
+    },
+    {
+      "position": "3",
+      "description": "Staketenzaun Rollzaun Haselnuss 500 x 90 cm natur",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 49.9,
+      "total_price": 49.9,
+      "ref": "material:staketenzaun-rollzaun-haselnuss-500-x-90-cm-natu-6538935"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 50.43,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 50.43,
+  "vat_rate": 19.0,
+  "vat_amount": 9.58,
+  "total_gross": 60.01,
+  "currency": "EUR",
+  "pdf": null
+}

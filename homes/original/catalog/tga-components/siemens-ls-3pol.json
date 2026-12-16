@@ -1,0 +1,11 @@
+{
+  "id": "siemens-ls-3pol",
+  "name": "Siemens 3-poliger Leitungsschutzschalter",
+  "class": "tga-class:install-part",
+  "din276": "444",
+  "system_type": "Elektro",
+  "params": {
+    "part_type": "breaker"
+  },
+  "catalog_material": "material:siemens-ls-3pol"
+}

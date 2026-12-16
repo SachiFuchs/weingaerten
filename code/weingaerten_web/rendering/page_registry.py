@@ -4,6 +4,7 @@ from typing import Dict, List, Optional
 
 from ..constants import CATALOG_PAGES
 from ..pages.about_page import AboutPage
+from ..pages.decken_page import DeckenPage
 from ..pages.fotos_page import FotosPage
 from ..pages.grundriss_page import GrundrissPage
 from ..pages.haus3d_page import Haus3dPage
@@ -21,7 +22,7 @@ from .page_context import PageContext
 logger = logging.getLogger(__name__)
 
 # pages that show one storey, chosen by `?storey=<id>`
-STOREY_PAGES = ("/grundriss", "/waende", "/raeume")
+STOREY_PAGES = ("/grundriss", "/waende", "/raeume", "/decken")
 # pages with a document tree, node chosen by `?node=<id>`
 DOC_PAGES = ("/handbuch", "/techdoku")
 
@@ -29,6 +30,7 @@ PLANUNG_OVERVIEW_ITEMS = (
     ("Grundriss", "/grundriss", "2D-Geschossgrundrisse mit Schnittebenen, Bemaßungen, Öffnungen und TGA-Darstellung."),
     ("Wände", "/waende", "Wandansichten, Schichtenaufbauten, Öffnungen, Bekleidungen und wandgebundene Installationen."),
     ("Räume", "/raeume", "Raumübersicht je Geschoss mit Flächen, Oberflächen, Boden- und Deckenaufbauten."),
+    ("Decken", "/decken", "Bodenaufbau, Tragwerk und Deckenaufbau gemeinsam betrachten und bearbeiten."),
     ("Fotos", "/fotos", "Reale Haus- und Renovierungsfotos mit Raumzuordnung und 3D-Kameraperspektiven."),
 )
 KATALOG_OVERVIEW_ITEMS = (
@@ -61,7 +63,8 @@ class PageRegistry:
                 PLANUNG_OVERVIEW_ITEMS,
             ),
             "/grundriss": GrundrissPage(context),
-            "/waende": WaendePage(context), "/raeume": RaeumePage(context), "/fotos": FotosPage(context),
+            "/waende": WaendePage(context), "/raeume": RaeumePage(context), "/decken": DeckenPage(context),
+            "/fotos": FotosPage(context),
             "/katalog": SectionOverviewPage(
                 context, "Katalog", "/katalog",
                 "Zentrale Stammdaten und Bauelemente für das Gebäudemodell – Materialien, Aufbauten, Bauteile, Klassen, Firmen, Dokumente und TGA.",

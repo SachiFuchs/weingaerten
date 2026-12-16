@@ -39,7 +39,7 @@
   "vat_amount": 74.65,
   "total_gross": 467.55,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-11-20-Wiedmann-Rechnung Lehmkleber.pdf",
   "imported_from": "imported_documents/2025-11-20-wiedmann-KBV-1024499-lehmkleber-gewebe.json",
   "source_sha256": "90e9aa4174a3a2fe51697bab230022eaae7e37713a6ab9ffa783c74cb45968d6",
   "original_filename": "2025-11-20-Wiedmann-Rechnung Lehmkleber.pdf"

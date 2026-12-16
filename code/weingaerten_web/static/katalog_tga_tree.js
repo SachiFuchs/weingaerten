@@ -14,7 +14,8 @@ const isAssembly=r=>!!(X.E[r]||{}).assembly;
 const ROLES=['L','L1','L2','L3','N','PE'];
 // effective suitability as text, null = none (never offered)
 function suitText(ref){const p=(X.D.placement||{})[ref],e=X.E[ref]||{};if(!p||p.none)return null;
- return p.hosts.map(x=>HOSTS[x]).join(', ')+' – '+p.modes.map(x=>MODES[x]).join(', ')+(isAssembly(ref)?' (vom Hauptobjekt)':p.derived?' (abgeleitet aus Montage)':(e.placement||{}).estimated?' (geschätzt)':'')}
+ const inherited=isAssembly(ref)&&!e.placement&&(e.assembly||{}).main;
+ return p.hosts.map(x=>HOSTS[x]).join(', ')+' – '+p.modes.map(x=>MODES[x]).join(', ')+(inherited?' (vom Hauptobjekt)':p.derived?' (abgeleitet aus Montage)':(e.placement||{}).estimated?' (geschätzt)':'')}
 const kindText=r=>!X.E[r]?'unbekannt':isAbstract(r)?'veraltet (abstrakt)':isAssembly(r)?'Baugruppe':'konkret';
 const m=v=>v==null?'':String(v).replace('.',',')+' m';
 const valText=(v,k)=>typeof v==='number'?String(v).replace('.',','):String(k&&X.L?X.L(k,v):v);
@@ -37,10 +38,15 @@ function usedIn(ref){const n=((X.E[ref]||{}).install||{}).ports;const count=(n||
   (g.parts||[]).forEach(p=>{if(p.ref===ref)out.push({ref:r,as:'Bestandteil'+(p.count>1?' × '+p.count:'')+(p.role?' (Leiter '+p.role+')':''),ports:'–'})});return out})}
 // extra rows of a tga-component: assembly, deprecated abstract object, cut, suitability, layout
 function compView(ref,e){const out=[],a=(X.D.abstracts||{})[ref],g=(X.D.assemblies||{})[ref];
- if(g){out.push(h('h4',{text:'Baugruppe'}),X.kv([['Hauptobjekt',g.main?X.link(g.main):'–'],
+ if(g){out.push(h('h4',{text:'Baugruppe'}),X.kv([['Hauptobjekt',g.main?X.link(g.main):'– (kein Hauptobjekt, eigene Darstellung)'],
+   ['Darstellung',g.has_own_install?'eigene Darstellung':'vom Hauptobjekt'],
    ['erlaubte Anschlusspunkte',g.max_connections==null?'alle ('+(g.main_ports||0)+')':g.max_connections+' von '+(g.main_ports||0)],
    ['max. Anschlüsse',g.capacity==null?'– (keine Begrenzung)':g.capacity+' (kleinster Wert aus erlaubten Anschlusspunkten und Polzahl der Klemmen)']]),
-  X.table(['Bestandteil','Anzahl','Leiter','Pole'],g.items.map(i=>[X.link(i.ref),i.count,i.role||'–',i.poles==null?'–':i.poles])))}
+  X.table(['ID','Bestandteil','Typ','Anzahl','Leiter','Pole'],g.items.map(i=>[i.id||'–',X.link(i.ref),i.kind==='material'?'Material':'TGA',i.count,i.role||'–',i.poles==null?'–':i.poles])));
+  if((g.connections||[]).length){
+   out.push(h('h4',{text:'Interne Verbindungen'}),
+    X.table(['Von','Nach','Leiter','Brückenkabel','Länge','Hinweis'],
+     g.connections.map(c=>[c.from,c.to,(c.conductors||[]).join(', ')||'–',c.cable?X.link(c.cable):'–',c.length!=null?m(c.length):'–',c.note||'–'])))}}
  if(a){out.push(h('h4',{text:'Abstraktes TGA-Objekt (veraltet)'}),h('p',{class:'note',style:'color:#C62828',text:'Abstrakte Objekte werden nicht mehr angeboten – im Baum durch konkrete Objekte oder Baugruppen ersetzen.'}),
   X.kv([['fest',Object.entries(a.fixed).map(([k,v])=>k+' = '+(X.L?X.L(k,v):v)).join(', ')],
    ['konkretisiert durch',a.axes.map(x=>(x.label||x.param)+(x.unit?' ['+x.unit+']':'')).join(', ')],['Vorgabe',a.default?X.link(a.default):'–']]),
@@ -135,35 +141,63 @@ function compForm(e,box,ref){box.textContent='';
    field('max. Anschlüsse',numIn(l.max_connections,v=>setL('max_connections',v==null?null:Math.round(v)))),
    field('Darstellung',X.bind(sel([['','–']].concat(Object.entries(SYMBOLS)),l.symbol||''),v=>setL('symbol',v))))}}
 // --- assembly form ------------------------------------------------------------------------------------------------
-// main object (concrete TGA object with install data; class, KG and system are taken from it) and the parts as a list:
-// object, count and for clamps the conductor (L, N, PE ...) they clamp; max. connections = smallest pole count
-function assemblyForm(e,box){box.textContent='';const g=e.assembly;g.parts=g.parts||[];
+// optional main object + TGA/material parts + optional internal connections + own placement
+function assemblyForm(e,box,onRedrawDraw){box.textContent='';const g=e.assembly;g.parts=g.parts||[];
  const comps=Object.keys(X.E).filter(r=>r.startsWith('tga-component:')&&!isAbstract(r)&&!isAssembly(r)&&r!=='tga-component:'+e.id);
+ const mats=Object.keys(X.D.names||{}).filter(r=>r.startsWith('material:')).sort((a,b)=>X.nameOf(a).localeCompare(X.nameOf(b)));
  const mains=comps.filter(r=>X.E[r].install||X.E[r].class==='tga-class:cable').sort((a,b)=>X.nameOf(a).localeCompare(X.nameOf(b)));
- const ms=sel([['','– Hauptobjekt wählen –']].concat(mains.map(r=>[r,X.nameOf(r)+(suitText(r)?'':' (keine Eignung)')])),g.main||'');
- ms.onchange=()=>{g.main=ms.value;const m=X.E[g.main]||{};['class','din276','system_type'].forEach(k=>{if(m[k])e[k]=m[k]});X.dirty();draw()};
- const isClamp=r=>((X.E[r]||{}).params||{}).part_type==='clamp';
+ const cables=comps.filter(r=>X.E[r].class==='tga-class:cable').sort((a,b)=>X.nameOf(a).localeCompare(X.nameOf(b)));
+ const ms=sel([['','– kein Hauptobjekt (eigene Darstellung) –']].concat(mains.map(r=>[r,X.nameOf(r)+(suitText(r)?'':' (keine Eignung)')])),g.main||'');
+ ms.onchange=()=>{if(ms.value){g.main=ms.value;const m=X.E[g.main]||{};['class','din276','system_type'].forEach(k=>{if(m[k])e[k]=m[k]})}else delete g.main;X.dirty();draw();if(onRedrawDraw)onRedrawDraw()};
+ const isClamp=r=>!String(r||'').startsWith('material:')&&((X.E[r]||{}).params||{}).part_type==='clamp';
+ const isMat=r=>String(r||'').startsWith('material:');
  const poles=r=>((X.E[r]||{}).connection||{}).poles;
- const list=h('div',{}),info=h('div',{class:'note',style:'margin-top:4px'});
- const dl=h('datalist',{id:'tgaasm-'+(++dlSeq)});comps.sort((a,b)=>(isClamp(b)-isClamp(a))||X.nameOf(a).localeCompare(X.nameOf(b)))
+ const list=h('div',{}),connList=h('div',{}),info=h('div',{class:'note',style:'margin-top:4px'});
+ const dl=h('datalist',{id:'tgaasm-'+(++dlSeq)});
+ comps.sort((a,b)=>(isClamp(b)-isClamp(a))||X.nameOf(a).localeCompare(X.nameOf(b)))
   .forEach(r=>dl.appendChild(h('option',{value:r,text:X.nameOf(r)+(isClamp(r)?' ['+(poles(r)||'?')+'-polig]':'')})));
- function draw(){list.textContent='';
-  g.parts.forEach((p,i)=>{const r=X.bind(inp(p.ref,{size:40,list:dl.id,placeholder:'tga-component:…'}),v=>{p.ref=v.trim();if(!isClamp(p.ref))delete p.role;draw()});
-   const c=numIn(p.count||1,v=>{if(v&&v>1)p.count=Math.round(v);else delete p.count});
+ mats.forEach(r=>dl.appendChild(h('option',{value:r,text:'[Material] '+X.nameOf(r)})));
+ const dlCab=h('datalist',{id:'tgaasmcab-'+(++dlSeq)});
+ cables.forEach(r=>dlCab.appendChild(h('option',{value:r,text:X.nameOf(r)})));
+ function draw(){list.textContent='';connList.textContent='';
+  g.parts.forEach((p,i)=>{
+   const pid=X.bind(inp(p.id||'',{size:8,placeholder:'ID (opt.)',title:'Instanz-ID für interne Verbindungen (z. B. sd1)'}),v=>{const t=v.trim();if(t){p.id=t;delete p.count}else delete p.id;draw()});
+   const r=X.bind(inp(p.ref,{size:36,list:dl.id,placeholder:'tga-component:… oder material:…'}),v=>{p.ref=v.trim();if(!isClamp(p.ref))delete p.role;draw()});
+   const c=numIn(p.count||1,v=>{if(v&&v>1&&!p.id&&!p.role)p.count=Math.round(v);else delete p.count});
+   if(p.id||p.role)c.disabled=true;
    const ro=X.bind(sel([['','–']].concat(ROLES.map(x=>[x,x])),p.role||''),v=>{if(v){p.role=v;delete p.count}else delete p.role;draw()});
    if(!isClamp(p.ref))ro.disabled=true;
-   list.appendChild(h('div',{style:'display:flex;gap:4px;align-items:center;margin:2px 0'},r,'Anzahl',c,'Leiter',ro,
-    h('span',{class:'note',text:X.E[p.ref]?(isClamp(p.ref)?(poles(p.ref)||'?')+'-polig':''):'unbekannt'}),
+   const status=isMat(p.ref)?((X.D.names||{})[p.ref]?'Material':'Material unbekannt'):X.E[p.ref]?(isClamp(p.ref)?(poles(p.ref)||'?')+'-polig':'TGA'):'unbekannt';
+   list.appendChild(h('div',{style:'display:flex;gap:4px;align-items:center;margin:2px 0;flex-wrap:wrap'},pid,r,'Anzahl',c,'Leiter',ro,
+    h('span',{class:'note',text:status}),
     h('button',{class:'btn2',text:'✕',title:'entfernen',onclick:()=>{g.parts.splice(i,1);X.dirty();draw()}})))});
+  (g.connections||[]).forEach((cn,i)=>{
+   const fr=X.bind(inp(cn.from||'',{size:10,placeholder:'Von (ID)'}),v=>{cn.from=v.trim()});
+   const to=X.bind(inp(cn.to||'',{size:10,placeholder:'Nach (ID)'}),v=>{cn.to=v.trim()});
+   const cond=X.bind(inp((cn.conductors||[]).join(','),{size:12,placeholder:'L,N,PE',title:'Komma-getrennte Leiter (L,N,PE,…)'}),v=>{const arr=v.split(',').map(s=>s.trim()).filter(Boolean);if(arr.length)cn.conductors=arr;else delete cn.conductors});
+   const cab=X.bind(inp(cn.cable||'',{size:24,list:dlCab.id,placeholder:'Brückenkabel (opt.)'}),v=>{const t=v.trim();if(t)cn.cable=t;else delete cn.cable});
+   const len=numIn(cn.length!=null?Math.round(cn.length*1000)/10:null,v=>{if(v&&v>0)cn.length=Math.round(v*10)/1000;else delete cn.length});
+   const nt=X.bind(inp(cn.note||'',{size:14,placeholder:'Hinweis'}),v=>{const t=v.trim();if(t)cn.note=t;else delete cn.note});
+   connList.appendChild(h('div',{style:'display:flex;gap:4px;align-items:center;margin:2px 0;flex-wrap:wrap'},fr,'→',to,'Leiter',cond,cab,len,'cm',nt,
+    h('button',{class:'btn2',text:'✕',title:'entfernen',onclick:()=>{g.connections.splice(i,1);if(!g.connections.length)delete g.connections;X.dirty();draw()}})))});
   const cap=g.parts.filter(p=>p.role&&poles(p.ref)).map(p=>poles(p.ref));if(g.max_connections)cap.push(g.max_connections);
-  const nPorts=((X.E[g.main]||{}).install||{}).ports;portsInfo.textContent=g.main?'Hauptobjekt hat '+(nPorts||[]).length+' Anschlusspunkte'+(g.max_connections>(nPorts||[]).length?' – zu viele erlaubt!':''):'';
-  info.textContent='Eignung: '+(g.main?(suitText(g.main)||'keine – Hauptobjekt ohne Eignung, wird nicht angeboten'):'–')+
+  const effPorts=((e.install||(X.E[g.main]||{}).install)||{}).ports||[];
+  portsInfo.textContent=(e.install?'Eigene Darstellung':'Hauptobjekt')+' hat '+effPorts.length+' Anschlusspunkte'+(g.max_connections>effPorts.length?' – zu viele erlaubt!':'');
+  info.textContent='Eignung: '+(e.placement?'eigene':(g.main?(suitText(g.main)||'keine – Hauptobjekt ohne Eignung'):'eigene Eignung unten setzen'))+
    ' · max. Anschlüsse: '+(cap.length?Math.min(...cap):'–')}
  const portsInfo=h('span',{class:'note'});
  const maxIn=numIn(g.max_connections,v=>{if(v&&v>=1)g.max_connections=Math.round(v);else delete g.max_connections;draw()});
- box.append(field('Hauptobjekt *',ms),field('erlaubte Anschlusspunkte',h('span',{style:'display:inline-flex;gap:6px;align-items:center'},maxIn,portsInfo)),
-  h('p',{class:'note',text:'Einbaudaten, Darstellung und Eignung kommen vom Hauptobjekt. Leer = alle Anschlusspunkte des Hauptobjekts.'}),
-  h('b',{text:'Bestandteile'}),dl,list,h('button',{class:'btn2',text:'+ Bestandteil',onclick:()=>{g.parts.push({ref:''});X.dirty();draw()}}),info);draw()}
+ const pl=e.placement||{};
+ const setPl=(k,v)=>{e.placement=Object.assign({},e.placement||{},{[k]:v});if(!v.length)delete e.placement[k];if(!e.placement.hosts&&!e.placement.modes)delete e.placement;draw()};
+ box.append(field('Hauptobjekt',ms),field('erlaubte Anschlusspunkte',h('span',{style:'display:inline-flex;gap:6px;align-items:center'},maxIn,portsInfo)),
+  h('p',{class:'note',text:'Optionales Hauptobjekt: wenn leer, definiert die Baugruppe Darstellung, Anschlusspunkte und Eignung selbst. Bestandteile dürfen TGA-Teile oder reine Materialien sein.'}),
+  h('b',{text:'Bestandteile (TGA & Materialien)'}),dl,list,h('button',{class:'btn2',text:'+ Bestandteil',onclick:()=>{g.parts.push({ref:''});X.dirty();draw()}}),
+  h('h4',{text:'Interne Verbindungen'}),dlCab,connList,
+  h('button',{class:'btn2',text:'+ Interne Verbindung',onclick:()=>{g.connections=g.connections||[];g.connections.push({from:'',to:'',conductors:['L','N','PE']});X.dirty();draw()}}),
+  h('h4',{text:'Eigene Eignung (optional bei Hauptobjekt)'}),
+  field('geeignet für',X.checks(HOSTS,pl.hosts,v=>setPl('hosts',v))),
+  field('Einbau',X.checks(MODES,pl.modes,v=>setPl('modes',v))),
+  info);draw()}
 // --- sidebar (tab Baum) -------------------------------------------------------------------------------------------
 // trees with folders (open state per browser) and objects; click = select(ref) in the detail view
 function sidebar(box,onSelect,cur){const KEY='weingaerten.katalog.tgatree.open';let open;try{open=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){open=new Set()}

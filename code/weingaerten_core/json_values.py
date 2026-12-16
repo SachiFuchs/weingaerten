@@ -1,5 +1,6 @@
 """Small value helpers shared by all modules: number test and float rounding of JSON answers."""
 import logging
+import math
 from typing import Any
 
 logger = logging.getLogger(__name__)
@@ -10,8 +11,8 @@ class JsonValues:
 
     @staticmethod
     def is_number(value: Any) -> bool:
-        """Return True for int or float values; booleans are not numbers here."""
-        return isinstance(value, (int, float)) and not isinstance(value, bool)
+        """Return True for finite int or float values; booleans are not numbers here."""
+        return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
     @staticmethod
     def rounded(value: Any, digits: int = 4) -> Any:

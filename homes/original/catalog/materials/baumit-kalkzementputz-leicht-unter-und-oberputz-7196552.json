@@ -1,0 +1,77 @@
+{
+  "id": "baumit-kalkzementputz-leicht-unter-und-oberputz-7196552",
+  "name": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwe...",
+  "category": "Baustoffe",
+  "description": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwerk für innen und aussen 25 kg",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Baumit Kalkzementputz Leicht Unter- und Oberputz für Leichtes Mauerwe...",
+    "article_no": "7196552",
+    "url": "https://www.hornbach.de/p/baumit-kalkzementputz-leicht-unter-und-oberputz-fuer-leichtes-mauerwerk-fuer-innen-und-aussen-25-kg/7196552/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 9.55,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-08-17",
+        "source": "Auftragsbestätigung 55505822608170241147, Pos. 3, je Stk",
+        "document": "document:2026-08-17-hornbach-55505822608170241147-swissporboard-winkelelement-1300"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 9.55,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 2, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 9.55,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-30",
+        "source": "Auftragsbestätigung 55505822504300225411, Pos. 5, je Stk",
+        "document": "document:2025-04-30-hornbach-55505822504300225411-modulan-fensterkitt"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 9.55,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-19",
+        "source": "Auftragsbestätigung 55505822504190250537, Pos. 1, je Stk",
+        "document": "document:2025-04-19-hornbach-55505822504190250537-baumit-kalkzementputz-leicht-unt"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 9.55,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-11-09",
+        "source": "Auftragsbestätigung 55505822411090224847, Pos. 2, je Stk",
+        "document": "document:2024-11-09-hornbach-55505822411090224847-protektor-anputzleiste-hart-pvc"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 9.55,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-09-28",
+        "source": "Auftragsbestätigung 55506202409280226998, Pos. 3, je Stk",
+        "document": "document:2024-09-28-hornbach-55506202409280226998-profi-tuerfutterspreize-tuerzarg"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "7196552_1.jpg"
+  ]
+}

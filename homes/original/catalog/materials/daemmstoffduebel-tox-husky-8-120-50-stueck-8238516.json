@@ -1,0 +1,32 @@
+{
+  "id": "daemmstoffduebel-tox-husky-8-120-50-stueck-8238516",
+  "name": "Dämmstoffdübel Tox Husky 8/120, 50 Stück",
+  "category": "Baustoffe",
+  "description": "Dämmstoffdübel Tox Husky 8/120, 50 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Dämmstoffdübel Tox Husky 8/120, 50 Stück",
+    "article_no": "8238516",
+    "url": "https://www.hornbach.de/p/daemmstoffduebel-tox-husky-8-120-50-stueck/8238516/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 16.2,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 3, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8238516_1.jpg"
+  ]
+}

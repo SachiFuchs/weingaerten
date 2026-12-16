@@ -1,0 +1,43 @@
+{
+  "id": "2024-08-01-hornbach-55505822408010234881-baumit-kalkin-kalkputz-weiss-25",
+  "name": "HORNBACH 55505822408010234881 – Baumit Kalkin® Kalkputz weiß 25 kg",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2024-08-01",
+  "number": "55505822408010234881",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822408010234881 vom 2024-08-01 (Gesamtbetrag 55.70 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Baumit Kalkin® Kalkputz weiß 25 kg",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.15,
+      "total_price": 30.45,
+      "ref": "material:baumit-kalkin-kalkputz-weiss-25-kg-8404913"
+    },
+    {
+      "position": "2",
+      "description": "UNIVERSALGRUNDIERUNG",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 25.25,
+      "total_price": 25.25,
+      "ref": "material:universalgrundierung-7196485"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 46.81,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 46.81,
+  "vat_rate": 19.0,
+  "vat_amount": 8.89,
+  "total_gross": 55.7,
+  "currency": "EUR",
+  "pdf": null
+}

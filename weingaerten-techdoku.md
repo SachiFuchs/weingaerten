@@ -766,6 +766,8 @@ Klassendiagramm des Pakets `weingaerten_core`: ein Kasten pro Unterpaket mit sei
 
 {{code:diagram core}}
 
+{{code:modules core}}
+
 #### Klassen
 
 {{code:classes core}}
@@ -776,6 +778,8 @@ Klassendiagramm des Pakets `weingaerten_web`.
 
 {{code:diagram web}}
 
+{{code:modules web}}
+
 #### Klassen
 
 {{code:classes web}}
@@ -785,6 +789,10 @@ Klassendiagramm des Pakets `weingaerten_web`.
 Browser-Skripte in `weingaerten_web\static\`; sie werden beim Start gelesen und inline in die Seiten eingebettet.
 
 {{code:js web}}
+
+### Mengen
+
+{{code:quantities}}
 
 ### Importierte Module
 

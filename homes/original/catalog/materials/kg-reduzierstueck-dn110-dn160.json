@@ -1,0 +1,21 @@
+{
+  "id": "kg-reduzierstueck-dn110-dn160",
+  "name": "KG-Reduzierstück DN 110 / DN 160",
+  "category": "Entwässerung",
+  "appearance": {
+    "color": "#D96B27",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "DN110/DN160 Reduzierstück",
+    "offers": [
+      {
+        "supplier": "company:eco-water-solution",
+        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp",
+        "price": 7.14,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

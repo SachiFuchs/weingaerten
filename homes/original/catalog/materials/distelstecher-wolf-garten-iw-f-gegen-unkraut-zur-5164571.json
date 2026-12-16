@@ -1,0 +1,32 @@
+{
+  "id": "distelstecher-wolf-garten-iw-f-gegen-unkraut-zur-5164571",
+  "name": "Distelstecher WOLF-Garten IW-F gegen Unkraut, zur Unkrautbekämpfung",
+  "category": "Baustoffe",
+  "description": "Distelstecher WOLF-Garten IW-F gegen Unkraut, zur Unkrautbekämpfung",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Distelstecher WOLF-Garten IW-F gegen Unkraut, zur Unkrautbekämpfung",
+    "article_no": "5164571",
+    "url": "https://www.hornbach.de/p/winterbohnenkraut-floraself-satureja-montana-h-10-13-cm-co-1-2-l/4610248/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 19.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-04-12",
+        "source": "Auftragsbestätigung 55505822504120245058, Pos. 4, je Stk",
+        "document": "document:2025-04-12-hornbach-55505822504120245058-vliesfilterbeutel-kaercher-kfi-3"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5164571_1.jpg"
+  ]
+}

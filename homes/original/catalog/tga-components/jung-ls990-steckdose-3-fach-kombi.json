@@ -1,0 +1,260 @@
+{
+  "id": "jung-ls990-steckdose-3-fach-kombi",
+  "name": "Jung LS990 Steckdose 3-fach Alpinweiß (Kombi-Gerätedose 3-fach UP)",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "flush",
+    "box_function": "device",
+    "size": "218 × 75 × 45 mm"
+  },
+  "assembly": {
+    "parts": [
+      {
+        "id": "dose",
+        "ref": "tga-component:kombi-geraetedose-3-fach-218-mm-x-75-mm-schwarz-ip20"
+      },
+      {
+        "id": "rahmen",
+        "ref": "material:jung-abdeckrahmen-3-fach-ls990-alpinweiss"
+      },
+      {
+        "id": "sd1",
+        "ref": "tga-component:jung-ls-1520-ww-steckdose-alpinweiss-ls9"
+      },
+      {
+        "id": "sd2",
+        "ref": "tga-component:jung-ls-1520-ww-steckdose-alpinweiss-ls9"
+      },
+      {
+        "id": "sd3",
+        "ref": "tga-component:jung-ls-1520-ww-steckdose-alpinweiss-ls9"
+      }
+    ],
+    "connections": [
+      {
+        "from": "sd1",
+        "to": "sd2",
+        "conductors": [
+          "L",
+          "N",
+          "PE"
+        ],
+        "note": "Durchschleifen"
+      },
+      {
+        "from": "sd2",
+        "to": "sd3",
+        "conductors": [
+          "L",
+          "N",
+          "PE"
+        ],
+        "note": "Durchschleifen"
+      }
+    ],
+    "max_connections": 2
+  },
+  "note": "TGA-Baugruppe 3-fach Steckdose: Kombi-Gerätedose 3-fach + Jung Abdeckrahmen 3-fach LS990 Alpinweiß + 3× Jung LS 1520 WW Steckdose; 2 Anschlüsse für NYM-J 3-adrig (1,5/2,5 mm², mind. 1 belegt) + 3× Haushaltssteckdose (Schuko) DIN VDE 0620-1",
+  "connection": {
+    "line": "power",
+    "mounting": "flush",
+    "box_function": "device",
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Steckdosen",
+    "shape": "box",
+    "size": [
+      0.218,
+      0.075,
+      0.045
+    ],
+    "layout": {
+      "points": {
+        "left": 1,
+        "right": 1,
+        "front": 3
+      },
+      "max_connections": 2,
+      "symbol": "socket",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.218,
+          "h": 0.075,
+          "fill": "#FAFAFA",
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "circle",
+          "x": -0.071,
+          "y": 0.0,
+          "r": 0.022,
+          "fill": "#FFFFFF",
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "r": 0.022,
+          "fill": "#FFFFFF",
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "circle",
+          "x": 0.071,
+          "y": 0.0,
+          "r": 0.022,
+          "fill": "#FFFFFF",
+          "stroke": "#455A64"
+        },
+        {
+          "kind": "cable",
+          "from": "front1",
+          "to": "front2",
+          "points": [
+            [
+              -0.0355,
+              -0.018
+            ]
+          ],
+          "stroke": "#7B4A2A"
+        },
+        {
+          "kind": "cable",
+          "from": "front2",
+          "to": "front3",
+          "points": [
+            [
+              0.0355,
+              -0.018
+            ]
+          ],
+          "stroke": "#7B4A2A"
+        }
+      ]
+    },
+    "ports": [
+      {
+        "id": "front1",
+        "pos": [
+          -0.071,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Haushaltssteckdose 1 (Schuko): DIN VDE 0620-1"
+      },
+      {
+        "id": "front2",
+        "pos": [
+          0.0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Haushaltssteckdose 2 (Schuko): DIN VDE 0620-1"
+      },
+      {
+        "id": "front3",
+        "pos": [
+          0.071,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Haushaltssteckdose 3 (Schuko): DIN VDE 0620-1"
+      },
+      {
+        "id": "left",
+        "pos": [
+          -0.109,
+          0.0,
+          -0.0225
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "label": "NYM-J 3×1,5 / 2,5 mm²"
+      },
+      {
+        "id": "right",
+        "pos": [
+          0.109,
+          0.0,
+          -0.0225
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "label": "NYM-J 3×1,5 / 2,5 mm²"
+      }
+    ]
+  },
+  "photos": [
+    "obi-5841515_1.jpg"
+  ]
+}

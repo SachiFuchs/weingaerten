@@ -1,0 +1,11 @@
+{
+  "id": "viega-maxiplex-winkelverschraubung-32x1",
+  "name": "Viega Maxiplex Winkelverschraubung 32 mm x 1\" Rotguss",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "fitting"
+  },
+  "catalog_material": "material:viega-maxiplex-winkelverschraubung-32x1"
+}

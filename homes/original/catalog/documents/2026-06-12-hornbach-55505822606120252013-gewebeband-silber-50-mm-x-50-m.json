@@ -1,0 +1,79 @@
+{
+  "id": "2026-06-12-hornbach-55505822606120252013-gewebeband-silber-50-mm-x-50-m",
+  "name": "HORNBACH 55505822606120252013 – Gewebeband silber 50 mm x 50 m",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-06-12",
+  "number": "55505822606120252013",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822606120252013 vom 2026-06-12 (Gesamtbetrag 78.69 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "Gewebeband silber 50 mm x 50 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.95,
+      "total_price": 3.95,
+      "ref": "material:gewebeband-silber-50-mm-x-50-m-10705941"
+    },
+    {
+      "position": "2",
+      "description": "Ponal Parkett & Laminat Fugenfüller eiche 280 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 12.45,
+      "total_price": 12.45,
+      "ref": "material:ponal-parkett-laminat-fugenfueller-eiche-280-ml-7567636"
+    },
+    {
+      "position": "3",
+      "description": "Bit Titan 2er Pack Witte ¼\" 25 mm Torx T 10",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.65,
+      "total_price": 3.65,
+      "ref": "material:bit-titan-2er-pack-witte-14-25-mm-torx-t-10-8233973"
+    },
+    {
+      "position": "4",
+      "description": "Bit Titan 2er Pack Witte ¼\" 25 mm Torx T 15",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 3.65,
+      "total_price": 3.65,
+      "ref": "material:bit-titan-2er-pack-witte-14-25-mm-torx-t-15-8233974"
+    },
+    {
+      "position": "5",
+      "description": "SWG Universalschraube Senkkopf TX 5x120 mm galv. verzinkt 200 Stück",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 30.98,
+      "total_price": 10.04,
+      "ref": "material:swg-universalschraube-senkkopf-tx-5x120-mm-galv-6531098"
+    },
+    {
+      "position": "6",
+      "description": "Universal Abdeckvlies 270 g/m² 1 x 50 m",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 44.95,
+      "total_price": 44.95,
+      "ref": "material:universal-abdeckvlies-270-g-m2-1-x-50-m-10535146"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 66.13,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 66.13,
+  "vat_rate": 19.0,
+  "vat_amount": 12.56,
+  "total_gross": 78.69,
+  "currency": "EUR",
+  "pdf": null
+}

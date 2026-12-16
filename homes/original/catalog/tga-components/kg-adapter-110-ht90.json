@@ -157,5 +157,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:kg-adapter-110-ht90"
 }

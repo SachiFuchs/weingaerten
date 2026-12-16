@@ -1,0 +1,22 @@
+{
+  "id": "cable-nym-j-5x16",
+  "name": "NYM-J 5 × 16 mm²",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "product": {
+    "offers": [
+      {
+        "supplier": "company:dussmann-speidel-elektro",
+        "price": 11.65,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2023-04-03",
+        "source": "Rechnung 10007385, Pos. 011, je m",
+        "document": "document:2023-04-03-speidel-10007385-uv-zaehlerplatz"
+      }
+    ]
+  }
+}

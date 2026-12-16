@@ -10,19 +10,6 @@
     "cross_section_mm2": 10
   },
   "note": "Leitungstyp im Beleg nicht genannt (vermutlich H07V-K)",
-  "product": {
-    "offers": [
-      {
-        "supplier": "company:dussmann-speidel-elektro",
-        "price": 0.98,
-        "currency": "EUR",
-        "price_basis": "net",
-        "date": "2023-10-17",
-        "source": "Rechnung 10101973, Pos. 009, je m",
-        "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "conductors": [
@@ -49,5 +36,6 @@
       "on"
     ],
     "estimated": true
-  }
+  },
+  "catalog_material": "material:cable-1x10"
 }

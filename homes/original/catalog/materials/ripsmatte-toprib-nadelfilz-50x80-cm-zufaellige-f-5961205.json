@@ -1,0 +1,32 @@
+{
+  "id": "ripsmatte-toprib-nadelfilz-50x80-cm-zufaellige-f-5961205",
+  "name": "Ripsmatte Toprib Nadelfilz 50x80 cm zufällige Farbauswahl",
+  "category": "Baustoffe",
+  "description": "Ripsmatte Toprib Nadelfilz 50x80 cm zufällige Farbauswahl",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Ripsmatte Toprib Nadelfilz 50x80 cm zufällige Farbauswahl",
+    "article_no": "5961205",
+    "url": "https://www.hornbach.de/p/ripsmatte-toprib-nadelfilz-50x80-cm-zufaellige-farbauswahl/5961205/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 3.45,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-12-30",
+        "source": "Auftragsbestätigung 55506202512300103192, Pos. 2, je Stk",
+        "document": "document:2025-12-30-hornbach-55506202512300103192-scheibenklar-frostschutz-ganzjah"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "5961205_1.jpg"
+  ]
+}

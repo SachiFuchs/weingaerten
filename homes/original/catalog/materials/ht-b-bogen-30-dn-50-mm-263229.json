@@ -1,0 +1,32 @@
+{
+  "id": "ht-b-bogen-30-dn-50-mm-263229",
+  "name": "HT-B Bogen 30° DN 50 mm",
+  "category": "Baustoffe",
+  "description": "HT-B Bogen 30° DN 50 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HT-B Bogen 30° DN 50 mm",
+    "article_no": "263229",
+    "url": "https://www.hornbach.de/p/ht-b-bogen-30-dn-50-mm/263229/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.59,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 9, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "263229_1.jpg"
+  ]
+}

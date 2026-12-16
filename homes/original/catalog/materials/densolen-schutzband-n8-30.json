@@ -1,0 +1,22 @@
+{
+  "id": "densolen-schutzband-n8-30",
+  "name": "Schutzband Densolen N 8 30 mm",
+  "category": "Kunststoff",
+  "appearance": {
+    "color": "#2B2B2B",
+    "roughness": 0.5,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Densolen N 8 30mm",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 41.2,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:denso"
+  }
+}

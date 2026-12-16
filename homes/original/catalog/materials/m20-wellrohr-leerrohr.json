@@ -1,0 +1,21 @@
+{
+  "id": "m20-wellrohr-leerrohr",
+  "name": "M20 Wellrohr / Leerrohr grau",
+  "category": "Kunststoff",
+  "appearance": {
+    "color": "#7A7F85",
+    "roughness": 0.6,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "M20 Wellrohr / Leerrohr",
+    "offers": [
+      {
+        "supplier": "company:eco-water-solution",
+        "document": "document:2023-05-15-ecowatersolution-30024a01-schlussrechnung-biotopp",
+        "price": 3.48,
+        "price_basis": "net"
+      }
+    ]
+  }
+}

@@ -88,8 +88,8 @@
         "name": "Kamin",
         "slope": "east",
         "rect_plan": [
-          3.62,
-          3.52,
+          4.412,
+          4.785,
           0.5,
           0.5
         ],
@@ -378,11 +378,11 @@
       "assembly": "assembly:interior-wall-iw-fachwerk-22",
       "start": [
         0.185,
-        5.445
+        5.395
       ],
       "end": [
         6.935,
-        5.445
+        5.395
       ],
       "reference": "center",
       "shape": {
@@ -445,7 +445,7 @@
       "assembly": "assembly:interior-wall-blahton-10",
       "start": [
         1.35,
-        5.555
+        5.505
       ],
       "end": [
         1.35,
@@ -464,7 +464,7 @@
       "assembly": "assembly:interior-wall-blahton-10",
       "start": [
         5.77,
-        5.555
+        5.505
       ],
       "end": [
         5.77,
@@ -495,11 +495,11 @@
         ],
         [
           6.935,
-          5.335
+          5.285
         ],
         [
           0.185,
-          5.335
+          5.285
         ]
       ],
       "estimated": true,
@@ -513,11 +513,11 @@
       "polygon": [
         [
           1.41,
-          5.555
+          5.505
         ],
         [
           5.71,
-          5.555
+          5.505
         ],
         [
           5.71,
@@ -654,11 +654,11 @@
       "outline": [
         [
           2.0,
-          5.555
+          5.505
         ],
         [
           5.13,
-          5.555
+          5.505
         ],
         [
           5.13,
@@ -811,6 +811,20 @@
       ],
       "z0": 2.24,
       "z1": 2.38
+    },
+    {
+      "id": "kamin-dg",
+      "name": "Kamin",
+      "kind": "chimney",
+      "material": "material:hollow-brick",
+      "width": 0.5,
+      "depth": 0.5,
+      "position": [
+        4.662,
+        5.035
+      ],
+      "z0": 0,
+      "z1": 2.4
     }
   ]
 }

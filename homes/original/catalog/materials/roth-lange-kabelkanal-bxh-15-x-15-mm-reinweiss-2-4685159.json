@@ -1,0 +1,32 @@
+{
+  "id": "roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-4685159",
+  "name": "ROTH LANGE Kabelkanal BxH 15 x 15 mm reinweiß 2 m",
+  "category": "Baustoffe",
+  "description": "ROTH LANGE Kabelkanal BxH 15 x 15 mm reinweiß 2 m",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "ROTH LANGE Kabelkanal BxH 15 x 15 mm reinweiß 2 m",
+    "article_no": "4685159",
+    "url": "https://www.hornbach.de/p/roth-lange-kabelkanal-bxh-15-x-15-mm-reinweiss-2-m/4685159/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.29,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 9, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "4685159_1.jpg"
+  ]
+}

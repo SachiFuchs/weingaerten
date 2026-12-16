@@ -1,0 +1,28 @@
+{
+  "id": "kaiser-up-geraetedose-6060645",
+  "name": "Kaiser UP Gerätedose",
+  "category": "Baustoffe",
+  "description": "Kaiser UP Gerätedose",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Kaiser UP Gerätedose",
+    "article_no": "6060645",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.51,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-11-22",
+        "source": "Auftragsbestätigung 55505822511220245381, Pos. 5, je Stk",
+        "document": "document:2025-11-22-hornbach-55505822511220245381-gebol-arbeitshandschuhe-nano-fle"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  }
+}

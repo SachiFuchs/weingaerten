@@ -144,7 +144,7 @@ function showTab(){const t=tab();['kattool','tgafilter','katlist'].forEach(id=>d
  document.querySelectorAll('#kattabs button').forEach(b=>{const on=b.dataset.tab===t;b.style.fontWeight=on?'bold':'';b.style.borderColor=on?'#1C69D4':''})}
 function bottom(e,editable){const box=document.getElementById('katphotos'),bar=document.getElementById('katvsplit');
  if(!e||!e.class){KatLayout.photos(e);return}
- box.style.display=bar.style.display='';KatTgaDraw.render(box,e,editable,dirty);
+ box.style.display=bar.style.display='';KatTgaDraw.render(box,e,editable,dirty,E);
  const list=Array.isArray(e.photos)?e.photos:[];if(list.length){const ph=h('div',{style:'display:flex;gap:8px;height:120px;margin-top:8px'});
   list.forEach(f=>{const src='/catalog-photo/'+encodeURIComponent(e.id)+'/'+encodeURIComponent(f);const img=h('img',{src,alt:f,title:f,style:'height:100%;cursor:zoom-in'});
    img.onclick=()=>window.open(src,'_blank','noopener');ph.appendChild(img)});box.appendChild(ph)}}
@@ -226,8 +226,14 @@ function edit(card,ref,e,isNew){editing={dirty:isNew};const body=card.querySelec
  if(treeRef)KatTgaTree.edit(body,e);
  else if(classRef){body.append(field('Beschreibung',bind(inp(e.description),v=>{if(v)e.description=v;else delete e.description})),h('h4',{text:'Verbindungsregeln'}));
   const rb=h('div',{});body.appendChild(rb);rulesForm(e,rb)}
- else if(e.assembly){const ab=h('div',{});body.append(field('Hinweis',bind(inp(e.note),v=>{if(v)e.note=v;else delete e.note})),
-  h('h4',{text:'Baugruppe'}),ab);KatTgaTree.assemblyForm(e,ab)}
+ else if(e.assembly){const ab=h('div',{});
+  const classes=Object.keys(E).filter(isClass).map(r=>[r,nameOf(r)]);
+  body.append(field('Klasse',bind(sel(classes,e.class),v=>{e.class=v})),
+   field('KG (DIN 276)',bind(inp(e.din276,{size:4}),v=>e.din276=v)),
+   field('System',bind(inp(e.system_type),v=>e.system_type=v)),
+   field('Hinweis',bind(inp(e.note),v=>{if(v)e.note=v;else delete e.note})),
+   h('h4',{text:'Baugruppe'}),ab);
+  KatTgaTree.assemblyForm(e,ab,()=>bottom(e,true));bottom(e,true)}
  else{const classes=Object.keys(E).filter(isClass).map(r=>[r,nameOf(r)]);
   const pb=h('div',{class:'kgrid'}),cb=h('div',{});
   body.append(field('Klasse',bind(sel(classes,e.class),v=>{e.class=v;e.params={};paramInputs(e,pb);connForm(e,cb)})),
@@ -238,7 +244,7 @@ function edit(card,ref,e,isNew){editing={dirty:isNew};const body=card.querySelec
  const err=h('div',{class:'kerr bad',style:'margin:.5rem 0'});body.prepend(err);
  btnBox.textContent='';btnBox.append(h('button',{class:'btn',text:'Speichern',onclick:ev=>{const sb=ev.currentTarget;
   if(!e.name||!e.id){err.textContent='Name fehlt';return}
-  if(e.assembly&&!e.assembly.main){err.textContent='Hauptobjekt fehlt';return}
+  if(e.assembly&&!e.assembly.main&&!e.install){err.textContent='Ohne Hauptobjekt muss eine eigene Darstellung angelegt werden';return}
   const nref=(classRef?'tga-class:':treeRef?'tga-tree:':'tga-component:')+e.id;
   if(treeRef)KatTgaTree.cleanNodes(e.nodes);
   // saving can take long (core validates the whole model): lock the button until the answer arrives
@@ -261,7 +267,7 @@ document.getElementById('katnew').onclick=()=>{if(editing&&editing.dirty&&!confi
  const c=card('new');headName.textContent='Neu: TGA-Bauteil';edit(c,'tga-component:new',tpl,true)};
 document.getElementById('katnewasm').onclick=()=>{if(editing&&editing.dirty&&!confirm('Änderungen verwerfen?'))return;
  curRef=null;mark();const c=card('new');headName.textContent='Neu: TGA-Baugruppe';KatLayout.photos(null);
- edit(c,'tga-component:new',{id:'',name:'',class:'tga-class:install-part',din276:'440',system_type:'Stromkreis',params:{},assembly:{main:'',parts:[]}},true)};
+ edit(c,'tga-component:new',{id:'',name:'',class:'tga-class:install-part',din276:'440',system_type:'Stromkreis',params:{},assembly:{parts:[]}},true)};
 document.getElementById('katnewtree').onclick=()=>{if(editing&&editing.dirty&&!confirm('Änderungen verwerfen?'))return;
  curRef=null;mark();const c=card('new');headName.textContent='Neu: TGA-Baum';KatLayout.photos(null);
  edit(c,'tga-tree:new',{id:'',name:'',nodes:[]},true)};

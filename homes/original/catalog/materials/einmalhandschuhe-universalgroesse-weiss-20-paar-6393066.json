@@ -1,0 +1,32 @@
+{
+  "id": "einmalhandschuhe-universalgroesse-weiss-20-paar-6393066",
+  "name": "Einmalhandschuhe Universalgröße weiß 20 Paar",
+  "category": "Baustoffe",
+  "description": "Einmalhandschuhe Universalgröße weiß 20 Paar",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Einmalhandschuhe Universalgröße weiß 20 Paar",
+    "article_no": "6393066",
+    "url": "https://www.hornbach.de/p/einmalhandschuhe-universalgroesse-weiss-20-paar/6393066/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 1.65,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-02-28",
+        "source": "Auftragsbestätigung 55505822602280220778, Pos. 3, je Stk",
+        "document": "document:2026-02-28-hornbach-55505822602280220778-malereimer-leergebinde-mischeime"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6393066_1.jpg"
+  ]
+}

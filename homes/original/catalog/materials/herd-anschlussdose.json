@@ -1,0 +1,9 @@
+{
+  "id": "herd-anschlussdose",
+  "name": "Herd-Anschlussdose Unterputz",
+  "category": "Elektro/Elektronik",
+  "appearance": {
+    "color": "#D9D9D9"
+  },
+  "description": "Platzhalter: Zulauf NYM-J 5 x 2,5; Abgänge Herdanschlussleitung H05VV-F 5G2,5 und NYM-J 3 x 2,5 (einphasig); Maße wie Abzweigkasten 80 x 80 angenommen"
+}

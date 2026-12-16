@@ -66,7 +66,7 @@
   "vat_amount": 277.09,
   "total_gross": 1735.46,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-11-06 Rechnung-3417279-05-11-2025_0901.pdf",
   "imported_from": "imported_documents/2025-11-03-fensterversand-3417279-fenster-eg-5-stueck.json",
   "source_sha256": "464c9fc1f82c02b1db05abcf54f9dcf1154d9b77095a8ec3323e60585a42c9e9",
   "original_filename": "2025-11-06 Rechnung-3417279-05-11-2025_0901.pdf"

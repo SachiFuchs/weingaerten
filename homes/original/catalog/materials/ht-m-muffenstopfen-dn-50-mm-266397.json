@@ -1,0 +1,32 @@
+{
+  "id": "ht-m-muffenstopfen-dn-50-mm-266397",
+  "name": "HT-M Muffenstopfen DN 50 mm",
+  "category": "Baustoffe",
+  "description": "HT-M Muffenstopfen DN 50 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "HT-M Muffenstopfen DN 50 mm",
+    "article_no": "266397",
+    "url": "https://www.hornbach.de/p/ht-m-muffenstopfen-dn-50-mm/266397/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.65,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 12, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "266397_1.jpg"
+  ]
+}

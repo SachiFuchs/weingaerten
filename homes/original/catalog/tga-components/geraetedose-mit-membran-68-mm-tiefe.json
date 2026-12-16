@@ -40,51 +40,6 @@
       "raw": "Tiefe: 6,0 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Gerätedose mit Membran 68 mm Tiefe",
-    "article_no": "4649208",
-    "ean": "4007873155703",
-    "url": "https://www.obi.de/p/4649208",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "50 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "6,8 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "6,8 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "6,0 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.39,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-05-14",
-        "source": "Kassenbon 2024-05-14, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 1.39,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-06-19",
-        "source": "Kassenbon 2024-06-19, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 3×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "flush",
@@ -217,5 +172,6 @@
   "photos": [
     "4007873155703_1.webp",
     "4007873155703_2.webp"
-  ]
+  ],
+  "catalog_material": "material:geraetedose-mit-membran-68-mm-tiefe"
 }

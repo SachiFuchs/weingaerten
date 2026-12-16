@@ -4,7 +4,7 @@ const NS='http://www.w3.org/2000/svg',GRID=0.01,SNAP=0.001;
 const TOOLS={select:'Auswahl',rect:'Rechteck',circle:'Kreis',line:'Linie',text:'Text',cable:'Kabel',port:'Anschlusspunkt'};
 const DIRS={'-1,0,0':'links','1,0,0':'rechts','0,1,0':'oben','0,-1,0':'unten','0,0,1':'vorne (aus der Wand)','0,0,-1':'hinten (in die Wand)'};
 const ANGLE={'':'Standard (Leitung beliebig, sonst rechtwinklig)',right:'nur rechtwinklig (Rohr in Rohr)',any:'beliebiger Winkel (Leitungen)'};
-const LINES={ht:'HT',kg:'KG',ppr:'PP-R',alu_composite:'Alu-Verbund',conduit:'Leerrohr',insert:'Einsatz',power:'Kabelende'};
+const LINES={ht:'HT',kg:'KG',ppr:'PP-R',alu_composite:'Alu-Verbund',conduit:'Leerrohr',insert:'Einsatz',power:'Kabelende',schuko:'Haushaltssteckdose (Schuko) [DIN VDE 0620-1]',e27:'Birnenfassung E27',gu10:'GZ10/GU10 (Hochvolt-Halogenleuchtmittel)'};
 const GEND={spigot:'Spitzende',socket:'Muffe',any:'beliebig'};
 const TRADES={electrical:'Elektro',waste_water:'Abwasser',water_supply:'Zuwasser',heating:'Heizung'};
 const SHAPES={box:'Dose',insert:'Einsatz',fitting:'Formteil',valve:'Ventil',cap:'Kappe',pipe:'Rohr',panel:'Platte'};
@@ -46,15 +46,27 @@ function move(dx,dy,o){const p=st.pick;if(p.t==='port'){const q=st.e.install.por
  if(f.kind==='cable'){f.points=o.points.map(q=>[r4(q[0]+dx),r4(q[1]+dy)]);return}
  f.x=r4(o.x+dx);f.y=r4(o.y+dy);if(f.kind==='line'){f.x2=r4(o.x2+dx);f.y2=r4(o.y2+dy)}}
 function sv(tag,a){const e=document.createElementNS(NS,tag);for(const k in a||{})if(a[k]!=null)e.setAttribute(k,a[k]);return e}
-// render(box, element, editable, onChange): draws into box; onChange() marks the form dirty
-function render(box,e,editable,onChange){const same=Boolean(st.e&&e&&st.e.id===e.id&&!!st.e.install===!!e.install);
- st={box,e,editable,onChange:onChange||(()=>{}),tool:'select',pick:null,cableFrom:null,zoom:same&&st.zoom?st.zoom:null};box.textContent='';keys();
+// render(box, element, editable, onChange, elements): draws into box; onChange() marks the form dirty
+function render(box,e,editable,onChange,elements){const same=Boolean(st.e&&e&&st.e.id===e.id&&!!st.e.install===!!e.install);
+ st={box,e,editable,onChange:onChange||(()=>{}),elements:elements||{},tool:'select',pick:null,cableFrom:null,zoom:same&&st.zoom?st.zoom:null};box.textContent='';keys();
  box.style.display='block';box.style.overflow='auto';
- if(!e||!String(e.class||'').startsWith('tga-class:')||e.abstract||e.assembly){box.appendChild(h('p',{class:'note',text:e&&e.assembly?'Baugruppe – Darstellung kommt vom Hauptobjekt.':e&&e.abstract?'Abstraktes Objekt (veraltet) – Darstellung kommt vom konkreten Bauteil.':'Darstellung nur für TGA-Bauteile.'}));return}
+ if(!e||!String(e.class||'').startsWith('tga-class:')||e.abstract){box.appendChild(h('p',{class:'note',text:e&&e.abstract?'Abstraktes Objekt (veraltet) – Darstellung kommt vom konkreten Bauteil.':'Darstellung nur für TGA-Bauteile.'}));return}
+ if(e.assembly&&!e.install){
+  const main=e.assembly.main&&st.elements[e.assembly.main]?st.elements[e.assembly.main]:null;
+  if(main&&main.install){
+   const bar=h('div',{style:'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px'},
+    h('span',{class:'note',text:'Baugruppe – Darstellung wird vom Hauptobjekt übernommen.'}));
+   if(editable)bar.appendChild(h('button',{class:'btn2',text:'Eigene Darstellung anlegen (vom Hauptobjekt übernehmen)',onclick:()=>{
+    e.install=JSON.parse(JSON.stringify(main.install));st.onChange();render(box,e,editable,onChange,elements)}}));
+   box.appendChild(bar);
+   const preview=h('div',{});box.appendChild(preview);
+   render(preview,main,false,()=>{},elements);
+   return}
+ }
  if(!e.install){box.appendChild(h('p',{class:'note',text:'Keine Einbaudaten (Darstellung, Anschlusspunkte).'}));
   if(editable){const tr=sel(Object.entries(TRADES),'electrical'),sh=sel(Object.entries(SHAPES),'box');
    box.append(h('span',{style:'display:inline-flex;gap:6px;align-items:center'},'Gewerk',tr,'Form',sh,h('button',{class:'btn2',text:'Darstellung anlegen',onclick:()=>{
-    e.install={trade:tr.value,shape:sh.value,size:[0.07,0.07,0.04],ports:[{id:'a',pos:[0,0.035,-0.02],dir:[0,1,0],line:'power',dn:3,gender:'any'}]};st.onChange();render(box,e,editable,onChange)}})))}
+    e.install={trade:tr.value,shape:sh.value,size:[0.07,0.07,0.04],ports:[{id:'a',pos:[0,0.035,-0.02],dir:[0,1,0],line:'power',dn:3,gender:'any'}]};st.onChange();render(box,e,editable,onChange,elements)}})))}
   return}
  if(!st.zoom){const b=bounds(e);st.zoom=Math.max(150,Math.min(2500,Math.floor(Math.min(520/(b.x1-b.x0),360/(b.y1-b.y0)))))}
  draw()}
@@ -75,8 +87,9 @@ function bounds(e){const xs=[0],ys=[0],s=e.install.size;if(s){xs.push(s[0]/2,-s[
  const pad=Math.max(0.025,0.06*Math.max(x1-x0,y1-y0));
  return {x0:x0-pad,y0:y0-pad,x1:x1+pad,y1:y1+pad}}
 function draw(){const {box,e,editable}=st;box.textContent='';
- const bar=h('div',{style:'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-bottom:4px'},h('b',{text:'Darstellung'}));
+ const bar=h('div',{style:'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-bottom:4px'},h('b',{text:e.assembly?'Eigene Darstellung (Baugruppe)':'Darstellung'}));
  if(editable)Object.entries(TOOLS).forEach(([k,l])=>bar.appendChild(h('button',{class:'btn2',text:l,style:st.tool===k?'border-color:#1C69D4;font-weight:bold':null,onclick:()=>{st.tool=k;st.cableFrom=null;draw()}})));
+ if(editable&&e.assembly&&e.assembly.main)bar.appendChild(h('button',{class:'btn2',text:'Zurück auf Hauptobjekt',title:'Eigene Darstellung entfernen und wieder vom Hauptobjekt übernehmen',onclick:()=>{if(!confirm('Eigene Darstellung entfernen und wieder vom Hauptobjekt übernehmen?'))return;delete e.install;st.onChange();render(box,e,editable,st.onChange,st.elements)}}));
  bar.appendChild(h('span',{class:'note',text:editable?(st.tool==='cable'?(st.cableFrom?' Kabel: zweiten Anschlusspunkt anklicken (Esc = abbrechen)':' Kabel: ersten Anschlusspunkt anklicken'):' Anklicken = auswählen, Ziehen = zeichnen/verschieben, Entf = löschen, Pfeiltasten = 1 mm (Shift 1 cm), Kabel: Klick auf Kurve = Biegepunkt, Doppelklick = entfernen, Mausrad = Zoom'):' (Ansicht in der Wandebene, Mausrad = Zoom)'}));
  const b=st.dragB||bounds(e),W=b.x1-b.x0,H=b.y1-b.y0,px=Math.round(W*st.zoom),py=Math.round(H*st.zoom);
  const svg=sv('svg',{width:px,height:py,viewBox:[b.x0,-b.y1,W,H].join(' '),style:'background:#fff;border:1px solid #ddd;touch-action:none;flex:none'});

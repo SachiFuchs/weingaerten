@@ -65,7 +65,7 @@
   "vat_amount": 273.86,
   "total_gross": 1715.21,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-01-26 Harsch - Fliesen - Angebot_HA-26-05464-AN.pdf",
   "imported_from": "imported_documents/2026-01-26-harsch-HA-26-05464-AN-angebot-fliesen.json",
   "source_sha256": "cd846fbdc55fd58e2e7e45f60e7ab3e67921e90ed60d851e52503cc72ec594c2",
   "original_filename": "2026-01-26 Harsch - Fliesen - Angebot_HA-26-05464-AN.pdf"

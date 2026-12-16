@@ -1,0 +1,22 @@
+{
+  "id": "viega-maxiplex-t-stueck-50x50x50",
+  "name": "Viega Maxiplex T-Stück 50x50x50 mm Rotguss",
+  "category": "Trinkwasser",
+  "appearance": {
+    "color": "#8B5A2B",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "product": {
+    "model": "Maxiplex T-Stück 50x50x50mm",
+    "offers": [
+      {
+        "supplier": "company:huber-sanitaer",
+        "document": "document:2023-03-27-huber-re23-201-wasserleitung-anschluss",
+        "price": 339.36,
+        "price_basis": "net"
+      }
+    ],
+    "manufacturer": "company:viega"
+  }
+}

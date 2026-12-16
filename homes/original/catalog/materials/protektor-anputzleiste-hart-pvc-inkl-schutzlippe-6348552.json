@@ -1,0 +1,41 @@
+{
+  "id": "protektor-anputzleiste-hart-pvc-inkl-schutzlippe-6348552",
+  "name": "PROTEKTOR Anputzleiste Hart-PVC inkl. Schutzlippe und Gewebe für Putz...",
+  "category": "Baustoffe",
+  "description": "PROTEKTOR Anputzleiste Hart-PVC inkl. Schutzlippe und Gewebe für Putzstärke 9 mm 2600 mm x 26 mm x 103 mm",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "PROTEKTOR Anputzleiste Hart-PVC inkl. Schutzlippe und Gewebe für Putz...",
+    "article_no": "6348552",
+    "url": "https://www.hornbach.de/p/protektor-anputzleiste-hart-pvc-inkl-schutzlippe-und-gewebe-fuer-putzstaerke-9-mm-2600-mm-x-26-mm-x-103-mm/6348552/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 5.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-11-09",
+        "source": "Auftragsbestätigung 55505822411090224847, Pos. 1, je Stk",
+        "document": "document:2024-11-09-hornbach-55505822411090224847-protektor-anputzleiste-hart-pvc"
+      },
+      {
+        "supplier": "company:hornbach",
+        "price": 5.25,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-09-28",
+        "source": "Auftragsbestätigung 55506202409280226998, Pos. 2, je Stk",
+        "document": "document:2024-09-28-hornbach-55506202409280226998-profi-tuerfutterspreize-tuerzarg"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6348552_1.jpg"
+  ]
+}

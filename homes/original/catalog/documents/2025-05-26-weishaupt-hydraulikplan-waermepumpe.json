@@ -20,7 +20,7 @@
   "vat_amount": null,
   "total_gross": null,
   "currency": "EUR",
-  "pdf": "imported_documents/HZ_Tausch/2025-05-26 Hydraulikplan CCE26052025_0003.pdf",
+  "pdf": "imported_documents/2025-05-26 Hydraulikplan CCE26052025_0003.pdf",
   "imported_from": "imported_documents/2025-05-26-weishaupt-hydraulikplan-waermepumpe.json",
   "source_sha256": "d377498755d38d01c8659d2d8914a047988dd9e8c2e41a8acfcf5beb19b5289b",
   "original_filename": "2025-05-26 Hydraulikplan CCE26052025_0003.pdf",

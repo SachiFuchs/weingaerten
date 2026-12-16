@@ -1,0 +1,32 @@
+{
+  "id": "avital-brauseschlauch-metall-edelstahl-2-m-x-1-2-6703579",
+  "name": "AVITAL Brauseschlauch Metall edelstahl 2 m x 1/2\"",
+  "category": "Baustoffe",
+  "description": "AVITAL Brauseschlauch Metall edelstahl 2 m x 1/2\"",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "AVITAL Brauseschlauch Metall edelstahl 2 m x 1/2\"",
+    "article_no": "6703579",
+    "url": "https://www.hornbach.de/p/moltofill-spachtelpulver-innen-1-kg/4010453/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 16.95,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-03-23",
+        "source": "Auftragsbestätigung 55506202403230235923, Pos. 3, je Stk",
+        "document": "document:2024-03-23-hornbach-55506202403230235923-moltofill-spachtelpulver-innen-1"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6703579_1.jpg"
+  ]
+}

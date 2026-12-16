@@ -9,7 +9,7 @@
   "u": 2.38,
   "z": 0.58,
   "depth": 0.02,
-  "length": 0.45,
+  "length": 0.555,
   "connections": {
     "a": "el-dose-bogen-1.a",
     "b": "el-dose-bogen-2.a"

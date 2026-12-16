@@ -29,7 +29,7 @@
   "vat_amount": 638.4,
   "total_gross": 3998.4,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-07-15 Rechung - Frank Nieswald-PDFA.PDF",
   "imported_from": "imported_documents/2026-08-03-nieswandt-26030-mauerarbeiten-tueren.json",
   "source_sha256": "25730728ce856f30fade86c30a35bd01f641c55355530d5ebdada5fce237fc24",
   "original_filename": "2026-07-15 Rechung - Frank Nieswald-PDFA.PDF",

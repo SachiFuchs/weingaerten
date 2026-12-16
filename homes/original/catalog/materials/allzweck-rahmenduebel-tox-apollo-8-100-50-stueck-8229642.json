@@ -1,0 +1,32 @@
+{
+  "id": "allzweck-rahmenduebel-tox-apollo-8-100-50-stueck-8229642",
+  "name": "Allzweck Rahmendübel Tox Apollo 8/100, 50 Stück",
+  "category": "Baustoffe",
+  "description": "Allzweck Rahmendübel Tox Apollo 8/100, 50 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Allzweck Rahmendübel Tox Apollo 8/100, 50 Stück",
+    "article_no": "8229642",
+    "url": "https://www.hornbach.de/p/allzweck-rahmenduebel-tox-apollo-8-100-50-stueck/8229642/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.8,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2025-10-18",
+        "source": "Auftragsbestätigung 55505822510180025441, Pos. 7, je Stk",
+        "document": "document:2025-10-18-hornbach-55505822510180025441-kappe-3-8-messing-verchromt"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8229642_1.jpg"
+  ]
+}

@@ -89,5 +89,6 @@
         "gender": "socket"
       }
     ]
-  }
+  },
+  "catalog_material": "material:ppr-tee-20"
 }

@@ -62,7 +62,11 @@ class ElementValidator:
                 return errors + TgaTreeValidator(self._model).abstract_errors(element)
             if TgaAssembly.is_assembly(element):
                 tga = (self._model.get("tga") or {}).get("elements") or {}
-                return errors + TgaAssembly(tga).errors(element) + ProductValidator(self._model).errors(element)
+                asm_errors = TgaAssembly(tga, self._model["elements"]).errors(element)
+                if isinstance(element.get("install"), dict):
+                    asm_errors += TgaTreeValidator.install_errors(element)
+                    asm_errors += InstallPortValidator(self._model).errors(ref, element)
+                return errors + asm_errors + ProductValidator(self._model).errors(element)
             errors += TgaTreeValidator.install_errors(element)
             errors += ConnectionValidator(self._model).errors(ref, element)
             errors += InstallPortValidator(self._model).errors(ref, element)

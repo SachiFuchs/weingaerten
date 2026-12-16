@@ -1,0 +1,31 @@
+{
+  "id": "el-eg-bad-bogen-tuer-oben",
+  "component": "tga-component:steckbogen-m20-fuer-installationsrohr-2",
+  "storey": "ground",
+  "host": null,
+  "system": "electrical-eg-bad",
+  "circuit": "Bad EG",
+  "estimated": true,
+  "note": "Steckbogen M20 Westwand oben nach Norden in Abzweigdose",
+  "position": [
+    4.417,
+    1.748,
+    2.4255
+  ],
+  "axes": {
+    "x": [
+      0,
+      0,
+      1
+    ],
+    "y": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "connections": {
+    "a": "el-eg-bad-rohr-west-steig.b",
+    "b": "el-eg-bad-rohr-west-oben-0.a"
+  }
+}

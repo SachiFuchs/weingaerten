@@ -277,7 +277,7 @@
   "vat_amount": 6633.53,
   "total_gross": 41546.83,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2022-09-15-Angebot-Schuck Dach V2.pdf",
   "imported_from": "imported_documents/2022-09-15-schuck-2191-angebot-dachsanierung.json",
   "source_sha256": "66f117a4e22e510a4f5607fe7a4a027866659799de736d7d1204d79eb08a379e",
   "original_filename": "2022-09-15-Angebot-Schuck Dach V2.pdf",

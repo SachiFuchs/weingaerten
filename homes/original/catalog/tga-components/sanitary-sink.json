@@ -111,5 +111,6 @@
         }
       ]
     }
-  }
+  },
+  "catalog_material": "material:sanitary-sink"
 }

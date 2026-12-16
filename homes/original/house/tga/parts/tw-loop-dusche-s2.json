@@ -1,0 +1,24 @@
+{
+  "id": "tw-loop-dusche-s2",
+  "component": "tga-component:ppr-rohr-dn-20-x-2-m",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-west",
+    "face": "left"
+  },
+  "u": 5.1801,
+  "z": 0.25,
+  "depth": 0.08,
+  "rot": {
+    "plane": 180.0,
+    "tilt": 180.0
+  },
+  "length": 0.0202,
+  "system": "water-supply-eg",
+  "medium": "hot_water",
+  "estimated": true,
+  "connections": {
+    "a": "tw-loop-dusche-w2.b",
+    "b": "tw-loop-dusche-w3.a"
+  }
+}

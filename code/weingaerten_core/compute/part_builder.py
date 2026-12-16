@@ -39,7 +39,7 @@ class PartBuilder:
         self._issues = issues
         self._tga = model.get("tga") or {}
         self._storeys = {s["id"]: s for s in model.get("storeys_out") or []}
-        self._assemblies = TgaAssembly(self._tga.get("elements") or {})
+        self._assemblies = TgaAssembly(self._tga.get("elements") or {}, model.get("elements") or {})
 
     def build(self) -> Dict[str, Any]:
         """Return `{catalog, cables, parts, slots, penetrations, open_ports}` (parts with world ports and their status)."""
@@ -241,7 +241,7 @@ class PartBuilder:
         if storey is None:
             self._issues.part_error(part_id, "Geschoss unbekannt: %s" % source.get("storey"))
             return None
-        length = self._cable_length(part_id, source, install) if install["shape"] == "cable" and source.get("path") is not None \
+        length = self._cable_length(part_id, source, install) if install["shape"] in ("cable", "pipe") and source.get("path") is not None \
             else self._length(part_id, source, install)
         if length is False:
             return None
@@ -305,7 +305,7 @@ class PartBuilder:
                 storey: Dict[str, Any], wall: Optional[Dict[str, Any]], frame: PartFrame,
                 length: Optional[float]) -> Dict[str, Any]:
         ports = []
-        path = source.get("path") if install["shape"] == "cable" else None
+        path = source.get("path") if install["shape"] in ("cable", "pipe") else None
         # a conduit carrying a cable: its ends take the cable's core count (checked against the box entries)
         carried = (self._tga.get("elements") or {}).get(source.get("cable")) if install["shape"] == "pipe" else None
         for port in install["ports"]:
@@ -327,8 +327,8 @@ class PartBuilder:
                           "label": port.get("label"), "angle": port.get("angle"),
                           "status": "open", "connected_to": None, "transfer": None})
         legs = self._legs(install["shape"], frame, ports)
-        if install["shape"] == "cable":
-            points = [frame.origin] + [frame.point(p) for p in (path or [])] if path else [ports[0]["position"], ports[1]["position"]]
+        if install["shape"] in ("cable", "pipe") and path:
+            points = [frame.origin] + [frame.point(p) for p in path]
             legs = [[points[i], points[i + 1]] for i in range(len(points) - 1)]
         return {"id": source["id"], "ref": ref, "component": source["component"], "component_name": component.get("name"),
                 "trade": install.get("trade"), "system_type": component.get("system_type"), "shape": install["shape"], "storey": storey["id"],
@@ -340,7 +340,9 @@ class PartBuilder:
                 "open_ok": list(source.get("open_ok") or []), "system": source.get("system"),
                 "medium": source.get("medium"), "cable": source.get("cable"), "circuit": source.get("circuit"),
                 "clamps": [dict(c) for c in source.get("clamps") or self._assemblies.clamps(component) if isinstance(c, dict)],
+                "is_assembly": TgaAssembly.is_assembly(component),
                 "assembly_main": (component.get("assembly") or {}).get("main"), "assembly_extras": self._assemblies.extras(component),
+                "assembly_cables": self._assemblies.cables(component),
                 "assembly_max_connections": (component.get("assembly") or {}).get("max_connections"),
                 "clamp_list": [], "capacity": None,
                 "wall_name": (wall or {}).get("name"), "estimated": bool(source.get("estimated") or component.get("estimated")),
@@ -362,9 +364,10 @@ class PartBuilder:
 
     def _penetrations(self, parts: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         # pipes crossing a whole wall, ceiling or floor; partial hits of the host wall are slots, not penetrations
-        runs = [{"id": p["id"], "name": "%s (%s)" % (p["component_name"], p["id"]), "points": p["legs"][0],
+        runs = [{"id": p["id"], "name": "%s (%s)" % (p["component_name"], p["id"]),
+                 "points": [p["legs"][0][0]] + [leg[1] for leg in p["legs"]],
                  "outer_diameter": p["outer_diameter"] or 0.02, "dn": p["ports"][0]["dn"], "line": p["ports"][0]["line"],
-                 "estimated": p["estimated"]} for p in parts if p["shape"] == "pipe"]
+                 "estimated": p["estimated"]} for p in parts if p["shape"] == "pipe" and p["legs"]]
         hits = PenetrationBuilder(self._model, self._issues).hits(runs)
         result = []
         for hit in hits:

@@ -1,0 +1,32 @@
+{
+  "id": "meisenkn-del-6er-2123004",
+  "name": "Meisenkn?del 6er",
+  "category": "Baustoffe",
+  "description": "Meisenkn?del 6er",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Meisenkn?del 6er",
+    "article_no": "2123004",
+    "url": "https://www.hornbach.de/p/gebol-arbeitshandschuhe-nitril-gelb-weiss-gr-9/7968750/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 0.85,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2024-02-16",
+        "source": "Auftragsbestätigung 55505822402160013009, Pos. 2, je Stk",
+        "document": "document:2024-02-16-hornbach-55505822402160013009-gebol-arbeitshandschuhe-nitril-g"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "2123004_1.jpg"
+  ]
+}

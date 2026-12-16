@@ -69,7 +69,7 @@
   "vat_amount": 71.45,
   "total_gross": 447.48,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2025-02-05 EVF Jahresrechnung Weingaerten.pdf",
   "imported_from": "imported_documents/2025-02-05-evf-000012402967-stromrechnung-2024.json",
   "source_sha256": "804047d7d795649d944af01f520d11f894930591df0145afcbf64df30b0c5458",
   "original_filename": "2025-02-05 EVF Jahresrechnung Weingaerten.pdf"

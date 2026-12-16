@@ -1,0 +1,193 @@
+{
+  "id": "kaiser-9263-22-hohlwanddose-luftdicht-68-mm",
+  "name": "Kaiser Hohlwanddose 9263-22 Luftdicht Ø 68 mm Orange-Schwarz",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "hollow_wall",
+    "box_function": "device",
+    "size": "68 × 68 × 49 mm"
+  },
+  "note": "Hohlwand-Gerätedose 9263-22 O-range ECON 63, luft-/winddicht mit elastischer Dichtungsmembran, Plattenstärke 7–40 mm, 1 Stück; install-Block geschätzt (Maße/Einführungen analog Kaiser 9263-22 25-Stück)",
+  "properties": {
+    "mounting": {
+      "value": "Hohlwand",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Montageart: Hohlwand"
+    },
+    "material": {
+      "value": "Kunststoff",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Material: Kunststoff"
+    },
+    "usage_area": {
+      "value": "Innen, Feuchträume",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Einsatzbereich: Innen- und Feuchträume"
+    },
+    "colour": {
+      "value": "Orange-Schwarz",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Farbe: Orange / Orange-Schwarz"
+    },
+    "diameter": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Durchmesser: 68 mm"
+    },
+    "depth": {
+      "value": 0.049,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Tiefe: 49 mm"
+    },
+    "suitable_for": {
+      "value": "Plattenstärke 7 mm - 40 mm",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Plattenstärken: 7 mm - 40 mm"
+    },
+    "content": {
+      "value": "1 Stück",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "Inhalt: 1 Stück"
+    },
+    "ean_codes": {
+      "value": "4017280086101",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/6575203/kaiser-hohlwanddose-9263-22-luftdicht-68-mm-orange-schwarz",
+      "raw": "EAN: 4017280086101"
+    }
+  },
+  "connection": {
+    "line": "power",
+    "mounting": "hollow_wall",
+    "box_function": "device"
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Dosen",
+    "shape": "box",
+    "size": [
+      0.068,
+      0.068,
+      0.049
+    ],
+    "ports": [
+      {
+        "id": "front",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket"
+      },
+      {
+        "id": "top",
+        "pos": [
+          0.0,
+          0.034,
+          -0.0245
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ]
+      },
+      {
+        "id": "bottom",
+        "pos": [
+          0.0,
+          -0.034,
+          -0.0245
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ]
+      },
+      {
+        "id": "left",
+        "pos": [
+          -0.034,
+          0.0,
+          -0.0245
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ]
+      },
+      {
+        "id": "right",
+        "pos": [
+          0.034,
+          0.0,
+          -0.0245
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ]
+      }
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "in"
+    ],
+    "estimated": true
+  },
+  "photos": [
+    "obi-6575203_1.jpg"
+  ],
+  "catalog_material": "material:kaiser-9263-22-hohlwanddose-luftdicht-68-mm"
+}

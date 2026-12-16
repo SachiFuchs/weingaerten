@@ -1,0 +1,32 @@
+{
+  "id": "staketenzaun-rollzaun-haselnuss-500-x-90-cm-natu-6538935",
+  "name": "Staketenzaun Rollzaun Haselnuss 500 x 90 cm natur",
+  "category": "Baustoffe",
+  "description": "Staketenzaun Rollzaun Haselnuss 500 x 90 cm natur",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Staketenzaun Rollzaun Haselnuss 500 x 90 cm natur",
+    "article_no": "6538935",
+    "url": "https://www.hornbach.de/p/staketenzaun-rollzaun-haselnuss-500-x-90-cm-natur/6538935/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 49.9,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-29",
+        "source": "Auftragsbestätigung 55505822605290240074, Pos. 3, je Stk",
+        "document": "document:2026-05-29-hornbach-55505822605290240074-swg-universalschraube-senkkopf-t"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6538935_1.jpg"
+  ]
+}

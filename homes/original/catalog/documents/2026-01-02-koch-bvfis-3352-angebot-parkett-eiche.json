@@ -55,7 +55,7 @@
   "vat_amount": 986.26,
   "total_gross": 6177.12,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-01-02-Anfrage-Holz Parkett.pdf",
   "imported_from": "imported_documents/2026-01-02-koch-BVFIS-3352-angebot-parkett-eiche.json",
   "source_sha256": "79b86473aed85bd9f1b9ece8e07a9e81d06cd93badc4e7f3ebfc0aec70b59b78",
   "original_filename": "2026-01-02-Anfrage-Holz Parkett.pdf"

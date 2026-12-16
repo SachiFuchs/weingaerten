@@ -30,7 +30,7 @@
   "vat_amount": 16.3,
   "total_gross": 102.1,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2026-01-14-Rechnung-Wiedmann - Oberputz.pdf",
   "imported_from": "imported_documents/2026-01-14-wiedmann-KBV-1025804-lehm-oberputz.json",
   "source_sha256": "a72c1d75d04f7e2f01cb67bbf5876c3641f98f50f3e7dfc6d78a369786c2e2cb",
   "original_filename": "2026-01-14-Rechnung-Wiedmann - Oberputz.pdf"

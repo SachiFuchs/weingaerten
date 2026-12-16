@@ -30,7 +30,7 @@
   "vat_amount": 638.4,
   "total_gross": 3998.4,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2023-08-14-Rechung Fassadenanstriech-Sorwat.pdf",
   "imported_from": "imported_documents/2023-08-14-sorwat-061-fassadenanstrich.json",
   "source_sha256": "f728afb0e82c9ac31ff5d123249187c381e4003a8869a5e29cd71ed82135ed46",
   "original_filename": "2023-08-14-Rechung Fassadenanstriech-Sorwat.pdf",

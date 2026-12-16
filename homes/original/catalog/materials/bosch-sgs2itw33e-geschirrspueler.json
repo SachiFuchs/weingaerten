@@ -1,0 +1,114 @@
+{
+  "id": "bosch-sgs2itw33e-geschirrspueler",
+  "name": "Bosch Serie 2 Geschirrspüler SGS2ITW33E",
+  "category": "Elektro/Elektronik",
+  "description": "Freistehender Geschirrspüler (60 cm, Weiß, mit Unterbaumöglichkeit), 12 Maßgedecke, EEK E (92 kWh/100 Zyklen, 10,5 l/Zyklus im Eco 50 °C), 48 dB(A), EcoSilence Drive, AquaStop, Vario-Korbsystem. Anschlüsse: Elektro (2400 W, 220–240 V, 10 A, Schuko, Kabellänge 175 cm), Frischwasser-Zulauf (165 cm) und Abwasser-Ablauf (190 cm).",
+  "conductivity": null,
+  "values_source": "Bosch Produktseite & Datenblatt (SGS2ITW33E)",
+  "properties": {
+    "width": {
+      "value": 0.6,
+      "unit": "m",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Breite: 600 mm"
+    },
+    "height": {
+      "value": 0.845,
+      "unit": "m",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Höhe: 845 mm"
+    },
+    "depth": {
+      "value": 0.6,
+      "unit": "m",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Tiefe: 600 mm"
+    },
+    "weight": {
+      "value": 45.6,
+      "unit": "kg",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Nettogewicht: 45,6 kg"
+    },
+    "nominal_voltage": {
+      "value": 230,
+      "unit": "V",
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Spannung: 220-240 V"
+    },
+    "series": {
+      "value": "Serie 2",
+      "unit": null,
+      "source": "shop:https://www.bosch-home.com/de/de/product/SGS2ITW33E",
+      "raw": "Serie 2"
+    },
+    "manufacturer_article_no": {
+      "value": "SGS2ITW33E",
+      "unit": null,
+      "source": "shop:https://www.bosch-home.com/de/de/product/SGS2ITW33E",
+      "raw": "Modellnummer: SGS2ITW33E"
+    },
+    "ean_codes": {
+      "value": "4242005324743",
+      "unit": null,
+      "source": "shop:https://www.bosch-home.com/de/de/product/SGS2ITW33E",
+      "raw": "EAN: 4242005324743"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "shop:https://www.bosch-home.com/de/de/product/SGS2ITW33E",
+      "raw": "Farbe: Weiß"
+    },
+    "mounting": {
+      "value": "Freistehend mit Unterbaumöglichkeit",
+      "unit": null,
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf",
+      "raw": "Bauform: Freistehend mit Unterbaumöglichkeit"
+    },
+    "connection_type": {
+      "value": "Elektro (2400 W / 230 V / 10 A Schuko, 175 cm), Zu- und Abwasser (165 cm / 190 cm)",
+      "unit": null,
+      "source": "datasheet:https://media3.bsh-group.com/Documents/specsheet/de-DE/SGS2ITW33E.pdf"
+    }
+  },
+  "product": {
+    "manufacturer": "company:bosch-hausgeraete",
+    "model": "SGS2ITW33E",
+    "article_no": "SGS2ITW33E",
+    "ean": "4242005324743",
+    "url": "https://www.bosch-home.com/de/de/product/SGS2ITW33E",
+    "details": {
+      "dimensions_weight": [
+        { "label": "Abmessungen des Gerätes (H × B × T)", "value": "845 × 600 × 600 mm" },
+        { "label": "Tiefe bei geöffneter Tür (90°)", "value": "1155 mm" },
+        { "label": "Höhe der Arbeitsplatte", "value": "30 mm (abnehmbar)" },
+        { "label": "Höhenverstellbare Füße", "value": "Ja – alle (max. 20 mm)" },
+        { "label": "Nettogewicht", "value": "45,6 kg" },
+        { "label": "Bruttogewicht", "value": "46,9 kg" }
+      ],
+      "product_data": [
+        { "label": "Bauart & Aufstellung", "value": "Freistehend mit Unterbaumöglichkeit, Weiß" },
+        { "label": "Fassungsvermögen", "value": "12 Maßgedecke" },
+        { "label": "Energieeffizienzklasse", "value": "E (92 kWh / 100 Betriebszyklen)" },
+        { "label": "Wasserverbrauch (Eco 50 °C)", "value": "10,5 l / Betriebszyklus" },
+        { "label": "Programmdauer (Eco 50 °C)", "value": "4:30 h" },
+        { "label": "Geräuschwert", "value": "48 dB(A) re 1 pW (Klasse C)" },
+        { "label": "Anschlusswert / Spannung / Absicherung", "value": "2400 W / 220–240 V / 10 A (Schuko-Stecker)" },
+        { "label": "Kabellänge / Zulauf / Ablauf", "value": "175 cm / 165 cm / 190 cm" },
+        { "label": "Programme", "value": "Eco 50 °C, Auto 45–65 °C, Intensiv 70 °C, Express 65 °C (1h)" },
+        { "label": "Sonderfunktionen", "value": "Extra Trocknen, VarioSpeed, Maschinenpflege, Startzeitvorwahl 1–24 h" },
+        { "label": "Ausstattung & Sicherheit", "value": "EcoSilence Drive, AquaStop, AquaSensor, DosierAssistent, Edelstahl/Polinox-Boden, Tastensperre" }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#F5F5F5",
+    "roughness": 0.3,
+    "hatch": "none"
+  },
+  "photos": [
+    "SGS2ITW33E_1.webp",
+    "SGS2ITW33E_dimensions.webp"
+  ]
+}

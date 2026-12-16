@@ -1,0 +1,88 @@
+{
+  "id": "2025-06-18-hornbach-55505822506180232453-hornbach-fluessigkunststoff-ral7",
+  "name": "HORNBACH 55505822506180232453 – HORNBACH Flüssigkunststoff RAL7030 steingrau 2,5",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2025-06-18",
+  "number": "55505822506180232453",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822506180232453 vom 2025-06-18 (Gesamtbetrag 107.60 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "HORNBACH Flüssigkunststoff RAL7030 steingrau 2,5 l",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 34.95,
+      "total_price": 34.95,
+      "ref": "material:hornbach-fluessigkunststoff-ral7030-steingrau-2-10703356"
+    },
+    {
+      "position": "2",
+      "description": "BLINDNIETE A 4 X 8 A",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.85,
+      "total_price": 1.85,
+      "ref": "material:blindniete-a-4-x-8-a-4277338"
+    },
+    {
+      "position": "3",
+      "description": "Blindniete Alu 5x10",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 2.65,
+      "total_price": 2.65,
+      "ref": "material:blindniete-alu-5x10-4277341"
+    },
+    {
+      "position": "4",
+      "description": "Maske für Handschleifen 3M™ 8710C3 3er-Pack",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.95,
+      "total_price": 4.95,
+      "ref": "material:maske-fuer-handschleifen-3m-8710c3-3er-pack-4635420"
+    },
+    {
+      "position": "5",
+      "description": "Hammerite Metall Schutzlack Spray matt weiß 400 ml",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 13.45,
+      "total_price": 13.45,
+      "ref": "material:hammerite-metall-schutzlack-spray-matt-weiss-400-10546091"
+    },
+    {
+      "position": "6",
+      "description": "1K Universal-Rundpinsel, Größe 02",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.95,
+      "total_price": 1.95,
+      "ref": "material:1k-universal-rundpinsel-groesse-02-12010744"
+    },
+    {
+      "position": "7",
+      "description": "Gutta PET Verglasungsfolie Solair-extra 1 m x 50 m Stärke 0,72 mm Rolle = 50 m² (meterware)",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 11.95,
+      "total_price": 47.8,
+      "ref": "material:gutta-pet-verglasungsfolie-solair-extra-1-m-x-50-8292596"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 90.42,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 90.42,
+  "vat_rate": 19.0,
+  "vat_amount": 17.18,
+  "total_gross": 107.6,
+  "currency": "EUR",
+  "pdf": null
+}

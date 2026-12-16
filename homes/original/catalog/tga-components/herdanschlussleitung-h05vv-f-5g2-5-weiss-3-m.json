@@ -13,23 +13,6 @@
   "imported_from": [
     "ean-4007872963729_herdanschlussleitung-h05vv-f-5g2-5-weiss-3-m"
   ],
-  "product": {
-    "manufacturer": "company:s-c-omni-cable-s-r-l",
-    "model": "Herdanschlussleitung H05VV-F 5G2,5 Weiß 3 m",
-    "article_no": "7623325",
-    "ean": "4007872963729",
-    "url": "https://www.obi.de/p/7623325",
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 9.99,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2024-12-12",
-        "source": "Kassenbon 2024-12-12, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 1×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "conductors": []
@@ -50,5 +33,6 @@
   },
   "photos": [
     "4007872963729_1.webp"
-  ]
+  ],
+  "catalog_material": "material:herdanschlussleitung-h05vv-f-5g2-5-weiss-3-m"
 }

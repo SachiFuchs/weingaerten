@@ -1,0 +1,31 @@
+{
+  "id": "el-dg-bad-1-muffe-steig",
+  "component": "tga-component:steckmuffe-m20-fuer-installationsrohr-5",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7975,
+    5.075,
+    2.025
+  ],
+  "axes": {
+    "x": [
+      0,
+      0,
+      1
+    ],
+    "y": [
+      1,
+      0,
+      0
+    ]
+  },
+  "connections": {
+    "a": "el-dg-bad-1-rohr-steig-u.b",
+    "b": "el-dg-bad-1-rohr-steig-o.a"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad 1",
+  "estimated": true,
+  "note": "Steckmuffe M20 am Stoß des Steigrohrs im Schacht (DG Bad 1)"
+}

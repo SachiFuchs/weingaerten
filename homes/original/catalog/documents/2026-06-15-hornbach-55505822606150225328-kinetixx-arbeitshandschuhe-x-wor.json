@@ -1,0 +1,151 @@
+{
+  "id": "2026-06-15-hornbach-55505822606150225328-kinetixx-arbeitshandschuhe-x-wor",
+  "name": "HORNBACH 55505822606150225328 – KinetiXx Arbeitshandschuhe X-Worker Gr. L",
+  "doc_type": "order_confirmation",
+  "supplier": "company:hornbach",
+  "date": "2026-06-15",
+  "number": "55505822606150225328",
+  "customer_number": null,
+  "category": "innenausbau",
+  "object": "weingaerten-8",
+  "description": "HORNBACH (HORNBACH Göppingen) 55505822606150225328 vom 2026-06-15 (Gesamtbetrag 168.74 EUR brutto).",
+  "prices_are_net": false,
+  "items": [
+    {
+      "position": "1",
+      "description": "KinetiXx Arbeitshandschuhe X-Worker Gr. L",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.9,
+      "total_price": 10.9,
+      "ref": "material:kinetixx-arbeitshandschuhe-x-worker-gr-l-10254465"
+    },
+    {
+      "position": "2",
+      "description": "Kloben Typ D I 30 x 90 mm galv. verzinkt, dickschichtpassiviert",
+      "quantity": 4.0,
+      "unit": "Stk",
+      "unit_price": 1.9,
+      "total_price": 7.6,
+      "ref": "material:kloben-typ-d-i-30-x-90-mm-galv-verzinkt-dickschi-2881336"
+    },
+    {
+      "position": "3",
+      "description": "HT-B Bogen 67° DN 50 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 0.6,
+      "total_price": 0.6,
+      "ref": "material:ht-b-bogen-67-dn-50-mm-263843"
+    },
+    {
+      "position": "4",
+      "description": "HT-EA Abzweig 87° DN 50/50 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.45,
+      "total_price": 1.45,
+      "ref": "material:ht-ea-abzweig-87-dn-50-50-mm-266342"
+    },
+    {
+      "position": "5",
+      "description": "HT Rohr DN 50 250 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 1.1,
+      "total_price": 2.2,
+      "ref": "material:ht-rohr-dn-50-250-mm-262862"
+    },
+    {
+      "position": "6",
+      "description": "HT-B Bogen 15° DN 50 mm",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 0.6,
+      "total_price": 1.2,
+      "ref": "material:ht-b-bogen-15-dn-50-mm-262986"
+    },
+    {
+      "position": "7",
+      "description": "Rotschleierfarn FloraSelf Dryopteris erythrosora Ø 14 cm Topf",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 4.99,
+      "total_price": 4.99,
+      "ref": "material:rotschleierfarn-floraself-dryopteris-erythrosora-5873735"
+    },
+    {
+      "position": "8",
+      "description": "Winkelverbinder 100 x 100 x 90 mm, sendzimirverzinkt",
+      "quantity": 4.0,
+      "unit": "Stk",
+      "unit_price": 2.75,
+      "total_price": 11.0,
+      "ref": "material:winkelverbinder-100-x-100-x-90-mm-sendzimirverzi-737268"
+    },
+    {
+      "position": "9",
+      "description": "Dichtungssortiment für Gruchverschluss 17 teilig für 1 1/2\" + 1 1/4\"",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 5.45,
+      "total_price": 5.45,
+      "ref": "material:dichtungssortiment-fuer-gruchverschluss-17-teili-10257144"
+    },
+    {
+      "position": "10",
+      "description": "form&style Einhebel Waschtischarmatur MALDEN schwarz matt",
+      "quantity": 2.0,
+      "unit": "Stk",
+      "unit_price": 54.95,
+      "total_price": 109.9,
+      "ref": "material:form-style-einhebel-waschtischarmatur-malden-sch-10695089"
+    },
+    {
+      "position": "11",
+      "description": "Konsta Schalbrett Fichte 3000 x 150 x 20 mm",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 10.45,
+      "total_price": 10.45,
+      "ref": "material:konsta-schalbrett-fichte-3000-x-150-x-20-mm-1009978"
+    },
+    {
+      "position": "12",
+      "description": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 9",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 1.0,
+      "ref": "material:gebol-arbeitshandschuhe-nano-flex-grau-gr-9-8236404"
+    },
+    {
+      "position": "13",
+      "description": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 9",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 1.0,
+      "ref": "material:gebol-arbeitshandschuhe-nano-flex-grau-gr-9-8236404"
+    },
+    {
+      "position": "14",
+      "description": "GEBOL Arbeitshandschuhe Nano Flex grau Gr. 9",
+      "quantity": 1.0,
+      "unit": "Stk",
+      "unit_price": 1.0,
+      "total_price": 1.0,
+      "ref": "material:gebol-arbeitshandschuhe-nano-flex-grau-gr-9-8236404"
+    }
+  ],
+  "items_gross": true,
+  "subtotal_net": 141.8,
+  "discount_net": 0.0,
+  "shipping_net": 0.0,
+  "total_net": 141.8,
+  "vat_rate": 19.0,
+  "vat_amount": 26.94,
+  "total_gross": 168.74,
+  "currency": "EUR",
+  "pdf": null
+}

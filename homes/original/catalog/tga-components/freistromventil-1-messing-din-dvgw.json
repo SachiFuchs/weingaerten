@@ -1,0 +1,11 @@
+{
+  "id": "freistromventil-1-messing-din-dvgw",
+  "name": "Freistromventil 1\" Messing o. Entleerung DIN-DVGW",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "valve"
+  },
+  "catalog_material": "material:freistromventil-1-messing-din-dvgw"
+}

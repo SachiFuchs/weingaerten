@@ -39,7 +39,7 @@
   "vat_amount": 367.37,
   "total_gross": 2300.92,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2024-11-11 Rechnung-Fensterversand 3358369.pdf",
   "imported_from": "imported_documents/2024-10-06-fensterversand-3358369-fenster-wohnzimmer-eg.json",
   "source_sha256": "1e16f10bae697005ea0c60d4ace117961b2dfe1307f53ba72c2f6aa315e585f2",
   "original_filename": "2024-11-11 Rechnung-Fensterversand 3358369.pdf"

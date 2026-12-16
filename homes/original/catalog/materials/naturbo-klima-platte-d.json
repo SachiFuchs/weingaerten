@@ -1,0 +1,81 @@
+{
+  "id": "naturbo-klima-platte-d",
+  "name": "Naturbo Klima-Dämmplatte Typ D",
+  "category": "Heizung",
+  "appearance": {
+    "color": "#C8A14B"
+  },
+  "description": "Dampfdiffusionsoffene Innendämmplatte (70 mm, ehem. naturbo therm 70) mit integriertem 11,6-mm-Mehrschichtverbundrohr (10 Lagen, 5.8 m Rohr). Aufbau: 60 mm Holzweichfaserplatte (DIN EN 13171) + 10 mm Lehmputz mit Glasgewebe.",
+  "properties": {
+    "area": {
+      "value": 0.65,
+      "unit": "m²",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ D: Fläche 0.65 m²"
+    },
+    "weight": {
+      "value": 19.9,
+      "unit": "kg",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ D: Gewicht 19.9 kg"
+    },
+    "pipe_length": {
+      "value": 5.8,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ D: Rohrlänge 5.8 m"
+    },
+    "water_volume": {
+      "value": 0.34,
+      "unit": "l",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Typ D: Wasservolumen 0.34 l"
+    },
+    "thickness": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "60 mm Holzweichfaser + 10 mm Lehmputz = 70 mm"
+    },
+    "density": {
+      "value": 438,
+      "unit": "kg/m³",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Dichte: 438 kg/m³ (Durchschnitt)"
+    },
+    "weight_per_area": {
+      "value": 30.6,
+      "unit": "kg/m²",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Gewicht pro m²: 30,6 kg/m²"
+    },
+    "vapour_resistance": {
+      "value": 7,
+      "unit": null,
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "Wasserdampfdiffusionswiderstand: µ ges < 7"
+    },
+    "pipe_spacing": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "document:2026-02-20-naturbo-datenblatt-klima-daemmplatte",
+      "raw": "lichter Rohrabstand 90 mm"
+    }
+  },
+  "product": {
+    "manufacturer": "company:naturbo",
+    "model": "Klima-Dämmplatte Typ D (625×1050×70 mm)",
+    "article_no": "1002-73",
+    "offers": [
+      {
+        "supplier": "company:naturbo",
+        "price": 78.62,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2026-06-16",
+        "source": "Rechnung 13202600675, Pos. 3, je Platte",
+        "document": "document:2026-06-16-naturbo-13202600675-lehmplatten-wandhzg"
+      }
+    ]
+  }
+}

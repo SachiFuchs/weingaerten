@@ -41,51 +41,6 @@
       "raw": "Tiefe: 4,0 cm"
     }
   },
-  "product": {
-    "manufacturer": "company:obi-group-sourcing",
-    "model": "Abzweigkasten Aufputz 75 mm x 45 mm Grau IP54",
-    "article_no": "1612852",
-    "ean": "4007873915383",
-    "url": "https://www.obi.de/p/1612852",
-    "details": {
-      "dimensions_weight": [
-        {
-          "label": "Gewicht",
-          "value": "37 g"
-        },
-        {
-          "label": "Höhe",
-          "value": "7,5 cm"
-        },
-        {
-          "label": "Breite",
-          "value": "4,5 cm"
-        },
-        {
-          "label": "Tiefe",
-          "value": "4,0 cm"
-        }
-      ]
-    },
-    "offers": [
-      {
-        "supplier": "company:obi",
-        "price": 1.79,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-04-08",
-        "source": "Kassenbon 2023-04-08, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
-      },
-      {
-        "supplier": "company:obi",
-        "price": 1.19,
-        "currency": "EUR",
-        "price_basis": "gross",
-        "date": "2023-09-09",
-        "source": "Kassenbon 2023-09-09, OBI Göppingen, Heininger Str. 26, 73037 Göppingen, 4×"
-      }
-    ]
-  },
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -209,5 +164,6 @@
     "4007873915383_1.webp",
     "4007873915383_2.webp",
     "4008297184522_1.webp"
-  ]
+  ],
+  "catalog_material": "material:abzweigkasten-aufputz-75-mm-x-45-mm-grau-ip54"
 }

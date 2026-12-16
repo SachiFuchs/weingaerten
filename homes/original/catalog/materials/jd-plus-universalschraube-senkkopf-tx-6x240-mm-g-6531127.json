@@ -1,0 +1,32 @@
+{
+  "id": "jd-plus-universalschraube-senkkopf-tx-6x240-mm-g-6531127",
+  "name": "JD Plus Universalschraube Senkkopf TX 6x240 mm galv. verzinkt 100 Stück",
+  "category": "Baustoffe",
+  "description": "JD Plus Universalschraube Senkkopf TX 6x240 mm galv. verzinkt 100 Stück",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "JD Plus Universalschraube Senkkopf TX 6x240 mm galv. verzinkt 100 Stück",
+    "article_no": "6531127",
+    "url": "https://www.hornbach.de/p/jd-plus-universalschraube-senkkopf-tx-6x240-mm-galv-verzinkt-100-stueck/6531127/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 54.81,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-10-12",
+        "source": "Auftragsbestätigung 55505822610120016146, Pos. 8, je Stk",
+        "document": "document:2026-10-12-hornbach-55505822610120016146-tarrox-transport-geraete-lenkrol"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "6531127_1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "holzpfahl-gespitzt-gefast-7-x-250-cm-kesseldruck-8063444",
+  "name": "Holzpfahl gespitzt gefast 7 x 250 cm kesseldruckimprägniert braun",
+  "category": "Baustoffe",
+  "description": "Holzpfahl gespitzt gefast 7 x 250 cm kesseldruckimprägniert braun",
+  "conductivity": null,
+  "values_source": "aus HORNBACH-Bestellung; Kennwerte offen",
+  "product": {
+    "model": "Holzpfahl gespitzt gefast 7 x 250 cm kesseldruckimprägniert braun",
+    "article_no": "8063444",
+    "url": "https://www.hornbach.de/p/holzpfahl-gespitzt-gefast-7-x-250-cm-kesseldruckimpraegniert-braun/8063444/",
+    "offers": [
+      {
+        "supplier": "company:hornbach",
+        "price": 12.99,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-05-26",
+        "source": "Auftragsbestätigung 55505822605260011442, Pos. 1, je Stk",
+        "document": "document:2026-05-26-hornbach-55505822605260011442-holzpfahl-gespitzt-gefast-7-x-25"
+      }
+    ]
+  },
+  "appearance": {
+    "color": "#B8B4AC",
+    "roughness": 0.9,
+    "hatch": "plaster"
+  },
+  "photos": [
+    "8063444_1.jpg"
+  ]
+}

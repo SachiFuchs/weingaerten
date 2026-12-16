@@ -7,5 +7,6 @@
   "params": {
     "terminal_type": "stub",
     "mounting": "free"
-  }
+  },
+  "catalog_material": "material:water-stub"
 }

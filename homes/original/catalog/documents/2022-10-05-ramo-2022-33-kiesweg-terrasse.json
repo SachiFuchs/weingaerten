@@ -30,7 +30,7 @@
   "vat_amount": 475.0,
   "total_gross": 2975.0,
   "currency": "EUR",
-  "pdf": null,
+  "pdf": "imported_documents/2022-10-22 Ramo - Kiesweg, Terrassa.pdf",
   "imported_from": "imported_documents/2022-10-05-ramo-2022-33-kiesweg-terrasse.json",
   "source_sha256": "a81c5a20e424f4266eec61effcce5aec9feb80f695511dc1c04455ef6d6464e2",
   "original_filename": "2022-10-22 Ramo - Kiesweg, Terrassa.pdf",

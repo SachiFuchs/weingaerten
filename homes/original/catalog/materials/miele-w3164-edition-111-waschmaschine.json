@@ -1,0 +1,87 @@
+{
+  "id": "miele-w3164-edition-111-waschmaschine",
+  "name": "Miele Waschmaschine W 3164 Edition 111",
+  "category": "Elektro/Elektronik",
+  "description": "Frontlader-Waschautomat (W 3164 WSS Edition 111), freistehend oder unterbaufähig, bis zu 7 kg Beladung, max. 1.400 U/min (Schleudereffizienzklasse B), EEK A+ (199 kWh/Jahr), 10.780 l/Jahr Wasserverbrauch, ca. 77 dB(A), LED-Display mit Restzeitanzeige. Programme: Baumwolle, Pflegeleicht, Feinwäsche, Automatic, Dunkle Wäsche, Oberhemden, Jeans, Express, Seide, Wolle, Pumpen/Schleudern, Extraspülen/Stärken. Extras: Kurz, Vorwäsche, Einweichen, Wasser plus, Kaltwaschen/20 °C, Unwuchtkontrolle, automatisch gereinigter Einspülkasten. Anschlüsse: Elektro (230 V), Zu- und Abwasser.",
+  "conductivity": null,
+  "values_source": "Nutzerangabe (Miele W 3164 Edition 111 Produktdaten)",
+  "properties": {
+    "width": {
+      "value": 0.595,
+      "unit": "m",
+      "source": "manual:Nutzerangabe Miele W 3164 Edition 111",
+      "raw": "Breite: ca. 59,5 cm"
+    },
+    "depth": {
+      "value": 0.592,
+      "unit": "m",
+      "source": "manual:Nutzerangabe Miele W 3164 Edition 111",
+      "raw": "Tiefe: ca. 59,2 cm"
+    },
+    "nominal_voltage": {
+      "value": 230,
+      "unit": "V",
+      "source": "estimate:Standard Haushalts-Waschmaschine 230 V Schuko",
+      "raw": "230 V"
+    },
+    "series": {
+      "value": "Edition 111",
+      "unit": null,
+      "source": "manual:Nutzerangabe Miele W 3164 Edition 111",
+      "raw": "Edition 111"
+    },
+    "manufacturer_article_no": {
+      "value": "W 3164 WSS Edition 111",
+      "unit": null,
+      "source": "manual:Nutzerangabe Miele W 3164 Edition 111",
+      "raw": "W 3164 WSS Edition 111"
+    },
+    "colour": {
+      "value": "Weiß",
+      "unit": null,
+      "source": "photo:W3164_1.jpg",
+      "raw": "Weiß"
+    },
+    "mounting": {
+      "value": "Frontlader, freistehend oder unterbaufähig",
+      "unit": null,
+      "source": "manual:Nutzerangabe Miele W 3164 Edition 111",
+      "raw": "Bauart & Aufstellung: Frontlader, freistehend oder unterbaufähig"
+    },
+    "connection_type": {
+      "value": "Elektro (230 V Schuko), Zu- und Abwasser",
+      "unit": null,
+      "source": "estimate:Standard Waschmaschinen-Anschlüsse"
+    }
+  },
+  "product": {
+    "manufacturer": "company:miele",
+    "model": "W 3164 WSS Edition 111",
+    "article_no": "W3164",
+    "details": {
+      "dimensions_weight": [
+        { "label": "Maße (B × T)", "value": "ca. 59,5 × 59,2 cm" }
+      ],
+      "product_data": [
+        { "label": "Bauart & Aufstellung", "value": "Frontlader, freistehend oder unterbaufähig" },
+        { "label": "Maximale Beladung", "value": "7 kg Trockenwäsche" },
+        { "label": "Schleuderdrehzahl", "value": "bis zu 1.400 U/min (Schleudereffizienzklasse B)" },
+        { "label": "Energieeffizienz (alt)", "value": "A+ (199 kWh/Jahr)" },
+        { "label": "Wasserverbrauch", "value": "10.780 l/Jahr" },
+        { "label": "Geräuschwert", "value": "ca. 77 dB(A)" },
+        { "label": "Anzeige", "value": "LED-Display mit Restzeitanzeige" },
+        { "label": "Programme", "value": "Baumwolle, Pflegeleicht, Feinwäsche, Automatic, Dunkle Wäsche, Oberhemden, Jeans, Express, Seide, Wolle, Pumpen/Schleudern, Extraspülen/Stärken" },
+        { "label": "Extras", "value": "Kurz, Vorwäsche, Einweichen, Wasser plus" },
+        { "label": "Weitere Ausstattungsmerkmale", "value": "Kaltwaschen und 20 °C möglich, Unwuchtkontrolle sowie automatisch gereinigter Einspülkasten" }
+      ]
+    }
+  },
+  "appearance": {
+    "color": "#F5F5F5",
+    "roughness": 0.3,
+    "hatch": "none"
+  },
+  "photos": [
+    "W3164_1.jpg"
+  ]
+}
