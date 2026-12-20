@@ -3,6 +3,8 @@ rem Start, stop, restart, or manage the Weingaerten web server as a Windows serv
 rem Usage: start.cmd [-port ####] [-home original^|training^|kauf^|<path>] [-start | -stop | -restart | -service start|stop|restart|auto|manual|status|uninstall]   (default port 8008)
 rem The generated server code lives in code\weingaerten_web (run weingaerten-web.md once to create it).
 setlocal
+set "HERE=%~dp0"
+set "HERE=%HERE:~0,-1%"
 set "PORT=8008"
 set "PORT_EXPLICIT=0"
 set "HOME_ARG=original"
@@ -71,8 +73,6 @@ if errorlevel 1 exit /b 1
 goto start_server
 
 :do_service
-set "HERE=%~dp0"
-set "HERE=%HERE:~0,-1%"
 set "SVC_OK="
 for %%A in (start stop restart auto manual status uninstall remove) do (
   if /i "%SERVICE_CMD%"=="%%A" set "SVC_OK=%%A"
@@ -91,9 +91,7 @@ if "%PORT_EXPLICIT%"=="1" set "PORT_FLAG=--port-explicit"
 exit /b %errorlevel%
 
 :start_server
-set "HERE=%~dp0"
-set "HERE=%HERE:~0,-1%"
-set "SERVER=%~dp0code\weingaerten_web"
+set "SERVER=%HERE%\code\weingaerten_web"
 if not exist "%SERVER%\__main__.py" (
   echo Server code missing: %SERVER% - run weingaerten-web.md first.
   exit /b 1
@@ -106,7 +104,7 @@ set "PYTHON=python"
 if exist "%HERE%\.env\Scripts\python.exe" set "PYTHON=%HERE%\.env\Scripts\python.exe"
 "%PYTHON%" "%SERVER%" --check-lock
 if errorlevel 1 exit /b 1
-start "Weingaerten web :%PORT% (%HOME_ARG%)" /min "%PYTHON%" "%SERVER%" %PORT%
+start "Weingaerten web :%PORT% (%HOME_ARG%)" /D "%HERE%" /min "%PYTHON%" "%SERVER%" %PORT%
 echo Weingaerten web server starting on http://localhost:%PORT%/haus3d [home=%WEINGAERTEN_HOME%]
 endlocal
 exit /b 0
