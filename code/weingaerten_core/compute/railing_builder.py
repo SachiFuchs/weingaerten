@@ -63,7 +63,7 @@ class RailingBuilder:
             "bottom_clearance": float(spec.get("bottom_clearance", 0.09)),
             "z0": z0, "z1": z0 + height, "path": [[float(p[0]), float(p[1])] for p in spec["path"]],
             "length": geom["length"], "ornament": spec.get("ornament") or "none",
-            "estimated": bool(spec.get("estimated")), "note": spec.get("note"),
+            "estimated": bool(spec.get("estimated")), "planned": bool(spec.get("planned")), "note": spec.get("note"),
             "counts": geom["counts"], "parts": geom["parts"], "ornaments": geom["ornaments"],
             "volume": geom["volume"], "paint_area": geom["paint_area"]}
 

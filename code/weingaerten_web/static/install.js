@@ -119,17 +119,19 @@ const portText=q=>(q.label?q.label+': ':'')+(q.line==='power'?'Kabel '+q.dn+'-ad
    else{const c=W(s.x,s.y),t=sv('text',{x:c[0],y:c[1],'font-size':Math.max(6,ln(c,W(s.x,s.y+(s.size||0.01)))),fill:stroke,'text-anchor':'middle','dominant-baseline':'middle','pointer-events':'none'});t.textContent=s.text||'';g.appendChild(t)}})}
  function drawPart(w,f,p,ghost){const g=sv('g',{'data-part':p.id,style:ghost?'pointer-events:none;opacity:.45':(on?'cursor:move':'cursor:pointer')});
   const isCur=cur===p.id,r=Math.max(2,(p.outer_diameter||0.02)*S);const deep=pt=>P2(w,f,pt)[2]<0;
-  const shapes=(p.layout||{}).shapes,hasShapes=Boolean(shapes&&shapes.length&&!(p.shape==='pipe'&&p.legs.length));
-  if(!(hasShapes&&p.shape==='fitting'))p.legs.forEach(([a,b])=>{const A=P2(w,f,a),B=P2(w,f,b);const inside=deep(a)||deep(b);
+  const hasModel3d=Boolean(window.TgaModel3dGeom&&TgaModel3dGeom.isActive(p.layout)&&!(p.shape==='pipe'&&p.legs.length));
+  const shapes=(p.layout||{}).shapes,hasShapes=!hasModel3d&&Boolean(shapes&&shapes.length&&!(p.shape==='pipe'&&p.legs.length));
+  if(!((hasModel3d||hasShapes)&&p.shape==='fitting'))p.legs.forEach(([a,b])=>{const A=P2(w,f,a),B=P2(w,f,b);const inside=deep(a)||deep(b);
    if(Math.hypot(A[0]-B[0],A[1]-B[1])<1)g.appendChild(sv('circle',{cx:A[0],cy:A[1],r:r/2,fill:p.color,stroke:isCur?'#1C69D4':'#555','stroke-dasharray':inside?'3 2':'none'}));
    else{g.appendChild(sv('line',{x1:A[0],y1:A[1],x2:B[0],y2:B[1],stroke:isCur?'#1C69D4':'#555','stroke-width':r+2,'stroke-linecap':'round','stroke-dasharray':inside?'6 3':'none'}));
     g.appendChild(sv('line',{x1:A[0],y1:A[1],x2:B[0],y2:B[1],stroke:p.color,'stroke-width':r,'stroke-linecap':'round','stroke-opacity':inside?.55:1}))}});
-  if(!(hasShapes&&p.shape==='fitting'))sockets(g,w,f,p,r);if(p.shape==='cable'&&!ghost)bends(g,w,f,p,isCur);
-  if(hasShapes)drawShapes(g,w,f,p,shapes,isCur);
+  if(!((hasModel3d||hasShapes)&&p.shape==='fitting'))sockets(g,w,f,p,r);if(p.shape==='cable'&&!ghost)bends(g,w,f,p,isCur);
+  if(hasModel3d)TgaModel3dGeom.drawWallPart2d(sv,svg,g,p,P=>P2(w,f,P),isCur,S);
+  else if(hasShapes)drawShapes(g,w,f,p,shapes,isCur);
   else if(p.shape==='box'||p.shape==='insert'||p.shape==='panel'){const [bw,bh]=p.size||[0.07,0.07];const cs=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([a,b])=>P2(w,f,[0,1,2].map(i=>p.origin[i]+a*bw/2*p.axes.x[i]+b*bh/2*p.axes.y[i])));
    g.appendChild(sv('polygon',{points:cs.map(c=>c[0].toFixed(1)+','+c[1].toFixed(1)).join(' '),fill:p.color,stroke:isCur?'#1C69D4':'#555','stroke-width':isCur?2.5:1,'stroke-dasharray':P2(w,f,p.origin)[2]<0?'4 2':'none'}));
    if(p.shape==='insert'){const c=P2(w,f,p.origin);g.appendChild(sv('circle',{cx:c[0],cy:c[1],r:bw*S*0.3,fill:'none',stroke:'#555'}))}}
-  if(p.shape==='valve'){const c=P2(w,f,p.origin);g.appendChild(sv('rect',{x:c[0]-r,y:c[1]-r*1.6,width:2*r,height:3.2*r,fill:'#C62828'}))}
+  if(!hasModel3d&&p.shape==='valve'){const c=P2(w,f,p.origin);g.appendChild(sv('rect',{x:c[0]-r,y:c[1]-r*1.6,width:2*r,height:3.2*r,fill:'#C62828'}))}
   if(!ghost)p.ports.forEach(q=>{const c=P2(w,f,q.position);const endDrag=on&&['pipe','cable'].includes(p.shape);const dotc=sv('circle',{cx:c[0],cy:c[1],r:isCur?5:4,fill:PORT[q.status],stroke:'#fff','stroke-width':1.2,style:endDrag?'cursor:ew-resize':'cursor:context-menu'});
    if(endDrag)dotc.addEventListener('pointerdown',ev=>{if(ev.button===0)startEnd(ev,w,p,q)});
    dotc.addEventListener('pointermove',ev=>showTip(ev,['Anschluss '+q.id+' – '+STATUS_DE[q.status]+(q.transfer?' '+TRANSFER_DE[q.transfer]:''),portText(q)+' ('+({spigot:'Spitzende',socket:'Muffe',any:'beliebig'})[q.gender]+(q.flow==='in'||q.flow==='out'?', Fluss: '+(q.flow==='in'?'rein':'raus'):'')+')',q.connected_to?'an '+q.connected_to:'Rechtsklick: bewusst offen / weiterbauen',['pipe','cable'].includes(p.shape)?'Länge '+num(cmv(p.length))+' cm – Ende ziehen zum Kürzen':'']));

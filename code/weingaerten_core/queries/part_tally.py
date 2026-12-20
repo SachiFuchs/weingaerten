@@ -41,9 +41,10 @@ class PartTally:
                 row = rows.setdefault(key, {
                     "component": key, "name": self._name(key) if part.get("assembly_main") else part["component_name"],
                     "trade": part["trade"], "shape": part["shape"], "count": 0, "length": None,
-                    "unit_price": self._price(key), "price": None, "estimated": False})
+                    "unit_price": self._price(key), "price": None, "estimated": False, "planned": False})
                 row["count"] += 1
                 row["estimated"] = row["estimated"] or part["estimated"]
+                row["planned"] = row["planned"] or bool(part.get("planned"))
                 if part["length"] is not None:
                     row["length"] = (row["length"] or 0.0) + part["length"]
                     cutter.cut(part["component"], part["length"])
@@ -59,8 +60,9 @@ class PartTally:
                 row = rows.setdefault(clamp["clamp"], {
                     "component": clamp["clamp"], "name": clamp["name"], "trade": "electrical", "shape": "clamp",
                     "count": 0, "length": None, "unit_price": self._price(clamp["clamp"]), "price": None,
-                    "estimated": False})
+                    "estimated": False, "planned": False})
                 row["count"] += 1
+                row["planned"] = row["planned"] or bool(part.get("planned"))
         stock = cutter.stock()
         self._prices(rows, stock)
         slots = installation["slots"]
@@ -79,8 +81,10 @@ class PartTally:
             shape = "material" if str(extra["ref"]).startswith("material:") else "part"
             row = rows.setdefault(extra["ref"], {
                 "component": extra["ref"], "name": self._name(extra["ref"]), "trade": part["trade"], "shape": shape,
-                "count": 0, "length": None, "unit_price": self._price(extra["ref"]), "price": None, "estimated": False})
+                "count": 0, "length": None, "unit_price": self._price(extra["ref"]), "price": None,
+                "estimated": False, "planned": False})
             row["count"] += extra["count"]
+            row["planned"] = row["planned"] or bool(part.get("planned"))
 
     def _assembly_cables(self, cables: Dict[str, Dict[str, Any]], part: Dict[str, Any]) -> None:
         # internal bridging cables defined on assembly.connections (e.g. looping 3 sockets)

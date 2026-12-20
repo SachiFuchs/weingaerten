@@ -15,6 +15,7 @@ from .storey_builder import StoreyBuilder
 from .waste_water_builder import WasteWaterBuilder
 from .water_supply_builder import WaterSupplyBuilder
 from .electrical_builder import ElectricalBuilder
+from .heating_connector import HeatingConnector
 from .part_builder import PartBuilder
 
 logger = logging.getLogger(__name__)
@@ -59,6 +60,7 @@ class ModelComputer:
         model["water_supply"] = WaterSupplyBuilder(model, self._issues).build()
         model["electrical"] = ElectricalBuilder(model, self._issues).build()
         model["installation"] = PartBuilder(model, self._issues).build()
+        HeatingConnector(model).connect()
         self._check_room_numbers()
         self._check_ceiling_floor_refs()
         logger.debug("model computed: %d errors, %d warnings", len(model["errors"]), len(model["warnings"]))

@@ -84,4 +84,6 @@ FORM_ENUMS = {
     "choice_de": {"sashes": {"0": "fest verglast", "1": "1 Flügel", "2": "2 Flügel", "3": "3 Flügel"},
                   "swing": {"left": "links", "right": "rechts"},
                   **{"opening_%d" % i: PANE_OPENING_NAMES for i in (1, 2, 3)}},
+    "company_roles": [["supplier", "Lieferant"], ["manufacturer", "Hersteller"], ["craftsman", "Handwerker"],
+                      ["planner", "Planer/Berater"], ["utility_authority", "Versorger/Behörde"]],
 }

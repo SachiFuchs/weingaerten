@@ -140,6 +140,7 @@ class Haus3dPage:
         body.append('<script>%s</script>' % context.assets.text("waste3d.js"))
         body.append('<script>%s</script>' % context.assets.text("water3d.js"))
         body.append('<script>%s</script>' % context.assets.text("electric3d.js"))
+        body.append('<script>%s</script>' % context.assets.text("tga_model3d_geom.js"))
         body.append('<script>%s</script>' % context.assets.text("parts3d.js"))
         body.append('<script>%s</script>' % context.assets.text("room3d.js"))
         body.append('<script>%s</script>' % context.assets.text("wallheat3d.js"))
@@ -182,6 +183,7 @@ class Haus3dPage:
     def _details_fieldset() -> str:
         return ('<fieldset class="opt3d"><legend>Details</legend>'
                 '<label><input type="checkbox" id="tragend3d"> Tragend</label>'
+                '<label><input type="checkbox" id="geplant3d"> Geplant</label>'
                 '<label><input type="checkbox" id="transp3d"> transparent</label>'
                 '<label><input type="checkbox" id="beschr3d"> Beschriftungen</label>'
                 '<label><input type="checkbox" id="moebel3d"> Möbel</label>'

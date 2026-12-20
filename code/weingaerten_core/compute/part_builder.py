@@ -18,7 +18,8 @@ logger = logging.getLogger(__name__)
 
 COLORS = {"waste_water": "#9AA0A6", "waste_water_kg": "#C0602A", "cold_water": "#1B7F3B", "hot_water": "#8BC34A",
           "circulation": "#4CAF7A", "conduit": "#C9CDD2", "box": "#9EA3A8", "insert": "#F4F4F0", "cable": "#5F6368",
-          "panel": "#C9B48A", "heating_supply": "#FF7A00", "heating_return": "#1E88E5", "heating_fitting": "#C8A14B"}
+          "panel": "#C9B48A", "heating_supply": "#E64A19", "heating_return": "#A67982", "heating_fitting": "#C8A14B",
+          "refrigerant": "#8E24AA"}
 CABLE_MAX_LENGTH = 50.0
 TRADE_NAMES = {"electrical": "Elektro", "waste_water": "Abwasser", "water_supply": "Zuwasser", "heating": "Heizung"}
 SURFACE_BOX_GROUP = "Aufputzdose"
@@ -112,7 +113,8 @@ class PartBuilder:
                          "box": self._box_kind(ref, element) if install.get("shape") == "box" and not raw.get("assembly") else None,
                          "assembly": TgaAssembly.is_assembly(raw),
                          "placement": TgaTree.placement_of(element), "layout": install.get("layout"),
-                         "color": self._color(install, element, None), "estimated": bool(element.get("estimated"))})
+                         "color": self._color(install, element, None), "estimated": bool(element.get("estimated")),
+                         "planned": bool(element.get("planned"))})
         self._group_variants(rows)
         return rows
 
@@ -334,7 +336,7 @@ class PartBuilder:
                 "trade": install.get("trade"), "system_type": component.get("system_type"), "shape": install["shape"], "storey": storey["id"],
                 "host": source.get("host"), "u": source.get("u"), "z": source.get("z"), "depth": source.get("depth"),
                 "rot": source.get("rot") or {}, "length": length, "path": path, "outer_diameter": install.get("outer_diameter"),
-                "size": install.get("size"), "color": self._color(install, component, source),
+                "size": install.get("size"), "layout": install.get("layout"), "color": self._color(install, component, source),
                 "origin": frame.origin, "axes": {"x": frame.x, "y": frame.y, "w": frame.w}, "legs": legs,
                 "ports": ports, "connections": dict(source.get("connections") or {}),
                 "open_ok": list(source.get("open_ok") or []), "system": source.get("system"),
@@ -346,6 +348,7 @@ class PartBuilder:
                 "assembly_max_connections": (component.get("assembly") or {}).get("max_connections"),
                 "clamp_list": [], "capacity": None,
                 "wall_name": (wall or {}).get("name"), "estimated": bool(source.get("estimated") or component.get("estimated")),
+                "planned": bool(source.get("planned") or component.get("planned")),
                 "note": source.get("note")}
 
     @staticmethod
@@ -367,7 +370,7 @@ class PartBuilder:
         runs = [{"id": p["id"], "name": "%s (%s)" % (p["component_name"], p["id"]),
                  "points": [p["legs"][0][0]] + [leg[1] for leg in p["legs"]],
                  "outer_diameter": p["outer_diameter"] or 0.02, "dn": p["ports"][0]["dn"], "line": p["ports"][0]["line"],
-                 "estimated": p["estimated"]} for p in parts if p["shape"] == "pipe" and p["legs"]]
+                 "estimated": p["estimated"], "planned": p["planned"]} for p in parts if p["shape"] == "pipe" and p["legs"]]
         hits = PenetrationBuilder(self._model, self._issues).hits(runs)
         result = []
         for hit in hits:

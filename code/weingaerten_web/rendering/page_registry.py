@@ -4,6 +4,7 @@ from typing import Dict, List, Optional
 
 from ..constants import CATALOG_PAGES
 from ..pages.about_page import AboutPage
+from ..pages.adressen_page import AdressenPage
 from ..pages.decken_page import DeckenPage
 from ..pages.fotos_page import FotosPage
 from ..pages.grundriss_page import GrundrissPage
@@ -11,10 +12,12 @@ from ..pages.haus3d_page import Haus3dPage
 from ..pages.homes_page import HomesPage
 from ..pages.ifc_page import IfcPage
 from ..pages.katalog_page import KatalogPage
+from ..pages.kosten_page import KostenPage
 from ..pages.mengen_page import MengenPage
 from ..pages.doc_tree_page import DocTreePage
 from ..pages.raeume_page import RaeumePage
 from ..pages.section_overview_page import SectionOverviewPage
+from ..pages.start_page import StartPage
 from ..pages.tga_katalog_page import TgaKatalogPage
 from ..pages.waende_page import WaendePage
 from .page_context import PageContext
@@ -39,11 +42,13 @@ KATALOG_OVERVIEW_ITEMS = (
     ("Bauteile", "/katalog/bauteile", "Wiederverwendbare Bauteile wie Fenster, Türen, Treppen und Geländer."),
     ("Klassen", "/katalog/klassen", "Klassifizierung und Gruppierung von Katalogelementen."),
     ("Firmen", "/katalog/firmen", "Hersteller, Lieferanten und Handwerksbetriebe."),
+    ("Adressen", "/katalog/adressen", "Adressbuch aller Firmen und Kontakte aus Dokumenten mit Funktionen, Kontaktdaten und Belegliste."),
     ("Dokumente", "/katalog/dokumente", "Erfasste Rechnungen, Angebote, Belege und Pläne."),
     ("TGA", "/katalog/tga", "Technische Gebäudeausrüstung (Elektro, Wasser, Abwasser, Heizung) inkl. Klassen und Bauteile."),
 )
 AUSWERTUNGEN_OVERVIEW_ITEMS = (
     ("Mengen", "/mengen", "Mengen- und Stücklisten (BOM), Flächen- und Volumenauswertungen sowie Modellvalidierung."),
+    ("Kosten", "/kosten", "Kostenauswertung als Pivottabelle nach Jahr sowie Lieferanten oder Kategorien (Rechnungen und Angebote)."),
 )
 
 
@@ -56,6 +61,7 @@ class PageRegistry:
         """
         self._context = context
         self._pages = {
+            "/": StartPage(context),
             "/haus3d": Haus3dPage(context),
             "/planung": SectionOverviewPage(
                 context, "Planung", "/planung",
@@ -76,10 +82,12 @@ class PageRegistry:
                 AUSWERTUNGEN_OVERVIEW_ITEMS,
             ),
             "/mengen": MengenPage(context),
+            "/kosten": KostenPage(context),
             "/homes": HomesPage(context), "/ifc": IfcPage(context),
             "/handbuch": DocTreePage(context, "/handbuch", "Benutzerhandbuch", "weingaerten-handbuch.md"),
             "/techdoku": DocTreePage(context, "/techdoku", "Tech.Doku", "weingaerten-techdoku.md"),
             "/about": AboutPage(context), "/katalog/tga": TgaKatalogPage(context),
+            "/katalog/adressen": AdressenPage(context),
         }
         for slug in CATALOG_PAGES:
             self._pages["/katalog/" + slug] = KatalogPage(context, slug)

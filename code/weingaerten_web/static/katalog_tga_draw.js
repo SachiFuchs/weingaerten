@@ -25,7 +25,7 @@ function bendIndex(P,x,y){let best=0,bd=1e9;for(let i=0;i<P.length-1;i++){const 
   const t=L?Math.max(0,Math.min(1,((x-ax)*(bx-ax)+(y-ay)*(by-ay))/L)):0,d=Math.hypot(ax+t*(bx-ax)-x,ay+t*(by-ay)-y);if(d<bd){bd=d;best=i}}return best}
 let keysOn=false;
 function keys(){if(keysOn)return;keysOn=true;document.addEventListener('keydown',ev=>{
-  if(!st.box||!st.box.isConnected||!st.editable||!st.pick)return;const a=document.activeElement;if(a&&/INPUT|SELECT|TEXTAREA/.test(a.tagName))return;
+  if(!st.box||!st.box.isConnected||!st.editable||!st.pick||st.mode==='3d')return;const a=document.activeElement;if(a&&/INPUT|SELECT|TEXTAREA/.test(a.tagName))return;
   if(ev.key==='Escape'){st.pick=null;st.cableFrom=null;draw();return}
   if(ev.key==='Delete'||ev.key==='Backspace'){ev.preventDefault();remove();return}
   const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[ev.key];if(!d)return;ev.preventDefault();
@@ -48,7 +48,11 @@ function move(dx,dy,o){const p=st.pick;if(p.t==='port'){const q=st.e.install.por
 function sv(tag,a){const e=document.createElementNS(NS,tag);for(const k in a||{})if(a[k]!=null)e.setAttribute(k,a[k]);return e}
 // render(box, element, editable, onChange, elements): draws into box; onChange() marks the form dirty
 function render(box,e,editable,onChange,elements){const same=Boolean(st.e&&e&&st.e.id===e.id&&!!st.e.install===!!e.install);
- st={box,e,editable,onChange:onChange||(()=>{}),elements:elements||{},tool:'select',pick:null,cableFrom:null,zoom:same&&st.zoom?st.zoom:null};box.textContent='';keys();
+ const has3d=Boolean(e&&e.install&&e.install.layout&&e.install.layout.model3d);
+ const active3d=Boolean(window.TgaModel3dGeom&&e&&e.install&&TgaModel3dGeom.isActive(e.install.layout));
+ const mode=(same&&st.mode)?st.mode:(active3d?'3d':'2d');
+ st={box,e,editable,onChange:onChange||(()=>{}),elements:elements||{},mode,tool:'select',pick:null,cableFrom:null,zoom:same&&st.zoom?st.zoom:null};box.textContent='';keys();
+ if(window.KatTgaDraw3d)KatTgaDraw3d.deactivate();
  box.style.display='block';box.style.overflow='auto';
  if(!e||!String(e.class||'').startsWith('tga-class:')||e.abstract){box.appendChild(h('p',{class:'note',text:e&&e.abstract?'Abstraktes Objekt (veraltet) – Darstellung kommt vom konkreten Bauteil.':'Darstellung nur für TGA-Bauteile.'}));return}
  if(e.assembly&&!e.install){
@@ -68,6 +72,32 @@ function render(box,e,editable,onChange,elements){const same=Boolean(st.e&&e&&st
    box.append(h('span',{style:'display:inline-flex;gap:6px;align-items:center'},'Gewerk',tr,'Form',sh,h('button',{class:'btn2',text:'Darstellung anlegen',onclick:()=>{
     e.install={trade:tr.value,shape:sh.value,size:[0.07,0.07,0.04],ports:[{id:'a',pos:[0,0.035,-0.02],dir:[0,1,0],line:'power',dn:3,gender:'any'}]};st.onChange();render(box,e,editable,onChange,elements)}})))}
   return}
+ const modeBar=h('div',{class:'m3d-modebar'},
+  h('button',{class:'btn2'+(mode==='2d'?' on':''),text:'Bisherige Darstellung (2D)',onclick:()=>{st.mode='2d';render(box,e,editable,onChange,elements)}}),
+  h('button',{class:'btn2'+(mode==='3d'?' on':''),text:'3D-Modell (Neu)',onclick:()=>{st.mode='3d';render(box,e,editable,onChange,elements)}}),
+  h('span',{class:'pill',style:active3d?'background:#E8F5E9;color:#2E7D32':'background:#ECEFF4;color:#555',text:active3d?'3D-Modell aktiv':'2D-Darstellung aktiv'})
+ );
+ const host=h('div',{class:'m3d-host'});
+ box.append(modeBar,host);
+ st.host=host;
+ if(mode==='3d'&&window.KatTgaDraw3d){
+  if(!has3d){
+   host.appendChild(h('div',{class:'m3d-empty'},
+    h('p',{class:'note',text:'Für dieses Bauteil existiert noch kein 3D-Modell. Die bestehende 2D-Darstellung bleibt vollständig erhalten.'}),
+    editable?h('div',{style:'display:flex;gap:8px;flex-wrap:wrap'},
+     h('button',{class:'btn',text:'Neues 3D-Modell leer anlegen',onclick:()=>{
+      const l=e.install.layout=e.install.layout||{};l.model3d={version:1,active:true,primitives:[]};st.onChange();render(box,e,editable,onChange,elements)}}),
+     ((e.install.layout||{}).shapes||[]).length||e.install.size?h('button',{class:'btn2',text:'Aus bisheriger 2D-Darstellung übernehmen',onclick:()=>{
+      const l=e.install.layout=e.install.layout||{};l.model3d=TgaModel3dGeom.importFromLegacy(e.install);st.onChange();render(box,e,editable,onChange,elements)}}):null
+    ):h('p',{class:'note',text:'Oben auf „Bearbeiten“ klicken, um ein 3D-Modell anzulegen.'})
+   ));
+   return;
+  }
+  // give the 3D workbench generous height when the bottom strip is still very small
+  if(box.id==='katphotos'&&box.clientHeight<340)box.style.height='460px';
+  KatTgaDraw3d.render(host,e,editable,onChange,elements);
+  return;
+ }
  if(!st.zoom){const b=bounds(e);st.zoom=Math.max(150,Math.min(2500,Math.floor(Math.min(520/(b.x1-b.x0),360/(b.y1-b.y0)))))}
  draw()}
 function shapes(){const l=st.e.install.layout=st.e.install.layout||{};l.shapes=l.shapes||[];return l.shapes}
@@ -86,10 +116,10 @@ function bounds(e){const xs=[0],ys=[0],s=e.install.size;if(s){xs.push(s[0]/2,-s[
  if(y1-y0<minY){const cy=(y0+y1)/2;y0=cy-minY/2;y1=cy+minY/2}
  const pad=Math.max(0.025,0.06*Math.max(x1-x0,y1-y0));
  return {x0:x0-pad,y0:y0-pad,x1:x1+pad,y1:y1+pad}}
-function draw(){const {box,e,editable}=st;box.textContent='';
+function draw(){const {e,editable}=st,box=st.host||st.box;box.textContent='';
  const bar=h('div',{style:'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-bottom:4px'},h('b',{text:e.assembly?'Eigene Darstellung (Baugruppe)':'Darstellung'}));
  if(editable)Object.entries(TOOLS).forEach(([k,l])=>bar.appendChild(h('button',{class:'btn2',text:l,style:st.tool===k?'border-color:#1C69D4;font-weight:bold':null,onclick:()=>{st.tool=k;st.cableFrom=null;draw()}})));
- if(editable&&e.assembly&&e.assembly.main)bar.appendChild(h('button',{class:'btn2',text:'Zurück auf Hauptobjekt',title:'Eigene Darstellung entfernen und wieder vom Hauptobjekt übernehmen',onclick:()=>{if(!confirm('Eigene Darstellung entfernen und wieder vom Hauptobjekt übernehmen?'))return;delete e.install;st.onChange();render(box,e,editable,st.onChange,st.elements)}}));
+ if(editable&&e.assembly&&e.assembly.main)bar.appendChild(h('button',{class:'btn2',text:'Zurück auf Hauptobjekt',title:'Eigene Darstellung entfernen und wieder vom Hauptobjekt übernehmen',onclick:()=>{if(!confirm('Eigene Darstellung entfernen und wieder vom Hauptobjekt übernehmen?'))return;delete e.install;st.onChange();render(st.box,e,editable,st.onChange,st.elements)}}));
  bar.appendChild(h('span',{class:'note',text:editable?(st.tool==='cable'?(st.cableFrom?' Kabel: zweiten Anschlusspunkt anklicken (Esc = abbrechen)':' Kabel: ersten Anschlusspunkt anklicken'):' Anklicken = auswählen, Ziehen = zeichnen/verschieben, Entf = löschen, Pfeiltasten = 1 mm (Shift 1 cm), Kabel: Klick auf Kurve = Biegepunkt, Doppelklick = entfernen, Mausrad = Zoom'):' (Ansicht in der Wandebene, Mausrad = Zoom)'}));
  const b=st.dragB||bounds(e),W=b.x1-b.x0,H=b.y1-b.y0,px=Math.round(W*st.zoom),py=Math.round(H*st.zoom);
  const svg=sv('svg',{width:px,height:py,viewBox:[b.x0,-b.y1,W,H].join(' '),style:'background:#fff;border:1px solid #ddd;touch-action:none;flex:none'});

@@ -9,6 +9,7 @@ from .component_validator import ComponentValidator
 from .connection_validator import ConnectionValidator
 from .document_validator import DocumentValidator
 from .install_port_validator import InstallPortValidator
+from .model3d_validator import Model3dValidator
 from .product_validator import ProductValidator
 from .property_validator import PropertyValidator
 from .schema_validator import SchemaValidator
@@ -65,9 +66,11 @@ class ElementValidator:
                 asm_errors = TgaAssembly(tga, self._model["elements"]).errors(element)
                 if isinstance(element.get("install"), dict):
                     asm_errors += TgaTreeValidator.install_errors(element)
+                    asm_errors += Model3dValidator.errors(element)
                     asm_errors += InstallPortValidator(self._model).errors(ref, element)
                 return errors + asm_errors + ProductValidator(self._model).errors(element)
             errors += TgaTreeValidator.install_errors(element)
+            errors += Model3dValidator.errors(element)
             errors += ConnectionValidator(self._model).errors(ref, element)
             errors += InstallPortValidator(self._model).errors(ref, element)
             material = element.get("catalog_material")

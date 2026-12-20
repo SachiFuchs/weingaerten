@@ -27,16 +27,17 @@ def chk(c, m):
     if not c: fails.append(m)
 class NoRedir(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k): return None
-for src, dst in (("/", "/haus3d"), ("/doku", "/handbuch")):
+for src, dst in (("/start", "/"), ("/doku", "/handbuch")):
     try:
         urllib.request.build_opener(NoRedir).open(B + src, timeout=5); chk(False, src + " no redirect")
     except urllib.error.HTTPError as e:
         chk(e.code == 302 and e.headers.get("Location") == dst, src + " redirect")
-pages = ["/haus3d", "/planung", "/grundriss", "/waende", "/fotos", "/katalog", "/katalog/materialien", "/katalog/aufbauten", "/katalog/bauteile", "/katalog/klassen",
+pages = ["/", "/haus3d", "/planung", "/grundriss", "/waende", "/fotos", "/katalog", "/katalog/materialien", "/katalog/aufbauten", "/katalog/bauteile", "/katalog/klassen",
          "/auswertungen", "/mengen", "/handbuch", "/techdoku", "/about", "/favicon.svg", "/katalog/dokumente"]
 pg = {}
 for p in pages:
     s, ct, t = get(p); pg[p] = t; chk(s == 200, p + " %s" % s)
+st = pg["/"]; chk("start-grid" in st and "Haus 3D" in st and "importmap" not in st, "start page")
 h = pg["/haus3d"]; chk("Haus 3D" in h and "importmap" in h and '<script type="module"' in h and "geschoss3d-" in h, "haus3d")
 chk(all(x in h for x in ("Stockwerke", "Technik", "details3d", "fotos3d", "detailtabs3d", "photopane3d", "split3d", "detailframe", "detailtoggle", "tiplinks", "Detail3d", "PhotoPanel3d")), "haus3d detail panel")
 chk("weingaerten.scene3d.width" not in h, "haus3d width no longer stored")
@@ -50,7 +51,7 @@ s, ct, ra = get("/raeume"); chk(s == 200 and all(x in ra for x in ("raumdata", "
 ft = pg["/fotos"]; chk(all(x in ft for x in ("fotodata", "fotogrid", "foto-dlg", "FotoDialog", 'href="/planung" class="grp"')), "fotos")
 s, _ = post("/api/room/save", {"storey": "../x", "room": {"id": "r"}, "create": False}); chk(s == 400, "room save bad storey 400")
 s, _ = post("/api/shaft/delete", {"id": "../x"}); chk(s == 400, "shaft delete bad id 400")
-for p in pages[4:8]:
+for p in pages[5:9]:
     chk("katdata" in pg[p] and 'id="katnew"' in pg[p] and "<textarea" not in pg[p], "katalog " + p)
     chk(all('id="%s"' % x in pg[p] for x in ("katgrid", "katlist", "katdetail", "katedit", "katsplit", "katphotos")), "katalog layout " + p)
 d = pg["/katalog/dokumente"]

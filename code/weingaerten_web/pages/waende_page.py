@@ -30,7 +30,7 @@ INSTALL_STYLE = (
 SCRIPTS = (
     "tip.js", "common.js", "front.js", "katalog_layout.js", "waende_layout.js",
     "wand.js", "lining.js", "timber_frame_geo.js", "timber_frame.js", "tga_wall.js",
-    "install_tree.js", "install.js", "waste3d.js", "water3d.js", "electric3d.js",
+    "install_tree.js", "tga_model3d_geom.js", "install.js", "waste3d.js", "water3d.js", "electric3d.js",
     "parts3d.js", "waende_workbench.js",
 )
 

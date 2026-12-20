@@ -38,7 +38,7 @@ function done(msg,ref){sessionStorage.setItem('weingaerten.toast',msg);if(ref){l
 function errBox(card){let b=card.querySelector('.kerr');if(!b){b=h('div',{class:'kerr bad',style:'margin:.5rem 0'});card.querySelector('.kbody').prepend(b)}b.textContent='';return b}
 function showErrors(card,j){const b=errBox(card);b.appendChild(h('b',{text:'Nicht gespeichert'}));const ul=h('ul',{});(j.errors||[j.error]).forEach(t=>ul.appendChild(h('li',{text:t})));b.appendChild(ul)}
 const clean=o=>{const x=JSON.parse(JSON.stringify(o));delete x.file;delete x.ref;delete x.type;return x};
-const ROLE_DE={manufacturer:'Hersteller',supplier:'Lieferant'};
+const ROLE_DE=Object.fromEntries(EN.company_roles||[['manufacturer','Hersteller'],['supplier','Lieferant']]);
 const eur=(v,c)=>v==null?'–':(+v).toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' '+((c||'EUR')==='EUR'?'€':c);
 const offersOf=e=>((e.product||{}).offers||[]).filter(o=>typeof o.price==='number');
 const bestPrice=e=>{const o=offersOf(e);return o.length?o.reduce((a,b)=>b.price<a.price?b:a):null};
@@ -59,6 +59,7 @@ function summary(ref,e){const tgaRefs=PAGE==='material'?tgaRefsOf(ref):[];
   s.append(sw,h('b',{text:e.name||e.id}),h('span',{text:e.category||''}),
    tgaRefs.length?h('span',{class:'pill',style:'background:#E3F2FD;color:#1565C0',title:'TGA: '+tgaRefs.map(tgaLabel).join(', '),text:'TGA'}):'',
    e.existing?h('span',{class:'pill',text:'Bestand'}):'',
+   e.planned?h('span',{class:'pill',style:'background:#FFF3E0;color:#E65100',text:'Plan'}):'',
    e.load_bearing?h('span',{class:'pill',text:'Tragend'}):'',
    h('span',{text:'λ '+(e.conductivity==null?'–':num(e.conductivity))}),
    bestPrice(e)?h('span',{text:'ab '+eur(bestPrice(e).price,bestPrice(e).currency)}):'');}
@@ -142,7 +143,7 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
    :(suitProp&&typeof suitProp.value==='string'&&suitProp.value.trim()?h('span',{class:'note',text:'Shop-Text: '+suitProp.value.trim()}):'–');
   const pvStyle=tu?'width:60px;height:60px;border:1px solid #888;background:url("'+tu+'") center/cover':'width:60px;height:30px;border:1px solid #888;background:'+bgOf(ap);
   body.append(h('div',{style:pvStyle}),
-   kv([['Name',e.name],['Kategorie',e.category],['Bestand',e.existing?'ja (beim Kauf vorhanden)':'nein'],['Tragfähig',e.load_bearing?'ja (statisch tragend)':'nein'],['Eignung',suitView],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
+   kv([['Name',e.name],['Kategorie',e.category],['Bestand',e.existing?'ja (beim Kauf vorhanden)':'nein'],['Geplant (Plan)',e.planned?'ja (geplant, noch nicht verbaut)':'nein'],['Tragfähig',e.load_bearing?'ja (statisch tragend)':'nein'],['Eignung',suitView],['Beschreibung',e.description],['Wärmeleitwert λ',e.conductivity==null?'–':num(e.conductivity)+' W/(m·K)'],
     ['Rohdichte',e.density==null?'–':num(e.density)+' kg/m³'],
     ...(e.timber_stock?[['Balkenmaße',cmv(e.timber_stock.width)+' × '+cmv(e.timber_stock.height)+' × '+cmv(e.timber_stock.length)+' cm']]:[]),
     ['Farbe',ap.color],['Rauheit',ap.roughness==null?'–':num(ap.roughness)],
@@ -155,7 +156,7 @@ function view(c,ref,e){const body=c.querySelector('.kbody');body.textContent='';
     table(['Parameter','Wert'],(cl.parameters||[]).map(q=>[q.name,p[q.key]==null?'–':q.type==='length'?cmf(p[q.key]):q.type==='choice'?choiceDe(q.key,p[q.key]):q.type==='bool'?(p[q.key]?'ja':'nein'):num(p[q.key])])),
     table(['Rolle','Material'],(cl.material_roles||[]).map(r=>[r.name,matCell((e.materials||{})[r.key])])),productView(e))))}
  else if(PAGE==='company'){const ps=prodsOf(ref);
-  body.append(kv([['Rollen',(e.roles||[]).map(x=>ROLE_DE[x]||x).join(', ')],['Beschreibung',e.description],['Adresse',e.address],['Web',e.web],['Datei',e.file]]),
+  body.append(kv([['Funktionen',(e.roles||[]).map(x=>ROLE_DE[x]||x).join(', ')],['Ansprechpartner',e.contact],['Beschreibung',e.description],['Adresse',e.address],['Telefon',e.phone],['E-Mail',e.email],['Web',e.web],['Datei',e.file]]),
    h('h4',{text:'Hergestellte Produkte'}),table(['Produkt','Preis'],ps.filter(r=>el(r).product.manufacturer===ref).map(r=>[link(r),bestPrice(el(r))?eur(bestPrice(el(r)).price,bestPrice(el(r)).currency):'–'])),
    h('h4',{text:'Angebotene Produkte'}),table(['Produkt','Preis'],ps.flatMap(r=>(el(r).product.offers||[]).filter(o=>o.supplier===ref).map(o=>[link(r),eur(o.price,o.currency)]))))}
  else{const comps=Object.keys(D.elements).filter(r=>r.startsWith('component:')&&el(r).class===ref);
@@ -189,13 +190,13 @@ function edit(c,e,isNew){
  if(PAGE==='material'){const ap=e.appearance||{};
   const cats=[...new Set(Object.values(D.elements).filter(x=>x.type==='material').map(x=>x.category).filter(Boolean))];
   const dlId='dl-'+Math.random().toString(36).slice(2);const dl=h('datalist',{id:dlId},cats.map(x=>h('option',{value:x})));
-  const cat=inp(e.category,{list:dlId}),ex=h('input',{type:'checkbox'}),lb=h('input',{type:'checkbox'}),lam=inp(e.conductivity,{type:'number',step:'0.001',min:'0'}),den=inp(e.density,{type:'number',step:'1',min:'0'}),
+  const cat=inp(e.category,{list:dlId}),ex=h('input',{type:'checkbox'}),pl=h('input',{type:'checkbox'}),lb=h('input',{type:'checkbox'}),lam=inp(e.conductivity,{type:'number',step:'0.001',min:'0'}),den=inp(e.density,{type:'number',step:'1',min:'0'}),
    ts=e.timber_stock||{},tsW=inp(ts.width?cmv(ts.width):'',{type:'number',step:'0.1',min:'0',placeholder:'Breite',style:'width:80px'}),
    tsH=inp(ts.height?cmv(ts.height):'',{type:'number',step:'0.1',min:'0',placeholder:'Höhe',style:'width:80px'}),
    tsL=inp(ts.length?cmv(ts.length):'',{type:'number',step:'1',min:'0',placeholder:'Länge',style:'width:90px'}),
    ro=inp(ap.roughness==null?0.9:ap.roughness,{type:'range',min:'0',max:'1',step:'0.05'}),
    rv=h('span',{text:num(ro.value)}),ha=sel(EN.hatch,ap.hatch||'none'),pv=h('div',{style:'width:60px;height:30px;border:1px solid #888'});
-  ex.checked=!!e.existing;lb.checked=!!e.load_bearing;
+  ex.checked=!!e.existing;pl.checked=!!e.planned;lb.checked=!!e.load_bearing;
   const suitOpts=EN.material_suitability||[],suitProp=((e.properties||{}).suitable_for)||null;
   const legacySuit=suitProp&&typeof suitProp.value==='string'&&suitProp.value.trim()?suitProp.value.trim():'';
   const chosenSuits=new Set(KatMat.suitabilityOf(e));let suitTouched=false;
@@ -208,13 +209,13 @@ function edit(c,e,isNew){
   let color=parseColor(ap.color)||'#CCCCCC';
   const upd=()=>{pv.style.background=bgOf({color,hatch:ha.value});rv.textContent=num(ro.value)};
   const cf=colorField(color,v=>{color=v;upd()}),hx=cf.text;ha.onchange=upd;ro.oninput=upd;upd();
-  form.append(dl,field('Kategorie',cat),field('Bestand',ex,'war beim Kauf bereits vorhanden'),field('Tragfähig',lb,'statisch tragend – erlaubt „Tragend“ bei Wandschichten'),field('Eignung',suitBox,suitHint),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
+  form.append(dl,field('Kategorie',cat),field('Bestand',ex,'war beim Kauf bereits vorhanden'),field('Plan (geplant)',pl,'geplant, noch nicht installiert/verbaut'),field('Tragfähig',lb,'statisch tragend – erlaubt „Tragend“ bei Wandschichten'),field('Eignung',suitBox,suitHint),field('Beschreibung',desc),field('Wärmeleitwert λ W/(m·K)',lam,'leer = noch unbekannt'),field('Rohdichte kg/m³',den),
    field('Balkenmaße cm (B × H × L)',h('span',{style:'display:flex;gap:6px;align-items:center'},tsW,'×',tsH,'×',tsL),'alle drei gemeinsam angeben oder leer lassen'),
    field('Farbe',cf.node),field('Rauheit',h('span',{style:'display:flex;gap:6px;align-items:center'},ro,rv)),
    field('Schraffur',h('span',{style:'display:flex;gap:10px;align-items:center'},ha,pv)));
   const prod=productForm(e,'Material als gekaufter Artikel mit Hersteller und Lieferanten');form.append(...prod.fields);
   collect=()=>{let ok=req(name)&req(cat)&msg(hx,parseColor(hx.value)?'':'Format #RRGGBB oder R, G, B');
-   const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(ex.checked)o.existing=true;else delete o.existing;if(lb.checked)o.load_bearing=true;else delete o.load_bearing;if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
+   const o=clean(e);o.name=name.value.trim();o.category=cat.value.trim();if(ex.checked)o.existing=true;else delete o.existing;if(pl.checked)o.planned=true;else delete o.planned;if(lb.checked)o.load_bearing=true;else delete o.load_bearing;if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
    const selectedSuits=suitOpts.filter(opt=>chosenSuits.has(opt));
    if(suitTouched||selectedSuits.length){if(selectedSuits.length){o.properties=Object.assign({},o.properties||{});o.properties.suitable_for={value:selectedSuits,unit:null,source:'manual:katalog'}}
     else if(o.properties){delete o.properties.suitable_for;if(!Object.keys(o.properties).length)delete o.properties}}
@@ -290,12 +291,13 @@ function edit(c,e,isNew){
    const o=clean(e);o.name=name.value.trim();if(desc.value.trim())o.description=desc.value.trim();else delete o.description;
    o.class=cs.value;o.opening_capable=capable.checked;o.params=p;o.materials=m;
    if(!ifc.collect(o))ok=0;if(!prod.collect(o))ok=0;return ok?o:null}}
- else if(PAGE==='company'){const roles=new Set(e.roles||[]);const rbox=h('span',{style:'display:flex;gap:14px'}),rm=h('small',{style:'color:#C62828'});
+ else if(PAGE==='company'){const roles=new Set(e.roles||[]);const rbox=h('span',{style:'display:flex;gap:10px;flex-wrap:wrap'}),rm=h('small',{style:'color:#C62828'});
   Object.entries(ROLE_DE).forEach(([k,l])=>{const cb=h('input',{type:'checkbox'});cb.checked=roles.has(k);cb.onchange=()=>cb.checked?roles.add(k):roles.delete(k);rbox.appendChild(h('label',{},cb,' '+l))});
-  const adr=inp(e.address),web=inp(e.web);form.append(field('Rollen',rbox),rm,field('Beschreibung',desc),field('Adresse',adr),field('Web',web));
-  collect=()=>{let ok=req(name);rm.textContent='';if(!roles.size){rm.textContent='Mindestens eine Rolle';ok=0}
+  const con=inp(e.contact),adr=inp(e.address),ph=inp(e.phone),em=inp(e.email),web=inp(e.web);
+  form.append(field('Funktionen',rbox),rm,field('Ansprechpartner',con),field('Beschreibung',desc),field('Adresse',adr),field('Telefon',ph),field('E-Mail',em),field('Web',web));
+  collect=()=>{let ok=req(name);rm.textContent='';if(!roles.size){rm.textContent='Mindestens eine Funktion';ok=0}
    const o=clean(e);o.name=name.value.trim();o.roles=Object.keys(ROLE_DE).filter(k=>roles.has(k));
-   [['description',desc],['address',adr],['web',web]].forEach(([k,i])=>{if(i.value.trim())o[k]=i.value.trim();else delete o[k]});return ok?o:null}}
+   [['contact',con],['description',desc],['address',adr],['phone',ph],['email',em],['web',web]].forEach(([k,i])=>{if(i.value.trim())o[k]=i.value.trim();else delete o[k]});return ok?o:null}}
  else{const geo=sel(EN.geometry,e.geometry||'window'),capable=h('input',{type:'checkbox'});capable.checked=e.opening_capable!==false;
   let params=JSON.parse(JSON.stringify(e.parameters||[])),roles=JSON.parse(JSON.stringify(e.material_roles||[]));
   const pt=h('table',{class:'ptab'}),rt=h('table',{class:'ptab'}),pm=h('small',{style:'color:#C62828'});

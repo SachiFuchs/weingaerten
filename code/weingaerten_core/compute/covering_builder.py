@@ -70,6 +70,7 @@ class CoveringBuilder:
         base = {"id": covering["id"], "name": covering.get("name"), "surface": covering.get("surface"),
                 "assembly": covering["assembly"], "assembly_name": info["el"].get("name"),
                 "thickness": info["thickness"], "estimated": bool(covering.get("estimated")),
+                "planned": bool(covering.get("planned")),
                 "note": covering.get("note"), "source": covering}
         if covering.get("surface") == "floor":
             return self._floor(where, covering, room, base, info)

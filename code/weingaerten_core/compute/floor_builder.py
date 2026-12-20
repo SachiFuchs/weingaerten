@@ -79,7 +79,7 @@ class FloorBuilder:
         top = bottom + info["thickness"]
         edge_length = sum(r["edge_length"] for r in floor_rooms)
         return {"id": floor.get("id"), "name": floor.get("name"), "assembly": assembly_ref,
-                "estimated": bool(floor.get("estimated")), "note": floor.get("note"),
+                "estimated": bool(floor.get("estimated")), "planned": bool(floor.get("planned")), "note": floor.get("note"),
                 "cutouts": floor_cutouts, "z_bottom": bottom, "z_top": top, "thickness": info["thickness"],
                 "area": area, "edge_length": edge_length, "rooms": floor_rooms,
                 "layers": self._layers(assembly, info, top, area),

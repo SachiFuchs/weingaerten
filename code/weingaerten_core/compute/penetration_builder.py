@@ -150,7 +150,7 @@ class PenetrationBuilder:
                 "kind": kind, "dn": run["dn"], "outer_diameter": od, "line": run["line"],
                 "core_drill": math.ceil(round((od + DRILL_MARGIN) * 100, 6)) / 100.0, "position": middle,
                 "length": length, "direction": direction, "airtight": body["exterior"],
-                "estimated": bool(run.get("estimated"))}
+                "estimated": bool(run.get("estimated")), "planned": bool(run.get("planned"))}
 
     @staticmethod
     def _along(body: Dict[str, Any], plan: float, rise: float) -> bool:

@@ -84,7 +84,7 @@ class LightWellBuilder:
         width, projection = float(spec["width"]), float(spec["projection"])
         return {"id": spec.get("id"), "name": spec.get("name"), "wall": wall["id"], "opening": opening["id"],
                 "material": spec["material"], "grating_material": spec["grating"]["material"],
-                "estimated": bool(spec.get("estimated")), "note": spec.get("note"), "width": width,
+                "estimated": bool(spec.get("estimated")), "planned": bool(spec.get("planned")), "note": spec.get("note"), "width": width,
                 "projection": projection, "depth": depth, "terrain": terrain, "z_floor": z_floor,
                 "area": width * projection, "parts": parts, "volume": concrete,
                 "grating_area": width * projection}

@@ -66,7 +66,8 @@ class WasteWaterBuilder:
                 "component_name": component.get("name"), "line": line, "dn": params.get("nominal_size_dn"),
                 "outer_diameter": float(params.get("outer_diameter") or 0.1), "color": LINE_COLOR.get(line, "#888888"),
                 "installation": run.get("installation"), "system": run.get("system"),
-                "estimated": bool(run.get("estimated") or component.get("estimated")), "note": run.get("note"),
+                "estimated": bool(run.get("estimated") or component.get("estimated")),
+                "planned": bool(run.get("planned") or component.get("planned")), "note": run.get("note"),
                 "min_slope": min_slope, "points": points, "segments": segments,
                 "length": sum(s["length"] for s in segments), "from": run.get("from"), "to": run.get("to"),
                 "into": into}
@@ -135,7 +136,8 @@ class WasteWaterBuilder:
                            "component": terminal.get("component"), "component_name": component.get("name"),
                            "terminal_type": (component.get("params") or {}).get("terminal_type"),
                            "storey": terminal.get("storey"), "room": terminal.get("room"),
-                           "position": terminal.get("position"), "estimated": bool(terminal.get("estimated"))})
+                           "position": terminal.get("position"), "estimated": bool(terminal.get("estimated")),
+                           "planned": bool(terminal.get("planned") or component.get("planned"))})
         return result
 
     @staticmethod

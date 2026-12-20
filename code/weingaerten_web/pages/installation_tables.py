@@ -12,6 +12,7 @@ decimal = GermanFormat.decimal
 TRADE_NAMES = {"electrical": "Elektro", "waste_water": "Abwasser", "water_supply": "Zuwasser", "heating": "Heizung"}
 DIRECTION_NAMES = {"vertical": "senkrecht", "horizontal": "waagerecht", "oblique": "schräg", "hole": "Loch"}
 EST = " (geschätzt)"
+PLAN = " (geplant)"
 
 
 class InstallationTables:
@@ -36,7 +37,8 @@ class InstallationTables:
         body = "".join('<tr><td>%s</td><td>%s</td><td class=n>%d</td><td class=n>%s</td><td class=n>%s</td>'
                        '<td class=n>%s</td></tr>' % (
                            TRADE_NAMES.get(r["trade"], r["trade"] or ""), escape((r["name"] or r["component"])
-                                                                                 + (EST if r["estimated"] else "")),
+                                                                                 + (EST if r["estimated"] else "")
+                                                                                 + (PLAN if r.get("planned") else "")),
                            r["count"], "" if r["length"] is None else decimal(r["length"], 2),
                            "" if r["unit_price"] is None else decimal(r["unit_price"], 2),
                            "" if r["price"] is None else decimal(r["price"], 2)) for r in rows)

@@ -142,6 +142,8 @@ class HouseSummary:
                      "appearance": elements[ref].get("appearance"), "conductivity": elements[ref].get("conductivity")}
             if elements[ref].get("load_bearing"):
                 entry["load_bearing"] = True
+            if elements[ref].get("planned"):
+                entry["planned"] = True
             if elements[ref].get("timber_stock") is not None:
                 entry["timber_stock"] = elements[ref]["timber_stock"]
             result[ref] = entry

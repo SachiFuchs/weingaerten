@@ -62,7 +62,8 @@ class FittingResolver:
         self._parts.append({"run": run["id"], "run_name": run["name"], "component": fitting["component"],
                             "name": fitting["name"], "fitting_type": fitting["fitting_type"], "at": at,
                             "angle": angle, "wanted": wanted, "position": list(position), "direction": direction,
-                            "outer_diameter": od or run["outer_diameter"], "estimated": fitting["estimated"]})
+                            "outer_diameter": od or run["outer_diameter"], "estimated": fitting["estimated"],
+                            "planned": bool(run.get("planned"))})
 
     def _take(self, run_id: str, segment: int, end: int, length: float) -> None:
         key = (run_id, segment, end)

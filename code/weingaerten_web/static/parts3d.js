@@ -9,7 +9,7 @@ window.Parts3d=(function(){
  const v3=(T,p)=>new T.Vector3(p[0],p[2],p[1]);
  const m2=t=>t.toFixed(2).replace('.',',')+' m';
  const labelTexCache=new Map();
- function mat(T,color,opacity){return new T.MeshStandardMaterial({color,roughness:0.5,metalness:0.05,transparent:opacity<1,opacity,depthWrite:opacity>=1})}
+ function mat(T,color,opacity,metalness,roughness){return new T.MeshStandardMaterial({color,roughness:roughness??0.5,metalness:metalness??0.05,transparent:opacity<1,opacity,depthWrite:opacity>=1})}
  function worldPt(p,lx,ly,lw){const o=p.origin,ax=p.axes;
   return [o[0]+lx*ax.x[0]+ly*ax.y[0]+lw*ax.w[0],o[1]+lx*ax.x[1]+ly*ax.y[1]+lw*ax.w[1],o[2]+lx*ax.x[2]+ly*ax.y[2]+lw*ax.w[2]]}
  function portW(p,id,fallback){const q=(p.ports||[]).find(x=>x.id===id);if(!q||!q.position)return fallback;
@@ -22,8 +22,9 @@ window.Parts3d=(function(){
   ctx.fillStyle=color;ctx.fillText(text,w/2,h/2+4);
   const tex=new T.CanvasTexture(c);tex.colorSpace=T.SRGBColorSpace;
   const out={tex,aspect};labelTexCache.set(key,out);return out}
- function cylinder(T,a,b,radius,color){const A=v3(T,a),B=v3(T,b),len=A.distanceTo(B);if(len<1e-4)return null;
-  const m=new T.Mesh(new T.CylinderGeometry(radius,radius,len,18,1,false),mat(T,color,1));
+ function cylinder(T,a,b,radius,color,opts){const A=v3(T,a),B=v3(T,b),len=A.distanceTo(B);if(len<1e-4)return null;
+  const o=opts||{},rTop=o.rTop??radius,rBot=o.rBot??radius;
+  const m=new T.Mesh(new T.CylinderGeometry(rTop,rBot,len,18,1,false),mat(T,color,o.opacity??1,o.metalness,o.roughness));
   m.position.copy(A).add(B).multiplyScalar(0.5);m.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),B.clone().sub(A).normalize());return m}
  function add(group,pick,m,data){if(!m)return;m.userData=data;group.add(m);pick.push(m)}
  function partBasis(T,ax){const X=v3(T,ax.x).normalize(),Y=v3(T,ax.y).normalize();return new T.Matrix4().makeBasis(X,Y,X.clone().cross(Y))}
@@ -70,13 +71,52 @@ window.Parts3d=(function(){
     m.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(right,up,W));
     m.position.copy(v3(T,worldPt(p,s.x||0,s.y||0,d+0.002)));
     group.add(m)}})}
+ function addCustomShapes(T,group,pick,p,shapes,opts){
+  const basis=partBasis(T,p.axes),W=v3(T,p.axes.w).normalize(),Y=v3(T,p.axes.y).normalize();
+  const tr=opts&&opts.transparent?0.65:1;
+  shapes.forEach(s=>{
+   const col=(s.fill&&s.fill!=='none')?s.fill:(s.stroke||p.color),op=(s.opacity??1)*tr;
+   const mo={opacity:op,metalness:s.metalness,roughness:s.roughness},lz=s.z||0;
+   if(s.kind==='rect'){
+    const w=s.w||0.02,h=s.h||0.02,d=s.d||Math.min(w,h),cx=s.x||0,cy=s.y||0;
+    let m=null;
+    if(s.cyl==='x')m=cylinder(T,worldPt(p,cx-w/2,cy,lz),worldPt(p,cx+w/2,cy,lz),h/2,col,{...mo,rTop:s.r_top,rBot:s.r_bot});
+    else if(s.cyl==='y')m=cylinder(T,worldPt(p,cx,cy-h/2,lz),worldPt(p,cx,cy+h/2,lz),w/2,col,{...mo,rTop:s.r_top,rBot:s.r_bot});
+    else if(s.cyl==='w')m=cylinder(T,worldPt(p,cx,cy,lz-d/2),worldPt(p,cx,cy,lz+d/2),Math.min(w,h)/2,col,{...mo,rTop:s.r_top,rBot:s.r_bot});
+    else{m=new T.Mesh(new T.BoxGeometry(w,h,d),mat(T,col,op,s.metalness,s.roughness));
+     m.quaternion.setFromRotationMatrix(basis);m.position.copy(v3(T,worldPt(p,cx,cy,lz)))}
+    add(group,pick,m,{kind:'ip_part',p})}
+   else if(s.kind==='circle'){
+    const r=s.r||0.01,d=s.d||0.012,cx=s.x||0,cy=s.y||0;
+    let m=null;
+    if(s.axis==='sphere'){m=new T.Mesh(new T.SphereGeometry(r,16,12),mat(T,col,op,s.metalness,s.roughness));m.position.copy(v3(T,worldPt(p,cx,cy,lz)))}
+    else if(s.axis==='y')m=cylinder(T,worldPt(p,cx,cy-d/2,lz),worldPt(p,cx,cy+d/2,lz),r,col,mo);
+    else if(s.axis==='x')m=cylinder(T,worldPt(p,cx-d/2,cy,lz),worldPt(p,cx+d/2,cy,lz),r,col,mo);
+    else m=cylinder(T,worldPt(p,cx,cy,lz-d/2),worldPt(p,cx,cy,lz+d/2),r,col,mo);
+    add(group,pick,m,{kind:'ip_part',p})}
+   else if(s.kind==='line'){
+    const m=cylinder(T,worldPt(p,s.x||0,s.y||0,lz),worldPt(p,s.x2??s.x??0,s.y2??s.y??0,s.z2??lz),s.r||0.005,s.stroke||col,mo);
+    add(group,pick,m,{kind:'ip_part',p})}
+   else if(s.kind==='text'&&s.text){
+    const {tex,aspect}=labelTex(T,String(s.text),s.stroke||'#111827'),sz=s.size||0.03;
+    const worldUp=new T.Vector3(0,1,0),up=worldUp.clone().addScaledVector(W,-worldUp.dot(W));
+    if(up.lengthSq()<1e-6)up.copy(Y);up.normalize();
+    const right=up.clone().cross(W).normalize();
+    const m=new T.Mesh(new T.PlaneGeometry(sz*aspect,sz),new T.MeshBasicMaterial({map:tex,transparent:true,alphaTest:0.08,depthWrite:false,side:T.DoubleSide}));
+    m.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(right,up,W));
+    m.position.copy(v3(T,worldPt(p,s.x||0,s.y||0,lz+0.002)));
+    group.add(m)}})}
  function build(T,group,pick,inst,trade,opts){if(!inst||!inst.parts)return;
-  const o=opts||{},tradeOf=o.tradeOf||(p=>p.trade),shown=o.shown;
+  const o=opts||{},tradeOf=o.tradeOf||(p=>p.trade),shown=o.shown,showPlanned=!!o.showPlanned;
   const catByRef=new Map((inst.catalog||[]).map(c=>[c.ref,c]));
-  const parts=inst.parts.filter(p=>(!trade||tradeOf(p)===trade)&&(!shown||!p.storey||shown(p.storey)));
+  const parts=inst.parts.filter(p=>(!trade||tradeOf(p)===trade)&&(!shown||!p.storey||shown(p.storey))&&(showPlanned||!p.planned));
   parts.forEach(p=>{const r=(p.outer_diameter||0.02)/2;
    const layout=p.layout||(catByRef.get(p.component)||{}).layout,shapes=(layout&&layout.shapes)||[];
-   if(p.shape==='box'||p.shape==='insert'||p.shape==='panel'){
+   const hasModel3d=Boolean(window.TgaModel3dGeom&&TgaModel3dGeom.isActive(layout));
+   const custom3d=!hasModel3d&&Boolean(layout&&layout.render3d==='shapes'&&shapes.length);
+   if(hasModel3d){TgaModel3dGeom.addPartMeshes(T,group,pick,p,layout.model3d,o)}
+   else if(custom3d){addCustomShapes(T,group,pick,p,shapes,o)}
+   else if(p.shape==='box'||p.shape==='insert'||p.shape==='panel'){
     const b=body(T,p,o,shapes);add(group,pick,b.mesh,{kind:'ip_part',p});
     if(p.shape==='panel'){
      const edge=new T.LineSegments(new T.EdgesGeometry(b.mesh.geometry),new T.LineBasicMaterial({color:b.stroke||'#6D4C41',transparent:true,opacity:0.55}));
@@ -88,11 +128,11 @@ window.Parts3d=(function(){
     const o2=Math.hypot(leg[0][0]-q.position[0],leg[0][1]-q.position[1],leg[0][2]-q.position[2])<1e-6?leg[1]:leg[0];
     const len=Math.hypot(o2[0]-q.position[0],o2[1]-q.position[1],o2[2]-q.position[2]);if(len<1e-6)return;const k=Math.min(3*r,len/2)/len;
     add(group,pick,cylinder(T,q.position,q.position.map((v,i)=>v+(o2[i]-v)*k),r*1.35,p.color),{kind:'ip_part',p})});
-   if(p.shape==='valve'){const s=new T.Mesh(new T.SphereGeometry(r*1.8,16,12),mat(T,'#C62828',1));s.position.copy(v3(T,p.origin));add(group,pick,s,{kind:'ip_part',p})}
+   if(!hasModel3d&&!custom3d&&p.shape==='valve'){const s=new T.Mesh(new T.SphereGeometry(r*1.8,16,12),mat(T,'#C62828',1));s.position.copy(v3(T,p.origin));add(group,pick,s,{kind:'ip_part',p})}
    p.ports.forEach(q=>{const s=new T.Mesh(new T.SphereGeometry(Math.max(0.008,r*0.6),12,8),mat(T,PORT[q.status],1));
     s.position.copy(v3(T,q.position));add(group,pick,s,{kind:'ip_port',p,q})})})}
- function tip(u){const p=u.p,est=p.estimated?' (geschätzt)':'';
-  const lines=[(p.component_name||p.component)+est,'Teil '+p.id+(p.wall_name?' – '+p.wall_name:'')];
+ function tip(u){const p=u.p,est=p.estimated?' (geschätzt)':'',pl=p.planned?' (geplant)':'';
+  const lines=[(p.component_name||p.component)+est+pl,'Teil '+p.id+(p.wall_name?' – '+p.wall_name:'')];
   if(p.length!=null)lines.push('Länge '+m2(p.length));
   if(u.kind==='ip_port'){const q=u.q;lines.push('Anschluss '+q.id+': '+STATUS_DE[q.status]+(q.transfer?' ('+TRANSFER_DE[q.transfer]+')':''),
    q.connected_to?'an '+q.connected_to:q.line.toUpperCase()+' DN '+q.dn);return [lines,PORT[q.status]]}

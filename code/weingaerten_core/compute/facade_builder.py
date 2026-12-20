@@ -96,7 +96,8 @@ class FacadeBuilder:
         cutting = FacadeCutting.plan(lengths, float(spec["board_length"]))
         board_area = area * width / cover
         return {"kind": spec.get("kind", "lap_siding"), "assembly": spec["assembly"], "material": spec["material"],
-                "paint": spec.get("paint"), "component": spec.get("component"), "estimated": bool(spec.get("estimated")),
+                "paint": spec.get("paint"), "component": spec.get("component"),
+                "estimated": bool(spec.get("estimated")), "planned": bool(spec.get("planned")),
                 "board": {"length": float(spec["board_length"]), "width": width, "thickness": thickness},
                 "overlap": float(spec["overlap"]), "cover": cover, "bottom": float(spec.get("bottom", 0.0)),
                 "walls": walls, "parts": parts, "pieces": len(lengths), "length": cutting["used_length"],

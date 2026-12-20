@@ -13,20 +13,22 @@ ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CATALOG_TYPES = ("material", "assembly", "class", "component", "company", "document")
 
 PLANUNG_URLS = ("/grundriss", "/waende", "/raeume", "/decken", "/fotos")
-AUSWERTUNGEN_URLS = ("/mengen",)
+AUSWERTUNGEN_URLS = ("/mengen", "/kosten")
 ADMIN_URLS = ("/homes", "/ifc")
 
 # (label, url, is sub entry)
-MENU = [("Haus 3D", "/haus3d", 0),
+MENU = [("Start", "/", 0),
+        ("Haus 3D", "/haus3d", 0),
         ("Planung", "/planung", 0),
         ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1), ("Decken", "/decken", 1), ("Fotos", "/fotos", 1),
         ("Katalog", "/katalog", 0),
         ("Materialien", "/katalog/materialien", 1), ("Aufbauten", "/katalog/aufbauten", 1),
         ("Bauteile", "/katalog/bauteile", 1),
         ("Klassen", "/katalog/klassen", 1), ("Firmen", "/katalog/firmen", 1),
+        ("Adressen", "/katalog/adressen", 1),
         ("Dokumente", "/katalog/dokumente", 1), ("TGA", "/katalog/tga", 1),
         ("Auswertungen", "/auswertungen", 0),
-        ("Mengen", "/mengen", 1),
+        ("Mengen", "/mengen", 1), ("Kosten", "/kosten", 1),
         ("Administration", "/administration", 0),
         ("Homes", "/homes", 1),
         ("Export/Import", "/ifc", 1),
@@ -38,7 +40,7 @@ CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufb
                  "firmen": ("company", "Firmen", "+ Firma"),
                  "dokumente": ("document", "Dokumente", "")}  # documents are read-only: no "new" button
 
-REDIRECTS = {"/": "/haus3d", "/administration": "/homes", "/doku": "/handbuch"}
+REDIRECTS = {"/start": "/", "/administration": "/homes", "/doku": "/handbuch"}
 
 HOME_API_ROUTES = ("/api/homes/list", "/api/homes/switch", "/api/homes/rename",
                    "/api/homes/clone", "/api/homes/create", "/api/homes/delete")

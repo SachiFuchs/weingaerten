@@ -5,6 +5,7 @@ from ..catalog_enums import FORM_ENUMS
 from ..catalog_labels import CatalogLabels
 from ..rendering.html_tools import HtmlTools
 from ..rendering.page_context import PageContext
+from .haus3d_page import IMPORT_MAP
 
 logger = logging.getLogger(__name__)
 
@@ -62,6 +63,9 @@ class TgaKatalogPage:
                 '<script>%s</script>' % (context.assets.text("tip.js") + context.assets.text("common.js")
                                          + context.assets.text("katalog_layout.js")
                                          + context.assets.text("katalog_tga_tree.js")
+                                         + context.assets.text("tga_model3d_geom.js")
+                                         + context.assets.text("katalog_tga_draw3d.js")
                                          + context.assets.text("katalog_tga_draw.js")
-                                         + context.assets.text("katalog_tga.js"))]
-        return context.model_page(TITLE, URL, "".join(body), house)
+                                         + context.assets.text("katalog_tga.js")),
+                '<script type="module">%s</script>' % context.assets.text("tga_model3d_view.js")]
+        return context.model_page(TITLE, URL, "".join(body), house, IMPORT_MAP)

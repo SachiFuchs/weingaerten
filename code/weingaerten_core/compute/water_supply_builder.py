@@ -80,7 +80,8 @@ class WaterSupplyBuilder:
                 "outer_diameter": float(params.get("outer_diameter") or 0.02), "medium": medium,
                 "medium_name": MEDIUM_NAMES[medium], "color": MEDIUM_COLOR[medium],
                 "installation": run.get("installation"), "system": run.get("system"),
-                "estimated": bool(run.get("estimated") or component.get("estimated")), "note": run.get("note"),
+                "estimated": bool(run.get("estimated") or component.get("estimated")),
+                "planned": bool(run.get("planned") or component.get("planned")), "note": run.get("note"),
                 "points": [[float(v) for v in p] for p in points], "from": run.get("from"), "to": run.get("to"),
                 "into": run.get("into") if isinstance(run.get("into"), dict) else None}
 
@@ -131,7 +132,8 @@ class WaterSupplyBuilder:
                            "component": terminal.get("component"), "component_name": component.get("name"),
                            "terminal_type": (component.get("params") or {}).get("terminal_type"),
                            "storey": terminal.get("storey"), "room": terminal.get("room"), "wall": terminal.get("wall"),
-                           "position": terminal.get("position"), "estimated": bool(terminal.get("estimated"))})
+                           "position": terminal.get("position"), "estimated": bool(terminal.get("estimated")),
+                           "planned": bool(terminal.get("planned") or component.get("planned"))})
         return result
 
     @staticmethod

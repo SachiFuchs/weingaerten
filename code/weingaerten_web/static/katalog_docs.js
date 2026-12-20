@@ -2,7 +2,7 @@
 // of companies, materials and components. Uses the helpers of katalog.js (h, el, link, kv, table, eur, D).
 const KatDocs={
  TYPE_DE:{invoice:'Rechnung',quote:'Angebot',order_confirmation:'Auftragsbestätigung',credit_note:'Gutschrift',plan:'Plan',datasheet:'Datenblatt'},
- CAT_DE:{'anschluss-elektrik-strom':'Anschluss Elektrik/Strom','dachdecker-aussenwaende':'Dachdecker/Außenwände',
+ CAT_DE:{'dachdecker-aussenwaende':'Dachdecker/Außenwände','elektrik':'Elektrik',
   'garten-baustoffe':'Garten/Baustoffe','heizung-kamin':'Heizung/Kamin','innenausbau':'Innenausbau',
   'tueren-fenster-rollladen':'Türen/Fenster/Rollladen','wasser-abwasser':'Wasser/Abwasser'},
  date(d){return d?d.split('-').reverse().join('.'):'–'},
@@ -18,7 +18,7 @@ const KatDocs={
   KatDocs.sels={doc_type:mk('docfilter-type','Typ',opts('Alle Typen',[e=>e.doc_type,v=>KatDocs.TYPE_DE[v]||v])),
    category:mk('docfilter-category','Kategorie',opts('Alle Kategorien',[e=>e.category,v=>KatDocs.CAT_DE[v]||v])),
    supplier:mk('docfilter-company','Firma',opts('Alle Firmen',[e=>e.supplier,v=>el(v).name||v])),
-   year:mk('docfilter-year','Jahr',opts('Alle Jahre',[e=>(e.date||'').slice(0,4),v=>v]).sort((a,b)=>b[0].localeCompare(a[0])))};
+   year:mk('docfilter-year','Jahr',opts('Alle Jahre',[e=>(e.date||'').slice(0,4),v=>v]).sort((a,b)=>!a[0]?-1:!b[0]?1:b[0].localeCompare(a[0])))};
   tool.appendChild(h('div',{style:'display:flex;flex-wrap:wrap;gap:4px;width:100%'},...Object.values(KatDocs.sels)))},
  pass(row){if(!KatDocs.sels)return true;const e=el(row.dataset.ref);
   return Object.entries(KatDocs.sels).every(([k,s])=>!s.value||(k==='year'?(e.date||'').slice(0,4):e[k])===s.value)},

@@ -77,7 +77,7 @@ class WallHeatingBuilder:
                 "pipe_diameter": layer["pipe_diameter"], "feed_diameter": float(spec.get("feed_diameter") or 0.016),
                 "coupling": spec.get("coupling"), "adapter": spec.get("adapter"),
                 "supply_temperature": spec.get("supply_temperature"), "return_temperature": spec.get("return_temperature"),
-                "estimated": bool(spec.get("estimated")), "note": spec.get("note"), "layers": layer["layers"],
+                "estimated": bool(spec.get("estimated")), "planned": bool(spec.get("planned")), "note": spec.get("note"), "layers": layer["layers"],
                 "distributor": distributor,
                 "duct": {"name": duct.get("name"), "rect": [float(v) for v in duct["rect"]], "z0": z0}
                 if duct and self._is_rect(duct.get("rect")) else None,

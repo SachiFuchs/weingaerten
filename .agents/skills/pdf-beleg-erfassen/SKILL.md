@@ -20,7 +20,7 @@ Aus dem PDF/Scan folgende Angaben extrahieren:
 - **Belegnummer (`number`)**, **Datum (`date` im Format `YYYY-MM-DD`)**, **Kundennummer (`customer_number`)**.
 - **Lieferant (`supplier`)** und ggf. **Hersteller (`manufacturer`)** der Artikel.
 - **Kategorie (`category`)**: Eine der etablierten Kategorien verwenden:
-  - `anschluss-elektrik-strom`
+  - `elektrik`
   - `dachdecker-aussenwaende`
   - `garten-baustoffe`
   - `heizung-kamin`

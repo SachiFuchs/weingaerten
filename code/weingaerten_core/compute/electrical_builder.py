@@ -89,7 +89,8 @@ class ElectricalBuilder:
                 "outer_diameter": conduit["outer_diameter"] if conduit else cable_d,
                 "dn": None, "line": (conduit or {}).get("size") or "Kabel",
                 "installation": run.get("installation"), "system": run.get("system"),
-                "estimated": bool(run.get("estimated") or component.get("estimated")), "note": run.get("note"),
+                "estimated": bool(run.get("estimated") or component.get("estimated")),
+                "planned": bool(run.get("planned") or component.get("planned")), "note": run.get("note"),
                 "points": [[float(v) for v in p] for p in points], "from": run.get("from"), "to": run.get("to"),
                 "open_end": None if open_end is None else {
                     "reserve": float(open_end.get("reserve", DEFAULT_OPEN_RESERVE)), "note": open_end.get("note")},
@@ -158,7 +159,8 @@ class ElectricalBuilder:
         element = self._elements.get(ref) or {}
         return {"run": run["id"], "run_name": run["name"], "component": ref, "name": element.get("name"),
                 "fitting_type": kind, "position": position, "direction": direction,
-                "outer_diameter": run["outer_diameter"], "estimated": run["estimated"]}
+                "outer_diameter": run["outer_diameter"], "estimated": run["estimated"],
+                "planned": bool(run.get("planned"))}
 
     def _parts(self, run: Dict[str, Any]) -> List[Dict[str, Any]]:
         conduit = run["conduit"]
@@ -217,7 +219,8 @@ class ElectricalBuilder:
                            "terminal_type": params.get("part_type") or params.get("terminal_type"),
                            "size": params.get("size"), "storey": terminal.get("storey"), "room": terminal.get("room"),
                            "wall": terminal.get("wall"), "position": terminal.get("position"),
-                           "estimated": bool(terminal.get("estimated"))})
+                           "estimated": bool(terminal.get("estimated")),
+                           "planned": bool(terminal.get("planned") or component.get("planned"))})
         return result
 
     def _stock(self, runs: List[Dict[str, Any]], parts: List[Dict[str, Any]], cuts: List[Dict[str, Any]],

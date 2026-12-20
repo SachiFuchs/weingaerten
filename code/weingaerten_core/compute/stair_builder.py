@@ -97,7 +97,8 @@ class StairBuilder:
                 self._stringers(straight_length, going)
         counts = {kind: sum(1 for p in parts if p["kind"] == kind) for kind in CONSTRUCTION_KINDS[construction]}
         stair = {"id": spec.get("id"), "name": spec.get("name"), "material": spec["material"],
-                 "estimated": bool(spec.get("estimated")), "note": spec.get("note"), "to_storey": spec["to_storey"],
+                 "estimated": bool(spec.get("estimated")), "planned": bool(spec.get("planned")),
+                 "note": spec.get("note"), "to_storey": spec["to_storey"],
                  "risers": spec["risers"], "rise": rise, "going": going, "height": height, "parts": parts,
                  "counts": counts, "volume": sum(p["volume"] for p in parts)}
         if construction == "solid":

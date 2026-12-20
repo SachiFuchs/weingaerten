@@ -32,7 +32,7 @@ const WALL_COMP=new Map(FACADE.filter(p=>p.component||p._f.component).map(p=>[p.
 // floor build-ups (layers per room rect) and floor heating (pipes as lines in the heated layer)
 const FLOORS=allOf('floors');const HEAT=ALL.filter(s=>s.heating).map(s=>Object.assign(s.heating,{_sid:s.id}));
 // every heating pipe is drawn in one orange, whatever the circuit
-const PIPE_COLOR='#FF7A00';
+const PIPE_COLOR='#E64A19',PIPE_RETURN_COLOR='#A67982';
 const floorOf=(s,name)=>(s.floors||[]).find(f=>f.rooms.some(x=>x.name===name));
 const storeyBox=id=>document.getElementById('geschoss3d-'+id);
 const shown=id=>{const b=storeyBox(id);return !b||b.checked};
@@ -359,7 +359,12 @@ let wallGroup=null,hot=null,hotMeshes=[],hoveredMat=null;const opMeshes={};
 const transp=document.getElementById('transp3d'),decke=document.getElementById('decke3d');
 const tragend=document.getElementById('tragend3d');
 if(tragend)tragend.checked=localStorage.getItem('weingaerten.tragend')==='1';
+const geplant=document.getElementById('geplant3d');
+if(geplant)geplant.checked=localStorage.getItem('weingaerten.geplant')==='1';
 const isLoadBearing=r=>!!(M[r]&&M[r].load_bearing);
+const isPlanned=(o,r)=>!!((o&&o.planned)||(r&&M[r]&&M[r].planned));
+const planOn=()=>!!(geplant&&geplant.checked);
+const planShown=(o,r)=>planOn()||!isPlanned(o,r);
 transp.checked=localStorage.getItem('weingaerten.transp')==='1';
 const stuhl=document.getElementById('dachstuhl3d');
 const dach=document.getElementById('dach3d');
@@ -427,8 +432,8 @@ function renderLegend(){
  ln.textContent='Farbfeld = Darstellungsfarbe in der 3D-Ansicht'+(lbOnly?' (nur tragende Materialien)':'');
  lg.appendChild(ln);
  const order=[];
- if(st.walls[0])st.walls[0].layers.forEach(l=>{if(!order.includes(l.material)&&(!lbOnly||isLoadBearing(l.material)))order.push(l.material)});
- Object.keys(M).sort((a,b)=>mname(a).localeCompare(mname(b))).forEach(k=>{if(!order.includes(k)&&(!lbOnly||isLoadBearing(k)))order.push(k)});
+ if(st.walls[0])st.walls[0].layers.forEach(l=>{if(!order.includes(l.material)&&(!lbOnly||isLoadBearing(l.material))&&planShown(null,l.material))order.push(l.material)});
+ Object.keys(M).sort((a,b)=>mname(a).localeCompare(mname(b))).forEach(k=>{if(!order.includes(k)&&(!lbOnly||isLoadBearing(k))&&planShown(null,k))order.push(k)});
  const t=document.createElement('table');const hr=t.insertRow();['','','Material','Kategorie'].forEach(x=>{const th=document.createElement('th');th.textContent=x;hr.appendChild(th)});
  order.forEach(k=>{const tr=t.insertRow();
   const cb=document.createElement('input');cb.type='checkbox';cb.checked=matShown(k);cb.title='Material ein-/ausblenden';
@@ -447,8 +452,9 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hotMeshes=[
  floors.forEach(r=>{const vis=!lbOnly&&shown(r._sid)&&!(heizOn()&&r._heated);r._mesh.visible=vis;
  if(r._mesh.isGroup)r._mesh.children.forEach(c=>{c.visible=vis})});
  wallGroup=new THREE.Group();const op=transp.checked;
- WALLS.filter(w=>shown(w._sid)).forEach(w=>{const nL=w.layers.length;
+ WALLS.filter(w=>shown(w._sid)&&planShown(w)).forEach(w=>{const nL=w.layers.length;
   w.layers.forEach((l,i)=>{
+   if(!planShown(l,l.material))return;
    if(lbOnly){if(!isLoadBearing(l.material))return}
    else if(CLAD.has(w._sid+'/'+w.id)&&i<=CLAD.get(w._sid+'/'+w.id))return;
    (l.pieces||[]).forEach(pc=>{const z1=pc.z1,tp=pc.top_plane;
@@ -484,7 +490,7 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hotMeshes=[
      m.position.set(p.center[0],p.center[2],p.center[1]);m.rotation.y=-p.direction*Math.PI/180;m.castShadow=!glass;
      m.userData={kind:'part',w,o,p};wallGroup.add(m);pick.push(m);opMeshes[o.id].push(m)})})}
  });
- STRUCT.filter(s=>shown(s._sid)&&(!lbOnly||isLoadBearing(s.material))).forEach(s=>{const z1=s.z1;
+ STRUCT.filter(s=>shown(s._sid)&&planShown(s,s.material)&&(!lbOnly||isLoadBearing(s.material))).forEach(s=>{const z1=s.z1;
   const m=new THREE.Mesh(prism(s.footprint,s.z0,z1-s.z0),new THREE.MeshStandardMaterial({color:s.color||col(s.material),roughness:rough(s.material),transparent:op,opacity:op?0.3:1}));
   m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'struct',s};wallGroup.add(m);pick.push(m)});
  if(decke.checked)CEILS.filter(c=>shown(c._sid)).forEach(c=>{
@@ -531,50 +537,52 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hotMeshes=[
     else{const top=f.layers[0].top_plane,base=f.base_plane;const z0=zAt(base,pts,Math.min),z1=zAt(top,pts,Math.max)+0.02;
      geo=prism(pts,z0,z1-z0,[top[0],top[1],top[2]+0.02],base);mat=new THREE.MeshStandardMaterial({color:col('material:glass'),roughness:0.1,metalness:0.1,transparent:true,opacity:0.45})}
     const m=new THREE.Mesh(geo,mat);m.userData={kind:'roofo',c,o};wallGroup.add(m);pick.push(m)})});
-  STAIRS.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane,p.bottom_plane);
+  STAIRS.filter(p=>shown(p._sid)&&planShown(p,p.material)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane,p.bottom_plane);
    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
    m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'stair',p};wallGroup.add(m);pick.push(m);
    m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
-  WELLS.filter(p=>shown(p._sid)).forEach(p=>{const grate=p.kind==='grating';const geo=prism(p.footprint,p.z0,p.z1-p.z0);
+  WELLS.filter(p=>shown(p._sid)&&planShown(p,p.material)).forEach(p=>{const grate=p.kind==='grating';const geo=prism(p.footprint,p.z0,p.z1-p.z0);
    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),metalness:grate?0.4:0,transparent:op||grate,opacity:op?0.3:(grate?0.6:1)}));
    m.castShadow=!op&&!grate;m.receiveShadow=true;m.userData={kind:'well',p};wallGroup.add(m);pick.push(m);
    m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
-  FACADE.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
+  FACADE.filter(p=>shown(p._sid)&&planShown(p,p.material)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:0.75,transparent:op,opacity:op?0.3:1}));
    m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'facade',p};wallGroup.add(m);pick.push(m);
    m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#2E3A4A',transparent:true,opacity:0.35})))});
-  LININGS.filter(p=>shown(p._sid)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
+  LININGS.filter(p=>shown(p._sid)&&planShown(p,p.material)).forEach(p=>{const geo=prism(p.footprint,p.z0,p.z1-p.z0,p.top_plane);
    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
    m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'lining',p};wallGroup.add(m);pick.push(m);
    if(p.layer===p._lin.layers.length-1)m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
-  const pOpts={transparent:op,shown,tradeOf:partTrade};
-  buildFloors(op);if(heizOn()){buildHeating();WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);Parts3d.build(THREE,wallGroup,pick,H.installation,'heating',pOpts)}if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water',pOpts)}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply',pOpts)}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical',pOpts)}
+  const pOpts={transparent:op,shown,tradeOf:partTrade,showPlanned:planOn()};
+  buildFloors(op);if(heizOn()){buildHeating();WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);Parts3d.build(THREE,wallGroup,pick,H.installation,'heating',pOpts)}if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water,pOpts);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water',pOpts)}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply,pOpts);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply',pOpts)}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical,pOpts);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical',pOpts)}
   Railing3d.build(THREE,wallGroup,pick,ALL,prism,shown,{col,mname,transparent:op});
   Room3d.build(THREE,wallGroup,pick,H,prism,shown,{col,rough,texOf,transparent:op,coverings:true});
  }
  Photos3d.build(THREE,wallGroup,pick,housePhotos,activePhotoId,!!(photoMarker&&photoMarker.checked));
  scene.add(wallGroup);renderLegend();applyMaterialVisibility()}
 // with the heating shown, the layers above the pipe level are left out so the pipes can be seen from above
-function buildFloors(op){FLOORS.filter(f=>shown(f._sid)).forEach(f=>{const heated=f.layers.findIndex(l=>l.heated);
+function buildFloors(op){FLOORS.filter(f=>shown(f._sid)&&planShown(f)).forEach(f=>{const heated=f.layers.findIndex(l=>l.heated);
  const cut=heizOn()&&HEAT.some(x=>x._sid===f._sid&&x.floor===f.id)&&heated>=0?heated+1:0;
  f.rooms.forEach(room=>Room3d.minus(room.rects,Room3d.cutoutRects(H,'storey:'+f._sid)).forEach(([x,y,w,h])=>f.layers.forEach((l,i)=>{if(i<cut)return;
   const m=new THREE.Mesh(prism([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],l.z0,l.z1-l.z0),new THREE.MeshStandardMaterial({color:l.color||col(l.material),roughness:rough(l.material),transparent:op,opacity:op?0.3:1}));
   m.receiveShadow=true;m.userData={kind:'floor',f,l,i,n:f.layers.length,room};wallGroup.add(m);pick.push(m)})))})}
 function pipeLine(pts,z,color,data){const geo=new THREE.BufferGeometry().setFromPoints(pts.map(p=>new THREE.Vector3(p[0],p.length>2?p[2]:z,p[1])));
  const m=new THREE.Line(geo,new THREE.LineBasicMaterial({color}));m.userData=data;wallGroup.add(m);pick.push(m)}
-function buildHeating(){if(!heizOn())return;HEAT.forEach(x=>{
+function buildHeating(){if(!heizOn())return;HEAT.filter(x=>planShown(x)).forEach(x=>{
  const mf=x.manifold,showPipes=shown(x._sid),showMf=showPipes||shown(mf.storey||x._sid);
  if(!showPipes&&!showMf)return;
  const ms=ALL.find(s=>s.id===mf.storey),ceil=ms?ms.elevation+ms.height:x.z;
  x.circuits.forEach(c=>{const color=PIPE_COLOR;
   if(showPipes){pipeLine(c.field,x.z,color,{kind:'pipe',x,c,part:'Verlegefläche'});
-   pipeLine(c.feed_supply,x.z,color,{kind:'pipe',x,c,part:'Anbindung Vorlauf'});pipeLine(c.feed_return,x.z,color,{kind:'pipe',x,c,part:'Anbindung Rücklauf'})}
-  else{[['Anbindung Vorlauf',c.feed_supply],['Anbindung Rücklauf',c.feed_return]].forEach(([part,pts])=>{
+   pipeLine(c.feed_supply,x.z,PIPE_COLOR,{kind:'pipe',x,c,part:'Anbindung Vorlauf'});pipeLine(c.feed_return,x.z,PIPE_RETURN_COLOR,{kind:'pipe',x,c,part:'Anbindung Rücklauf'})}
+  else{[['Anbindung Vorlauf',c.feed_supply,PIPE_COLOR],['Anbindung Rücklauf',c.feed_return,PIPE_RETURN_COLOR]].forEach(([part,pts,colP])=>{
    if(pts.length>=2&&pts[0].length>2&&pts[1].length>2&&Math.abs(pts[1][2]-pts[0][2])>1e-6)
-    pipeLine([pts[0],[pts[0][0],pts[0][1],Math.min(pts[1][2],ceil)]],x.z,color,{kind:'pipe',x,c,part})})}});
- const [px,py]=mf.position,w=mf.width,d=mf.depth||0.08,h=mf.height||0.45,mz=mf.z!=null?mf.z:x.z;
- const m=new THREE.Mesh(prism([[px-w/2,py-d/2],[px+w/2,py-d/2],[px+w/2,py+d/2],[px-w/2,py+d/2]],mz,h),new THREE.MeshStandardMaterial({color:'#B8BEC6',roughness:0.4,metalness:0.4}));
- m.castShadow=true;m.userData={kind:'manifold',x};wallGroup.add(m);pick.push(m)})}
+    pipeLine([pts[0],[pts[0][0],pts[0][1],Math.min(pts[1][2],ceil)]],x.z,colP,{kind:'pipe',x,c,part})})}});
+ const hasTgaPart=Boolean(mf.part&&((H.installation&&H.installation.parts)||[]).some(p=>p.id===mf.part&&(!p.storey||shown(p.storey))&&(planOn()||!p.planned)));
+ if(!hasTgaPart){
+  const [px,py]=mf.position,w=mf.width,d=mf.depth||0.08,h=mf.height||0.45,mz=mf.z!=null?mf.z:x.z;
+  const m=new THREE.Mesh(prism([[px-w/2,py-d/2],[px+w/2,py-d/2],[px+w/2,py+d/2],[px-w/2,py+d/2]],mz,h),new THREE.MeshStandardMaterial({color:'#B8BEC6',roughness:0.4,metalness:0.4}));
+  m.castShadow=true;m.userData={kind:'manifold',x};wallGroup.add(m);pick.push(m)}})}
 buildWalls();
 // Named 3D viewpoints ("Standorte") bound to the active HOME
 const vpSel=document.getElementById('standort3d'),vpSaveBtn=document.getElementById('savestandort3d'),vpStdBtn=document.getElementById('setstdstandort3d'),vpDelBtn=document.getElementById('delstandort3d');
@@ -673,6 +681,7 @@ addEventListener('keydown',e=>{
  if(e.key==='Home'||e.key==='r'||e.key==='R'){e.preventDefault();camCtrl.resetView()}});
 ALL.forEach(s=>{const b=storeyBox(s.id);if(b)b.onchange=()=>{localStorage.setItem('weingaerten.geschoss.'+s.id,b.checked?'1':'0');buildWalls()}});
 if(tragend)tragend.onchange=()=>{localStorage.setItem('weingaerten.tragend',tragend.checked?'1':'0');syncTragendControls();buildWalls()};
+if(geplant)geplant.onchange=()=>{localStorage.setItem('weingaerten.geplant',geplant.checked?'1':'0');buildWalls()};
 transp.onchange=()=>{localStorage.setItem('weingaerten.transp',transp.checked?'1':'0');buildWalls()};
 decke.onchange=()=>{localStorage.setItem('weingaerten.decke',decke.checked?'1':'0');buildWalls()};
 if(stuhl)stuhl.onchange=()=>{localStorage.setItem('weingaerten.dachstuhl',stuhl.checked?'1':'0');buildWalls()};
@@ -683,11 +692,11 @@ function getLayerState(){
  const storeys={};ALL.forEach(s=>{const b=storeyBox(s.id);if(b)storeys[s.id]=b.checked});
  const technik={};[['heizung',heiz],['abwasser',abw],['zuwasser',zuw],['elektrik',elk]].forEach(([k,el])=>{if(el&&!el.disabled)technik[k]=el.checked});
  return {storeys,decke:!!(decke&&decke.checked),dachstuhl:!!(stuhl&&stuhl.checked),dach:!!(dach&&dach.checked),
-  transp:!!(transp&&transp.checked),tragend:!!(tragend&&tragend.checked),technik}}
+  transp:!!(transp&&transp.checked),tragend:!!(tragend&&tragend.checked),geplant:!!(geplant&&geplant.checked),technik}}
 function applyLayerState(layers){
  if(!layers||typeof layers!=='object')return;
  if(layers.storeys)ALL.forEach(s=>{const b=storeyBox(s.id);if(b&&typeof layers.storeys[s.id]==='boolean'){b.checked=layers.storeys[s.id];localStorage.setItem('weingaerten.geschoss.'+s.id,b.checked?'1':'0')}});
- [['decke',decke,'weingaerten.decke'],['dachstuhl',stuhl,'weingaerten.dachstuhl'],['dach',dach,'weingaerten.dach'],['transp',transp,'weingaerten.transp'],['tragend',tragend,'weingaerten.tragend']].forEach(([k,el,ls])=>{
+ [['decke',decke,'weingaerten.decke'],['dachstuhl',stuhl,'weingaerten.dachstuhl'],['dach',dach,'weingaerten.dach'],['transp',transp,'weingaerten.transp'],['tragend',tragend,'weingaerten.tragend'],['geplant',geplant,'weingaerten.geplant']].forEach(([k,el,ls])=>{
   if(el&&!el.disabled&&typeof layers[k]==='boolean'){el.checked=layers[k];localStorage.setItem(ls,el.checked?'1':'0')}});
  if(layers.technik){
   const hzVal=typeof layers.technik.heizung==='boolean'?layers.technik.heizung:layers.technik.wandheizung;

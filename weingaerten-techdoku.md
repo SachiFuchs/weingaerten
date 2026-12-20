@@ -147,8 +147,8 @@ weingaerten_core.handle(command_json: str) -> str      # JSON rein, JSON raus
 |---|---|---|
 | `command_handler.py` | Einstieg, Verteilung, Fehler → `{"error": …}` | `CommandHandler` |
 | `model` | Dateien lesen, Cache nach Änderungszeit, Fehlerliste | `ModelLoader`, `ModelCache`, `IssueLog` |
-| `validation` | JSON-Schemas (eigener Validator) und fachliche Regeln | `SchemaValidator`, `ElementValidator`, `ConnectionValidator` |
-| `compute` | das berechnete Haus | `ModelComputer`, `StoreyBuilder` und je Bauteilart ein `…Builder` |
+| `validation` | JSON-Schemas (eigener Validator) und fachliche Regeln | `SchemaValidator`, `ElementValidator`, `ConnectionValidator`, `Model3dValidator` |
+| `compute` | das berechnete Haus | `ModelComputer`, `StoreyBuilder`, `HeatingConnector` und je Bauteilart ein `…Builder` |
 | `geometry` | 2D-Vektoren, Polygone, Polylinien, Prismen | `Vector2D`, `Polygon`, `OrthoPolygon`, `Polyline`, `SegmentPrism` |
 | `queries` | Lesebefehle | `HouseSummary`, `CatalogLister`, `ReferenceResolver`, `BillOfMaterials`, `UsageFinder`, `TgaCatalog` |
 | `editing` | Schreibbefehle mit Prüfung an einer Kopie | `ElementEditor`, `OpeningEditor`, `LiningEditor`, `WallsEditor`, `RoomEditor`, `PartEditor`, `StoreyChangeCheck`, `JsonFileWriter` |
@@ -180,7 +180,7 @@ weingaerten_core.handle(command_json: str) -> str      # JSON rein, JSON raus
    - jedes Element gegen Schema und Regeln prüfen, Dokumente, `house.json` und Geschossdateien prüfen, TGA-Verbindungen prüfen;
    - Fundament und Schächte vorbereiten;
    - je Geschoss `StoreyBuilder.build`: Wände → Ecken/Schichtstücke → Öffnungen → Umriss → Räume → Böden, Beläge, Heizung → Decken, Tragwerk, Treppen, Lichtschächte, Dach, Fassade, Innendämmung;
-   - hausweit Abwasser, Zuwasser, Elektro, Einbauteile; doppelte Raumnummern.
+   - hausweit Abwasser, Zuwasser, Elektro, Einbauteile sowie `HeatingConnector` (verbindet Fußbodenheizungs-Zuleitungen mit passenden Ports des TGA-Heizkreisverteilers); doppelte Raumnummern.
    Alle Meldungen landen über `IssueLog` in `errors`/`warnings` mit `where` (z. B. `storey:ground.w3`).
 5. `HouseSummary(model).build()` stellt die Antwort zusammen; `JsonValues.rounded` rundet Zahlen, `json.dumps` liefert den Text.
 
@@ -281,13 +281,21 @@ Alle GET-Seiten aus `PageRegistry`; jede bekommt den Rahmen aus `page.html`. Skr
 
 | URL | Klasse | Art | Core-Befehle | Daten-Block | Skripte | Schreibt über |
 |---|---|---|---|---|---|---|
+| `/` | `StartPage` | Server | – | – | – | – (Kachelübersicht ohne 3D) |
 | `/haus3d` | `Haus3dPage` | Browser (three.js) | `HOUSE` | `house` | `tip`, `detail3d`, `waste3d`, `water3d`, `electric3d`, `parts3d`, `room3d`, Modul `haus3d` | – (nur Anzeige) |
+| `/planung`, `/katalog`, `/auswertungen`, `/administration` | `SectionOverviewPage` | Server | – | – | – | – (Bereichsübersichten) |
 | `/grundriss?storey=&cut=` | `GrundrissPage` | Server-SVG + Editor | `HOUSE`, `CATALOG`, `RESOLVE` | `plandata` | `common`, `plan_zoom`, `plan`, `tip`, `plan_tooltips` | `/api/walls/save` |
 | `/waende?storey=` | `WaendePage` | Browser | `HOUSE`, `CATALOG` (Elemente) | `wanddata` | `tip`, `common`, `front`, `katalog_layout`, `waende_layout`, `wand`, `lining`, `install`, `parts3d`, Modul `install3d` | `/api/opening/*`, `/api/lining/*`, `/api/part/save` |
 | `/raeume?storey=` | `RaeumePage` | Browser | `HOUSE`, `CATALOG` (Elemente) | `raumdata` | `tip`, `common`, `katalog_layout`, `raum` | `/api/room/*`, `/api/shaft/*` |
+| `/decken?storey=` | `DeckenPage` | Browser | `HOUSE`, `CATALOG` | `deckendata` | `tip`, `common`, `katalog_layout`, `decken` | `/api/slab/*` |
+| `/fotos` | `FotosPage` | Browser | `HOUSE` | `fotosdata` | `tip`, `common`, `fotos` | `/api/photos/*` |
 | `/katalog/<slug>` (`materialien`, `aufbauten`, `klassen`, `bauteile`, `firmen`, `dokumente`) | `KatalogPage` | Browser | `CATALOG`, `HOUSE`, `USAGE` | `katdata` | `tip`, `common`, `front`, `katalog_layout`, `katalog_docs`, `katalog_ifc`, `katalog` | `/api/element/*` (Dokumente nur lesen) |
-| `/katalog/tga` | `TgaKatalogPage` | Browser | `HOUSE`, `TGA_CATALOG` | `katdata` | `tip`, `common`, `katalog_layout`, `katalog_tga` | `/api/element/*` |
+| `/katalog/adressen` | `AdressenPage` | Browser | `HOUSE`, `CATALOG`, `USAGE` | `adrdata` | `tip`, `common`, `katalog_layout`, `katalog_adressen` | `/api/element/*` |
+| `/katalog/tga` | `TgaKatalogPage` | Browser (2D + three.js) | `HOUSE`, `TGA_CATALOG` | `katdata` | `tip`, `common`, `katalog_layout`, `katalog_tga_tree`, `tga_model3d_geom`, `katalog_tga_draw3d`, `katalog_tga_draw`, `katalog_tga`, Modul `tga_model3d_view` | `/api/element/*` |
 | `/mengen` | `MengenPage` | Server | `VALIDATE`, `BOM` | – | – | – |
+| `/kosten` | `KostenPage` | Browser | `HOUSE`, `CATALOG` | `kostendata` | `kosten` | – (nur Anzeige) |
+| `/homes` | `HomesPage` | Browser | – (`HomeManager`) | `homesdata` | `common`, `homes` | `/api/homes/*` |
+| `/ifc` | `IfcPage` | Browser | `HOUSE` | `ifcdata` | `common`, `ifc` | `/api/ifc/*` |
 | `/handbuch?node=` | `DocTreePage` | Server (Markdown) | – (liest `weingaerten-handbuch.md`) | – | `techdoku` | – |
 | `/techdoku?node=` | `DocTreePage` | Server (Markdown + Code-Doku) | – (liest `weingaerten-techdoku.md` und Quellcode) | – | `techdoku` | – |
 | `/about` | `AboutPage` | Server | – | – | – | – |
@@ -509,7 +517,7 @@ Die folgenden Unterseiten beschreiben die JSON-Struktur je Ordner `catalog\<ordn
 | **`system_type`** | Text | Anlagensystem, z. B. `Stromkreis`, `Trinkwasser` |
 | **`params`** | Objekt | Werte zu den Klassenparametern |
 | `connection` | Objekt | `line`; `ends[]` `{id, dn, gender (spigot/socket/any), line?, flow?}`; Elektro: `conductors[]`, `poles`, `cross_section`, `may_be_end`, `partial_use`, `mounting` (`surface`/`flush`/`hollow_wall`), `box_function` (`junction`/`device`), `accepts[]` |
-| `install` | Objekt | Einbau als Einzelteil: **`trade`** (`electrical`, `waste_water`, `water_supply`), **`shape`** (`pipe`, `fitting`, `box`, `valve`, `cap`, `insert`, `cable`), **`ports[]`** `{id, pos[3], dir[3], line, dn, gender, flow?, cores?, at_length?}`, `group`, `palette`, `outer_diameter`, `size[3]`, `stretch {max_length, default_length?}`; erzeugt von `scripts\build_ports.py` |
+| `install` | Objekt | Einbau als Einzelteil: **`trade`** (`electrical`, `waste_water`, `water_supply`, `heating`), **`shape`** (`pipe`, `fitting`, `box`, `valve`, `cap`, `insert`, `cable`), **`ports[]`** `{id, pos[3], dir[3], line, dn, gender, flow?, cores?, at_length?}`, `group`, `palette`, `outer_diameter`, `size[3]`, `stretch {max_length, default_length?}`, `layout.model3d {primitives[]}` (`box`, `cylinder`, `cone`, `ring`, `sphere`, `tube`, `prism`, `text` – geprüft durch `Model3dValidator`); erzeugt u. a. von `scripts\build_ports.py` |
 | `stock` | Objekt | **`lengths[]`** Stangenlängen m, `cuttable` |
 | `materials` | Objekt | Rolle → `material:` |
 | `catalog_material`, `material_offer` | `material:`, Zahl | gleiches Produkt als Material; nur dieses Angebot gilt |

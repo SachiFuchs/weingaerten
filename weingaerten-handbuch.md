@@ -5,7 +5,7 @@
 ### Starten
 
 1. Im Projektordner `start.cmd` ausführen (Doppelklick oder in der Konsole). Ein anderer Port: `start.cmd -port 8010`.
-2. Im Browser `http://localhost:8008` öffnen – die Seite **Haus 3D** erscheint.
+2. Im Browser `http://localhost:8008` öffnen – die **Startseite** mit Kacheln zu allen Bereichen der Anwendung erscheint (ohne dass das 3D-Modell sofort geladen werden muss).
 3. Beenden: das minimierte Fenster „Weingaerten web“ schließen.
 
 Die Anwendung läuft nur auf dem eigenen Rechner; andere Rechner im Netz können sie nicht aufrufen.
@@ -13,7 +13,7 @@ Die Anwendung läuft nur auf dem eigenen Rechner; andere Rechner im Netz können
 ### Bildschirmaufbau
 
 - **Kopfzeile** mit Haus-Symbol und „Haus Weingärten“; links davon ☰ zum Ein- und Ausklappen des Menüs (der Zustand bleibt gespeichert; bei schmalen Fenstern startet das Menü eingeklappt).
-- **Menü links:** Haus 3D, Grundriss, Wände, Katalog (Materialien, Aufbauten, Bauteile, Klassen, Firmen, Dokumente), Mengen, Benutzerhandbuch, Tech.Doku, About.
+- **Menü links:** Start, Haus 3D, Planung (Grundriss, Wände, Räume, Decken, Fotos), Katalog (Materialien, Aufbauten, Bauteile, Klassen, Firmen, Adressen, Dokumente, TGA), Auswertungen (Mengen, Kosten), Administration (Homes, Export/Import), Benutzerhandbuch, Tech.Doku, About.
 - **Roter Balken** „Modell ungültig – n Fehler, siehe Mengen“: das Modell hat Fehler; die Liste steht auf der Seite **Mengen**.
 
 ### Grundregeln
@@ -244,6 +244,7 @@ Der Katalog enthält alle Bausteine des Hauses. Jede Unterseite ist gleich aufge
 | Bauteile | Fenster, Türen, Dachbauteile …, gebildet aus einer Klasse |
 | Klassen | Vorlagen der Bauteile: Parameter und Materialrollen |
 | Firmen | Hersteller und Lieferanten |
+| Adressen | Adressbuch aller Firmen und Kontakte aus Dokumenten mit Funktionen, Kontaktdaten und Belegliste |
 | Dokumente | Rechnungen und Angebote (nur ansehen) |
 
 ### Element ansehen
@@ -278,7 +279,7 @@ Der Katalog enthält alle Bausteine des Hauses. Jede Unterseite ist gleich aufge
 
 - Oben die Reiter **Liste** (alle Einträge mit Suche und Filter) und **Baum** (die TGA-Bäume; Klick auf ein Objekt öffnet es, **bearbeiten** am Baum öffnet den Baum-Editor).
 - Jeder **Ordner** im Baum-Editor hat einen **Filter** (Klasse, Suchtext). Die Auswahlliste der Objekte darin zeigt nur passende Bauteile; Unterordner erben den Filter.
-- Unten der **Darstellungs-Editor** (im Bearbeiten-Modus): vereinfachte Ansicht des Bauteils in der Wand zeichnen (Rechteck, Kreis, Linie, Text, **Kabel**; Raster 1 cm, Fang 1 mm, Mausrad = Zoom) und **Anschlusspunkte** setzen. Vorhandene Formen und Anschlusspunkte mit jedem Werkzeug anklicken = auswählen (blau hervorgehoben, gestrichelter Rahmen, Griffe zum Ändern der Größe bzw. der Linienenden), ziehen = verschieben, **Entf** = löschen, Pfeiltasten = 1 mm (Shift 1 cm), Esc = Auswahl aufheben. **Kabel**: Werkzeug Kabel, ersten und zweiten Anschlusspunkt anklicken; das Kabel ist flexibel und folgt den Anschlusspunkten. Klick auf die Kurve des ausgewählten Kabels fügt einen Biegepunkt ein (ziehen = Kurve formen, Doppelklick = entfernen). Wird ein Anschlusspunkt gelöscht, werden seine Kabel nach Rückfrage mitgelöscht. Je Anschlusspunkt Lage und Tiefe, Richtung, Leitungssystem, DN bzw. Adern und **Winkel**: *nur rechtwinklig* (Rohr in Rohr) oder *beliebig* (Leitungen; Standard bei Kabeln). So erscheint das Teil auf der Seite **Wände**.
+- Unten der **Darstellungs-Editor** (im Bearbeiten-Modus): vereinfachte Ansicht des Bauteils in der Wand zeichnen (Rechteck, Kreis, Linie, Text, **Kabel**; Raster 1 cm, Fang 1 mm, Mausrad = Zoom) und **Anschlusspunkte** setzen. Vorhandene Formen und Anschlusspunkte mit jedem Werkzeug anklicken = auswählen (blau hervorgehoben, gestrichelter Rahmen, Griffe zum Ändern der Größe bzw. der Linienenden), ziehen = verschieben, **Entf** = löschen, Pfeiltasten = 1 mm (Shift 1 cm), Esc = Auswahl aufheben. **Kabel**: Werkzeug Kabel, ersten und zweiten Anschlusspunkt anklicken; das Kabel ist flexibel und folgt den Anschlusspunkten. Klick auf die Kurve des ausgewählten Kabels fügt einen Biegepunkt ein (ziehen = Kurve formen, Doppelklick = entfernen). Wird ein Anschlusspunkt gelöscht, werden seine Kabel nach Rückfrage mitgelöscht. Je Anschlusspunkt Lage und Tiefe, Richtung, Leitungssystem, DN bzw. Adern und **Winkel**: *nur rechtwinklig* (Rohr in Rohr) oder *beliebig* (Leitungen; Standard bei Kabeln). So erscheint das Teil auf der Seite **Wände**. Zusätzlich zeigt der 6-Ansichten-Editor für Komponenten mit 3D-Geometrie (`model3d`) eine interaktive **3D-Vorschau** (drehbar und zoombar).
 - **Kürzungseigenschaft:** Bei einer max. Länge (z. B. 50 m) ist die **Vorgabe** Pflicht (z. B. 1 m) – mit dieser Länge wird die Leitung angelegt.
 
 ### TGA – Verbindungsregeln
@@ -310,6 +311,13 @@ Unter **Administration → Homes** (`/homes`) werden mehrere Haus-Instanzen unte
 - Darunter die **Mengen**: Materialien (Volumen, Flächen, Laibungen), Wände, Bauteile mit Preisen, Räume (mit Nummer, Nutzung, Höhe und Volumen, darunter die Flächen nach DIN 277), Beläge, Schächte, Decken, Tragwerk, Dachstuhl, Dach, Treppe, Böden und Fußbodenheizung, **Wandheizung** (Heizkreise mit Auslegung, Plattenfelder je Wand, Stückliste der Platten und Presskupplungen mit Preisen, Schichten), **Abwasser** (Leitungen mit Gefälle, Durchbrüche mit Kernbohrung, Stückliste der Formteile und Stangen, Zuschnitt), Fassade, Innendämmung und die **Summen**.
 
 So behebt man einen Fehler: Meldung lesen → Ort (z. B. `storey:ground.w-west`) auf der Seite **Grundriss** oder **Wände** bzw. im **Katalog** öffnen → korrigieren → speichern → Mengen neu laden.
+
+## Kosten
+
+Unter **Auswertungen → Kosten** (`/kosten`) werden die erfassten Belegkosten (Brutto in EUR) als interaktive **Pivottabelle** ausgewertet:
+- **Belegart-Filter:** Umschalten zwischen **Rechnungen** (umfasst Rechnungen, Auftragsbestätigungen und Gutschriften) und **Angebote**.
+- **X-Achse:** Gruppierung nach **Lieferanten** oder **Kategorien** (z. B. Elektrik, Heizung/Kamin, Innenausbau) je Jahr.
+- **Sortierung & Details:** Spalten lassen sich sortieren; Summen je Jahr und Spalte werden automatisch berechnet.
 
 ## Dokumentation
 

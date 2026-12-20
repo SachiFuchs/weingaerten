@@ -54,7 +54,8 @@ class HeatingBuilder:
         connect_z = min(max(z, manifold["z"]), manifold["z"] + manifold["height"])
         circuits = self._circuits(where, spec, rooms, z, connect_z)
         return {"name": spec.get("name"), "pipe": spec.get("pipe"), "pipe_diameter": float(spec["pipe_diameter"]),
-                "floor": spec.get("floor"), "estimated": bool(spec.get("estimated")), "note": spec.get("note"),
+                "floor": spec.get("floor"), "estimated": bool(spec.get("estimated")),
+                "planned": bool(spec.get("planned")), "note": spec.get("note"),
                 "z": z, "manifold": manifold, "circuits": circuits,
                 "area": sum(c["area"] for c in circuits), "length": sum(c["length"] for c in circuits)}
 
@@ -78,7 +79,8 @@ class HeatingBuilder:
         manifold_z = float(raw_z) if raw_z is not None else pipe_z
         return {"name": source.get("name"), "storey": source.get("storey"),
                 "position": [float(v) for v in source["position"]], "width": dims["width"],
-                "height": dims["height"], "depth": dims["depth"], "z": manifold_z, "note": source.get("note")}
+                "height": dims["height"], "depth": dims["depth"], "z": manifold_z,
+                "part": source.get("part"), "note": source.get("note")}
 
     def _pipe_level(self, where: str, spec: Dict[str, Any], floors: List[Dict[str, Any]]) -> Optional[float]:
         floor = next((f for f in floors if f["id"] == spec.get("floor")), None)
