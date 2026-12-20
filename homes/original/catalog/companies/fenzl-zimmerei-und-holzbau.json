@@ -2,7 +2,13 @@
   "id": "fenzl-zimmerei-und-holzbau",
   "name": "Fenzl Zimmerei und Holzbau (Felix Fenzl)",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Zimmerei, Holzbau und Einblasdämmung",
+  "contact": "Felix Fenzl",
+  "address": "Obere Roggenmühle 2\n73312 Geislingen Eybach",
+  "phone": "0173 575 4649",
+  "email": "info@fenzlzimmerei.de",
+  "web": "https://www.fenzlzimmerei.de"
 }

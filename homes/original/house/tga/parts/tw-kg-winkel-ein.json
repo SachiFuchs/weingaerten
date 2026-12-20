@@ -1,0 +1,22 @@
+{
+  "id": "tw-kg-winkel-ein",
+  "component": "tga-component:viega-maxiplex-winkelverschraubung-32x1",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 3.1,
+  "z": 0.85,
+  "depth": 0.08,
+  "rot": {
+    "plane": 0.0,
+    "turn": 0.0
+  },
+  "system": "water-supply-kg",
+  "medium": "cold_water",
+  "connections": {
+    "a": "tw-kg-pe-zuleitung.b",
+    "b": "tw-kg-mepla-zulauf.a"
+  }
+}

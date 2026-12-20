@@ -1,0 +1,68 @@
+{
+  "id": "cu-rohr-28x1-5",
+  "name": "Kupferrohr 28 × 1,5 mm (Heizung Primärkreis)",
+  "description": "Kupferrohr 28 × 1,5 mm nach DIN EN 1057 für Primärkreis und Speicherladung (Angebot Böhringer 25-0023, Pos. 5.2)",
+  "class": "tga-class:pipe",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:cu-rohr-28x1-5",
+  "params": {
+    "nominal_size_dn": 28,
+    "outer_diameter": 0.028,
+    "medium": "heating_supply",
+    "system_line": "none"
+  },
+  "cut": {
+    "max_length": 25.0,
+    "default_length": 1.0
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling",
+      "floor"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.028,
+    "stretch": {
+      "max_length": 25.0,
+      "default_length": 1.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [0, 0, 0],
+        "dir": [-1, 0, 0],
+        "line": "metal",
+        "dn": 28,
+        "gender": "any",
+        "angle": "any",
+        "label": "Rohrende a"
+      },
+      {
+        "id": "b",
+        "pos": [0, 0, 0],
+        "dir": [1, 0, 0],
+        "at_length": true,
+        "line": "metal",
+        "dn": 28,
+        "gender": "any",
+        "angle": "any",
+        "label": "Rohrende b"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "shapes": [
+        {"kind": "line", "x": 0, "y": 0, "x2": 1.0, "y2": 0, "stroke": "#B87333"}
+      ]
+    }
+  }
+}

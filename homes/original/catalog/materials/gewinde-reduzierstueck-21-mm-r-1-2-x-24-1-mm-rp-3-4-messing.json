@@ -1,0 +1,46 @@
+{
+  "id": "gewinde-reduzierstueck-21-mm-r-1-2-x-24-1-mm-rp-3-4-messing",
+  "name": "Gewinde-Reduzierstück 21 mm (R 1/2) x 24,1 mm (Rp 3/4) Messing",
+  "category": "Trinkwasser",
+  "planned": true,
+  "appearance": {
+    "color": "#4CAF7A"
+  },
+  "description": "Gewinde-Reduzierstück Messing, Außengewinde R 1/2\" auf Innengewinde Rp 3/4\"",
+  "properties": {
+    "weight": {
+      "value": 0.047,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/7403983",
+      "raw": "Gewicht: 47 g"
+    }
+  },
+  "photos": [
+    "4007873933271_1.jpg"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Gewinde-Reduzierstück 21 mm (R 1/2) x 24,1 mm (Rp 3/4) Messing",
+    "article_no": "7403983",
+    "ean": "4007873933271",
+    "url": "https://www.obi.de/p/7403983/gewinde-reduzierstueck-21-mm-r-1-2-x-24-1-mm-rp-3-4-messing",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "47 g"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 6.09,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-20",
+        "source": "OBI Online-Shop (Plan)"
+      }
+    ]
+  }
+}

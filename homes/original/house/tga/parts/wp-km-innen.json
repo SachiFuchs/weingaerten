@@ -1,0 +1,47 @@
+{
+  "id": "wp-km-innen",
+  "component": "tga-component:weishaupt-kaeltemittelleitung-wsb-10m",
+  "storey": "basement",
+  "position": [
+    6.929,
+    5.13,
+    -1.95
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      -0.219,
+      0.0,
+      0.0
+    ],
+    [
+      -0.219,
+      -1.91,
+      0.0
+    ],
+    [
+      -0.219,
+      -1.91,
+      0.755
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "refrigerant",
+  "connections": {
+    "a": "wp-hrd-150.out",
+    "b": "wp-innengeraet.km2"
+  },
+  "note": "Kältemittelleitung innen von HRD 150 unter Wasserleitung zum Innengerät (2) – Gesamtlänge ~6,2 m <= 10 m Set"
+}

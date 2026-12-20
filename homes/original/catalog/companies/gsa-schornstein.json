@@ -5,5 +5,10 @@
     "manufacturer",
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)",
+  "contact": "Steffen Herrmann",
+  "address": "Theodor-Heuss-Straße 7\n73072 Donzdorf",
+  "phone": "07162 / 9442-0",
+  "email": "info@gsa-abgassysteme.de",
+  "web": "https://www.gsa-abgassysteme.de"
 }

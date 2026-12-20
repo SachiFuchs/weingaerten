@@ -4,5 +4,10 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Baustoffe, Natursteine, Transporte und Entsorgung",
+  "contact": "Alfred Geiger",
+  "address": "Carl-Zeiss-Straße 1-3\n73079 Süßen\n(Werk/Kontakt: Geyrenwald 6, 73113 Ottenbach)",
+  "phone": "+49 7162 9330150",
+  "email": "geiger@kaelberer-gruppe.de",
+  "web": "https://www.kaelberer-gruppe.de/"
 }

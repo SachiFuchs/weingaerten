@@ -8,7 +8,7 @@
     "hatch": "none"
   },
   "product": {
-    "model": "Siemens 3pol.",
+    "model": "SENTRON 5SY6316-6",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -16,6 +16,119 @@
         "price": 48.2,
         "price_basis": "net"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:siemens",
+    "article_no": "5SY6316-6",
+    "ean": "4001869246673",
+    "url": "https://www.voelkner.de/search/search.html?keywords=5SY6316-6",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Siemens SENTRON 5SY6"
+        },
+        {
+          "label": "Polzahl",
+          "value": "3-polig (3 TE)"
+        },
+        {
+          "label": "Bemessungsstrom / Charakteristik",
+          "value": "16 A, Typ B"
+        },
+        {
+          "label": "Schaltvermögen Icn",
+          "value": "6 kA (EN 60898)"
+        },
+        {
+          "label": "Bemessungsspannung",
+          "value": "400 V AC"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP20"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite × Höhe × Tiefe",
+          "value": "54 × 90 × 76 mm (3 TE, Einbautiefe 70 mm)"
+        },
+        {
+          "label": "Gewicht",
+          "value": "455 g"
+        }
+      ]
+    }
+  },
+  "description": "Siemens SENTRON Leitungsschutzschalter 3-polig (Referenztyp 5SY6316-6, 16 A, Charakteristik B, 6 kA, 400 V AC, 3 TE, 54 × 90 × 76 mm), Hutschienenmontage",
+  "values_source": "Herstellerdatenblatt Siemens SENTRON 5SY6316-6 / voelkner.de (Dez 2026); Referenztyp zu Belegangabe 'Siemens 3pol.'",
+  "properties": {
+    "width": {
+      "value": 0.054,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SY6316-6",
+      "raw": "54 mm (3 TE)"
+    },
+    "height": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SY6316-6",
+      "raw": "90 mm"
+    },
+    "depth": {
+      "value": 0.076,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SY6316-6",
+      "raw": "76 mm"
+    },
+    "weight": {
+      "value": 0.455,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5SY6316-6",
+      "raw": "455 g"
+    },
+    "nominal_voltage": {
+      "value": 400,
+      "unit": "V",
+      "source": "datasheet:Siemens 5SY6316-6"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Siemens 5SY6316-6"
+    },
+    "standard": {
+      "value": "EN 60898",
+      "unit": null,
+      "source": "datasheet:Siemens 5SY6316-6"
+    },
+    "series": {
+      "value": "SENTRON 5SY6",
+      "unit": null,
+      "source": "datasheet:Siemens 5SY6316-6"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Siemens 5SY6316-6"
+    },
+    "manufacturer_article_no": {
+      "value": "5SY6316-6",
+      "unit": null,
+      "source": "datasheet:Siemens 5SY6316-6"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-ls-3pol_1.jpg",
+    "siemens-ls-3pol_2.webp",
+    "siemens-ls-3pol_skizze.webp"
+  ]
 }

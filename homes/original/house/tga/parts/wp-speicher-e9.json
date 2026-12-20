@@ -1,0 +1,29 @@
+{
+  "id": "wp-speicher-e9",
+  "component": "tga-component:weishaupt-weh-f180-3-5",
+  "storey": "basement",
+  "position": [
+    5.8,
+    3.109,
+    -1.9385
+  ],
+  "axes": {
+    "x": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "flange": "wp-speicher-was200.flange",
+    "pwr": "wp-el-speicher-e9.b"
+  },
+  "note": "Elektro-Flanschheizung E9 (WEH F180 3,5 kW, 400 V) direkt im unteren Revisionsflansch des WAS 200 LE eingebaut"
+}

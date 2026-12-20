@@ -5,7 +5,343 @@
   "din276": "444",
   "system_type": "Elektro",
   "params": {
-    "part_type": "terminal"
+    "part_type": "terminal",
+    "size": "58 × 53 × 23 mm (N/PE 2×25 + 14×4 mm²)"
   },
-  "catalog_material": "material:ftc-ks741npe-klemme"
+  "catalog_material": "material:ftc-ks741npe-klemme",
+  "description": "FTG Friedrich Göhringer Easy Connection Box (ECB) N/PE-Steckklemme KS741NPE, 2-polig (N blau / PE grün), je 2×25 mm² + 7×4 mm², 76 A, IP20 (58 × 53 × 23 mm)",
+  "note": "Herstellerdaten laut FTG Friedrich Göhringer KS741NPE (auf Beleg 10101973 Pos. 012 als 'FTC KS741NPE')",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "power",
+    "poles": 12,
+    "cross_section": [
+      0.5,
+      25
+    ],
+    "may_be_end": true,
+    "partial_use": true,
+    "note": "Gesamt 16 Klemmstellen (2×25 mm² + 7×4 mm² je N und PE; Schema-Obergrenze poles=12)"
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Klemmen",
+    "shape": "box",
+    "size": [
+      0.058,
+      0.053,
+      0.023
+    ],
+    "ports": [
+      {
+        "id": "n",
+        "pos": [
+          -0.014,
+          0.0265,
+          0.0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "power",
+        "dn": 25,
+        "gender": "any",
+        "angle": "any",
+        "label": "N-Block (2×25 + 7×4 mm²)"
+      },
+      {
+        "id": "pe",
+        "pos": [
+          0.014,
+          0.0265,
+          0.0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "power",
+        "dn": 25,
+        "gender": "any",
+        "angle": "any",
+        "label": "PE-Block (2×25 + 7×4 mm²)"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [
+        0.058,
+        0.053,
+        0.023
+      ],
+      "max_connections": 16,
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.058,
+          "h": 0.053,
+          "stroke": "#111827",
+          "fill": "#F3F4F6"
+        },
+        {
+          "kind": "rect",
+          "x": -0.014,
+          "y": 0.0,
+          "w": 0.026,
+          "h": 0.047,
+          "stroke": "#1D4ED8",
+          "fill": "#DBEAFE"
+        },
+        {
+          "kind": "rect",
+          "x": 0.014,
+          "y": 0.0,
+          "w": 0.026,
+          "h": 0.047,
+          "stroke": "#15803D",
+          "fill": "#DCFCE7"
+        },
+        {
+          "kind": "circle",
+          "x": -0.02,
+          "y": 0.014,
+          "r": 0.004,
+          "stroke": "#1E3A8A",
+          "fill": "#93C5FD"
+        },
+        {
+          "kind": "circle",
+          "x": -0.008,
+          "y": 0.014,
+          "r": 0.004,
+          "stroke": "#1E3A8A",
+          "fill": "#93C5FD"
+        },
+        {
+          "kind": "circle",
+          "x": 0.008,
+          "y": 0.014,
+          "r": 0.004,
+          "stroke": "#14532D",
+          "fill": "#86EFAC"
+        },
+        {
+          "kind": "circle",
+          "x": 0.02,
+          "y": 0.014,
+          "r": 0.004,
+          "stroke": "#14532D",
+          "fill": "#86EFAC"
+        },
+        {
+          "kind": "circle",
+          "x": -0.023,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#1E3A8A",
+          "fill": "#BFDBFE"
+        },
+        {
+          "kind": "circle",
+          "x": -0.017,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#1E3A8A",
+          "fill": "#BFDBFE"
+        },
+        {
+          "kind": "circle",
+          "x": -0.011,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#1E3A8A",
+          "fill": "#BFDBFE"
+        },
+        {
+          "kind": "circle",
+          "x": -0.005,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#1E3A8A",
+          "fill": "#BFDBFE"
+        },
+        {
+          "kind": "circle",
+          "x": -0.02,
+          "y": -0.015,
+          "r": 0.0018,
+          "stroke": "#1E3A8A",
+          "fill": "#BFDBFE"
+        },
+        {
+          "kind": "circle",
+          "x": -0.014,
+          "y": -0.015,
+          "r": 0.0018,
+          "stroke": "#1E3A8A",
+          "fill": "#BFDBFE"
+        },
+        {
+          "kind": "circle",
+          "x": -0.008,
+          "y": -0.015,
+          "r": 0.0018,
+          "stroke": "#1E3A8A",
+          "fill": "#BFDBFE"
+        },
+        {
+          "kind": "circle",
+          "x": 0.005,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#14532D",
+          "fill": "#BBF7D0"
+        },
+        {
+          "kind": "circle",
+          "x": 0.011,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#14532D",
+          "fill": "#BBF7D0"
+        },
+        {
+          "kind": "circle",
+          "x": 0.017,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#14532D",
+          "fill": "#BBF7D0"
+        },
+        {
+          "kind": "circle",
+          "x": 0.023,
+          "y": -0.006,
+          "r": 0.0018,
+          "stroke": "#14532D",
+          "fill": "#BBF7D0"
+        },
+        {
+          "kind": "circle",
+          "x": 0.008,
+          "y": -0.015,
+          "r": 0.0018,
+          "stroke": "#14532D",
+          "fill": "#BBF7D0"
+        },
+        {
+          "kind": "circle",
+          "x": 0.014,
+          "y": -0.015,
+          "r": 0.0018,
+          "stroke": "#14532D",
+          "fill": "#BBF7D0"
+        },
+        {
+          "kind": "circle",
+          "x": 0.02,
+          "y": -0.015,
+          "r": 0.0018,
+          "stroke": "#14532D",
+          "fill": "#BBF7D0"
+        },
+        {
+          "kind": "text",
+          "x": -0.014,
+          "y": 0.003,
+          "text": "N",
+          "size": 0.008,
+          "stroke": "#1D4ED8"
+        },
+        {
+          "kind": "text",
+          "x": 0.014,
+          "y": 0.003,
+          "text": "PE",
+          "size": 0.008,
+          "stroke": "#15803D"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "width": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Breite: 58 mm"
+    },
+    "height": {
+      "value": 0.053,
+      "unit": "m",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Höhe: 53 mm"
+    },
+    "depth": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Tiefe: 23 mm"
+    },
+    "nominal_voltage": {
+      "value": 450,
+      "unit": "V",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Nennspannung: 450 V AC"
+    },
+    "conductor_cross_section": {
+      "value": 25,
+      "unit": "mm²",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Max. Querschnitt: 25 mm²"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Schutzart: IP20"
+    },
+    "standard": {
+      "value": "VDE 0603-1",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Norm: VDE 0603-1"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm) / Montageplatte",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Montageart: Hutschiene / Montageplatte"
+    },
+    "manufacturer_article_no": {
+      "value": "KS741NPE",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Herstellerartikelnummer: KS741NPE"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "ftc-ks741npe-klemme_1.jpg",
+    "ftc-ks741npe-klemme_2.webp"
+  ]
 }

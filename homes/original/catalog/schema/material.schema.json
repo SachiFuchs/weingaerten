@@ -327,6 +327,10 @@
     "load_bearing": {
       "type": "boolean",
       "description": "Material ist statisch tragfaehig (kann als tragende Schicht in Wandaufbauten eingesetzt werden)"
+    },
+    "planned": {
+      "type": "boolean",
+      "description": "Geplant (Plan) – noch nicht installiert/verbaut"
     }
   }
 }

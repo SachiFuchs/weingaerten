@@ -1,0 +1,30 @@
+{
+  "id": "wp-uebergang-hk1-vl",
+  "component": "tga-component:uebergang-cu-22-alu-16",
+  "storey": "basement",
+  "position": [
+    6.7825,
+    5.23,
+    -0.77
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "heating_supply",
+  "connections": {
+    "a": "wh-dg-wp-vl.b",
+    "b": "wp-hk1-dg-vl.b"
+  },
+  "note": "Übergangsstück Cu 22 auf Alu-Verbundrohr 16 mm HK1 Vorlauf (DG-Wandheizung)"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "klemmring-verschraubung-22-mm-x-26-4-mm-r-3-4-messing",
+  "name": "Klemmring-Verschraubung Ø 22 mm x 26,4 mm (R 3/4) Messing",
+  "category": "Trinkwasser",
+  "planned": true,
+  "appearance": {
+    "color": "#4CAF7A"
+  },
+  "description": "Übergang Kupferrohr 22 mm auf Außengewinde R 3/4\" (Messing, Klemmring-Verschraubung)",
+  "properties": {
+    "weight": {
+      "value": 0.106,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/5496278",
+      "raw": "Gewicht: 106 g"
+    }
+  },
+  "photos": [
+    "4007874114372_1.jpg"
+  ],
+  "product": {
+    "manufacturer": "company:obi-group-sourcing",
+    "model": "Klemmring-Verschraubung Ø 22 mm x 26,4 mm (R 3/4) Messing",
+    "article_no": "5496278",
+    "ean": "4007874114372",
+    "url": "https://www.obi.de/p/5496278/klemmring-verschraubung-22-mm-x-26-4-mm-r-3-4-messing",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "106 g"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 6.49,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-20",
+        "source": "OBI Online-Shop (Plan)"
+      }
+    ]
+  }
+}

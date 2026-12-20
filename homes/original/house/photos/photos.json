@@ -14674,6 +14674,87 @@
         "confidence": 0.9,
         "note": "Zimmer 2 (Winterraum): Blick vom Eingang (Tür West) Richtung Ostwand mit altem Ostfenster (90 x 150 cm) am Ost-/Südeck und Südfenster rechts."
       }
+    },
+    {
+      "id": "p-5f0d13b777",
+      "file": "sicherungskasten-keller.jpg",
+      "title": "Sicherungskasten Keller (Spelsberg AK 56)",
+      "comment": "Unterverteilung Spelsberg AK 56 im Keller (Südwand): Reihe 1: 6x Siemens FI/LS B16 30 mA (Bad EG, DG, Küche, Wohnzimmer, Keller, Klärwerk); Reihe 2: 2x Siemens LS 3-polig (Boiler, Herd); Reihe 3: 3x Siemens FI/LS B16 30 mA (links AUS/abgeklebt, Aussen, Reserve) + 6 gelbe Klemmen; Reihe 4: Hager Hauptschalter 63 A.",
+      "taken_at": "2026-12-19T21:09:12",
+      "added_at": "2026-12-19T21:09:12",
+      "width": 576,
+      "height": 1024,
+      "orientation": 1,
+      "sha256": "eb2593d517f600de31b3e265511cd9f15299b67faac47b9788856c94777d1488",
+      "rooms": [
+        "storey:basement/room-keller"
+      ],
+      "areas": [],
+      "refs": {
+        "materials": [
+          "material:spelsberg-ak-56",
+          "material:siemens-fi-ls-b16-30ma",
+          "material:siemens-fi-ls-5su1354-6kk16",
+          "material:siemens-ls-3pol",
+          "material:siemens-ls-b16-3p",
+          "material:hager-hauptschalter-63a",
+          "material:hlak25-1-2-m2-grau",
+          "material:siemens-bruecke",
+          "material:siemens-bruecke-fi-ls"
+        ],
+        "companies": [
+          "company:dussmann-speidel-elektro",
+          "company:spelsberg",
+          "company:siemens",
+          "company:hager"
+        ],
+        "components": [],
+        "tga_trades": [
+          "electrical"
+        ],
+        "tga_components": [
+          "tga-component:sicherungskasten-aufputz-500x600x150",
+          "tga-component:spelsberg-ak-56",
+          "tga-component:siemens-fi-ls-b16-30ma",
+          "tga-component:siemens-fi-ls-5su1354-6kk16",
+          "tga-component:siemens-ls-3pol",
+          "tga-component:siemens-ls-b16-3p",
+          "tga-component:hager-hauptschalter-63a",
+          "tga-component:hlak25-1-2-m2-grau",
+          "tga-component:siemens-bruecke",
+          "tga-component:siemens-bruecke-fi-ls"
+        ],
+        "tga_instances": [
+          "tga-part:el-sicherungskasten-kg"
+        ],
+        "documents": [
+          "document:2023-04-03-speidel-10007385-uv-zaehlerplatz",
+          "document:2023-04-20-speidel-10100108-uv-nachruestung",
+          "document:2023-05-05-speidel-10100184-fi-ls-verteiler",
+          "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
+        ]
+      },
+      "camera": {
+        "pos": [
+          6.05,
+          -0.88,
+          4.15
+        ],
+        "focus": [
+          6.05,
+          -0.88,
+          5.135
+        ],
+        "zoom": 1.15,
+        "source": "ai",
+        "confidence": 0.92,
+        "note": "Keller: Frontalaufnahme des Sicherungskastens (Spelsberg AK 56, el-sicherungskasten-kg) an der Südwand",
+        "layers": {
+          "technik": {
+            "elektrik": true
+          }
+        }
+      }
     }
   ]
 }

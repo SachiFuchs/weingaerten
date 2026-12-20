@@ -1,0 +1,21 @@
+{
+  "id": "tw-kg-syr-drufi",
+  "component": "tga-component:syr-drufi-dfr-rueckspuelfilter",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 1.95,
+  "z": 0.85,
+  "depth": 0.11,
+  "rot": {
+    "plane": 0.0,
+    "turn": 0.0
+  },
+  "system": "water-supply-kg",
+  "medium": "cold_water",
+  "connections": {
+    "a": "tw-kg-syr-drufi-flansch.filter"
+  }
+}

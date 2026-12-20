@@ -4,5 +4,10 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Holzhandel, Bodenbeläge, Parkett, Bauholz und Türen",
+  "contact": "Holger Klimek",
+  "address": "Fabrikstr. 36\n73207 Plochingen",
+  "phone": "07153 / 8330-0 (Durchwahl: -28)",
+  "email": "h.klimek@holz-metzger.de",
+  "web": "https://www.holz-metzger.de"
 }

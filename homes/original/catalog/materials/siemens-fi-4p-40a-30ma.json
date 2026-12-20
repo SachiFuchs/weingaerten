@@ -5,10 +5,10 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Siemens SENTRON FI-Schutzschalter (RCCB) 5SV3344-6, 4-polig (3P+N), Bemessungsstrom 40 A, Typ A 30 mA, unverzögert, 4 TE (72 × 90 × 70 mm), Hutschienenmontage",
   "product": {
     "manufacturer": "company:siemens",
-    "model": "Siemens FI 4-polig 40 A 30 mA",
+    "model": "SENTRON 5SV3344-6",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -19,6 +19,133 @@
         "source": "Rechnung 10101973, Pos. 004, je Stk",
         "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
       }
-    ]
-  }
+    ],
+    "article_no": "5SV3344-6",
+    "ean": "4001869427775",
+    "url": "https://www.voelkner.de/products/1075469/Siemens-5SV33446-5SV3344-6-FI-Schutzschalter-A-4polig-40A-0.03A-400V.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Siemens SENTRON 5SV3"
+        },
+        {
+          "label": "Polzahl",
+          "value": "4-polig (3P+N, N rechts, 4 TE)"
+        },
+        {
+          "label": "Bemessungsstrom",
+          "value": "40 A"
+        },
+        {
+          "label": "Fehlerstromtyp / Bemessungsfehlerstrom",
+          "value": "Typ A, 30 mA (0,03 A), unverzögert"
+        },
+        {
+          "label": "Bemessungsspannung",
+          "value": "400 V AC (50 Hz)"
+        },
+        {
+          "label": "Kurzschlussfestigkeit",
+          "value": "10 kA (Vorsicherung max. 80 A)"
+        },
+        {
+          "label": "Anschlussquerschnitt",
+          "value": "0,75–35 mm² (Anzugsdrehmoment 2,5–3,0 Nm)"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP20"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "72 mm (4 TE)"
+        },
+        {
+          "label": "Höhe",
+          "value": "90 mm"
+        },
+        {
+          "label": "Tiefe / Einbautiefe",
+          "value": "71 mm / 70 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "361 g"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Siemens SENTRON 5SV3344-6 / voelkner.de (Dez 2026); Referenztyp für Belegangabe 'Siemens FI 4pol 40A 30mA'",
+  "properties": {
+    "width": {
+      "value": 0.072,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Breite: 72 mm (4 TE)"
+    },
+    "height": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Höhe: 90 mm"
+    },
+    "depth": {
+      "value": 0.071,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Tiefe: 71 mm (Einbautiefe 70 mm)"
+    },
+    "weight": {
+      "value": 0.361,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Gewicht: 361 g"
+    },
+    "nominal_voltage": {
+      "value": 400,
+      "unit": "V",
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Bemessungsspannung: 400 V AC"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Schutzart: IP20"
+    },
+    "series": {
+      "value": "SENTRON 5SV3",
+      "unit": null,
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Serie: SENTRON 5SV3"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Montageart: DIN-Tragschiene 35 mm"
+    },
+    "manufacturer_article_no": {
+      "value": "5SV3344-6",
+      "unit": null,
+      "source": "datasheet:Siemens 5SV3344-6",
+      "raw": "Herstellerartikelnummer: 5SV3344-6"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-fi-4p-40a-30ma_1.jpg",
+    "siemens-fi-4p-40a-30ma_2.webp",
+    "siemens-fi-4p-40a-30ma_skizze.webp"
+  ]
 }

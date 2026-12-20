@@ -5,10 +5,10 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Siemens SENTRON Stiftsammelschiene 5ST3623 für FI/LS-Schalter (1PH+N, 2 × 3 × 1PH+N, 4-polig, 12 TE), Querschnitt 10 mm², Bemessungsstrom 63 A, isoliert/berührungssicher, Länge 210 mm",
   "product": {
     "manufacturer": "company:siemens",
-    "model": "Siemens Brücke für FI/LS",
+    "model": "SENTRON 5ST3623",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -19,6 +19,109 @@
         "source": "Rechnung 10101973, Pos. 008, je Stk",
         "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
       }
-    ]
-  }
+    ],
+    "article_no": "5ST3623",
+    "ean": "4001869318394",
+    "url": "https://www.voelkner.de/products/889710/Siemens-5ST3623-Sammelschiene-63A.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Siemens SENTRON 5ST3"
+        },
+        {
+          "label": "Ausführung",
+          "value": "4-polig / 2 × 3 × (1PH+N) für 6 FI/LS-Schalter (12 TE)"
+        },
+        {
+          "label": "Querschnitt",
+          "value": "10 mm²"
+        },
+        {
+          "label": "Bemessungsstrom",
+          "value": "63 A"
+        },
+        {
+          "label": "Anschlussart",
+          "value": "Stift, berührungssicher isoliert"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Länge",
+          "value": "210 mm (12 TE)"
+        },
+        {
+          "label": "Höhe",
+          "value": "28 mm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "12 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "85 g"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Siemens SENTRON 5ST3623 / voelkner.de (Dez 2026); Referenztyp für Belegangabe 'Siemens Brücke für FI/LS'",
+  "properties": {
+    "width": {
+      "value": 0.21,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Länge: 210 mm (12 TE)"
+    },
+    "height": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Höhe: ca. 28 mm"
+    },
+    "depth": {
+      "value": 0.012,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Tiefe: ca. 12 mm"
+    },
+    "weight": {
+      "value": 0.085,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Gewicht: ca. 85 g"
+    },
+    "conductor_cross_section": {
+      "value": 10,
+      "unit": "mm²",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Querschnitt: 10 mm²"
+    },
+    "series": {
+      "value": "SENTRON 5ST3",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Serie: SENTRON 5ST3"
+    },
+    "manufacturer_article_no": {
+      "value": "5ST3623",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Herstellerartikelnummer: 5ST3623"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-bruecke-fi-ls_1.jpg",
+    "siemens-bruecke-fi-ls_2.webp",
+    "siemens-bruecke-fi-ls_skizze.webp"
+  ]
 }

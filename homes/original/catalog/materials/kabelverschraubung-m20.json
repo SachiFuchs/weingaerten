@@ -8,7 +8,7 @@
     "hatch": "none"
   },
   "product": {
-    "model": "Verschraubung 20",
+    "model": "V-TEC VM20 LGR",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -16,6 +16,123 @@
         "price": 4.8,
         "price_basis": "net"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:obo-bettermann",
+    "article_no": "2022866",
+    "ean": "4012195860914",
+    "url": "https://www.obo.de/produkte/industrieinstallation/kabelverschraubung-v-tec-vm-2022866.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "OBO V-TEC VM"
+        },
+        {
+          "label": "Anschlussgewinde",
+          "value": "M20 × 1,5 (Gewindelänge 10 mm)"
+        },
+        {
+          "label": "Klemmbereich (Kabel-Ø)",
+          "value": "6,0 – 13,0 mm"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP68 (5 bar / 1 h)"
+        },
+        {
+          "label": "Material",
+          "value": "Polyamid (PA), lichtgrau RAL 7035"
+        },
+        {
+          "label": "Norm",
+          "value": "DIN EN 62444"
+        },
+        {
+          "label": "Temperaturbereich",
+          "value": "-20 °C bis +65 °C"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Schlüsselweite (SW)",
+          "value": "24 mm (Eckmaß E = 27 mm)"
+        },
+        {
+          "label": "Gesamtlänge (ohne Gewinde)",
+          "value": "23,5 – 30,5 mm"
+        },
+        {
+          "label": "Gewindelänge",
+          "value": "10 mm"
+        }
+      ]
+    }
+  },
+  "description": "Metrische Kabelverschraubung M20 × 1,5 aus Polyamid (Referenztyp OBO Bettermann V-TEC VM20 LGR, Art.-Nr. 2022866), Klemmbereich 6–13 mm, Schlüsselweite 24 mm, IP68, mit Zugentlastung nach DIN EN 62444",
+  "values_source": "Herstellerdatenblatt OBO Bettermann V-TEC VM20 LGR (2022866) / obo.de (Dez 2026); Referenztyp für Belegangabe 'Verschraubung 20'",
+  "properties": {
+    "outer_diameter": {
+      "value": 0.027,
+      "unit": "m",
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Eckmaß E: 27 mm (SW 24 mm)"
+    },
+    "length": {
+      "value": 0.037,
+      "unit": "m",
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Gesamtlänge inkl. Gewinde: ca. 33,5–40,5 mm"
+    },
+    "thread_type": {
+      "value": "M20 × 1,5",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Gewinde: M20 × 1,5"
+    },
+    "protection_rating": {
+      "value": "IP68",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Schutzart: IP68"
+    },
+    "material": {
+      "value": "Polyamid (PA)",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Material: Polyamid"
+    },
+    "standard": {
+      "value": "DIN EN 62444",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Norm: DIN EN 62444"
+    },
+    "operating_temperature": {
+      "value": "-20 °C bis +65 °C",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Temperaturbereich: -20 bis +65 °C"
+    },
+    "manufacturer_article_no": {
+      "value": "2022866",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Herstellerartikelnummer: 2022866"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Feuchtraum",
+        "Keller",
+        "Außenbereich"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "kabelverschraubung-m20_1.jpg",
+    "kabelverschraubung-m20_2.jpg",
+    "kabelverschraubung-m20_skizze.jpg"
+  ]
 }

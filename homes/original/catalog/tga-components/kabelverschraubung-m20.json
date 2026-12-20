@@ -5,7 +5,177 @@
   "din276": "444",
   "system_type": "Elektro",
   "params": {
-    "part_type": "fitting"
+    "part_type": "fitting",
+    "size": "M20 × 1,5 (Klemmbereich 6–13 mm)"
   },
-  "catalog_material": "material:kabelverschraubung-m20"
+  "catalog_material": "material:kabelverschraubung-m20",
+  "description": "Metrische Kabelverschraubung M20 × 1,5 (Referenz OBO V-TEC VM20 LGR, 2022866), Klemmbereich 6–13 mm, SW 24 mm, IP68",
+  "note": "Herstellerdaten laut OBO Bettermann V-TEC VM20 (2022866) (Referenztyp zu Beleg 10101973, Pos. 010)",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Einführungen",
+    "shape": "fitting",
+    "outer_diameter": 0.027,
+    "size": [
+      0.027,
+      0.037,
+      0.027
+    ],
+    "ports": [
+      {
+        "id": "thread",
+        "pos": [
+          0.0,
+          -0.0185,
+          0.0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "spigot",
+        "angle": "right",
+        "label": "Gewinde M20"
+      },
+      {
+        "id": "cable",
+        "pos": [
+          0.0,
+          0.0185,
+          0.0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "power",
+        "dn": 13,
+        "gender": "socket",
+        "angle": "any",
+        "label": "Kabel 6–13 mm"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "size": [
+        0.027,
+        0.037,
+        0.027
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.0135,
+          "w": 0.02,
+          "h": 0.01,
+          "stroke": "#374151",
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.005,
+          "w": 0.027,
+          "h": 0.007,
+          "stroke": "#111827",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0085,
+          "w": 0.024,
+          "h": 0.018,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.0085,
+          "text": "M20",
+          "size": 0.007,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "outer_diameter": {
+      "value": 0.027,
+      "unit": "m",
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Eckmaß E: 27 mm (SW 24 mm)"
+    },
+    "length": {
+      "value": 0.037,
+      "unit": "m",
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Gesamtlänge inkl. Gewinde: ca. 33,5–40,5 mm"
+    },
+    "thread_type": {
+      "value": "M20 × 1,5",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Gewinde: M20 × 1,5"
+    },
+    "protection_rating": {
+      "value": "IP68",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Schutzart: IP68"
+    },
+    "material": {
+      "value": "Polyamid (PA)",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Material: Polyamid"
+    },
+    "standard": {
+      "value": "DIN EN 62444",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Norm: DIN EN 62444"
+    },
+    "operating_temperature": {
+      "value": "-20 °C bis +65 °C",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Temperaturbereich: -20 bis +65 °C"
+    },
+    "manufacturer_article_no": {
+      "value": "2022866",
+      "unit": null,
+      "source": "datasheet:OBO V-TEC VM20 2022866",
+      "raw": "Herstellerartikelnummer: 2022866"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Feuchtraum",
+        "Keller",
+        "Außenbereich"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "kabelverschraubung-m20_1.jpg",
+    "kabelverschraubung-m20_2.jpg",
+    "kabelverschraubung-m20_skizze.jpg"
+  ]
 }

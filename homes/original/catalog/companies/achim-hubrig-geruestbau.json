@@ -2,7 +2,11 @@
   "id": "achim-hubrig-geruestbau",
   "name": "Achim Hubrig Gerüstbau",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Gerüstbau, Vermietung von Bauaufzügen und Fahrgerüsten",
+  "contact": "Achim Hubrig (techn. Sachb.: Michaela Hubrig)",
+  "address": "Daimlerstr. 10\n73105 Dürnau",
+  "phone": "07164 / 801409"
 }

@@ -5,7 +5,7 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "Leitungstyp im Beleg nicht genannt (vermutlich H07V-K)",
+  "description": "Flexible PVC-Einzelader H07V-K 1 × 10 mm² (Verdrahtungsleitung für Verteiler / Potentialausgleich), Cu-Litze feindrähtig Klasse 5 nach DIN EN 60228, Nennspannung 450/750 V, Außendurchmesser ca. 6,4 mm",
   "product": {
     "offers": [
       {
@@ -17,6 +17,116 @@
         "source": "Rechnung 10101973, Pos. 009, je m",
         "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
       }
-    ]
-  }
+    ],
+    "model": "H07V-K 1 × 10 mm²",
+    "url": "https://www.voelkner.de/products/210909/LAPP-4520095-Litze-H07V-K-1-x-10mm-Orange-Meterware.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Leitungstyp",
+          "value": "H07V-K (PVC-Aderleitung feindrähtig)"
+        },
+        {
+          "label": "Aderzahl × Querschnitt",
+          "value": "1 × 10 mm²"
+        },
+        {
+          "label": "Leiteraufbau",
+          "value": "DIN EN 60228 Klasse 5 (blanke Cu-Litze)"
+        },
+        {
+          "label": "Norm",
+          "value": "DIN EN 50525-2-31 / VDE 0285-525-2-31"
+        },
+        {
+          "label": "Nennspannung U0/U",
+          "value": "450 / 750 V AC"
+        },
+        {
+          "label": "CPR-Brandklasse",
+          "value": "Eca (EN 60332-1-2 flammwidrig)"
+        },
+        {
+          "label": "Temperaturbereich",
+          "value": "fest verlegt -30 °C bis +80 °C, bewegt +5 °C bis +70 °C"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Außendurchmesser",
+          "value": "ca. 6,4 mm (5,8–6,8 mm)"
+        },
+        {
+          "label": "Gewicht",
+          "value": "ca. 108 g/m (96 kg/km Cu-Zahl)"
+        }
+      ]
+    }
+  },
+  "values_source": "Normdatenblatt H07V-K 1×10 mm² nach DIN EN 50525-2-31 (Helukabel / LAPP / Faber Kabel, Dez 2026); Leitungstyp im Beleg als 1x10mm2 angegeben",
+  "properties": {
+    "outer_diameter": {
+      "value": 0.0064,
+      "unit": "m",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Außendurchmesser: ca. 6,4 mm"
+    },
+    "weight": {
+      "value": 0.108,
+      "unit": "kg",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Gewicht: ca. 108 g/m"
+    },
+    "nominal_voltage": {
+      "value": 750,
+      "unit": "V",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Nennspannung: 450/750 V"
+    },
+    "conductor_cross_section": {
+      "value": 10,
+      "unit": "mm²",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Querschnitt: 10 mm²"
+    },
+    "cable_type": {
+      "value": "H07V-K",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Kabeltyp: H07V-K"
+    },
+    "cores": {
+      "value": "1",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Aderzahl: 1"
+    },
+    "standard": {
+      "value": "DIN EN 50525-2-31",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Norm: DIN EN 50525-2-31"
+    },
+    "operating_temperature": {
+      "value": "-30 °C bis +80 °C (fest verlegt)",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Temperaturbereich: -30 bis +80 °C"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "cable-1x10_1.jpg",
+    "cable-1x10_2.webp",
+    "cable-1x10_3.webp"
+  ]
 }

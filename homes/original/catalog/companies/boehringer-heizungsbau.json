@@ -2,7 +2,14 @@
   "id": "boehringer-heizungsbau",
   "name": "Böhringer Bauplanung und Heizungsbau GmbH",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman",
+    "planner"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Heizungsbau, Lüftung, Sanitär, Solaranlagen und Bauplanung",
+  "contact": "Hagen Böhringer",
+  "address": "Im Hof 7\n73269 Hochdorf",
+  "phone": "07153 / 5 30 98",
+  "email": "info@boehringer-heizungsbau.de",
+  "web": "https://www.boehringer-heizungsbau.de/"
 }

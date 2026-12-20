@@ -2,7 +2,13 @@
   "id": "evf",
   "name": "Energieversorgung Filstal GmbH & Co. KG (EVF)",
   "roles": [
-    "supplier"
+    "supplier",
+    "utility_authority"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Stromanbieter, EVF-Leitungen und Netzanschluss",
+  "contact": "Roy Thiele",
+  "address": "Großeislinger Straße 30\n73033 Göppingen",
+  "phone": "07161 / 6101-175",
+  "email": "roy.thiele@evf.de",
+  "web": "https://www.evf.de"
 }

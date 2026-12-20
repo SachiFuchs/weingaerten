@@ -2,7 +2,13 @@
   "id": "eisele-kaminfeger",
   "name": "Stefan Eisele Kaminfegerdienste",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Kaminreinigung und Schornsteinfegerarbeiten",
+  "contact": "Stefan Eisele",
+  "address": "Lessingstraße 8\n73037 Göppingen",
+  "phone": "Tel.: +49 7161 5072075\nMobil: +49 173 8112986",
+  "email": "info@kaminfegerdienste.de",
+  "web": "http://www.kaminfegerdienste.de/"
 }

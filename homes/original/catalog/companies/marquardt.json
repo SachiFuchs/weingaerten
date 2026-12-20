@@ -2,7 +2,13 @@
   "id": "marquardt",
   "name": "Marquardt Fenster Türen Rollläden",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Inh. Claus Marquardt, Salacher Straße 3, 73079 Süßen; Haustür und Nebeneingangstür"
+  "description": "Inh. Claus Marquardt, Salacher Straße 3, 73079 Süßen; Haustür und Nebeneingangstür",
+  "contact": "Claus Marquardt",
+  "address": "Salacher Straße 3\n73079 Süßen",
+  "phone": "07162 / 94 68 01",
+  "email": "mail@fenster-marquardt.de",
+  "web": "https://www.fenster-marquardt.de"
 }

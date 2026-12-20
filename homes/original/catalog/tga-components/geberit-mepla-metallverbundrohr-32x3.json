@@ -7,5 +7,50 @@
   "params": {
     "part_type": "pipe"
   },
-  "catalog_material": "material:geberit-mepla-metallverbundrohr-32x3"
+  "catalog_material": "material:geberit-mepla-metallverbundrohr-32x3",
+  "install": {
+    "trade": "water_supply",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.032,
+    "stretch": {
+      "max_length": 50,
+      "default_length": 1
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 32,
+        "gender": "spigot"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 32,
+        "gender": "spigot",
+        "at_length": true
+      }
+    ]
+  }
 }

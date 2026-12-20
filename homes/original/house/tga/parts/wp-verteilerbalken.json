@@ -1,0 +1,25 @@
+{
+  "id": "wp-verteilerbalken",
+  "component": "tga-component:weishaupt-whi-distri-comp-25-2",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.4,
+  "z": 1.24,
+  "depth": 0.219,
+  "rot": {},
+  "system": "heating-wp",
+  "planned": true,
+  "connections": {
+    "invl": "wp-prim-vl.b",
+    "inrl": "wp-prim-rl.b",
+    "fill": "wp-ve-nachfuellung.b",
+    "hk2vl": "wp-mischergruppe-eg.vlbot",
+    "hk2rl": "wp-mischergruppe-eg.rlbot",
+    "hk1vl": "wp-pumpengruppe-dg.vlbot",
+    "hk1rl": "wp-pumpengruppe-dg.rlbot"
+  },
+  "note": "(4) Verteilerbalken WHI distri-comp 25-2 mit integr. Weiche über Wasserleitung"
+}

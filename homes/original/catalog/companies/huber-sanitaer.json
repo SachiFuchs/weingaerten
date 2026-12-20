@@ -2,7 +2,13 @@
   "id": "huber-sanitaer",
   "name": "Alexander Huber Sanitäre Installation - Flaschnerei - Heizung",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Sanitäre Anlagen, Flaschnerei, Heizung und Wasseranschluss",
+  "contact": "Alexander Huber",
+  "address": "Davidstraße 22 a\n73033 Göppingen",
+  "phone": "+49 7161 72490",
+  "email": "alexhuber78@gmx.de",
+  "web": "https://www.wasserwaermeluft.de/handwerkersuche/alexander-huber-sanitaere-anlagen-flaschnerei-73033-goeppingen"
 }

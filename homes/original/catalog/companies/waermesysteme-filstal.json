@@ -2,7 +2,12 @@
   "id": "waermesysteme-filstal",
   "name": "Wärmesysteme Filstal (Benamin Kupinic)",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Heizungsbau, Wärmepumpen und Fußbodenheizung",
+  "contact": "Benamin Kupinic",
+  "address": "Eschenbacherstr. 32/1\n73037 Göppingen",
+  "phone": "Tel.: 07161-9449800\nMobil: 0176-80471372",
+  "email": "kupinic@outlook.de"
 }

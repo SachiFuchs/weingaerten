@@ -5,7 +5,7 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "FRÄNKISCHE PVC-Installationsrohr FPKu-EM-F M32 (KuPa-Rohr), PVC-U grau RAL 7035, Ø außen 32 mm / innen ca. 28 mm, Druckfestigkeit mittel 750 N, einseitig gemufft, Stangenlänge 2 m",
   "product": {
     "offers": [
       {
@@ -17,6 +17,100 @@
         "source": "Rechnung 10007385, Pos. 008, je m",
         "document": "document:2023-04-03-speidel-10007385-uv-zaehlerplatz"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:fraenkische",
+    "model": "FPKu-EM-F M32",
+    "article_no": "22220032",
+    "ean": "4013960328356",
+    "url": "https://www.fraenkische.com/de-DE/product/fpku-em-f-m32",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "FRÄNKISCHE FPKu-EM-F"
+        },
+        {
+          "label": "Nenngröße",
+          "value": "EN 32 / M32"
+        },
+        {
+          "label": "Material",
+          "value": "PVC-U, grau RAL 7035, nicht flammenausbreitend"
+        },
+        {
+          "label": "Druckfestigkeit",
+          "value": "Mittel (750 N / 5 cm), Klassifizierung 33411"
+        },
+        {
+          "label": "Temperaturbereich",
+          "value": "-25 °C bis +60 °C"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Außendurchmesser",
+          "value": "32 mm"
+        },
+        {
+          "label": "Innendurchmesser",
+          "value": "ca. 28,0 mm"
+        },
+        {
+          "label": "Stangenlänge",
+          "value": "2 m"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt FRÄNKISCHE FPKu-EM-F 32 (Art.-Nr. 22220032) / fraenkische.com (Dez 2026)",
+  "properties": {
+    "outer_diameter": {
+      "value": 0.032,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32",
+      "raw": "Ø außen 32 mm"
+    },
+    "inner_diameter": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32",
+      "raw": "Ø innen ca. 28 mm"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32",
+      "raw": "Stangenlänge 2 m"
+    },
+    "material": {
+      "value": "PVC-U",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32"
+    },
+    "operating_temperature": {
+      "value": "-25 °C bis +60 °C",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32"
+    },
+    "manufacturer_article_no": {
+      "value": "22220032",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Installationsrohr"
+    }
+  },
+  "photos": [
+    "pvc-rohr-m32_1.jpg",
+    "pvc-rohr-m32_2.webp"
+  ]
 }

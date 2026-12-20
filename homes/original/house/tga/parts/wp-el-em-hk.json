@@ -1,0 +1,43 @@
+{
+  "id": "wp-el-em-hk",
+  "component": "tga-component:installations-elektro-und-stromkabel-nym-j-3-x-1-5-mm2-50-m",
+  "storey": "basement",
+  "position": [
+    6.28,
+    5.21,
+    -0.52
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.3,
+      0.0,
+      0.0
+    ],
+    [
+      0.3,
+      0.02,
+      -0.475
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "b": "wp-em-hk.pwr"
+  },
+  "open_ok": [
+    "a"
+  ],
+  "note": "Zuleitung AK 56 -> Erweiterungsmodul WP-EM HK (230 V)"
+}

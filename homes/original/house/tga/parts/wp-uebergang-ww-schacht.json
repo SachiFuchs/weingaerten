@@ -1,0 +1,30 @@
+{
+  "id": "wp-uebergang-ww-schacht",
+  "component": "tga-component:uebergang-cu-22-ppr-20",
+  "storey": "basement",
+  "position": [
+    6.762,
+    5.12,
+    -0.57
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "system": "water-supply-kg",
+  "planned": true,
+  "medium": "hot_water",
+  "connections": {
+    "a": "tw-steig-eg-hot-u.b",
+    "b": "wp-tw-ww-schacht.b"
+  },
+  "note": "Übergangsstück Cu 22 auf PP-R DN 20 Warmwasser im SO-Schacht"
+}

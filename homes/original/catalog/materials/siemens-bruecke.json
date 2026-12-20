@@ -5,10 +5,10 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Siemens SENTRON Stiftsammelschiene 5ST3615, 3-phasig (4 × 3-phasig, 12 TE), Querschnitt 10 mm², Bemessungsstrom 63 A, isoliert/berührungssicher, Länge 212 mm",
   "product": {
     "manufacturer": "company:siemens",
-    "model": "Siemens Brücke / Sammelschiene",
+    "model": "SENTRON 5ST3615",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -19,6 +19,113 @@
         "source": "Rechnung 10101973, Pos. 007, je Stk",
         "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
       }
-    ]
-  }
+    ],
+    "article_no": "5ST3615",
+    "ean": "4001869318325",
+    "url": "https://www.voelkner.de/products/889717/Siemens-5ST3615-Sammelschiene-63A.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Siemens SENTRON 5ST3"
+        },
+        {
+          "label": "Phasenzahl",
+          "value": "3-phasig (4 × 3PH, 12 TE)"
+        },
+        {
+          "label": "Querschnitt",
+          "value": "10 mm²"
+        },
+        {
+          "label": "Bemessungsstrom",
+          "value": "63 A"
+        },
+        {
+          "label": "Anschlussart",
+          "value": "Stift, feste Länge, berührungssicher isoliert"
+        },
+        {
+          "label": "Teilung",
+          "value": "17,8 mm"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Länge",
+          "value": "212 mm"
+        },
+        {
+          "label": "Höhe (inkl. Stift)",
+          "value": "28,2 mm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "9,5 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "78 g"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Siemens SENTRON 5ST3615 / voelkner.de (Dez 2026); Referenztyp für Belegangabe 'Siemens Brücke'",
+  "properties": {
+    "width": {
+      "value": 0.212,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Länge: 212 mm (12 TE)"
+    },
+    "height": {
+      "value": 0.0282,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Höhe: 28,2 mm"
+    },
+    "depth": {
+      "value": 0.0095,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Tiefe: 9,5 mm"
+    },
+    "weight": {
+      "value": 0.078,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Gewicht: ca. 78 g"
+    },
+    "conductor_cross_section": {
+      "value": 10,
+      "unit": "mm²",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Querschnitt: 10 mm²"
+    },
+    "series": {
+      "value": "SENTRON 5ST3",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Serie: SENTRON 5ST3"
+    },
+    "manufacturer_article_no": {
+      "value": "5ST3615",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Herstellerartikelnummer: 5ST3615"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-bruecke_1.jpg",
+    "siemens-bruecke_2.webp",
+    "siemens-bruecke_skizze.webp"
+  ]
 }

@@ -1,0 +1,13 @@
+{
+  "id": "uebergang-cu-22-ppr-20",
+  "name": "Übergangsstück PP-R DN 20 / Kupfer 22 mm",
+  "category": "Trinkwasser",
+  "description": "Übergangsstück von PP-R-Schweißrohr DN 20 (Schweißmuffe) auf Kupferrohr 22x1,5 mm (Press-/Schraubübergang Messing/Rotguss), DVGW-geeignet für Trinkwasser kalt/warm.",
+  "conductivity": null,
+  "values_source": "TGA-Planung, Kennwerte offen",
+  "appearance": {
+    "color": "#C8A14B",
+    "roughness": 0.4,
+    "hatch": "none"
+  }
+}

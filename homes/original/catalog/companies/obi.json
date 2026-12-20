@@ -4,5 +4,6 @@
   "roles": [
     "supplier"
   ],
-  "description": "OBI Home and Garden GmbH"
+  "description": "OBI Home and Garden GmbH",
+  "web": "https://www.obi.de"
 }

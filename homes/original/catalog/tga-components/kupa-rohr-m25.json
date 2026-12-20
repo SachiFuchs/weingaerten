@@ -5,7 +5,162 @@
   "din276": "444",
   "system_type": "Elektro",
   "params": {
-    "part_type": "conduit"
+    "part_type": "conduit",
+    "size": "M25 (Ø 25 mm)",
+    "outer_diameter": 0.025
   },
-  "catalog_material": "material:kupa-rohr-m25"
+  "catalog_material": "material:kupa-rohr-m25",
+  "description": "Starres Kunststoff-Panzerrohr FPKu-EM-F M25 (Ø 25 mm, 750 N, PVC-U grau, Stange 2 m)",
+  "note": "Herstellerdaten laut FRÄNKISCHE FPKu-EM-F M25 (Beleg 10100184, Pos. 003)",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.025,
+    "size": [
+      0.5,
+      0.025,
+      0.025
+    ],
+    "stretch": {
+      "max_length": 2.0,
+      "default_length": 0.5
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.25,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 25,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Muffe"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.25,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 25,
+        "gender": "spigot",
+        "angle": "right",
+        "at_length": true,
+        "label": "Spitzende"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "size": [
+        0.5,
+        0.025,
+        0.025
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.5,
+          "h": 0.025,
+          "stroke": "#374151",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "rect",
+          "x": -0.225,
+          "y": 0.0,
+          "w": 0.05,
+          "h": 0.0287,
+          "stroke": "#111827",
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.035,
+          "text": "KuPa M25",
+          "size": 0.015,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "outer_diameter": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25",
+      "raw": "Ø außen 25 mm"
+    },
+    "inner_diameter": {
+      "value": 0.0217,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25",
+      "raw": "Ø innen 21,7 mm"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25",
+      "raw": "Stangenlänge 2 m"
+    },
+    "material": {
+      "value": "PVC-U",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25"
+    },
+    "operating_temperature": {
+      "value": "-25 °C bis +60 °C",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25"
+    },
+    "manufacturer_article_no": {
+      "value": "22220025",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Installationsrohr"
+    }
+  },
+  "photos": [
+    "kupa-rohr-m25_1.jpg",
+    "kupa-rohr-m25_2.webp"
+  ]
 }

@@ -7,6 +7,11 @@
     "roughness": 0.35,
     "hatch": "none"
   },
+  "photos": [
+    "trinnity-wasserzaehler-offen.jpg",
+    "trinnity-wasserzaehler-seite.jpg",
+    "trinnity-wasserzaehler.png"
+  ],
   "product": {
     "model": "TRINNITY 3/4\" Kaltw. Q3=2.5m3/h 130mm",
     "offers": [

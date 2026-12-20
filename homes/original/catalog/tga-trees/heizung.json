@@ -75,7 +75,39 @@
             {"id": "weishaupt-whi-distri-comp-25-2", "ref": "tga-component:weishaupt-whi-distri-comp-25-2"},
             {"id": "weishaupt-whi-mix-25-6-2-5", "ref": "tga-component:weishaupt-whi-mix-25-6-2-5"},
             {"id": "weishaupt-whi-pump-25-6", "ref": "tga-component:weishaupt-whi-pump-25-6"},
-            {"id": "weishaupt-whue-a-o", "ref": "tga-component:weishaupt-whue-a-o"}
+            {"id": "weishaupt-whue-a-o", "ref": "tga-component:weishaupt-whue-a-o"},
+            {"id": "beste-easyfil-ve", "ref": "tga-component:beste-easyfil-ve"}
+          ]
+        },
+        {
+          "id": "speicher-trinkwasser",
+          "name": "Trinkwasserspeicher & Zubehör",
+          "nodes": [
+            {"id": "weishaupt-was-200-le", "ref": "tga-component:weishaupt-was-200-le"},
+            {"id": "weishaupt-weh-f180-3-5", "ref": "tga-component:weishaupt-weh-f180-3-5"},
+            {"id": "weishaupt-aqua-anschlussgruppe", "ref": "tga-component:weishaupt-aqua-anschlussgruppe"},
+            {"id": "trinkwasser-mag-18", "ref": "tga-component:trinkwasser-mag-18"}
+          ]
+        },
+        {
+          "id": "regelung-fuehler",
+          "name": "Regelung, Bus & Fühler",
+          "nodes": [
+            {"id": "weishaupt-em-hk", "ref": "tga-component:weishaupt-em-hk"},
+            {"id": "weishaupt-can-bus-rj11-5m", "ref": "tga-component:weishaupt-can-bus-rj11-5m"},
+            {"id": "cable-liycy-2x0-75", "ref": "tga-component:cable-liycy-2x0-75"},
+            {"id": "weishaupt-aussenfuehler-ntc-2k", "ref": "tga-component:weishaupt-aussenfuehler-ntc-2k"},
+            {"id": "weishaupt-temperaturfuehler-ntc5k", "ref": "tga-component:weishaupt-temperaturfuehler-ntc5k"},
+            {"id": "weishaupt-pumpenabschaltung-fbh", "ref": "tga-component:weishaupt-pumpenabschaltung-fbh"}
+          ]
+        },
+        {
+          "id": "rohrleitungen-wp",
+          "name": "Kupferrohre (Heizung & Nachfüllung)",
+          "nodes": [
+            {"id": "cu-rohr-28x1-5", "ref": "tga-component:cu-rohr-28x1-5"},
+            {"id": "cu-rohr-22x1-5", "ref": "tga-component:cu-rohr-22x1-5"},
+            {"id": "cu-rohr-18x1-0", "ref": "tga-component:cu-rohr-18x1-0"}
           ]
         }
       ]

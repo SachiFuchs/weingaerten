@@ -21,6 +21,48 @@
       "unit": "kg",
       "source": "shop:https://www.obi.de/p/8041824",
       "raw": "Gewicht: 7,6 kg"
+    },
+    "outer_diameter": {
+      "value": 0.0105,
+      "unit": "m",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5",
+      "raw": "ca. 10,5 mm"
+    },
+    "nominal_voltage": {
+      "value": 500,
+      "unit": "V",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "conductor_cross_section": {
+      "value": 2.5,
+      "unit": "mm²",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "cable_type": {
+      "value": "NYM-J",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "cores": {
+      "value": "3",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "standard": {
+      "value": "DIN VDE 0250-204",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
     }
   },
   "connection": {
@@ -40,11 +82,113 @@
     "modes": [
       "in",
       "on"
-    ],
-    "estimated": true
+    ]
   },
   "photos": [
-    "4010480002216_1.webp"
+    "4010480002216_1.webp",
+    "emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m_1.jpg",
+    "emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m_2.webp"
   ],
-  "catalog_material": "material:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m"
+  "catalog_material": "material:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "description": "Feuchtraumleitung NYM-J 3 × 2,5 mm² (Ø ca. 10,5 mm, 300/500 V, 50 m Ring)",
+  "install": {
+    "trade": "electrical",
+    "group": "Leitungen",
+    "shape": "cable",
+    "outer_diameter": 0.0105,
+    "size": [
+      0.14,
+      0.0105,
+      0.0105
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.07,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "angle": "any",
+        "label": "Ende A"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.07,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "angle": "any",
+        "label": "Ende B"
+      }
+    ],
+    "layout": {
+      "symbol": "cable",
+      "size": [
+        0.14,
+        0.0105,
+        0.0105
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.14,
+          "h": 0.0105,
+          "stroke": "#374151",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "line",
+          "x": -0.07,
+          "y": 0.0,
+          "x2": 0.07,
+          "y2": 0.0,
+          "stroke": "#1F2937"
+        },
+        {
+          "kind": "circle",
+          "x": -0.07,
+          "y": 0.0,
+          "r": 0.0053,
+          "stroke": "#374151",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "circle",
+          "x": 0.07,
+          "y": 0.0,
+          "r": 0.0053,
+          "stroke": "#374151",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.0152,
+          "text": "NYM-J 3×2,5",
+          "size": 0.008,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  }
 }

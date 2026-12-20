@@ -1,0 +1,47 @@
+{
+  "id": "wp-tw-kw-schacht",
+  "component": "tga-component:cu-rohr-22x1-5",
+  "storey": "basement",
+  "position": [
+    6.739,
+    3.8,
+    -1.4
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.12
+    ],
+    [
+      0.023,
+      1.22,
+      -0.12
+    ],
+    [
+      0.023,
+      1.22,
+      0.81
+    ]
+  ],
+  "system": "water-supply-kg",
+  "planned": true,
+  "medium": "cold_water",
+  "connections": {
+    "a": "wp-tw-kw-speicher.a",
+    "b": "wp-uebergang-kw-schacht.b"
+  },
+  "note": "Kaltwasser-Verbindung nach SYR Drufi in den SO-Schacht (Übergang auf tw-steig-eg-cold-u)"
+}

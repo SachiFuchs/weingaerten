@@ -1,0 +1,62 @@
+{
+  "id": "wp-tw-ww-schacht",
+  "component": "tga-component:cu-rohr-22x1-5",
+  "storey": "basement",
+  "position": [
+    5.8,
+    2.785,
+    -0.927
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      -0.265,
+      0.0
+    ],
+    [
+      0.0,
+      -0.265,
+      -0.193
+    ],
+    [
+      0.94,
+      -0.265,
+      -0.193
+    ],
+    [
+      0.94,
+      2.335,
+      -0.193
+    ],
+    [
+      0.962,
+      2.335,
+      -0.193
+    ],
+    [
+      0.962,
+      2.335,
+      0.337
+    ]
+  ],
+  "system": "water-supply-kg",
+  "planned": true,
+  "medium": "hot_water",
+  "connections": {
+    "a": "wp-speicher-was200.ww",
+    "b": "wp-uebergang-ww-schacht.b"
+  },
+  "note": "Warmwasser-Abgang gedämmt von Speicher (3) ohne Zirkulation in SO-Schacht (Übergang auf tw-steig-eg-hot-u)"
+}

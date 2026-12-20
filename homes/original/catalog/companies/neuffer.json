@@ -4,5 +4,9 @@
   "roles": [
     "supplier"
   ],
-  "description": "Fensterhändler; Bestellungen/Rechnungen 2023–2025 für die Kunststofffenster"
+  "description": "Fensterhändler; Bestellungen/Rechnungen 2023–2025 für die Kunststofffenster",
+  "address": "Kronprinzstraße 8\n70173 Stuttgart",
+  "phone": "+49 711 860 600",
+  "email": "info@fensterversand.com",
+  "web": "https://www.fensterversand.com"
 }

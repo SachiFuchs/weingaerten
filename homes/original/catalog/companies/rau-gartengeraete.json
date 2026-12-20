@@ -2,7 +2,13 @@
   "id": "rau-gartengeraete",
   "name": "Erich Rau PKW-Anhänger - Gartengeräte",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Gartengeräte, PKW-Anhänger und Wartung Rasentraktor",
+  "contact": "Erich Rau",
+  "address": "Oberhausen 9\n73098 Rechberghausen",
+  "phone": "07161 / 57919",
+  "email": "info@erich-rau.de",
+  "web": "https://www.erich-rau.de/"
 }

@@ -36,7 +36,7 @@
         "pos": [
           0,
           0,
-          -0.175
+          0
         ],
         "dir": [
           0,
@@ -53,16 +53,17 @@
         "id": "pwr",
         "pos": [
           0,
-          -0.09,
-          0.175
+          -0.048,
+          0.045
         ],
         "dir": [
           0,
           -1,
           0
         ],
-        "line": "power",
-        "dn": 5,
+        "line": "conduit",
+        "dn": 20,
+        "cores": [5],
         "gender": "any",
         "angle": "any",
         "label": "Netzanschluss 400 V"
@@ -70,37 +71,21 @@
     ],
     "layout": {
       "symbol": "other",
+      "render3d": "shapes",
       "size": [
         0.18,
         0.18,
         0.35
       ],
       "shapes": [
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0,
-          "r": 0.09,
-          "stroke": "#111827",
-          "fill": "#E5E7EB"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.08,
-          "h": 0.08,
-          "stroke": "#111827",
-          "fill": "#FFFFFF"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": 0,
-          "text": "WEH 3,5kW",
-          "size": 0.022,
-          "stroke": "#111827"
-        }
+        {"kind": "rect", "x": -0.025, "y": 0.015, "z": -0.14, "w": 0.014, "h": 0.014, "d": 0.28, "cyl": "w", "fill": "#CBD5E1", "metalness": 0.75, "roughness": 0.25},
+        {"kind": "rect", "x": 0.025, "y": 0.015, "z": -0.14, "w": 0.014, "h": 0.014, "d": 0.28, "cyl": "w", "fill": "#CBD5E1", "metalness": 0.75, "roughness": 0.25},
+        {"kind": "rect", "x": 0, "y": -0.02, "z": -0.14, "w": 0.014, "h": 0.014, "d": 0.28, "cyl": "w", "fill": "#CBD5E1", "metalness": 0.75, "roughness": 0.25},
+        {"kind": "circle", "x": 0, "y": 0, "z": 0.007, "r": 0.09, "d": 0.014, "fill": "#9CA3AF", "metalness": 0.6, "roughness": 0.35},
+        {"kind": "rect", "x": 0, "y": 0, "z": 0.044, "w": 0.095, "h": 0.095, "d": 0.062, "fill": "#374151", "roughness": 0.45},
+        {"kind": "rect", "x": 0, "y": 0, "z": 0.077, "w": 0.082, "h": 0.082, "d": 0.006, "fill": "#F8FAFC", "roughness": 0.3},
+        {"kind": "circle", "x": 0, "y": 0.012, "z": 0.083, "r": 0.016, "d": 0.008, "fill": "#F59E0B", "roughness": 0.35},
+        {"kind": "text", "x": 0, "y": -0.024, "z": 0.082, "text": "WEH F180", "size": 0.016, "stroke": "#111827"}
       ]
     }
   }

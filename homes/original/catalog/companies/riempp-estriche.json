@@ -2,7 +2,13 @@
   "id": "riempp-estriche",
   "name": "Riempp Estriche GmbH",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Estrich und Fußbodenheizung (Schlüter Bekotec EN 23F), Nürtingen; Angebot 25-0235 vom 23.06.2025"
+  "description": "Estrich und Fußbodenheizung (Schlüter Bekotec EN 23F), Nürtingen; Angebot 25-0235 vom 23.06.2025",
+  "contact": "Hansjörg Riempp",
+  "address": "Schlosserstraße 35\n72622 Nürtingen",
+  "phone": "+49 7022 244508-0",
+  "email": "info@riempp-estriche.de",
+  "web": "https://www.riempp-estriche.de/"
 }

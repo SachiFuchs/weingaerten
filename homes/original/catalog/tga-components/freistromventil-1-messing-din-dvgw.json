@@ -7,5 +7,160 @@
   "params": {
     "part_type": "valve"
   },
-  "catalog_material": "material:freistromventil-1-messing-din-dvgw"
+  "catalog_material": "material:freistromventil-1-messing-din-dvgw",
+  "install": {
+    "trade": "water_supply",
+    "group": "Armaturen",
+    "shape": "box",
+    "size": [
+      0.12,
+      0.13,
+      0.08
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0.06,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "socket"
+      },
+      {
+        "id": "b",
+        "pos": [
+          -0.06,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 32,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "render3d": "shapes",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.12,
+          "h": 0.036,
+          "cyl": "x",
+          "fill": "#C8A14B",
+          "stroke": "#7C5E1A",
+          "metalness": 0.65,
+          "roughness": 0.32
+        },
+        {
+          "kind": "rect",
+          "x": 0.048,
+          "y": 0,
+          "w": 0.018,
+          "h": 0.044,
+          "d": 0.044,
+          "fill": "#B88A2E",
+          "stroke": "#6D5116",
+          "metalness": 0.68,
+          "roughness": 0.3
+        },
+        {
+          "kind": "rect",
+          "x": -0.048,
+          "y": 0,
+          "w": 0.018,
+          "h": 0.044,
+          "d": 0.044,
+          "fill": "#B88A2E",
+          "stroke": "#6D5116",
+          "metalness": 0.68,
+          "roughness": 0.3
+        },
+        {
+          "kind": "line",
+          "x": 0.008,
+          "y": 0.006,
+          "x2": -0.028,
+          "y2": 0.056,
+          "r": 0.013,
+          "stroke": "#C8A14B",
+          "metalness": 0.65,
+          "roughness": 0.32
+        },
+        {
+          "kind": "line",
+          "x": -0.026,
+          "y": 0.054,
+          "x2": -0.048,
+          "y2": 0.084,
+          "r": 0.006,
+          "stroke": "#B0BEC5",
+          "metalness": 0.75,
+          "roughness": 0.25
+        },
+        {
+          "kind": "circle",
+          "x": -0.052,
+          "y": 0.09,
+          "r": 0.03,
+          "d": 0.01,
+          "fill": "#2E7D32",
+          "stroke": "#1B5E20",
+          "roughness": 0.4
+        },
+        {
+          "kind": "circle",
+          "x": -0.052,
+          "y": 0.09,
+          "z": 0.006,
+          "r": 0.009,
+          "d": 0.008,
+          "fill": "#C8A14B",
+          "stroke": "#7C5E1A",
+          "metalness": 0.7
+        }
+      ]
+    }
+  },
+  "properties": {
+    "length": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "datasheet:Freistromventil 1\" DIN-DVGW"
+    },
+    "height": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "datasheet:Freistromventil 1\" DIN-DVGW"
+    },
+    "nominal_diameter": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "datasheet:Freistromventil 1\" DIN-DVGW",
+      "raw": "DN 25"
+    },
+    "operating_pressure": {
+      "value": "max. 10 bar (PN 10)",
+      "unit": null,
+      "source": "datasheet:Freistromventil 1\" DIN-DVGW",
+      "raw": "10 bar"
+    }
+  },
+  "photos": [
+    "freistromventil-1.png"
+  ]
 }

@@ -5,7 +5,7 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Spelsberg Kleinverteiler AK 56 (Art.-Nr. 73545601), Aufputz, 4-reihig, 56 Teilungseinheiten (4 × 14 TE), IP65, IK07, 400 V AC, Schutzklasse II, mit schraubenlosen PE/N-Klemmen und transparenter Tür (300 × 750 × 142 mm)",
   "product": {
     "manufacturer": "company:spelsberg",
     "model": "AK 56",
@@ -19,6 +19,97 @@
         "source": "Rechnung 10007385, Pos. 004, je Stk",
         "document": "document:2023-04-03-speidel-10007385-uv-zaehlerplatz"
       }
-    ]
-  }
+    ],
+    "article_no": "73545601",
+    "ean": "4013902062577",
+    "url": "https://www.spelsberg.de/kleinverteiler/ak-56/73545601/",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Spelsberg AK (Air / Standard)"
+        },
+        {
+          "label": "Reihen / Teilungseinheiten",
+          "value": "4-reihig, 56 TE (4 × 14 TE)"
+        },
+        {
+          "label": "Schutzart / Schlagfestigkeit",
+          "value": "IP65 / IK07, Schutzklasse II"
+        },
+        {
+          "label": "Bemessungsisolationsspannung",
+          "value": "400 V AC"
+        },
+        {
+          "label": "PE/N-Klemmen",
+          "value": "je 6 × 2,5–16 mm² Schraub + 21 × 1,5–4 mm² Steck"
+        },
+        {
+          "label": "Material",
+          "value": "Polycarbonat / Polystyrol halogenfrei, grau RAL 7035, Tür transparent"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite × Höhe × Tiefe",
+          "value": "300 × 750 × 142 mm (Einbautiefe 117 mm)"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Spelsberg AK 56 (73545601) / spelsberg.de (Dez 2026)",
+  "properties": {
+    "width": {
+      "value": 0.3,
+      "unit": "m",
+      "source": "datasheet:Spelsberg 73545601",
+      "raw": "Breite: 300 mm"
+    },
+    "height": {
+      "value": 0.75,
+      "unit": "m",
+      "source": "datasheet:Spelsberg 73545601",
+      "raw": "Höhe: 750 mm"
+    },
+    "depth": {
+      "value": 0.142,
+      "unit": "m",
+      "source": "datasheet:Spelsberg 73545601",
+      "raw": "Tiefe: 142 mm"
+    },
+    "nominal_voltage": {
+      "value": 400,
+      "unit": "V",
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "protection_rating": {
+      "value": "IP65",
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "mounting": {
+      "value": "Aufputz",
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "manufacturer_article_no": {
+      "value": "73545601",
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    }
+  },
+  "photos": [
+    "spelsberg-ak-56_1.jpg",
+    "spelsberg-ak-56_2.webp"
+  ]
 }

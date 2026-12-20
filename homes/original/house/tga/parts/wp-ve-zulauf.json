@@ -1,0 +1,39 @@
+{
+  "id": "wp-ve-zulauf",
+  "component": "tga-component:cu-rohr-18x1-0",
+  "storey": "basement",
+  "position": [
+    6.759,
+    3.88,
+    -1.36
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.1
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "cold_water",
+  "connections": {
+    "b": "wp-easyfil-ve.in"
+  },
+  "open_ok": [
+    "a"
+  ],
+  "note": "Kaltwasser-Abzweig nach SYR Drufi (u=1,80) zur Nachfüllstation BESTE easyfil VE"
+}

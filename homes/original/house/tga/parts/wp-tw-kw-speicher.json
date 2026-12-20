@@ -1,0 +1,54 @@
+{
+  "id": "wp-tw-kw-speicher",
+  "component": "tga-component:cu-rohr-22x1-5",
+  "storey": "basement",
+  "position": [
+    6.739,
+    3.8,
+    -1.4
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.17
+    ],
+    [
+      0.0,
+      -1.339,
+      -0.17
+    ],
+    [
+      -0.939,
+      -1.339,
+      -0.17
+    ],
+    [
+      -0.939,
+      -1.339,
+      -0.6885
+    ]
+  ],
+  "system": "water-supply-kg",
+  "planned": true,
+  "medium": "cold_water",
+  "connections": {
+    "b": "wp-speicher-was200.kw"
+  },
+  "open_ok": [
+    "a"
+  ],
+  "note": "Kaltwasser-Zulauf nach SYR Drufi über Aqua-Gruppe & TW-MAG zum Speicher (3)"
+}

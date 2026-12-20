@@ -1,0 +1,20 @@
+{
+  "id": "wp-hrd-150",
+  "component": "tga-component:ringraumdichtung-hrd-150",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 3.05,
+  "z": 0.3,
+  "depth": -0.15,
+  "rot": {},
+  "system": "heating-wp",
+  "planned": true,
+  "connections": {
+    "in": "wp-km-aussen.b",
+    "out": "wp-km-innen.a"
+  },
+  "note": "Wanddurchführung HRD 150 im SO-Eck für Kältemittel 1/4\" & 5/8\", LIYCY und 230 V Außengerät"
+}

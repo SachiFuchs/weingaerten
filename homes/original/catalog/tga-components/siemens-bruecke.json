@@ -5,8 +5,258 @@
   "din276": "440",
   "system_type": "Stromkreis",
   "params": {
-    "part_type": "other"
+    "part_type": "other",
+    "size": "3-phasig 10 mm² 12 TE (212 × 28,2 × 9,5 mm)"
   },
-  "note": "aus Beleg (catalog/documents), Maße/Parameter offen",
-  "catalog_material": "material:siemens-bruecke"
+  "note": "Herstellerdaten laut Siemens SENTRON 5ST3615 (Referenztyp zu Beleg 10101973, Pos. 007)",
+  "catalog_material": "material:siemens-bruecke",
+  "description": "Siemens SENTRON Stiftsammelschiene 5ST3615, 3-phasig (12 TE), 10 mm², 63 A, isoliert (212 × 28,2 × 9,5 mm)",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Verteiler / Schutzgeräte",
+    "shape": "insert",
+    "size": [
+      0.212,
+      0.0282,
+      0.0095
+    ],
+    "ports": [
+      {
+        "id": "l",
+        "pos": [
+          -0.106,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "angle": "any",
+        "label": "Schiene links"
+      },
+      {
+        "id": "r",
+        "pos": [
+          0.106,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 3,
+        "gender": "any",
+        "angle": "any",
+        "label": "Schiene rechts"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.212,
+        0.0282,
+        0.0095
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.0066,
+          "w": 0.212,
+          "h": 0.015,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "rect",
+          "x": -0.098,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0802,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0624,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0445,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0267,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0089,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0089,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0267,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0445,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0624,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0802,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.098,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.0132,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": -0.0066,
+          "text": "5ST3615 3PH 10mm²",
+          "size": 0.009,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "width": {
+      "value": 0.212,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Länge: 212 mm (12 TE)"
+    },
+    "height": {
+      "value": 0.0282,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Höhe: 28,2 mm"
+    },
+    "depth": {
+      "value": 0.0095,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Tiefe: 9,5 mm"
+    },
+    "weight": {
+      "value": 0.078,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Gewicht: ca. 78 g"
+    },
+    "conductor_cross_section": {
+      "value": 10,
+      "unit": "mm²",
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Querschnitt: 10 mm²"
+    },
+    "series": {
+      "value": "SENTRON 5ST3",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Serie: SENTRON 5ST3"
+    },
+    "manufacturer_article_no": {
+      "value": "5ST3615",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3615",
+      "raw": "Herstellerartikelnummer: 5ST3615"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-bruecke_1.jpg",
+    "siemens-bruecke_2.webp",
+    "siemens-bruecke_skizze.webp"
+  ]
 }

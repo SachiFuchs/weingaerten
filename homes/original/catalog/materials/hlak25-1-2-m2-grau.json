@@ -8,7 +8,7 @@
     "hatch": "none"
   },
   "product": {
-    "model": "HLAK25 1/2 M2 grau",
+    "model": "HLAK 25-1/2 M2 grau",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -16,6 +16,135 @@
         "price": 4.65,
         "price_basis": "net"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:pollmann",
+    "article_no": "2080136",
+    "ean": "4025221400671",
+    "url": "https://www.voltus.de/pollmann-2080136-hauptleitungs-abzweigklemmen-m2-1-polig-2-eingaenge-2-ausgaenge-grau-25-16-mm.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Pollmann HLAK 25 M2 (minimodular)"
+        },
+        {
+          "label": "Polzahl",
+          "value": "1-polig (anreihbar, grau)"
+        },
+        {
+          "label": "Zugang (Hauptleitung)",
+          "value": "2 × 1,5–25 mm² starr/mehrdrähtig (1,5–16 mm² feindrähtig m. AEH), 2,5 Nm"
+        },
+        {
+          "label": "Abgang (Abzweigleitung)",
+          "value": "2 × 1,5–16 mm² starr/mehrdrähtig (1,5–10 mm² feindrähtig m. AEH), 2,0 Nm"
+        },
+        {
+          "label": "Nennstrom",
+          "value": "130 A (Cu) / 100 A (Al)"
+        },
+        {
+          "label": "Bemessungs-Isolationsspannung",
+          "value": "1000 V AC/DC"
+        },
+        {
+          "label": "Norm",
+          "value": "VDE 0603-2, EN 60998-1"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP20 (fingersicher)"
+        },
+        {
+          "label": "Material",
+          "value": "Klemmkörper Messing verzinnt, Gehäuse Polyamid halogenfrei"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "20 mm"
+        },
+        {
+          "label": "Höhe",
+          "value": "41,5 mm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "43,9 mm"
+        }
+      ]
+    }
+  },
+  "description": "Pollmann Hauptleitungsabzweigklemme HLAK 25-1/2 M2 grau (Art.-Nr. 2080136), 1-polig, 2 Eingänge bis 25 mm² / 2 Abgänge bis 16 mm², 130 A Cu, 1000 V, IP20 fingersicher, Hutschienenmontage (20 × 41,5 × 43,9 mm)",
+  "values_source": "Herstellerdatenblatt Pollmann Elektrotechnik 2080136 / voltus.de / voelkner.de (Dez 2026)",
+  "properties": {
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Breite: 20 mm"
+    },
+    "height": {
+      "value": 0.0415,
+      "unit": "m",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Höhe: 41,5 mm"
+    },
+    "depth": {
+      "value": 0.0439,
+      "unit": "m",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Tiefe: 43,9 mm"
+    },
+    "nominal_voltage": {
+      "value": 1000,
+      "unit": "V",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Bemessungs-Isolationsspannung: 1000 V"
+    },
+    "conductor_cross_section": {
+      "value": 25,
+      "unit": "mm²",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Max. Querschnitt: 25 mm²"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Schutzart: IP20"
+    },
+    "standard": {
+      "value": "VDE 0603-2 / EN 60998-1",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Norm: VDE 0603-2"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Montageart: DIN-Tragschiene 35 mm"
+    },
+    "manufacturer_article_no": {
+      "value": "2080136",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Herstellerartikelnummer: 2080136"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "hlak25-1-2-m2-grau_1.jpg",
+    "hlak25-1-2-m2-grau_2.webp",
+    "hlak25-1-2-m2-grau_3.png"
+  ]
 }

@@ -4,5 +4,8 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)",
+  "address": "Fraz. San Venanzo 11\n06049 Spoleto (PG), Italien",
+  "email": "agrieuro@agrieuro.de",
+  "web": "https://www.agrieuro.de"
 }

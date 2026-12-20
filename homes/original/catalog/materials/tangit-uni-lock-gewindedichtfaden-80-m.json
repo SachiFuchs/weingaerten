@@ -1,0 +1,75 @@
+{
+  "id": "tangit-uni-lock-gewindedichtfaden-80-m",
+  "name": "Tangit Gewindedichtfaden Uni-Lock Weiß 80 m",
+  "category": "Trinkwasser",
+  "planned": true,
+  "appearance": {
+    "color": "#4CAF7A"
+  },
+  "description": "Gewindedichtfaden zum Abdichten von Metall- und Kunststoffgewinden (Trinkwasser, Heizung, Gas, Druckluft)",
+  "properties": {
+    "weight": {
+      "value": 0.072,
+      "unit": "kg",
+      "source": "shop:https://www.obi.de/p/2191177137724",
+      "raw": "Gewicht: 72 g"
+    },
+    "height": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2191177137724",
+      "raw": "Höhe: 10,0 cm"
+    },
+    "width": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2191177137724",
+      "raw": "Breite: 4,5 cm"
+    },
+    "depth": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "shop:https://www.obi.de/p/2191177137724",
+      "raw": "Tiefe: 5,0 cm"
+    }
+  },
+  "photos": [
+    "4015000095136_1.jpg"
+  ],
+  "product": {
+    "model": "Tangit Gewindedichtfaden Uni-Lock Weiß 80 m",
+    "article_no": "2191177137724",
+    "ean": "4015000095136",
+    "url": "https://www.obi.de/p/2191177137724/tangit-gewindedichtfaden-uni-lock-weiss-80-m",
+    "details": {
+      "dimensions_weight": [
+        {
+          "label": "Gewicht",
+          "value": "72 g"
+        },
+        {
+          "label": "Höhe",
+          "value": "10,0 cm"
+        },
+        {
+          "label": "Breite",
+          "value": "4,5 cm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "5,0 cm"
+        }
+      ]
+    },
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "price": 10.29,
+        "currency": "EUR",
+        "price_basis": "gross",
+        "date": "2026-12-20",
+        "source": "OBI Online-Shop (Plan)"
+      }
+    ]
+  }
+}

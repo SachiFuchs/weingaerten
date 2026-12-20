@@ -2,7 +2,14 @@
   "id": "eco-water-solution",
   "name": "ECO Water Solution GmbH",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman",
+    "planner"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Hausklärwerk, Wasserrechtsverfahren und Wartung",
+  "contact": "Adrian Landig",
+  "address": "Neue Weilheimer Straße 14\n73230 Kirchheim unter Teck",
+  "phone": "0176 57968595\nZentrale: 07021 / 73 28 160",
+  "email": "adrian.landig@ecowatersolution.de",
+  "web": "https://www.ecowatersolution.de"
 }

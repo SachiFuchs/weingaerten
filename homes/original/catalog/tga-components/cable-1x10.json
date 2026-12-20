@@ -7,9 +7,10 @@
   "params": {
     "cable_type": "Einzelader",
     "cores": 1,
-    "cross_section_mm2": 10
+    "cross_section_mm2": 10,
+    "outer_diameter": 0.0064
   },
-  "note": "Leitungstyp im Beleg nicht genannt (vermutlich H07V-K)",
+  "note": "Normdaten H07V-K 1×10 mm² nach DIN EN 50525-2-31 (Leitungstyp im Beleg 10101973 Pos. 009 als 1x10mm2 genannt)",
   "connection": {
     "line": "power",
     "conductors": [
@@ -37,5 +38,171 @@
     ],
     "estimated": true
   },
-  "catalog_material": "material:cable-1x10"
+  "catalog_material": "material:cable-1x10",
+  "description": "Flexible PVC-Einzelader H07V-K 1 × 10 mm² nach DIN EN 50525-2-31 (Ø ca. 6,4 mm, 450/750 V)",
+  "install": {
+    "trade": "electrical",
+    "group": "Leitungen",
+    "shape": "cable",
+    "outer_diameter": 0.0064,
+    "size": [
+      0.12,
+      0.016,
+      0.0064
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.06,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 1,
+        "gender": "any",
+        "angle": "any",
+        "label": "Ende A"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.06,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 1,
+        "gender": "any",
+        "angle": "any",
+        "label": "Ende B"
+      }
+    ],
+    "layout": {
+      "symbol": "cable",
+      "size": [
+        0.12,
+        0.016,
+        0.0064
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.12,
+          "h": 0.0064,
+          "stroke": "#15803D",
+          "fill": "#A3E635"
+        },
+        {
+          "kind": "line",
+          "x": -0.06,
+          "y": 0.0,
+          "x2": 0.06,
+          "y2": 0.0,
+          "stroke": "#B45309"
+        },
+        {
+          "kind": "circle",
+          "x": -0.06,
+          "y": 0.0,
+          "r": 0.0032,
+          "stroke": "#15803D",
+          "fill": "#D97706"
+        },
+        {
+          "kind": "circle",
+          "x": 0.06,
+          "y": 0.0,
+          "r": 0.0032,
+          "stroke": "#15803D",
+          "fill": "#D97706"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.01,
+          "text": "H07V-K 1×10",
+          "size": 0.007,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "outer_diameter": {
+      "value": 0.0064,
+      "unit": "m",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Außendurchmesser: ca. 6,4 mm"
+    },
+    "weight": {
+      "value": 0.108,
+      "unit": "kg",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Gewicht: ca. 108 g/m"
+    },
+    "nominal_voltage": {
+      "value": 750,
+      "unit": "V",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Nennspannung: 450/750 V"
+    },
+    "conductor_cross_section": {
+      "value": 10,
+      "unit": "mm²",
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Querschnitt: 10 mm²"
+    },
+    "cable_type": {
+      "value": "H07V-K",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Kabeltyp: H07V-K"
+    },
+    "cores": {
+      "value": "1",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Aderzahl: 1"
+    },
+    "standard": {
+      "value": "DIN EN 50525-2-31",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Norm: DIN EN 50525-2-31"
+    },
+    "operating_temperature": {
+      "value": "-30 °C bis +80 °C (fest verlegt)",
+      "unit": null,
+      "source": "datasheet:DIN EN 50525-2-31 H07V-K 1x10",
+      "raw": "Temperaturbereich: -30 bis +80 °C"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "cable-1x10_1.jpg",
+    "cable-1x10_2.webp",
+    "cable-1x10_3.webp"
+  ]
 }

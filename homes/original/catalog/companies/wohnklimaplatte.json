@@ -4,5 +4,9 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)",
+  "address": "Konrad-Adenauer-Allee 43\n86150 Augsburg",
+  "phone": "+49 (0)821 / 899 822 80",
+  "email": "info@wohnklimaplatte.de",
+  "web": "https://www.wohnklimaplatte.de"
 }

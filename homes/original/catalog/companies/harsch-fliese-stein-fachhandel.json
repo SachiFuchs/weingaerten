@@ -4,5 +4,10 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Fliesen- und Naturstein-Fachhandel",
+  "contact": "Annemarie Harsch-Traub",
+  "address": "Kanalstraße 50\n73061 Ebersbach/Fils",
+  "phone": "+49 7163 / 91223-0",
+  "email": "info@harsch-fliese-stein.de",
+  "web": "https://www.harsch-fliese-stein.de"
 }

@@ -5,5 +5,7 @@
     "manufacturer",
     "supplier"
   ],
-  "description": "Hersteller von Dachfenstern und Eindeckrahmen"
+  "description": "Hersteller von Dachfenstern und Eindeckrahmen",
+  "email": "webservice@velux.de",
+  "web": "https://www.veluxshop.de"
 }

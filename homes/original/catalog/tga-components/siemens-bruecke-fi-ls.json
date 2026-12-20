@@ -5,8 +5,258 @@
   "din276": "440",
   "system_type": "Stromkreis",
   "params": {
-    "part_type": "other"
+    "part_type": "other",
+    "size": "1PH+N 10 mm² 12 TE (210 × 28 × 12 mm)"
   },
-  "note": "aus Beleg (catalog/documents), Maße/Parameter offen",
-  "catalog_material": "material:siemens-bruecke-fi-ls"
+  "note": "Herstellerdaten laut Siemens SENTRON 5ST3623 (Referenztyp zu Beleg 10101973, Pos. 008)",
+  "catalog_material": "material:siemens-bruecke-fi-ls",
+  "description": "Siemens SENTRON Stiftsammelschiene 5ST3623 für FI/LS (1PH+N, 12 TE), 10 mm², 63 A, isoliert (210 × 28 × 12 mm)",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Verteiler / Schutzgeräte",
+    "shape": "insert",
+    "size": [
+      0.21,
+      0.028,
+      0.012
+    ],
+    "ports": [
+      {
+        "id": "l",
+        "pos": [
+          -0.105,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 4,
+        "gender": "any",
+        "angle": "any",
+        "label": "Schiene links"
+      },
+      {
+        "id": "r",
+        "pos": [
+          0.105,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "power",
+        "dn": 4,
+        "gender": "any",
+        "angle": "any",
+        "label": "Schiene rechts"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.21,
+        0.028,
+        0.012
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.0065,
+          "w": 0.21,
+          "h": 0.015,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "rect",
+          "x": -0.097,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0794,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#2563EB"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0617,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0441,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#2563EB"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0265,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": -0.0088,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#2563EB"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0088,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0265,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#2563EB"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0441,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0617,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#2563EB"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0794,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#B45309"
+        },
+        {
+          "kind": "rect",
+          "x": 0.097,
+          "y": 0.0075,
+          "w": 0.004,
+          "h": 0.013,
+          "stroke": "#111827",
+          "fill": "#2563EB"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": -0.0065,
+          "text": "5ST3623 FI/LS 1P+N",
+          "size": 0.009,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "width": {
+      "value": 0.21,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Länge: 210 mm (12 TE)"
+    },
+    "height": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Höhe: ca. 28 mm"
+    },
+    "depth": {
+      "value": 0.012,
+      "unit": "m",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Tiefe: ca. 12 mm"
+    },
+    "weight": {
+      "value": 0.085,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Gewicht: ca. 85 g"
+    },
+    "conductor_cross_section": {
+      "value": 10,
+      "unit": "mm²",
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Querschnitt: 10 mm²"
+    },
+    "series": {
+      "value": "SENTRON 5ST3",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Serie: SENTRON 5ST3"
+    },
+    "manufacturer_article_no": {
+      "value": "5ST3623",
+      "unit": null,
+      "source": "datasheet:Siemens 5ST3623",
+      "raw": "Herstellerartikelnummer: 5ST3623"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-bruecke-fi-ls_1.jpg",
+    "siemens-bruecke-fi-ls_2.webp",
+    "siemens-bruecke-fi-ls_skizze.webp"
+  ]
 }

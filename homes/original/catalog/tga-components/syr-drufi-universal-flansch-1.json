@@ -7,5 +7,116 @@
   "params": {
     "part_type": "fitting"
   },
-  "catalog_material": "material:syr-drufi-universal-flansch-1"
+  "catalog_material": "material:syr-drufi-universal-flansch-1",
+  "install": {
+    "trade": "water_supply",
+    "group": "Armaturen",
+    "shape": "box",
+    "size": [
+      0.1,
+      0.075,
+      0.07
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0.05,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 32,
+        "gender": "socket"
+      },
+      {
+        "id": "b",
+        "pos": [
+          -0.05,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "spigot"
+      },
+      {
+        "id": "filter",
+        "pos": [
+          0,
+          0,
+          0.03
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "other",
+        "dn": 25,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "render3d": "shapes",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.1,
+          "h": 0.038,
+          "cyl": "x",
+          "fill": "#C8A14B",
+          "stroke": "#7C5E1A",
+          "metalness": 0.65,
+          "roughness": 0.32
+        },
+        {
+          "kind": "rect",
+          "x": 0.04,
+          "y": 0,
+          "w": 0.016,
+          "h": 0.046,
+          "d": 0.046,
+          "fill": "#B88A2E",
+          "stroke": "#6D5116",
+          "metalness": 0.68
+        },
+        {
+          "kind": "rect",
+          "x": -0.04,
+          "y": 0,
+          "w": 0.016,
+          "h": 0.046,
+          "d": 0.046,
+          "fill": "#B88A2E",
+          "stroke": "#6D5116",
+          "metalness": 0.68
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": 0.02,
+          "w": 0.072,
+          "h": 0.072,
+          "d": 0.018,
+          "fill": "#B88A2E",
+          "stroke": "#6D5116",
+          "metalness": 0.65
+        }
+      ]
+    }
+  }
 }

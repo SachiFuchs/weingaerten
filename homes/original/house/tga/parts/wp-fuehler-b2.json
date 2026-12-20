@@ -1,0 +1,19 @@
+{
+  "id": "wp-fuehler-b2",
+  "component": "tga-component:weishaupt-temperaturfuehler-ntc5k",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.16,
+  "z": 1.24,
+  "depth": 0.22,
+  "rot": {},
+  "system": "electrical-wp",
+  "planned": true,
+  "open_ok": [
+    "bus"
+  ],
+  "note": "Weichenfühler B2 (NTC 5k) in Tauchhülse Balken (4)"
+}

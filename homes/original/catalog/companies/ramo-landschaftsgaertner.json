@@ -2,7 +2,13 @@
   "id": "ramo-landschaftsgaertner",
   "name": "Landschaftsgärtner Ramo (Ramadan Jusufi)",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Garten- und Landschaftsbau, Bauarbeiten außen und Gräben",
+  "contact": "Ramadan (Ramo) Jusufi",
+  "address": "Ziegelhaldenstraße 27\n73054 Eislingen/Fils",
+  "phone": "Mobil: 0176 86000145\nTel.: 07161 / 821276",
+  "email": "jusufi@ramo-gartenbau.de",
+  "web": "https://www.ramo-gartenbau.de/"
 }

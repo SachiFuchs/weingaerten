@@ -1,0 +1,21 @@
+{
+  "id": "tw-kg-konsole-2",
+  "component": "tga-component:conel-clic-schienenkonsole-27-18-250",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 1.58,
+  "z": 0.85,
+  "depth": 0.0,
+  "rot": {
+    "plane": 0.0,
+    "turn": 0.0
+  },
+  "open_ok": [
+    "mount"
+  ],
+  "system": "water-supply-kg",
+  "connections": {}
+}

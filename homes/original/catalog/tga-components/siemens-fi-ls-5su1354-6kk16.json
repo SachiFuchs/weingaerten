@@ -6,8 +6,243 @@
   "system_type": "Stromkreis",
   "params": {
     "part_type": "fuse",
-    "size": "B16 30 mA"
+    "size": "B16 30 mA (2 TE, 36 × 90 × 77 mm)"
   },
-  "note": "aus Beleg (catalog/documents), Maße/Parameter offen",
-  "catalog_material": "material:siemens-fi-ls-5su1354-6kk16"
+  "note": "Herstellerdaten laut Siemens SENTRON 5SU1354-6KK16 (Beleg 10100184, Pos. 002)",
+  "catalog_material": "material:siemens-fi-ls-5su1354-6kk16",
+  "description": "Siemens SENTRON FI/LS-Schalter 5SU1354-6KK16, 1P+N, B16, Typ A 30 mA, 10 kA, 2 TE (36 × 90 × 77 mm)",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Verteiler / Schutzgeräte",
+    "shape": "box",
+    "size": [
+      0.036,
+      0.09,
+      0.077
+    ],
+    "ports": [
+      {
+        "id": "in",
+        "pos": [
+          0.0,
+          0.045,
+          0.0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "power",
+        "dn": 2,
+        "gender": "any",
+        "angle": "any",
+        "label": "Zugang (1/N)"
+      },
+      {
+        "id": "out",
+        "pos": [
+          0.0,
+          -0.045,
+          0.0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 2,
+        "gender": "any",
+        "angle": "any",
+        "label": "Abgang (2/N)"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [
+        0.036,
+        0.09,
+        0.077
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.036,
+          "h": 0.09,
+          "stroke": "#111827",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "line",
+          "x": -0.018,
+          "y": 0.025,
+          "x2": 0.018,
+          "y2": 0.025,
+          "stroke": "#9CA3AF"
+        },
+        {
+          "kind": "line",
+          "x": -0.018,
+          "y": -0.025,
+          "x2": 0.018,
+          "y2": -0.025,
+          "stroke": "#9CA3AF"
+        },
+        {
+          "kind": "line",
+          "x": 0.0,
+          "y": -0.045,
+          "x2": 0.0,
+          "y2": 0.045,
+          "stroke": "#D1D5DB"
+        },
+        {
+          "kind": "circle",
+          "x": -0.009,
+          "y": 0.036,
+          "r": 0.0045,
+          "stroke": "#374151",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "circle",
+          "x": -0.009,
+          "y": -0.036,
+          "r": 0.0045,
+          "stroke": "#374151",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "circle",
+          "x": 0.009,
+          "y": 0.036,
+          "r": 0.0045,
+          "stroke": "#374151",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "circle",
+          "x": 0.009,
+          "y": -0.036,
+          "r": 0.0045,
+          "stroke": "#374151",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "rect",
+          "x": 0.009,
+          "y": 0.012,
+          "w": 0.01,
+          "h": 0.009,
+          "stroke": "#1D4ED8",
+          "fill": "#3B82F6"
+        },
+        {
+          "kind": "text",
+          "x": 0.009,
+          "y": 0.012,
+          "text": "T",
+          "size": 0.007,
+          "stroke": "#FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "x": -0.009,
+          "y": -0.01,
+          "w": 0.012,
+          "h": 0.012,
+          "stroke": "#111827",
+          "fill": "#1F2937"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.004,
+          "text": "5SU1354",
+          "size": 0.008,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "width": {
+      "value": 0.036,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "36 mm (2 TE)"
+    },
+    "height": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "90 mm"
+    },
+    "depth": {
+      "value": 0.077,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "77 mm"
+    },
+    "weight": {
+      "value": 0.272,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "272 g"
+    },
+    "nominal_voltage": {
+      "value": 230,
+      "unit": "V",
+      "source": "datasheet:Siemens 5SU1354-6KK16"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16"
+    },
+    "standard": {
+      "value": "EN 61009-1",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16"
+    },
+    "series": {
+      "value": "SENTRON 5SU1",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16"
+    },
+    "manufacturer_article_no": {
+      "value": "5SU1354-6KK16",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-fi-ls-5su1354-6kk16_1.jpg",
+    "siemens-fi-ls-5su1354-6kk16_2.webp",
+    "siemens-fi-ls-5su1354-6kk16_skizze.webp"
+  ]
 }

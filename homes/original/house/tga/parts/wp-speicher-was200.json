@@ -1,0 +1,35 @@
+{
+  "id": "wp-speicher-was200",
+  "component": "tga-component:weishaupt-was-200-le",
+  "storey": "basement",
+  "position": [
+    5.8,
+    2.785,
+    -1.5885
+  ],
+  "axes": {
+    "x": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "system": "water-supply-kg",
+  "planned": true,
+  "connections": {
+    "wtvl": "wp-ww-lade-vl.b",
+    "wtrl": "wp-ww-lade-rl.b",
+    "kw": "wp-tw-kw-speicher.b",
+    "ww": "wp-tw-ww-schacht.a",
+    "flange": "wp-speicher-e9.flange"
+  },
+  "open_ok": [
+    "zirk"
+  ],
+  "note": "(3) Trinkwasserspeicher WAS 200 LE an Nordwand (Eck-Lösung A, 68 cm Luft bis Decke, ohne Zirkulation)"
+}

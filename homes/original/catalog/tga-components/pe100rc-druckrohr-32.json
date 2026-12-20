@@ -1,0 +1,57 @@
+{
+  "id": "pe100rc-druckrohr-32",
+  "name": "Druckrohr PE100RC 32 x 3,0 SDR11",
+  "class": "tga-class:install-part",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "params": {
+    "part_type": "pipe",
+    "outer_diameter_m": 0.032
+  },
+  "catalog_material": "material:pe100rc-druckrohr-32",
+  "install": {
+    "trade": "water_supply",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.032,
+    "stretch": {
+      "max_length": 100,
+      "default_length": 1
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "other",
+        "dn": 32,
+        "gender": "spigot"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "other",
+        "dn": 32,
+        "gender": "spigot",
+        "at_length": true
+      }
+    ]
+  }
+}

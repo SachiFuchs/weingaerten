@@ -5,7 +5,7 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "NH-Sicherungseinsatz Baugröße NH000/NH00 50 A gG (Referenztyp Siemens SENTRON 3NA3820), 500 V AC / 250 V DC, Schaltvermögen 120 kA AC, Stirnkennmelder, IEC 60269-2 (21 × 77,8 × 52,5 mm)",
   "product": {
     "offers": [
       {
@@ -17,6 +17,104 @@
         "source": "Rechnung 10007385, Pos. 007, je Stk",
         "document": "document:2023-04-03-speidel-10007385-uv-zaehlerplatz"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:siemens",
+    "model": "SENTRON 3NA3820 (NH000/NH00 50 A gG)",
+    "article_no": "3NA3820",
+    "ean": "4001869057101",
+    "url": "https://www.voelkner.de/search/search.html?keywords=Siemens+3NA3820",
+    "details": {
+      "product_data": [
+        {
+          "label": "Baugröße",
+          "value": "NH000 (kompatibel NH00)"
+        },
+        {
+          "label": "Bemessungsstrom / Betriebsklasse",
+          "value": "50 A, gG (Leitungs- und Anlagenschutz)"
+        },
+        {
+          "label": "Bemessungsspannung",
+          "value": "500 V AC / 250 V DC"
+        },
+        {
+          "label": "Schaltvermögen",
+          "value": "120 kA AC / 25 kA DC"
+        },
+        {
+          "label": "Kennmelder",
+          "value": "Stirnkennmelder (Kombimelder)"
+        },
+        {
+          "label": "Norm",
+          "value": "IEC 60269-2"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite × Gesamtlänge × Tiefe",
+          "value": "21 × 77,8 × 52,5 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "130 g"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Siemens SENTRON 3NA3820 / voelkner.de (Dez 2026); Referenztyp zu Belegangabe 'Sicherung NH00 50A'",
+  "properties": {
+    "width": {
+      "value": 0.021,
+      "unit": "m",
+      "source": "datasheet:Siemens 3NA3820",
+      "raw": "Breite: 21 mm"
+    },
+    "height": {
+      "value": 0.0778,
+      "unit": "m",
+      "source": "datasheet:Siemens 3NA3820",
+      "raw": "Gesamtlänge: 77,8 mm"
+    },
+    "depth": {
+      "value": 0.0525,
+      "unit": "m",
+      "source": "datasheet:Siemens 3NA3820",
+      "raw": "Tiefe: 52,5 mm"
+    },
+    "weight": {
+      "value": 0.13,
+      "unit": "kg",
+      "source": "datasheet:Siemens 3NA3820",
+      "raw": "130 g"
+    },
+    "nominal_voltage": {
+      "value": 500,
+      "unit": "V",
+      "source": "datasheet:Siemens 3NA3820"
+    },
+    "standard": {
+      "value": "IEC 60269-2",
+      "unit": null,
+      "source": "datasheet:Siemens 3NA3820"
+    },
+    "manufacturer_article_no": {
+      "value": "3NA3820",
+      "unit": null,
+      "source": "datasheet:Siemens 3NA3820"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "sicherung-nh00-50a_1.jpg",
+    "sicherung-nh00-50a_2.webp",
+    "sicherung-nh00-50a_skizze.webp"
+  ]
 }

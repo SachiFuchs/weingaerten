@@ -1,0 +1,56 @@
+{
+  "id": "wp-bus-liycy",
+  "component": "tga-component:cable-liycy-2x0-75",
+  "storey": "basement",
+  "position": [
+    6.71,
+    3.38,
+    -1.25
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.66
+    ],
+    [
+      0.259,
+      1.75,
+      -0.66
+    ],
+    [
+      0.67,
+      1.75,
+      -0.66
+    ],
+    [
+      0.67,
+      2.22,
+      1.7
+    ],
+    [
+      1.088,
+      2.22,
+      2.08
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "open_ok": [
+    "a",
+    "b"
+  ],
+  "note": "Geschirmte Steuerleitung LIYCY 2x0,75 mm² (+ 230 V NYM 3x2,5 Außengerät) durch HRD 150"
+}

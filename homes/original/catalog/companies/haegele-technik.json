@@ -2,7 +2,13 @@
   "id": "haegele-technik",
   "name": "Hägele Technik GmbH",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Landtechnik, Gartengeräte-Reparatur und Service",
+  "contact": "Ursula Hofmann",
+  "address": "Fabrikstraße 1\n73066 Uhingen",
+  "phone": "07161 / 6 58 85-0",
+  "email": "info@landtechnik-haegele.de",
+  "web": "https://www.landtechnik-haegele.de"
 }

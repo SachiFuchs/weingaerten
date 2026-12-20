@@ -1,0 +1,47 @@
+{
+  "id": "wp-ww-lade-vl",
+  "component": "tga-component:cu-rohr-28x1-5",
+  "storey": "basement",
+  "position": [
+    6.71,
+    2.83,
+    -1.195
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      -0.369,
+      0.0
+    ],
+    [
+      0.0,
+      -0.369,
+      -0.2935
+    ],
+    [
+      -0.91,
+      -0.369,
+      -0.2935
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "heating_supply",
+  "connections": {
+    "a": "wp-innengeraet.wwvl",
+    "b": "wp-speicher-was200.wtvl"
+  },
+  "note": "Speicherladekreis Vorlauf Cu 28x1,5 von (2) über NO-Eck zu Speicher (3) wtvl"
+}

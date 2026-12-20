@@ -1,0 +1,62 @@
+{
+  "id": "wp-hk1-dg-vl",
+  "component": "tga-component:cu-rohr-22x1-5",
+  "storey": "basement",
+  "position": [
+    6.71,
+    4.56,
+    -0.462
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.042
+    ],
+    [
+      0.0,
+      0.28,
+      0.042
+    ],
+    [
+      0.0,
+      0.28,
+      -0.378
+    ],
+    [
+      0.0,
+      0.67,
+      -0.378
+    ],
+    [
+      0.0725,
+      0.67,
+      -0.378
+    ],
+    [
+      0.0725,
+      0.67,
+      -0.328
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "heating_supply",
+  "connections": {
+    "a": "wp-pumpengruppe-dg.vltop",
+    "b": "wp-uebergang-hk1-vl.b"
+  },
+  "note": "HK1 (ungemischt) Vorlauf Cu 22x1,5 von Pumpengruppe (6) in SO-Schacht (Übergang auf wh-dg-wp-vl)"
+}

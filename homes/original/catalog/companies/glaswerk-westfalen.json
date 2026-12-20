@@ -6,5 +6,7 @@
     "supplier"
   ],
   "description": "Hersteller und Lieferant von Duschkabinen und Glasprodukten (info@glaswerk-westfalen.de)",
-  "address": "Emster Str. 67, 58093 Hagen, Deutschland"
+  "address": "Emster Str. 67, 58093 Hagen, Deutschland",
+  "phone": "+49 2331 6256833",
+  "email": "info@glaswerk-westfalen.de"
 }

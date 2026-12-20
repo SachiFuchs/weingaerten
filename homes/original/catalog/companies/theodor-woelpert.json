@@ -4,5 +4,10 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Baustofffachhandel (u. a. Steico Innendämmung)",
+  "contact": "Maximilian Siebel (Niederlassung Göppingen)",
+  "address": "Holzheimer Straße 10\n73037 Göppingen",
+  "phone": "07161 / 65859-0",
+  "email": "maximilian.siebel@woelpert.de",
+  "web": "https://www.woelpert.de"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "wp-pumpengruppe-dg",
+  "component": "tga-component:weishaupt-whi-pump-25-6",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.54,
+  "z": 1.5805,
+  "depth": 0.248,
+  "rot": {},
+  "system": "heating-wp",
+  "planned": true,
+  "connections": {
+    "vlbot": "wp-verteilerbalken.hk1vl",
+    "rlbot": "wp-verteilerbalken.hk1rl",
+    "vltop": "wp-hk1-dg-vl.a",
+    "rltop": "wp-hk1-dg-rl.a"
+  },
+  "note": "(6) Pumpengruppe WHI pump (rechts über Balken 4 mit sichtbaren Anschlüssen) – HK1 ungemischt für DG-WH"
+}

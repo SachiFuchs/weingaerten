@@ -67,29 +67,16 @@
     ],
     "layout": {
       "symbol": "fitting",
+      "render3d": "shapes",
       "size": [
         0.56,
         0.12,
         0.08
       ],
       "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.56,
-          "h": 0.1,
-          "stroke": "#111827",
-          "fill": "#E5E7EB"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": 0,
-          "text": "WHÜ-A-O",
-          "size": 0.035,
-          "stroke": "#111827"
-        }
+        {"kind": "rect", "x": 0, "y": 0, "z": -0.02, "w": 0.54, "h": 0.08, "d": 0.03, "fill": "#6B7280", "metalness": 0.5, "roughness": 0.45},
+        {"kind": "rect", "x": -0.22, "y": 0, "z": -0.005, "w": 0.04, "h": 0.11, "d": 0.05, "fill": "#4B5563", "metalness": 0.55, "roughness": 0.4},
+        {"kind": "rect", "x": 0.22, "y": 0, "z": -0.005, "w": 0.04, "h": 0.11, "d": 0.05, "fill": "#4B5563", "metalness": 0.55, "roughness": 0.4}
       ]
     }
   }

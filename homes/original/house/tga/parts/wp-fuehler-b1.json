@@ -1,0 +1,19 @@
+{
+  "id": "wp-fuehler-b1",
+  "component": "tga-component:weishaupt-aussenfuehler-ntc-2k",
+  "storey": "ground",
+  "host": {
+    "wall": "w-north",
+    "face": "outside"
+  },
+  "u": 4.5,
+  "z": 1.85,
+  "depth": 0.04,
+  "rot": {},
+  "system": "electrical-wp",
+  "planned": true,
+  "open_ok": [
+    "bus"
+  ],
+  "note": "Außenfühler B1 (NTC 2k) schattig an Nord-Außenwand EG"
+}

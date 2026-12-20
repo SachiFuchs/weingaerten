@@ -7,5 +7,131 @@
   "params": {
     "part_type": "fitting"
   },
-  "catalog_material": "material:viega-maxiplex-winkelverschraubung-32x1"
+  "catalog_material": "material:viega-maxiplex-winkelverschraubung-32x1",
+  "install": {
+    "trade": "water_supply",
+    "group": "Formstücke",
+    "shape": "fitting",
+    "outer_diameter": 0.032,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "other",
+        "dn": 32,
+        "gender": "socket"
+      },
+      {
+        "id": "b",
+        "pos": [
+          -0.06,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 32,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "render3d": "shapes",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": -0.02,
+          "w": 0.044,
+          "h": 0.044,
+          "d": 0.042,
+          "cyl": "w",
+          "fill": "#263238",
+          "stroke": "#111827",
+          "roughness": 0.45
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "r": 0.022,
+          "axis": "sphere",
+          "fill": "#B87333",
+          "stroke": "#6D4C41",
+          "metalness": 0.65,
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": -0.03,
+          "y": 0,
+          "w": 0.06,
+          "h": 0.034,
+          "cyl": "x",
+          "fill": "#B87333",
+          "stroke": "#6D4C41",
+          "metalness": 0.65,
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": -0.048,
+          "y": 0,
+          "w": 0.016,
+          "h": 0.042,
+          "d": 0.042,
+          "fill": "#C8A14B",
+          "stroke": "#7C5E1A",
+          "metalness": 0.7
+        }
+      ]
+    }
+  },
+  "properties": {
+    "length": {
+      "value": 0.088,
+      "unit": "m",
+      "source": "datasheet:Viega Maxiplex 32x1",
+      "raw": "l1: 88 mm"
+    },
+    "height": {
+      "value": 0.051,
+      "unit": "m",
+      "source": "datasheet:Viega Maxiplex 32x1",
+      "raw": "l2: 51 mm"
+    },
+    "dimensions_text": {
+      "value": "L1=88 mm, L2=51 mm, Z=25 mm",
+      "unit": null,
+      "source": "datasheet:Viega Maxiplex 32x1",
+      "raw": "l1=88 mm, l2=51 mm, z_dim=25 mm"
+    },
+    "outer_diameter": {
+      "value": 0.032,
+      "unit": "m",
+      "source": "datasheet:Viega Maxiplex 32x1"
+    },
+    "material": {
+      "value": "Rotguss / Silizium-Bronze",
+      "unit": null,
+      "source": "datasheet:Viega Maxiplex 32x1"
+    }
+  },
+  "photos": [
+    "viega-maxiplex-winkel-32x1.png",
+    "viega-maxiplex-winkel-32x1-skizze.png"
+  ]
 }

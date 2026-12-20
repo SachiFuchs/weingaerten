@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "weingaerten/company",
-  "title": "Firma (Hersteller und/oder Lieferant)",
+  "title": "Firma / Adresse (Hersteller, Lieferant, Handwerker, Planer/Berater, Versorger/Behörde)",
   "type": "object",
   "required": ["id", "name", "roles"],
   "additionalProperties": false,
@@ -11,11 +11,14 @@
     "name":        { "type": "string", "minLength": 1 },
     "roles": {
       "type": "array", "minItems": 1, "uniqueItems": true,
-      "items": { "enum": ["manufacturer", "supplier"] },
-      "description": "manufacturer = Hersteller, supplier = Lieferant/Verkäufer"
+      "items": { "enum": ["manufacturer", "supplier", "craftsman", "planner", "utility_authority"] },
+      "description": "Funktionen: manufacturer = Hersteller, supplier = Lieferant, craftsman = Handwerker, planner = Planer/Berater, utility_authority = Versorger/Behörde"
     },
+    "contact":     { "type": "string", "description": "Ansprechpartner" },
     "description": { "type": "string" },
     "address":     { "type": "string" },
+    "phone":       { "type": "string" },
+    "email":       { "type": "string" },
     "web":         { "type": "string" }
   }
 }

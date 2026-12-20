@@ -2,7 +2,13 @@
   "id": "hofele-mobile-umweltservice",
   "name": "Hofele Mobile Umweltservice GmbH",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Grubenentsorgung, Kanalreinigung und Umweltservice",
+  "contact": "Antonie Hofele",
+  "address": "Im Alber 22\n73084 Salach",
+  "phone": "07162 / 462 482",
+  "email": "salach.hofele@hofele-gmbh.de",
+  "web": "https://www.hofele-gmbh.de"
 }

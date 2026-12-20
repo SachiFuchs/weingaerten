@@ -1,0 +1,110 @@
+{
+  "id": "uebergang-cu-22-alu-16",
+  "name": "Übergangsstück Kupfer 22 mm / Alu-Verbundrohr 16 mm",
+  "class": "tga-class:pipe-fitting",
+  "din276": "420",
+  "system_type": "Heizung",
+  "params": {
+    "fitting_type": "adapter",
+    "system_line": "alu_composite",
+    "connection_method": "press",
+    "dn": 16.0,
+    "z_length": 0.02,
+    "line_to": "metal",
+    "dn_to": 22
+  },
+  "description": "Übergangsstück von Alu-Verbundrohr 16x2 mm (Pressmuffe) auf Kupferrohr 22x1,5 mm (Press-/Schraubübergang Messing) für Heizungsverteilung.",
+  "catalog_material": "material:uebergang-cu-22-alu-16",
+  "connection": {
+    "line": "alu_composite",
+    "ends": [
+      {
+        "id": "a",
+        "dn": 16.0,
+        "gender": "socket"
+      },
+      {
+        "id": "b",
+        "line": "metal",
+        "dn": 22,
+        "gender": "socket"
+      }
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Übergangsstücke",
+    "shape": "fitting",
+    "outer_diameter": 0.028,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0.02
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "alu_composite",
+        "dn": 16.0,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Pressmuffe Alu-Verbund 16 mm"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          0,
+          -0.02
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "metal",
+        "dn": 22,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Kupfer-Anschluss 22 mm"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.01,
+          "w": 0.024,
+          "h": 0.02,
+          "stroke": "#455A64",
+          "fill": "#CFD8DC"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.01,
+          "w": 0.03,
+          "h": 0.02,
+          "stroke": "#795548",
+          "fill": "#C8A14B"
+        }
+      ]
+    }
+  }
+}

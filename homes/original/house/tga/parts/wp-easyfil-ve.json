@@ -1,0 +1,20 @@
+{
+  "id": "wp-easyfil-ve",
+  "component": "tga-component:beste-easyfil-ve",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 1.8,
+  "z": 1.15,
+  "depth": 0.12,
+  "rot": {},
+  "system": "heating-wp",
+  "planned": true,
+  "connections": {
+    "in": "wp-ve-zulauf.b",
+    "out": "wp-ve-nachfuellung.a"
+  },
+  "note": "BESTE easyfil VE Nachfüllstation (VDI 2035 + Systemtrenner BA) über TW-Abzweig nach SYR Drufi"
+}

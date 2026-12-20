@@ -1,0 +1,52 @@
+{
+  "id": "wp-hk2-eg-vl",
+  "component": "tga-component:cu-rohr-22x1-5",
+  "storey": "basement",
+  "position": [
+    6.71,
+    4.28,
+    -0.462
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.162
+    ],
+    [
+      0.0,
+      -1.81,
+      0.162
+    ],
+    [
+      -2.65,
+      -1.81,
+      0.162
+    ],
+    [
+      -2.65,
+      -1.81,
+      -0.138
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "heating_supply",
+  "connections": {
+    "a": "wp-mischergruppe-eg.vltop",
+    "b": "hk-eg-hkv.wpvl"
+  },
+  "note": "HK2 (gemischt) Vorlauf Cu 22x1,5 unter Decke von Mischergruppe (5) zum EG-FBH-Verteiler Nordwand"
+}

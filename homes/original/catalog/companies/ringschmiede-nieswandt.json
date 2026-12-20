@@ -2,7 +2,12 @@
   "id": "ringschmiede-nieswandt",
   "name": "Ringschmiede Kreativer Holz- und Montagebau – Frank Nieswandt",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Kreativer Holz- und Montagebau, Mauer- und Umbauarbeiten",
+  "contact": "Frank Nieswandt",
+  "address": "Friedrichstraße 19\n73084 Salach",
+  "phone": "Tel.: 07162 / 946241\nMobil: 0160 96200442",
+  "email": "fn@ringschmiede-holzbau.de"
 }

@@ -1,7 +1,14 @@
 {
   "id": "fesche-farbe",
   "name": "Fesche Wand",
-  "roles": ["manufacturer", "supplier"],
-  "web": "https://feschewand.de",
-  "description": "Hersteller mineralischer Wand- und Lehmfarben (Fesche Wand)"
+  "roles": [
+    "manufacturer",
+    "supplier"
+  ],
+  "web": "https://www.feschewand.de",
+  "description": "Farben (Hans Landenberger FESCHE WAND)",
+  "contact": "Hans Landenberger",
+  "address": "Schillerstraße 11\n72501 Gammertingen",
+  "phone": "+49 7574 / 935 242",
+  "email": "info@feschewand.de"
 }

@@ -2,7 +2,13 @@
   "id": "dussmann-speidel-elektro",
   "name": "Dussmann Speidel Elektro GmbH",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Elektrotechnik, Stromanschluss und Elektroinstallation",
+  "contact": "B. Deininger",
+  "address": "Am Autohof 1-11\n73037 Göppingen",
+  "phone": "0151 16020813\nZentrale: 07161 / 678-0",
+  "email": "B.Deininger@speidel.de",
+  "web": "https://www.speidel.de/"
 }

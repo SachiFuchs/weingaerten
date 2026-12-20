@@ -1,0 +1,19 @@
+{
+  "id": "hk-eg-hkv",
+  "component": "tga-component:skv-heizkreisverteiler-7",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-nord",
+    "face": "inside"
+  },
+  "u": 3.66,
+  "z": 1.575,
+  "depth": 0.129,
+  "rot": {},
+  "system": "heating-wp",
+  "connections": {
+    "wpvl": "wp-hk2-eg-vl.b",
+    "wprl": "wp-hk2-eg-rl.b"
+  },
+  "note": "7-fach Edelstahl-Heizkreisverteiler Fußbodenheizung EG an der Kellerwand Nord unter der Decke (Foto 20261124_122804.jpg)"
+}

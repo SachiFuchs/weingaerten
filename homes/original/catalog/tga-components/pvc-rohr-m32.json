@@ -6,9 +6,162 @@
   "system_type": "Stromkreis",
   "params": {
     "part_type": "conduit",
-    "size": "M32",
-    "unit": "m"
+    "size": "M32 (Ø 32 mm)",
+    "unit": "m",
+    "outer_diameter": 0.032
   },
-  "note": "aus Beleg (catalog/documents), Maße/Parameter offen",
-  "catalog_material": "material:pvc-rohr-m32"
+  "note": "Herstellerdaten laut FRÄNKISCHE FPKu-EM-F M32 (Beleg 10007385, Pos. 008)",
+  "catalog_material": "material:pvc-rohr-m32",
+  "description": "Starres PVC-Installationsrohr FPKu-EM-F M32 (Ø 32 mm, 750 N, PVC-U grau, Stange 2 m)",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.032,
+    "size": [
+      0.5,
+      0.032,
+      0.032
+    ],
+    "stretch": {
+      "max_length": 2.0,
+      "default_length": 0.5
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.25,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 32,
+        "gender": "socket",
+        "angle": "right",
+        "label": "Muffe"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.25,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 32,
+        "gender": "spigot",
+        "angle": "right",
+        "at_length": true,
+        "label": "Spitzende"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "size": [
+        0.5,
+        0.032,
+        0.032
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.5,
+          "h": 0.032,
+          "stroke": "#374151",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "rect",
+          "x": -0.225,
+          "y": 0.0,
+          "w": 0.05,
+          "h": 0.0368,
+          "stroke": "#111827",
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.042,
+          "text": "PVC M32",
+          "size": 0.015,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "outer_diameter": {
+      "value": 0.032,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32",
+      "raw": "Ø außen 32 mm"
+    },
+    "inner_diameter": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32",
+      "raw": "Ø innen ca. 28 mm"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32",
+      "raw": "Stangenlänge 2 m"
+    },
+    "material": {
+      "value": "PVC-U",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32"
+    },
+    "operating_temperature": {
+      "value": "-25 °C bis +60 °C",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32"
+    },
+    "manufacturer_article_no": {
+      "value": "22220032",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 32"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Installationsrohr"
+    }
+  },
+  "photos": [
+    "pvc-rohr-m32_1.jpg",
+    "pvc-rohr-m32_2.webp"
+  ]
 }

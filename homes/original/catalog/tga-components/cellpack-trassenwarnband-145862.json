@@ -5,7 +5,140 @@
   "din276": "444",
   "system_type": "Elektro",
   "params": {
-    "part_type": "tape"
+    "part_type": "tape",
+    "size": "40 mm × 250 m"
   },
-  "catalog_material": "material:cellpack-trassenwarnband-145862"
+  "catalog_material": "material:cellpack-trassenwarnband-145862",
+  "description": "BBC Cellpack Trassenwarnband 145862 'Achtung Kabel', PE gelb, 40 mm × 250 m, für Erdgraben/Kabeltrasse",
+  "note": "Herstellerdaten laut BBC Cellpack 145862 (Beleg 10007385, Pos. 014)",
+  "placement": {
+    "hosts": [
+      "floor"
+    ],
+    "modes": [
+      "in"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Leitungen",
+    "shape": "insert",
+    "size": [
+      0.3,
+      0.04,
+      0.001
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          -0.15,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "other",
+        "dn": 40,
+        "gender": "any",
+        "angle": "any",
+        "label": "Trasse links"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0.15,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "other",
+        "dn": 40,
+        "gender": "any",
+        "angle": "any",
+        "label": "Trasse rechts"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [
+        0.3,
+        0.04,
+        0.001
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.3,
+          "h": 0.04,
+          "stroke": "#111827",
+          "fill": "#FACC15"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.0,
+          "text": "ACHTUNG KABEL",
+          "size": 0.016,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "width": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "datasheet:Cellpack 145862",
+      "raw": "Breite: 40 mm"
+    },
+    "length": {
+      "value": 250.0,
+      "unit": "m",
+      "source": "datasheet:Cellpack 145862",
+      "raw": "Rollenlänge: 250 m"
+    },
+    "thickness": {
+      "value": 0.00015,
+      "unit": "m",
+      "source": "datasheet:Cellpack 145862",
+      "raw": "Stärke: 0,15 mm"
+    },
+    "material": {
+      "value": "PE-Verbundfolie",
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    },
+    "colour": {
+      "value": "Gelb",
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    },
+    "manufacturer_article_no": {
+      "value": "145862",
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    },
+    "suitable_for": {
+      "value": [
+        "Außenbereich",
+        "Boden"
+      ],
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    }
+  },
+  "photos": [
+    "cellpack-trassenwarnband-145862_1.jpg",
+    "cellpack-trassenwarnband-145862_2.webp"
+  ]
 }

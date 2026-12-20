@@ -1,0 +1,9 @@
+{
+  "id": "pollmann",
+  "name": "Pollmann Elektrotechnik",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller von Hauptleitungsabzweigklemmen (HLAK) und Verteilertechnik",
+  "web": "https://www.pollmann-elektrotechnik.de"
+}

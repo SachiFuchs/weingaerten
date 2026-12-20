@@ -7,5 +7,146 @@
   "params": {
     "part_type": "valve"
   },
-  "catalog_material": "material:kugel-schlauchhahn-3-4-mattchrom"
+  "catalog_material": "material:kugel-schlauchhahn-3-4-mattchrom",
+  "install": {
+    "trade": "water_supply",
+    "group": "Armaturen",
+    "shape": "box",
+    "size": [
+      0.06,
+      0.09,
+      0.11
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 32,
+        "gender": "socket"
+      },
+      {
+        "id": "b",
+        "pos": [
+          0,
+          -0.048,
+          0.088
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "thread",
+        "dn": 20,
+        "gender": "spigot"
+      }
+    ],
+    "layout": {
+      "render3d": "shapes",
+      "shapes": [
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "r": 0.02,
+          "axis": "sphere",
+          "fill": "#B0BEC5",
+          "stroke": "#455A64",
+          "metalness": 0.7,
+          "roughness": 0.3
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": 0.044,
+          "w": 0.032,
+          "h": 0.032,
+          "d": 0.088,
+          "cyl": "w",
+          "fill": "#CFD8DC",
+          "stroke": "#546E7A",
+          "metalness": 0.72,
+          "roughness": 0.28
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": 0.024,
+          "w": 0.038,
+          "h": 0.038,
+          "d": 0.016,
+          "fill": "#B0BEC5",
+          "stroke": "#455A64",
+          "metalness": 0.72
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.024,
+          "z": 0.088,
+          "w": 0.024,
+          "h": 0.044,
+          "cyl": "y",
+          "fill": "#B0BEC5",
+          "stroke": "#455A64",
+          "metalness": 0.7,
+          "roughness": 0.3
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.05,
+          "z": 0.088,
+          "w": 0.022,
+          "h": 0.016,
+          "cyl": "y",
+          "r_top": 0.011,
+          "r_bot": 0.008,
+          "fill": "#90A4AE",
+          "stroke": "#37474F",
+          "metalness": 0.7
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.022,
+          "z": 0.052,
+          "w": 0.014,
+          "h": 0.018,
+          "cyl": "y",
+          "fill": "#90A4AE",
+          "stroke": "#37474F",
+          "metalness": 0.7
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.032,
+          "z": 0.072,
+          "w": 0.014,
+          "h": 0.008,
+          "d": 0.058,
+          "fill": "#D32F2F",
+          "stroke": "#8E0000",
+          "roughness": 0.35
+        }
+      ]
+    }
+  },
+  "photos": [
+    "kugel-schlauchhahn-3-4.png"
+  ]
 }

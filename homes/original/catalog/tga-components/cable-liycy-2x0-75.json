@@ -1,0 +1,70 @@
+{
+  "id": "cable-liycy-2x0-75",
+  "name": "Steuerleitung abgeschirmt LIYCY 2 × 0,75 mm²",
+  "description": "Geschirmte Daten-/Steuerleitung zwischen Außengerät und Hydraulikeinheit (Angebot Böhringer 25-0023, Pos. 1.4)",
+  "class": "tga-class:cable",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:cable-liycy-2x0-75",
+  "params": {
+    "cable_type": "LIYCY",
+    "cores": 2,
+    "cross_section_mm2": 0.75,
+    "conduit_type": "none",
+    "outer_diameter": 0.006
+  },
+  "cut": {
+    "max_length": 25.0,
+    "default_length": 6.0
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling",
+      "floor"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Steuerleitungen",
+    "shape": "cable",
+    "outer_diameter": 0.006,
+    "stretch": {
+      "max_length": 25.0,
+      "default_length": 6.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [0, 0, 0],
+        "dir": [-1, 0, 0],
+        "line": "power",
+        "dn": 2,
+        "gender": "any",
+        "angle": "any",
+        "label": "Anschluss Außengerät"
+      },
+      {
+        "id": "b",
+        "pos": [0, 0, 0],
+        "dir": [1, 0, 0],
+        "at_length": true,
+        "line": "power",
+        "dn": 2,
+        "gender": "any",
+        "angle": "any",
+        "label": "Anschluss Innengerät"
+      }
+    ],
+    "layout": {
+      "symbol": "cable",
+      "shapes": [
+        {"kind": "line", "x": 0, "y": 0, "x2": 1.0, "y2": 0, "stroke": "#6B7280"}
+      ]
+    }
+  }
+}

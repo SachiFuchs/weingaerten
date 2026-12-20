@@ -5,10 +5,10 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Siemens SENTRON FI/LS-Schalter (RCBO) 5SU1354-6KK16, 1P+N, Bemessungsstrom 16 A, Charakteristik B, Typ A 30 mA, Schaltvermögen 10 kA, 2 TE (36 × 90 × 77 mm), Hutschienenmontage",
   "product": {
     "manufacturer": "company:siemens",
-    "model": "Siemens FI/LS B16 30 mA",
+    "model": "SENTRON 5SU1354-6KK16",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -37,6 +37,143 @@
         "source": "Rechnung 10101973, Pos. 003, je Stk",
         "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
       }
-    ]
-  }
+    ],
+    "article_no": "5SU1354-6KK16",
+    "ean": "4001869307756",
+    "url": "https://www.voelkner.de/products/1075534/Siemens-5SU13546KK16-FI-Schutzschalter-Leitungsschutzschalter-2polig-16A-0.03A-230V.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Siemens SENTRON 5SU1"
+        },
+        {
+          "label": "Polzahl",
+          "value": "1P+N (2 TE)"
+        },
+        {
+          "label": "Bemessungsstrom",
+          "value": "16 A"
+        },
+        {
+          "label": "Auslösecharakteristik",
+          "value": "B"
+        },
+        {
+          "label": "Fehlerstromtyp / Bemessungsfehlerstrom",
+          "value": "Typ A, 30 mA (0,03 A), unverzögert"
+        },
+        {
+          "label": "Bemessungsspannung",
+          "value": "230 V AC (50 Hz)"
+        },
+        {
+          "label": "Bemessungsschaltvermögen Icn",
+          "value": "10 kA (EN 61009-1)"
+        },
+        {
+          "label": "Anschlussquerschnitt",
+          "value": "0,75–35 mm² (starr/mehrdrähtig), 0,75–25 mm² (feindrähtig m. AEH)"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP20"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "36 mm (2 TE)"
+        },
+        {
+          "label": "Höhe",
+          "value": "90 mm"
+        },
+        {
+          "label": "Tiefe / Einbautiefe",
+          "value": "77 mm / 70 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "272 g"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Siemens SENTRON 5SU1354-6KK16 / voelkner.de (Dez 2026); Referenztyp für Belegangabe 'Siemens FI/LS B16 30mA'",
+  "properties": {
+    "width": {
+      "value": 0.036,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Breite: 36 mm (2 TE)"
+    },
+    "height": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Höhe: 90 mm"
+    },
+    "depth": {
+      "value": 0.077,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Tiefe: 77 mm (Einbautiefe 70 mm)"
+    },
+    "weight": {
+      "value": 0.272,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Gewicht: 272 g"
+    },
+    "nominal_voltage": {
+      "value": 230,
+      "unit": "V",
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Bemessungsspannung: 230 V AC"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Schutzart: IP20"
+    },
+    "standard": {
+      "value": "EN 61009-1",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Norm: EN 61009-1"
+    },
+    "series": {
+      "value": "SENTRON 5SU1",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Serie: SENTRON 5SU1"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Montageart: DIN-Tragschiene 35 mm"
+    },
+    "manufacturer_article_no": {
+      "value": "5SU1354-6KK16",
+      "unit": null,
+      "source": "datasheet:Siemens 5SU1354-6KK16",
+      "raw": "Herstellerartikelnummer: 5SU1354-6KK16"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-fi-ls-b16-30ma_1.jpg",
+    "siemens-fi-ls-b16-30ma_2.webp",
+    "siemens-fi-ls-b16-30ma_skizze.webp"
+  ]
 }

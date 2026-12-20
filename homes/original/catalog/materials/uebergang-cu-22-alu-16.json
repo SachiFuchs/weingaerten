@@ -1,0 +1,13 @@
+{
+  "id": "uebergang-cu-22-alu-16",
+  "name": "Übergangsstück Kupfer 22 mm / Alu-Verbundrohr 16 mm",
+  "category": "Heizung",
+  "description": "Übergangsstück von Alu-Verbundrohr 16x2 mm (Pressmuffe) auf Kupferrohr 22x1,5 mm (Press-/Schraubübergang Messing) für Heizungsverteilung.",
+  "conductivity": null,
+  "values_source": "TGA-Planung, Kennwerte offen",
+  "appearance": {
+    "color": "#C8A14B",
+    "roughness": 0.4,
+    "hatch": "none"
+  }
+}

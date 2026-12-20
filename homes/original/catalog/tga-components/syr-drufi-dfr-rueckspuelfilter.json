@@ -7,5 +7,175 @@
   "params": {
     "part_type": "filter"
   },
-  "catalog_material": "material:syr-drufi-dfr-rueckspuelfilter"
+  "catalog_material": "material:syr-drufi-dfr-rueckspuelfilter",
+  "install": {
+    "trade": "water_supply",
+    "group": "Armaturen",
+    "shape": "box",
+    "size": [
+      0.1,
+      0.34,
+      0.11
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "other",
+        "dn": 25,
+        "gender": "spigot"
+      }
+    ],
+    "layout": {
+      "render3d": "shapes",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.006,
+          "z": 0.045,
+          "w": 0.092,
+          "h": 0.115,
+          "cyl": "y",
+          "r_top": 0.042,
+          "r_bot": 0.047,
+          "fill": "#1F2429",
+          "stroke": "#0D1117",
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.104,
+          "z": 0.045,
+          "w": 0.05,
+          "h": 0.095,
+          "cyl": "y",
+          "fill": "#B0BEC5",
+          "stroke": "#607D8B",
+          "metalness": 0.75,
+          "roughness": 0.25
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.104,
+          "z": 0.045,
+          "w": 0.084,
+          "h": 0.105,
+          "cyl": "y",
+          "r_top": 0.043,
+          "r_bot": 0.039,
+          "fill": "#E6C200",
+          "stroke": "#B7950B",
+          "opacity": 0.58,
+          "roughness": 0.15
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.172,
+          "z": 0.045,
+          "w": 0.08,
+          "h": 0.032,
+          "cyl": "y",
+          "fill": "#F57C00",
+          "stroke": "#E65100",
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.215,
+          "z": 0.045,
+          "w": 0.072,
+          "h": 0.056,
+          "cyl": "y",
+          "r_top": 0.038,
+          "r_bot": 0.025,
+          "fill": "#1F2429",
+          "stroke": "#0D1117",
+          "roughness": 0.38
+        },
+        {
+          "kind": "circle",
+          "x": 0.012,
+          "y": -0.215,
+          "z": 0.078,
+          "r": 0.015,
+          "d": 0.018,
+          "fill": "#FFA000",
+          "stroke": "#E65100",
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": -0.264,
+          "z": 0.045,
+          "w": 0.044,
+          "h": 0.044,
+          "cyl": "y",
+          "fill": "#14171A",
+          "stroke": "#000000",
+          "roughness": 0.4
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.012,
+          "z": 0.094,
+          "text": "DRUFI",
+          "size": 0.024,
+          "stroke": "#F5B041"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "length": {
+      "value": 0.127,
+      "unit": "m",
+      "source": "datasheet:SYR Drufi DFR"
+    },
+    "height": {
+      "value": 0.3415,
+      "unit": "m",
+      "source": "datasheet:SYR Drufi DFR"
+    },
+    "depth": {
+      "value": 0.135,
+      "unit": "m",
+      "source": "datasheet:SYR Drufi DFR"
+    },
+    "diameter": {
+      "value": 0.05,
+      "unit": "m",
+      "source": "datasheet:SYR Drufi DFR"
+    },
+    "operating_pressure": {
+      "value": "max. 16 bar (Hinterdruck 1,5–6,0 bar, werkseitig 4,0 bar)",
+      "unit": null,
+      "source": "datasheet:SYR Drufi DFR",
+      "raw": "max. 16 bar; Ausgangsdruck 1.5-6.0 bar (werkseitig 4.0)"
+    },
+    "features": {
+      "value": "Maschenweite 90–125 µm, Rückspülfilter mit Druckminderer",
+      "unit": null,
+      "source": "datasheet:SYR Drufi DFR",
+      "raw": "Maschenweite: 90-125 um"
+    }
+  },
+  "photos": [
+    "syr-drufi-dfr.jpg"
+  ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "wp-mischergruppe-eg",
+  "component": "tga-component:weishaupt-whi-mix-25-6-2-5",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.26,
+  "z": 1.5805,
+  "depth": 0.248,
+  "rot": {},
+  "system": "heating-wp",
+  "planned": true,
+  "connections": {
+    "vlbot": "wp-verteilerbalken.hk2vl",
+    "rlbot": "wp-verteilerbalken.hk2rl",
+    "vltop": "wp-hk2-eg-vl.a",
+    "rltop": "wp-hk2-eg-rl.a"
+  },
+  "note": "(5) Mischergruppe WHI mix (links über Balken 4 mit sichtbaren Anschlüssen) – HK2 gemischt für EG-FBH"
+}

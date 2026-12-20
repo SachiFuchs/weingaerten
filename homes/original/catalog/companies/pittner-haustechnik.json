@@ -1,0 +1,13 @@
+{
+  "id": "pittner-haustechnik",
+  "name": "Andreas Pittner Haustechnik",
+  "roles": [
+    "craftsman"
+  ],
+  "contact": "Andreas Pittner",
+  "description": "Heizungsbau",
+  "address": "Lerchenweg 46\n73035 Göppingen",
+  "phone": "07161 / 3628737",
+  "email": "info@pittner-haustechnik.de",
+  "web": "https://badundheizung-pittner.de/"
+}

@@ -2,7 +2,13 @@
   "id": "maier-sanitaer",
   "name": "Maier Sanitärtechnik - Flaschnerei - Heizung e.K. (Inh. Andreas Hiller)",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Sanitärtechnik, Flaschnerei, Heizung und Wartung Heizung",
+  "contact": "Andreas Hiller",
+  "address": "Friedrich-von-Büren-Straße 7\n73116 Wäschenbeuren",
+  "phone": "07172 / 62131",
+  "email": "info@maier-sanitaertechnik.de",
+  "web": "https://www.maier-sanitaertechnik.de"
 }

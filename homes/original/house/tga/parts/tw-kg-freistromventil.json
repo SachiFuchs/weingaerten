@@ -1,0 +1,22 @@
+{
+  "id": "tw-kg-freistromventil",
+  "component": "tga-component:freistromventil-1-messing-din-dvgw",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 1.84,
+  "z": 0.85,
+  "depth": 0.08,
+  "rot": {
+    "plane": 0.0,
+    "turn": 0.0
+  },
+  "system": "water-supply-kg",
+  "medium": "cold_water",
+  "connections": {
+    "a": "tw-kg-syr-drufi-flansch.b",
+    "b": "tw-kg-mepla-abgang.a"
+  }
+}

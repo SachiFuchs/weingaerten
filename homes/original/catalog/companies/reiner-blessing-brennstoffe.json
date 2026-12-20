@@ -4,5 +4,8 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Brennstoffe, Heizöl, Kohlen und Kaminholz",
+  "contact": "Reiner Blessing",
+  "address": "Beckhstr. 100\n73035 Göppingen-Faurndau",
+  "phone": "07161 / 2 14 50"
 }

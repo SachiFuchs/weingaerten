@@ -5,17 +5,61 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "Baumarkt-Artikel (Import), Maße/Parameter offen",
+  "description": "Feuchtraum-Mantelleitung NYM-J 3 × 2,5 mm² nach DIN VDE 0250-204, 50 m Ring, grau, Nennspannung 300/500 V, Ø ca. 10,5 mm, Gewicht 7,6 kg/50 m, für trockene, feuchte und nasse Räume",
   "properties": {
     "weight": {
       "value": 7.6,
       "unit": "kg",
       "source": "shop:https://www.obi.de/p/8041824",
       "raw": "Gewicht: 7,6 kg"
+    },
+    "outer_diameter": {
+      "value": 0.0105,
+      "unit": "m",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5",
+      "raw": "ca. 10,5 mm"
+    },
+    "nominal_voltage": {
+      "value": 500,
+      "unit": "V",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "conductor_cross_section": {
+      "value": 2.5,
+      "unit": "mm²",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "cable_type": {
+      "value": "NYM-J",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "cores": {
+      "value": "3",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "standard": {
+      "value": "DIN VDE 0250-204",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 3x2.5"
     }
   },
   "photos": [
-    "4010480002216_1.webp"
+    "4010480002216_1.webp",
+    "emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m_1.jpg",
+    "emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m_2.webp"
   ],
   "imported_from": [
     "ean-4010480002216_emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m"
@@ -27,10 +71,36 @@
     "ean": "4010480002216",
     "url": "https://www.obi.de/p/8041824",
     "details": {
+      "product_data": [
+        {
+          "label": "Leitungstyp",
+          "value": "NYM-J (Feuchtraum-Mantelleitung)"
+        },
+        {
+          "label": "Aderzahl × Querschnitt",
+          "value": "3 × 2,5 mm² (L, N, PE)"
+        },
+        {
+          "label": "Norm",
+          "value": "DIN VDE 0250-204"
+        },
+        {
+          "label": "Nennspannung U0/U",
+          "value": "300 / 500 V AC"
+        },
+        {
+          "label": "CPR-Brandklasse",
+          "value": "Eca"
+        }
+      ],
       "dimensions_weight": [
         {
-          "label": "Gewicht",
-          "value": "7,6 kg"
+          "label": "Außendurchmesser",
+          "value": "ca. 10,5 mm"
+        },
+        {
+          "label": "Ringlänge / Gewicht",
+          "value": "50 m / 7,6 kg"
         }
       ]
     },
@@ -61,5 +131,6 @@
         "document": "document:2023-04-03-speidel-10007385-uv-zaehlerplatz"
       }
     ]
-  }
+  },
+  "values_source": "Normdatenblatt NYM-J 3×2,5 mm² nach DIN VDE 0250-204 + OBI Produktdaten (Dez 2026)"
 }

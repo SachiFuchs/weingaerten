@@ -43,8 +43,9 @@
           -1,
           0
         ],
-        "line": "power",
-        "dn": 3,
+        "line": "conduit",
+        "dn": 16,
+        "cores": [3],
         "gender": "any",
         "angle": "any",
         "label": "Versorgung 230 V"
@@ -61,8 +62,9 @@
           -1,
           0
         ],
-        "line": "power",
-        "dn": 4,
+        "line": "conduit",
+        "dn": 16,
+        "cores": [4],
         "gender": "any",
         "angle": "any",
         "label": "CAN-Bus"
@@ -70,78 +72,21 @@
     ],
     "layout": {
       "symbol": "box",
+      "render3d": "shapes",
       "size": [
         0.223,
         0.23,
         0.055
       ],
       "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.223,
-          "h": 0.23,
-          "stroke": "#111827",
-          "fill": "#F8FAFC"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0.06,
-          "w": 0.16,
-          "h": 0.04,
-          "stroke": "#111827",
-          "fill": "#E5E7EB"
-        },
-        {
-          "kind": "circle",
-          "x": -0.05,
-          "y": -0.02,
-          "r": 0.008,
-          "stroke": "#111827",
-          "fill": "#16A34A"
-        },
-        {
-          "kind": "circle",
-          "x": -0.025,
-          "y": -0.02,
-          "r": 0.008,
-          "stroke": "#111827",
-          "fill": "#F59E0B"
-        },
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": -0.02,
-          "r": 0.008,
-          "stroke": "#111827",
-          "fill": "#E5E7EB"
-        },
-        {
-          "kind": "circle",
-          "x": 0.025,
-          "y": -0.02,
-          "r": 0.008,
-          "stroke": "#111827",
-          "fill": "#E5E7EB"
-        },
-        {
-          "kind": "circle",
-          "x": 0.05,
-          "y": -0.02,
-          "r": 0.008,
-          "stroke": "#111827",
-          "fill": "#E5E7EB"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": -0.08,
-          "text": "EM-HK",
-          "size": 0.035,
-          "stroke": "#111827"
-        }
+        {"kind": "rect", "x": 0, "y": 0, "z": -0.0275, "w": 0.223, "h": 0.23, "d": 0.055, "fill": "#F8FAFC", "roughness": 0.35},
+        {"kind": "rect", "x": 0, "y": 0.06, "z": 0.002, "w": 0.16, "h": 0.04, "d": 0.006, "fill": "#E5E7EB", "roughness": 0.4},
+        {"kind": "circle", "x": -0.05, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#16A34A"},
+        {"kind": "circle", "x": -0.025, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#F59E0B"},
+        {"kind": "circle", "x": 0, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#9CA3AF"},
+        {"kind": "circle", "x": 0.025, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#9CA3AF"},
+        {"kind": "circle", "x": 0.05, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#9CA3AF"},
+        {"kind": "text", "x": 0, "y": -0.08, "z": 0.004, "text": "EM-HK", "size": 0.032, "stroke": "#111827"}
       ]
     }
   }

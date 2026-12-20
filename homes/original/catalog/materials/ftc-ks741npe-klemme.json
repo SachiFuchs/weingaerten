@@ -8,7 +8,7 @@
     "hatch": "none"
   },
   "product": {
-    "model": "FTC KS741NPE",
+    "model": "ECB KS741NPE",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -16,6 +16,134 @@
         "price": 4.3,
         "price_basis": "net"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:ftg-goehringer",
+    "article_no": "KS741NPE",
+    "ean": "4018841288200",
+    "url": "https://www.voelkner.de/products/160934/FTG-Friedrich-Goehringer-KS741NPE-Klemmblock-Blau-Gruen-2polig-75-A.html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "FTG Easy Connection Box (ECB)"
+        },
+        {
+          "label": "Ausführung",
+          "value": "2-polig getrennt (N blau + PE grün)"
+        },
+        {
+          "label": "Schraubklemmen (Zugang)",
+          "value": "je Pol 2 × 2,5–25 mm² (bis 16 mm² m. AEH)"
+        },
+        {
+          "label": "Federsteckklemmen (Abgang)",
+          "value": "14 Steckplätze (7 × N + 7 × PE), 0,5–4 mm²"
+        },
+        {
+          "label": "Nennstrom",
+          "value": "76 A"
+        },
+        {
+          "label": "Nennspannung",
+          "value": "450 V AC"
+        },
+        {
+          "label": "Norm",
+          "value": "VDE 0603-1"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP20 (berührungssicher)"
+        },
+        {
+          "label": "Montageart",
+          "value": "DIN-Hutschiene 35 mm (horizontal/vertikal) oder Montageplatte"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "58 mm"
+        },
+        {
+          "label": "Höhe",
+          "value": "53 mm"
+        },
+        {
+          "label": "Tiefe",
+          "value": "23 mm"
+        }
+      ]
+    }
+  },
+  "description": "FTG Friedrich Göhringer Easy Connection Box (ECB) N/PE-Steckklemme KS741NPE (auf Beleg als 'FTC KS741NPE'), 2-polig getrennt (N blau / PE grün), je 2 Schraubanschlüsse 2,5–25 mm² + 7 Federsteckklemmen 0,5–4 mm², 76 A, 450 V, IP20 (58 × 53 × 23 mm)",
+  "values_source": "Herstellerdatenblatt FTG Friedrich Göhringer KS741NPE / voelkner.de / ftg-germany.de (Dez 2026)",
+  "properties": {
+    "width": {
+      "value": 0.058,
+      "unit": "m",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Breite: 58 mm"
+    },
+    "height": {
+      "value": 0.053,
+      "unit": "m",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Höhe: 53 mm"
+    },
+    "depth": {
+      "value": 0.023,
+      "unit": "m",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Tiefe: 23 mm"
+    },
+    "nominal_voltage": {
+      "value": 450,
+      "unit": "V",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Nennspannung: 450 V AC"
+    },
+    "conductor_cross_section": {
+      "value": 25,
+      "unit": "mm²",
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Max. Querschnitt: 25 mm²"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Schutzart: IP20"
+    },
+    "standard": {
+      "value": "VDE 0603-1",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Norm: VDE 0603-1"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm) / Montageplatte",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Montageart: Hutschiene / Montageplatte"
+    },
+    "manufacturer_article_no": {
+      "value": "KS741NPE",
+      "unit": null,
+      "source": "datasheet:FTG KS741NPE",
+      "raw": "Herstellerartikelnummer: KS741NPE"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "ftc-ks741npe-klemme_1.jpg",
+    "ftc-ks741npe-klemme_2.webp"
+  ]
 }

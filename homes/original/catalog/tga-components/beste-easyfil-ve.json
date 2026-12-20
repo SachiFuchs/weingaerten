@@ -1,0 +1,60 @@
+{
+  "id": "beste-easyfil-ve",
+  "name": "BESTE Nachfüllstation easyfil VE (VDI 2035)",
+  "description": "Automatische Heizungs-Nachfüllstation mit Systemtrenner BA nach DIN EN 1717 und Vollentsalzungskartusche (Angebot Böhringer 25-0023, Pos. 2.4)",
+  "class": "tga-class:install-part",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:beste-easyfil-ve",
+  "params": {
+    "part_type": "valve",
+    "unit": "pcs",
+    "size": "180 x 320 x 120 mm"
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Armaturen & Aufbereitung",
+    "shape": "box",
+    "size": [0.18, 0.32, 0.12],
+    "ports": [
+      {
+        "id": "in",
+        "pos": [0, -0.16, -0.06],
+        "dir": [0, -1, 0],
+        "line": "metal",
+        "dn": 18,
+        "gender": "any",
+        "angle": "right",
+        "label": "Kaltwasser-Zulauf"
+      },
+      {
+        "id": "out",
+        "pos": [0.09, 0.1, -0.06],
+        "dir": [1, 0, 0],
+        "line": "metal",
+        "dn": 18,
+        "gender": "any",
+        "angle": "right",
+        "label": "VE-Wasser Heizungsrücklauf"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "render3d": "shapes",
+      "size": [0.18, 0.32, 0.12],
+      "shapes": [
+        {"kind": "rect", "x": 0, "y": 0.11, "z": -0.06, "w": 0.18, "h": 0.08, "d": 0.08, "fill": "#D4AF37", "metalness": 0.4, "roughness": 0.4},
+        {"kind": "rect", "x": 0, "y": -0.04, "z": -0.06, "w": 0.1, "h": 0.22, "cyl": "y", "fill": "#2E7D32", "roughness": 0.35},
+        {"kind": "text", "x": 0, "y": 0.11, "z": -0.015, "text": "easyfil VE", "size": 0.025, "stroke": "#111827"}
+      ]
+    }
+  }
+}

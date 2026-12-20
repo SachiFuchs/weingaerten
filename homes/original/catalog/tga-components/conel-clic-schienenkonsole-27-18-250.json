@@ -7,5 +7,67 @@
   "params": {
     "part_type": "mount"
   },
-  "catalog_material": "material:conel-clic-schienenkonsole-27-18-250"
+  "catalog_material": "material:conel-clic-schienenkonsole-27-18-250",
+  "install": {
+    "trade": "water_supply",
+    "group": "Befestigung",
+    "shape": "box",
+    "size": [
+      0.03,
+      0.08,
+      0.08
+    ],
+    "ports": [
+      {
+        "id": "mount",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "other",
+        "dn": 32,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "render3d": "shapes",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": 0.004,
+          "w": 0.032,
+          "h": 0.09,
+          "d": 0.008,
+          "fill": "#90A4AE",
+          "stroke": "#455A64",
+          "metalness": 0.7,
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": 0.042,
+          "w": 0.027,
+          "h": 0.018,
+          "d": 0.075,
+          "fill": "#B0BEC5",
+          "stroke": "#455A64",
+          "metalness": 0.7,
+          "roughness": 0.35
+        }
+      ]
+    }
+  },
+  "photos": [
+    "conel-clic-konsole.png"
+  ]
 }

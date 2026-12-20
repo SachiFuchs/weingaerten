@@ -4,5 +4,10 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Holzhandel, Schnittholz und Parkett",
+  "contact": "Herr Fischer / Herr Nussbaum",
+  "address": "Osttangente 2\n73054 Eislingen/Fils",
+  "phone": "07161 / 9985-0",
+  "email": "info@koch-holzwerke.de",
+  "web": "https://www.koch-holzwerke.de"
 }

@@ -5,10 +5,10 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Hager Ausschalter / Hauptschalter SBN363, 3-polig (3 Schließer), 63 A, 400 V AC, 3 TE (52,5 × 83 × 68 mm), Bi-Connect-Klemmen 2,5–25 mm², IP20, Hutschienenmontage",
   "product": {
     "manufacturer": "company:hager",
-    "model": "Hager Hauptschalter 63 A",
+    "model": "SBN363",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -19,6 +19,92 @@
         "source": "Rechnung 10007385, Pos. 005, je Stk",
         "document": "document:2023-04-03-speidel-10007385-uv-zaehlerplatz"
       }
-    ]
-  }
+    ],
+    "article_no": "SBN363",
+    "ean": "3250615510228",
+    "url": "https://hager.com/de/katalog/produkt/sbn363-ausschalter-3-schliesser-63a-3ple",
+    "details": {
+      "product_data": [
+        {
+          "label": "Polzahl",
+          "value": "3-polig (3 Schließer, 3 PLE / TE)"
+        },
+        {
+          "label": "Bemessungsstrom",
+          "value": "63 A"
+        },
+        {
+          "label": "Bemessungsbetriebsspannung",
+          "value": "400 V AC"
+        },
+        {
+          "label": "Anschlussquerschnitt",
+          "value": "2,5–25 mm² starr / 2,5–16 mm² flexibel (Bi-Connect)"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP20"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite × Höhe × Tiefe",
+          "value": "52,5 × 83 × 68 mm (3 TE)"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Hager SBN363 / hager.com (Dez 2026); Referenztyp zu Belegangabe 'Hager Hauptschalter 63A'",
+  "properties": {
+    "width": {
+      "value": 0.0525,
+      "unit": "m",
+      "source": "datasheet:Hager SBN363",
+      "raw": "52,5 mm (3 TE)"
+    },
+    "height": {
+      "value": 0.083,
+      "unit": "m",
+      "source": "datasheet:Hager SBN363",
+      "raw": "83 mm"
+    },
+    "depth": {
+      "value": 0.068,
+      "unit": "m",
+      "source": "datasheet:Hager SBN363",
+      "raw": "68 mm"
+    },
+    "nominal_voltage": {
+      "value": 400,
+      "unit": "V",
+      "source": "datasheet:Hager SBN363"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Hager SBN363"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Hager SBN363"
+    },
+    "manufacturer_article_no": {
+      "value": "SBN363",
+      "unit": null,
+      "source": "datasheet:Hager SBN363"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "hager-hauptschalter-63a_1.jpg",
+    "hager-hauptschalter-63a_2.webp"
+  ]
 }

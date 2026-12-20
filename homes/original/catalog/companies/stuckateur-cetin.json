@@ -2,7 +2,13 @@
   "id": "stuckateur-cetin",
   "name": "Stuckateur Cetin GmbH",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Stuckateur, Verputzarbeiten, Trockenausbau und Wärmedämmung",
+  "contact": "Ugur Cetin",
+  "address": "Ludwigstraße 14\n73054 Eislingen/Fils",
+  "phone": "Tel.: 07161 / 81 62 27\nMobil: 0174 / 18 04 319",
+  "email": "info@stuckateur-cetin.de",
+  "web": "https://www.stuckateur-cetin.de"
 }

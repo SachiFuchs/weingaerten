@@ -2,7 +2,12 @@
   "id": "sorwat-stuckateur",
   "name": "Sorwat Stuckateur Fachbetrieb (Stefan Sorwat)",
   "roles": [
-    "supplier"
+    "supplier",
+    "craftsman"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Stuckateur Fachbetrieb, Fassadenanstrich und Putzarbeiten",
+  "contact": "Stefan Sorwat",
+  "address": "Hauptstraße 92/1\n73054 Eislingen/Fils",
+  "phone": "Mobil: +49 171 120 10 82\nTel.: 07161 / 965 21 53",
+  "web": "https://www.stuckateur-filstal.de/kontakt"
 }

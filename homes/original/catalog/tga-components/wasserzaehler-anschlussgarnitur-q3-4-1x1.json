@@ -7,5 +7,158 @@
   "params": {
     "part_type": "meter_bracket"
   },
-  "catalog_material": "material:wasserzaehler-anschlussgarnitur-q3-4-1x1"
+  "catalog_material": "material:wasserzaehler-anschlussgarnitur-q3-4-1x1",
+  "install": {
+    "trade": "water_supply",
+    "group": "Armaturen",
+    "shape": "box",
+    "size": [
+      0.22,
+      0.06,
+      0.09
+    ],
+    "ports": [
+      {
+        "id": "a",
+        "pos": [
+          0.11,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "thread",
+        "dn": 25,
+        "gender": "socket"
+      },
+      {
+        "id": "b",
+        "pos": [
+          -0.11,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "alu_composite",
+        "dn": 32,
+        "gender": "socket"
+      },
+      {
+        "id": "meter",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "thread",
+        "dn": 20,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "render3d": "shapes",
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": -0.072,
+          "w": 0.195,
+          "h": 0.044,
+          "d": 0.008,
+          "fill": "#C5B358",
+          "stroke": "#8A7B30",
+          "metalness": 0.6,
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": 0.095,
+          "y": 0,
+          "z": -0.036,
+          "w": 0.008,
+          "h": 0.044,
+          "d": 0.076,
+          "fill": "#C5B358",
+          "stroke": "#8A7B30",
+          "metalness": 0.6,
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": -0.095,
+          "y": 0,
+          "z": -0.036,
+          "w": 0.008,
+          "h": 0.044,
+          "d": 0.076,
+          "fill": "#C5B358",
+          "stroke": "#8A7B30",
+          "metalness": 0.6,
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": 0.088,
+          "y": 0,
+          "w": 0.044,
+          "h": 0.036,
+          "cyl": "x",
+          "fill": "#C8A14B",
+          "stroke": "#7C5E1A",
+          "metalness": 0.68,
+          "roughness": 0.3
+        },
+        {
+          "kind": "rect",
+          "x": -0.088,
+          "y": 0,
+          "w": 0.044,
+          "h": 0.036,
+          "cyl": "x",
+          "fill": "#C8A14B",
+          "stroke": "#7C5E1A",
+          "metalness": 0.68,
+          "roughness": 0.3
+        },
+        {
+          "kind": "rect",
+          "x": 0.072,
+          "y": 0,
+          "w": 0.016,
+          "h": 0.044,
+          "d": 0.044,
+          "fill": "#B88A2E",
+          "stroke": "#6D5116",
+          "metalness": 0.7
+        },
+        {
+          "kind": "rect",
+          "x": -0.072,
+          "y": 0,
+          "w": 0.016,
+          "h": 0.044,
+          "d": 0.044,
+          "fill": "#B88A2E",
+          "stroke": "#6D5116",
+          "metalness": 0.7
+        }
+      ]
+    }
+  },
+  "photos": [
+    "wasserzaehler-anschlussgarnitur.png"
+  ]
 }

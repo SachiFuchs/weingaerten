@@ -1,0 +1,23 @@
+{
+  "id": "tw-kg-syr-drufi-flansch",
+  "component": "tga-component:syr-drufi-universal-flansch-1",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 1.95,
+  "z": 0.85,
+  "depth": 0.08,
+  "rot": {
+    "plane": 0.0,
+    "turn": 0.0
+  },
+  "system": "water-supply-kg",
+  "medium": "cold_water",
+  "connections": {
+    "a": "tw-kg-mepla-zwischen.b",
+    "b": "tw-kg-freistromventil.a",
+    "filter": "tw-kg-syr-drufi.a"
+  }
+}

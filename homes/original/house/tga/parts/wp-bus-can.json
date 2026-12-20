@@ -1,0 +1,51 @@
+{
+  "id": "wp-bus-can",
+  "component": "tga-component:weishaupt-can-bus-rj11-5m",
+  "storey": "basement",
+  "position": [
+    6.71,
+    3.34,
+    -1.195
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.245
+    ],
+    [
+      0.0,
+      1.89,
+      -0.245
+    ],
+    [
+      -0.25,
+      1.89,
+      -0.245
+    ],
+    [
+      -0.25,
+      1.89,
+      0.2
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-innengeraet.bus",
+    "b": "wp-em-hk.bus"
+  },
+  "note": "Weishaupt CAN-Bus RJ11 (5 m Set, verlegt ~3,6 m) zwischen Innengerät (2) und WP-EM HK"
+}

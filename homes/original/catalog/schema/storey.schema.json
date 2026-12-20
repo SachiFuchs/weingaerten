@@ -107,6 +107,10 @@
         },
         "note": {
           "type": "string"
+        },
+        "planned": {
+          "type": "boolean",
+          "description": "Geplant (Plan) – noch nicht installiert/verbaut"
         }
       }
     },
@@ -331,6 +335,10 @@
               }
             }
           }
+        },
+        "planned": {
+          "type": "boolean",
+          "description": "Geplant (Plan) – noch nicht installiert/verbaut"
         }
       }
     },
@@ -462,6 +470,10 @@
               }
             }
           }
+        },
+        "planned": {
+          "type": "boolean",
+          "description": "Geplant (Plan) – noch nicht installiert/verbaut"
         }
       }
     },
@@ -586,6 +598,10 @@
                 "type": "number"
               }
             }
+          },
+          "planned": {
+            "type": "boolean",
+            "description": "Geplant (Plan) – noch nicht installiert/verbaut"
           }
         }
       }
@@ -722,6 +738,10 @@
                   "type": "string",
                   "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$",
                   "description": "Laibung"
+                },
+                "planned": {
+                  "type": "boolean",
+                  "description": "Geplant (Plan) – noch nicht installiert/verbaut"
                 }
               }
             }
@@ -775,6 +795,10 @@
                 },
                 "note": {
                   "type": "string"
+                },
+                "planned": {
+                  "type": "boolean",
+                  "description": "Geplant (Plan) – noch nicht installiert/verbaut"
                 }
               }
             }
@@ -902,6 +926,10 @@
                 "type": "string"
               }
             }
+          },
+          "planned": {
+            "type": "boolean",
+            "description": "Geplant (Plan) – noch nicht installiert/verbaut"
           }
         }
       }
@@ -1371,6 +1399,10 @@
                 "exclusiveMinimum": 0
               }
             }
+          },
+          "planned": {
+            "type": "boolean",
+            "description": "Geplant (Plan) – noch nicht installiert/verbaut"
           }
         }
       }
@@ -1496,6 +1528,10 @@
                 }
               }
             }
+          },
+          "planned": {
+            "type": "boolean",
+            "description": "Geplant (Plan) – noch nicht installiert/verbaut"
           }
         }
       }
@@ -1567,6 +1603,10 @@
               "type": "number",
               "exclusiveMinimum": 0,
               "description": "Tiefe in m (Default 0.08)"
+            },
+            "part": {
+              "$ref": "#/$defs/id",
+              "description": "Optionale TGA-Einbauteil-ID (house/tga/parts) für die 3D-Darstellung"
             },
             "note": {
               "type": "string"
@@ -1655,6 +1695,10 @@
               }
             }
           }
+        },
+        "planned": {
+          "type": "boolean",
+          "description": "Geplant (Plan) – noch nicht installiert/verbaut"
         }
       }
     },
@@ -1908,6 +1952,10 @@
               }
             }
           }
+        },
+        "planned": {
+          "type": "boolean",
+          "description": "Geplant (Plan) – noch nicht installiert/verbaut"
         }
       }
     },
@@ -1974,6 +2022,10 @@
           "z1": {
             "type": "number",
             "description": "post: Oberkante relativ zum Geschossboden; Default = height"
+          },
+          "planned": {
+            "type": "boolean",
+            "description": "Geplant (Plan) – noch nicht installiert/verbaut"
           }
         }
       }
@@ -2057,6 +2109,10 @@
           },
           "note": {
             "type": "string"
+          },
+          "planned": {
+            "type": "boolean",
+            "description": "Geplant (Plan) – noch nicht installiert/verbaut"
           }
         }
       }
@@ -2169,6 +2225,10 @@
           },
           "note": {
             "type": "string"
+          },
+          "planned": {
+            "type": "boolean",
+            "description": "Geplant (Plan) – noch nicht installiert/verbaut"
           }
         }
       }

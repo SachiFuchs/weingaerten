@@ -1,6 +1,6 @@
 {
   "id": "sicherungskasten-aufputz-500x600x150",
-  "name": "Sicherungskasten Aufputz 500 x 600 x 150 mm",
+  "name": "Sicherungskasten Keller (Spelsberg AK 56, bestückt)",
   "class": "tga-class:install-part",
   "din276": "440",
   "system_type": "Stromkreis",
@@ -11,7 +11,7 @@
     "size": "500 × 600 × 150 mm"
   },
   "estimated": true,
-  "note": "Unterverteilung / Sicherungskasten im Keller als Quader (B 50 cm × H 60 cm × T 15 cm), alle Zuleitungen von oben: 1× NYY-J 5×6,0 mm² (Eingang), 4× NYM-J 5×2,5 mm², 12× NYM-J 3×1,5/2,5 mm²",
+  "note": "Unterverteilung Spelsberg AK 56 im Keller (Außenmaße/Ports 500 × 600 × 150 mm beibehalten). Reihe 1: 6× Siemens FI/LS (Bad EG, DG, Küche, Wohnzimmer, Keller, Klärwerk); Reihe 2: 2× Siemens LS 3-polig (Boiler, Herd); Reihe 3: 3× Siemens FI/LS (links AUS/abgeklebt, Aussen, Reserve) + 6 gelbe Klemmen; Reihe 4: Hager Hauptschalter 63 A.",
   "connection": {
     "line": "power",
     "mounting": "surface",
@@ -413,7 +413,1787 @@
           "NYM-J"
         ]
       }
-    ]
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [
+        0.5,
+        0.6,
+        0.15
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.5,
+          "h": 0.6,
+          "fill": "#D9DDE2",
+          "stroke": "#4B5563"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.275,
+          "text": "Spelsberg AK 56",
+          "size": 0.016,
+          "stroke": "#1F2937"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.205,
+          "w": 0.39,
+          "h": 0.028,
+          "fill": "#94A3B8",
+          "stroke": "#475569"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.068,
+          "w": 0.39,
+          "h": 0.028,
+          "fill": "#94A3B8",
+          "stroke": "#475569"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.068,
+          "w": 0.39,
+          "h": 0.028,
+          "fill": "#94A3B8",
+          "stroke": "#475569"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.205,
+          "w": 0.39,
+          "h": 0.028,
+          "fill": "#94A3B8",
+          "stroke": "#475569"
+        },
+        {
+          "kind": "rect",
+          "x": -0.15,
+          "y": 0.205,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.163,
+          "y": 0.203,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.137,
+          "y": 0.219,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": -0.15,
+          "y": 0.151,
+          "text": "Bad EG",
+          "size": 0.011,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.09,
+          "y": 0.205,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.103,
+          "y": 0.203,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.077,
+          "y": 0.219,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": -0.09,
+          "y": 0.151,
+          "text": "DG",
+          "size": 0.011,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.03,
+          "y": 0.205,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.043,
+          "y": 0.203,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.017,
+          "y": 0.219,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": -0.03,
+          "y": 0.151,
+          "text": "Küche",
+          "size": 0.011,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": 0.03,
+          "y": 0.205,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": 0.017,
+          "y": 0.203,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": 0.043,
+          "y": 0.219,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": 0.03,
+          "y": 0.151,
+          "text": "Wohn-",
+          "size": 0.011,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "text",
+          "x": 0.03,
+          "y": 0.139,
+          "text": "zimmer",
+          "size": 0.011,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": 0.09,
+          "y": 0.205,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": 0.077,
+          "y": 0.203,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": 0.103,
+          "y": 0.219,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": 0.09,
+          "y": 0.151,
+          "text": "Keller",
+          "size": 0.011,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": 0.15,
+          "y": 0.205,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": 0.137,
+          "y": 0.203,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": 0.163,
+          "y": 0.219,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": 0.15,
+          "y": 0.151,
+          "text": "Klärwerk",
+          "size": 0.01,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.135,
+          "y": 0.068,
+          "w": 0.088,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.135,
+          "y": 0.06,
+          "w": 0.072,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "text",
+          "x": -0.135,
+          "y": 0.014,
+          "text": "Boiler",
+          "size": 0.012,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.045,
+          "y": 0.068,
+          "w": 0.088,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.045,
+          "y": 0.06,
+          "w": 0.072,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "text",
+          "x": -0.045,
+          "y": 0.014,
+          "text": "Herd",
+          "size": 0.012,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.15,
+          "y": -0.068,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.163,
+          "y": -0.082,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.137,
+          "y": -0.054,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "rect",
+          "x": -0.163,
+          "y": -0.078,
+          "w": 0.02,
+          "h": 0.068,
+          "fill": "#111827",
+          "stroke": "#000000"
+        },
+        {
+          "kind": "rect",
+          "x": -0.09,
+          "y": -0.068,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.103,
+          "y": -0.07,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.077,
+          "y": -0.054,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "text",
+          "x": -0.09,
+          "y": -0.122,
+          "text": "Aussen",
+          "size": 0.011,
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.03,
+          "y": -0.068,
+          "w": 0.058,
+          "h": 0.082,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.043,
+          "y": -0.07,
+          "w": 0.016,
+          "h": 0.016,
+          "fill": "#1F2937",
+          "stroke": "#111827"
+        },
+        {
+          "kind": "rect",
+          "x": -0.017,
+          "y": -0.054,
+          "w": 0.016,
+          "h": 0.01,
+          "fill": "#6B7280",
+          "stroke": "#374151"
+        },
+        {
+          "kind": "rect",
+          "x": 0.018,
+          "y": -0.084,
+          "w": 0.024,
+          "h": 0.034,
+          "fill": "#FACC15",
+          "stroke": "#854D0E"
+        },
+        {
+          "kind": "rect",
+          "x": 0.046,
+          "y": -0.084,
+          "w": 0.024,
+          "h": 0.034,
+          "fill": "#FACC15",
+          "stroke": "#854D0E"
+        },
+        {
+          "kind": "rect",
+          "x": 0.074,
+          "y": -0.084,
+          "w": 0.024,
+          "h": 0.034,
+          "fill": "#FACC15",
+          "stroke": "#854D0E"
+        },
+        {
+          "kind": "rect",
+          "x": 0.102,
+          "y": -0.084,
+          "w": 0.024,
+          "h": 0.034,
+          "fill": "#FACC15",
+          "stroke": "#854D0E"
+        },
+        {
+          "kind": "rect",
+          "x": 0.13,
+          "y": -0.084,
+          "w": 0.024,
+          "h": 0.034,
+          "fill": "#FACC15",
+          "stroke": "#854D0E"
+        },
+        {
+          "kind": "rect",
+          "x": 0.158,
+          "y": -0.084,
+          "w": 0.024,
+          "h": 0.034,
+          "fill": "#FACC15",
+          "stroke": "#854D0E"
+        },
+        {
+          "kind": "rect",
+          "x": -0.135,
+          "y": -0.205,
+          "w": 0.088,
+          "h": 0.08,
+          "fill": "#F8FAFC",
+          "stroke": "#334155"
+        },
+        {
+          "kind": "rect",
+          "x": -0.135,
+          "y": -0.205,
+          "w": 0.056,
+          "h": 0.022,
+          "fill": "#475569",
+          "stroke": "#1E293B"
+        },
+        {
+          "kind": "text",
+          "x": -0.12,
+          "y": -0.259,
+          "text": "Hauptschalter",
+          "size": 0.012,
+          "stroke": "#111827"
+        }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "housing",
+            "name": "Gehäuse Spelsberg AK 56",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              -0.075
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.5,
+              0.6,
+              0.15
+            ],
+            "color": "#D9DDE2",
+            "stroke": "#4B5563",
+            "material": "plastic"
+          },
+          {
+            "id": "lbl-title",
+            "name": "Titel",
+            "kind": "text",
+            "pos": [
+              0.0,
+              0.275,
+              0.003
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Spelsberg AK 56",
+            "font_size": 0.016,
+            "color": "#1F2937"
+          },
+          {
+            "id": "rail-1",
+            "name": "Hutschiene Reihe 1",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.205,
+              0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.39,
+              0.028,
+              0.004
+            ],
+            "color": "#94A3B8",
+            "stroke": "#475569",
+            "material": "metal"
+          },
+          {
+            "id": "rail-2",
+            "name": "Hutschiene Reihe 2",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.068,
+              0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.39,
+              0.028,
+              0.004
+            ],
+            "color": "#94A3B8",
+            "stroke": "#475569",
+            "material": "metal"
+          },
+          {
+            "id": "rail-3",
+            "name": "Hutschiene Reihe 3",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.068,
+              0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.39,
+              0.028,
+              0.004
+            ],
+            "color": "#94A3B8",
+            "stroke": "#475569",
+            "material": "metal"
+          },
+          {
+            "id": "rail-4",
+            "name": "Hutschiene Reihe 4",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.205,
+              0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.39,
+              0.028,
+              0.004
+            ],
+            "color": "#94A3B8",
+            "stroke": "#475569",
+            "material": "metal"
+          },
+          {
+            "id": "r1-bad-eg-body",
+            "name": "FI/LS Bad EG",
+            "kind": "box",
+            "pos": [
+              -0.15,
+              0.205,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-bad-eg-toggle",
+            "name": "Kipphebel Bad EG",
+            "kind": "box",
+            "pos": [
+              -0.163,
+              0.203,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-bad-eg-test",
+            "name": "Prüftaste Bad EG",
+            "kind": "box",
+            "pos": [
+              -0.137,
+              0.219,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-bad-eg-lbl-1",
+            "name": "Beschriftung Bad EG",
+            "kind": "text",
+            "pos": [
+              -0.15,
+              0.151,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Bad EG",
+            "font_size": 0.011,
+            "color": "#111827"
+          },
+          {
+            "id": "r1-dg-body",
+            "name": "FI/LS DG",
+            "kind": "box",
+            "pos": [
+              -0.09,
+              0.205,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-dg-toggle",
+            "name": "Kipphebel DG",
+            "kind": "box",
+            "pos": [
+              -0.103,
+              0.203,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-dg-test",
+            "name": "Prüftaste DG",
+            "kind": "box",
+            "pos": [
+              -0.077,
+              0.219,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-dg-lbl-1",
+            "name": "Beschriftung DG",
+            "kind": "text",
+            "pos": [
+              -0.09,
+              0.151,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "DG",
+            "font_size": 0.011,
+            "color": "#111827"
+          },
+          {
+            "id": "r1-kueche-body",
+            "name": "FI/LS Küche",
+            "kind": "box",
+            "pos": [
+              -0.03,
+              0.205,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-kueche-toggle",
+            "name": "Kipphebel Küche",
+            "kind": "box",
+            "pos": [
+              -0.043,
+              0.203,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-kueche-test",
+            "name": "Prüftaste Küche",
+            "kind": "box",
+            "pos": [
+              -0.017,
+              0.219,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-kueche-lbl-1",
+            "name": "Beschriftung Küche",
+            "kind": "text",
+            "pos": [
+              -0.03,
+              0.151,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Küche",
+            "font_size": 0.011,
+            "color": "#111827"
+          },
+          {
+            "id": "r1-wz-body",
+            "name": "FI/LS Wohnzimmer",
+            "kind": "box",
+            "pos": [
+              0.03,
+              0.205,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-wz-toggle",
+            "name": "Kipphebel Wohnzimmer",
+            "kind": "box",
+            "pos": [
+              0.017,
+              0.203,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-wz-test",
+            "name": "Prüftaste Wohnzimmer",
+            "kind": "box",
+            "pos": [
+              0.043,
+              0.219,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-wz-lbl-1",
+            "name": "Beschriftung Wohn-",
+            "kind": "text",
+            "pos": [
+              0.03,
+              0.151,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Wohn-",
+            "font_size": 0.011,
+            "color": "#111827"
+          },
+          {
+            "id": "r1-wz-lbl-2",
+            "name": "Beschriftung zimmer",
+            "kind": "text",
+            "pos": [
+              0.03,
+              0.139,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "zimmer",
+            "font_size": 0.011,
+            "color": "#111827"
+          },
+          {
+            "id": "r1-keller-body",
+            "name": "FI/LS Keller",
+            "kind": "box",
+            "pos": [
+              0.09,
+              0.205,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-keller-toggle",
+            "name": "Kipphebel Keller",
+            "kind": "box",
+            "pos": [
+              0.077,
+              0.203,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-keller-test",
+            "name": "Prüftaste Keller",
+            "kind": "box",
+            "pos": [
+              0.103,
+              0.219,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-keller-lbl-1",
+            "name": "Beschriftung Keller",
+            "kind": "text",
+            "pos": [
+              0.09,
+              0.151,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Keller",
+            "font_size": 0.011,
+            "color": "#111827"
+          },
+          {
+            "id": "r1-klaerwerk-body",
+            "name": "FI/LS Klärwerk",
+            "kind": "box",
+            "pos": [
+              0.15,
+              0.205,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-klaerwerk-toggle",
+            "name": "Kipphebel Klärwerk",
+            "kind": "box",
+            "pos": [
+              0.137,
+              0.203,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-klaerwerk-test",
+            "name": "Prüftaste Klärwerk",
+            "kind": "box",
+            "pos": [
+              0.163,
+              0.219,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r1-klaerwerk-lbl-1",
+            "name": "Beschriftung Klärwerk",
+            "kind": "text",
+            "pos": [
+              0.15,
+              0.151,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Klärwerk",
+            "font_size": 0.01,
+            "color": "#111827"
+          },
+          {
+            "id": "r2-boiler-body",
+            "name": "LS 3-polig Boiler",
+            "kind": "box",
+            "pos": [
+              -0.135,
+              0.068,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.088,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r2-boiler-toggle",
+            "name": "Kipphebel 3p Boiler",
+            "kind": "box",
+            "pos": [
+              -0.135,
+              0.06,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.072,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r2-boiler-lbl",
+            "name": "Beschriftung Boiler",
+            "kind": "text",
+            "pos": [
+              -0.135,
+              0.014,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Boiler",
+            "font_size": 0.012,
+            "color": "#111827"
+          },
+          {
+            "id": "r2-herd-body",
+            "name": "LS 3-polig Herd",
+            "kind": "box",
+            "pos": [
+              -0.045,
+              0.068,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.088,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r2-herd-toggle",
+            "name": "Kipphebel 3p Herd",
+            "kind": "box",
+            "pos": [
+              -0.045,
+              0.06,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.072,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r2-herd-lbl",
+            "name": "Beschriftung Herd",
+            "kind": "text",
+            "pos": [
+              -0.045,
+              0.014,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Herd",
+            "font_size": 0.012,
+            "color": "#111827"
+          },
+          {
+            "id": "r3-aus-body",
+            "name": "FI/LS r3-aus",
+            "kind": "box",
+            "pos": [
+              -0.15,
+              -0.068,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-aus-toggle",
+            "name": "Kipphebel r3-aus",
+            "kind": "box",
+            "pos": [
+              -0.163,
+              -0.082,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-aus-test",
+            "name": "Prüftaste r3-aus",
+            "kind": "box",
+            "pos": [
+              -0.137,
+              -0.054,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-aus-tape",
+            "name": "Sperr-Klebeband",
+            "kind": "box",
+            "pos": [
+              -0.163,
+              -0.078,
+              0.039
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.02,
+              0.068,
+              0.003
+            ],
+            "color": "#111827",
+            "stroke": "#000000",
+            "material": "matte"
+          },
+          {
+            "id": "r3-aussen-body",
+            "name": "FI/LS Aussen",
+            "kind": "box",
+            "pos": [
+              -0.09,
+              -0.068,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-aussen-toggle",
+            "name": "Kipphebel Aussen",
+            "kind": "box",
+            "pos": [
+              -0.103,
+              -0.07,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-aussen-test",
+            "name": "Prüftaste Aussen",
+            "kind": "box",
+            "pos": [
+              -0.077,
+              -0.054,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-aussen-lbl-1",
+            "name": "Beschriftung Aussen",
+            "kind": "text",
+            "pos": [
+              -0.09,
+              -0.122,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Aussen",
+            "font_size": 0.011,
+            "color": "#111827"
+          },
+          {
+            "id": "r3-reserve-body",
+            "name": "FI/LS r3-reserve",
+            "kind": "box",
+            "pos": [
+              -0.03,
+              -0.068,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.082,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-reserve-toggle",
+            "name": "Kipphebel r3-reserve",
+            "kind": "box",
+            "pos": [
+              -0.043,
+              -0.07,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.016,
+              0.012
+            ],
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-reserve-test",
+            "name": "Prüftaste r3-reserve",
+            "kind": "box",
+            "pos": [
+              -0.017,
+              -0.054,
+              0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-klemme-1",
+            "name": "Klemme gelb 1",
+            "kind": "box",
+            "pos": [
+              0.018,
+              -0.084,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.034,
+              0.018
+            ],
+            "color": "#FACC15",
+            "stroke": "#854D0E",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-klemme-2",
+            "name": "Klemme gelb 2",
+            "kind": "box",
+            "pos": [
+              0.046,
+              -0.084,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.034,
+              0.018
+            ],
+            "color": "#FACC15",
+            "stroke": "#854D0E",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-klemme-3",
+            "name": "Klemme gelb 3",
+            "kind": "box",
+            "pos": [
+              0.074,
+              -0.084,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.034,
+              0.018
+            ],
+            "color": "#FACC15",
+            "stroke": "#854D0E",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-klemme-4",
+            "name": "Klemme gelb 4",
+            "kind": "box",
+            "pos": [
+              0.102,
+              -0.084,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.034,
+              0.018
+            ],
+            "color": "#FACC15",
+            "stroke": "#854D0E",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-klemme-5",
+            "name": "Klemme gelb 5",
+            "kind": "box",
+            "pos": [
+              0.13,
+              -0.084,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.034,
+              0.018
+            ],
+            "color": "#FACC15",
+            "stroke": "#854D0E",
+            "material": "plastic"
+          },
+          {
+            "id": "r3-klemme-6",
+            "name": "Klemme gelb 6",
+            "kind": "box",
+            "pos": [
+              0.158,
+              -0.084,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.034,
+              0.018
+            ],
+            "color": "#FACC15",
+            "stroke": "#854D0E",
+            "material": "plastic"
+          },
+          {
+            "id": "r4-hs-body",
+            "name": "Hager Hauptschalter 63 A",
+            "kind": "box",
+            "pos": [
+              -0.135,
+              -0.205,
+              0.014
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.088,
+              0.08,
+              0.026
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "material": "plastic"
+          },
+          {
+            "id": "r4-hs-toggle",
+            "name": "Kipphebel Hauptschalter",
+            "kind": "box",
+            "pos": [
+              -0.135,
+              -0.205,
+              0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.056,
+              0.022,
+              0.014
+            ],
+            "color": "#475569",
+            "stroke": "#1E293B",
+            "material": "plastic"
+          },
+          {
+            "id": "r4-hs-lbl",
+            "name": "Beschriftung Hauptschalter",
+            "kind": "text",
+            "pos": [
+              -0.12,
+              -0.259,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "Hauptschalter",
+            "font_size": 0.012,
+            "color": "#111827"
+          }
+        ]
+      }
+    }
   },
   "placement": {
     "hosts": [
@@ -424,5 +2204,70 @@
     ],
     "estimated": true
   },
-  "catalog_material": "material:sicherungskasten-aufputz-500x600x150"
+  "description": "Bestückte Aufputz-Unterverteilung Spelsberg AK 56 im Keller (Dussmann/Speidel-Belege 10007385, 10100108, 10100184, 10101973): 9× Siemens FI/LS B16 30 mA, 2× Siemens LS 3-polig (Boiler, Herd), 1× Hager Hauptschalter 63 A, 2× Siemens Phasenschiene, 3× HLAK25-Klemme.",
+  "assembly": {
+    "main": "tga-component:spelsberg-ak-56",
+    "parts": [
+      {
+        "id": "fils-bad-eg",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "fils-dg",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "fils-kueche",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "fils-wohnzimmer",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "fils-keller",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "fils-klaerwerk",
+        "ref": "tga-component:siemens-fi-ls-5su1354-6kk16"
+      },
+      {
+        "id": "ls-boiler",
+        "ref": "tga-component:siemens-ls-3pol"
+      },
+      {
+        "id": "ls-herd",
+        "ref": "tga-component:siemens-ls-b16-3p"
+      },
+      {
+        "id": "fils-gesperrt",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "fils-aussen",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "fils-reserve",
+        "ref": "tga-component:siemens-fi-ls-b16-30ma"
+      },
+      {
+        "id": "hauptschalter",
+        "ref": "tga-component:hager-hauptschalter-63a"
+      },
+      {
+        "id": "bruecke-3ph",
+        "ref": "tga-component:siemens-bruecke"
+      },
+      {
+        "id": "bruecke-fi-ls",
+        "ref": "tga-component:siemens-bruecke-fi-ls"
+      },
+      {
+        "ref": "tga-component:hlak25-1-2-m2-grau",
+        "count": 3
+      }
+    ]
+  }
 }

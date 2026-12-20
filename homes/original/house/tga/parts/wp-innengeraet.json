@@ -1,0 +1,28 @@
+{
+  "id": "wp-innengeraet",
+  "component": "tga-component:weishaupt-wsb-8-a-rme-i",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 1.0,
+  "z": 1.45,
+  "depth": 0.345,
+  "rot": {},
+  "system": "heating-wp",
+  "planned": true,
+  "connections": {
+    "vl": "wp-prim-vl.a",
+    "rl": "wp-prim-rl.a",
+    "wwvl": "wp-ww-lade-vl.a",
+    "wwrl": "wp-ww-lade-rl.a",
+    "km2": "wp-km-innen.b",
+    "pwr": "wp-el-innengeraet-400v.b",
+    "bus": "wp-bus-can.a"
+  },
+  "open_ok": [
+    "km1"
+  ],
+  "note": "(2) Hydraulik-Innengerät WSB 8-A-RME-I links vom Fenster (Eck-Lösung A, OK 1,85 m)"
+}

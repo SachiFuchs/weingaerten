@@ -8,7 +8,7 @@
     "hatch": "none"
   },
   "product": {
-    "model": "KUPA M25",
+    "model": "FPKu-EM-F M25",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -16,6 +16,104 @@
         "price": 1.19,
         "price_basis": "net"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:fraenkische",
+    "article_no": "22220025",
+    "ean": "4013960328349",
+    "url": "https://www.fraenkische.com/de-DE/product/fpku-em-f-m25",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "FRÄNKISCHE FPKu-EM-F"
+        },
+        {
+          "label": "Nenngröße",
+          "value": "EN 25 / M25"
+        },
+        {
+          "label": "Material",
+          "value": "PVC-U, grau RAL 7035, nicht flammenausbreitend"
+        },
+        {
+          "label": "Druckfestigkeit",
+          "value": "Mittel (750 N / 5 cm), Klassifizierung 33411"
+        },
+        {
+          "label": "Temperaturbereich",
+          "value": "-25 °C bis +60 °C"
+        },
+        {
+          "label": "Ausführung",
+          "value": "starres Stangenrohr mit einseitig angeformter Muffe"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Außendurchmesser",
+          "value": "25 mm"
+        },
+        {
+          "label": "Innendurchmesser",
+          "value": "21,7 mm"
+        },
+        {
+          "label": "Stangenlänge",
+          "value": "2 m"
+        }
+      ]
+    }
+  },
+  "description": "FRÄNKISCHE Kunststoff-Panzerrohr FPKu-EM-F M25 (KuPa-Rohr), PVC-U grau RAL 7035, Ø außen 25 mm / innen 21,7 mm, Druckfestigkeit mittel 750 N, einseitig gemufft, Stangenlänge 2 m",
+  "values_source": "Herstellerdatenblatt FRÄNKISCHE FPKu-EM-F 25 (Art.-Nr. 22220025) / fraenkische.com (Dez 2026)",
+  "properties": {
+    "outer_diameter": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25",
+      "raw": "Ø außen 25 mm"
+    },
+    "inner_diameter": {
+      "value": 0.0217,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25",
+      "raw": "Ø innen 21,7 mm"
+    },
+    "length": {
+      "value": 2.0,
+      "unit": "m",
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25",
+      "raw": "Stangenlänge 2 m"
+    },
+    "material": {
+      "value": "PVC-U",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25"
+    },
+    "operating_temperature": {
+      "value": "-25 °C bis +60 °C",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25"
+    },
+    "manufacturer_article_no": {
+      "value": "22220025",
+      "unit": null,
+      "source": "datasheet:FRÄNKISCHE FPKu-EM-F 25"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Installationsrohr"
+    }
+  },
+  "photos": [
+    "kupa-rohr-m25_1.jpg",
+    "kupa-rohr-m25_2.webp"
+  ]
 }

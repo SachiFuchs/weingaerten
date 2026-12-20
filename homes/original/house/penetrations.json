@@ -1,3 +1,16 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "pen-kg-ost-wasser",
+      "name": "Kernbohrung Wasseranschluss Ost",
+      "storey": "basement",
+      "wall": "w-kg-ost",
+      "u": 3.1,
+      "z": 0.85,
+      "diameter": 0.08,
+      "shape": "round",
+      "system": "water-supply-kg",
+      "note": "Hauseinführung PE100RC 32x3,0 rechts neben Fenster o-kg-ost (Huber RE23/201)"
+    }
+  ]
 }

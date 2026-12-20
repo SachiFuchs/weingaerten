@@ -22,7 +22,7 @@
   "install": {
     "trade": "heating",
     "group": "Verteiler & Gruppen",
-    "shape": "valve",
+    "shape": "box",
     "size": [
       0.28,
       0.355,
@@ -33,17 +33,17 @@
         "id": "vltop",
         "pos": [
           -0.06,
-          0.1775,
-          0
+          0.2075,
+          -0.139
         ],
         "dir": [
           0,
           1,
           0
         ],
-        "line": "thread",
-        "dn": 25,
-        "gender": "socket",
+        "line": "metal",
+        "dn": 22,
+        "gender": "any",
         "angle": "right",
         "label": "Vorlauf oben Rp 1\""
       },
@@ -51,17 +51,17 @@
         "id": "rltop",
         "pos": [
           0.06,
-          0.1775,
-          0
+          0.2075,
+          -0.139
         ],
         "dir": [
           0,
           1,
           0
         ],
-        "line": "thread",
-        "dn": 25,
-        "gender": "socket",
+        "line": "metal",
+        "dn": 22,
+        "gender": "any",
         "angle": "right",
         "label": "Rücklauf oben Rp 1\""
       },
@@ -69,8 +69,8 @@
         "id": "vlbot",
         "pos": [
           -0.06,
-          -0.1775,
-          0
+          -0.2175,
+          -0.139
         ],
         "dir": [
           0,
@@ -79,7 +79,7 @@
         ],
         "line": "thread",
         "dn": 25,
-        "gender": "spigot",
+        "gender": "any",
         "angle": "right",
         "label": "Vorlauf unten G 1 1/2\""
       },
@@ -87,8 +87,8 @@
         "id": "rlbot",
         "pos": [
           0.06,
-          -0.1775,
-          0
+          -0.2175,
+          -0.139
         ],
         "dir": [
           0,
@@ -97,78 +97,37 @@
         ],
         "line": "thread",
         "dn": 25,
-        "gender": "spigot",
+        "gender": "any",
         "angle": "right",
         "label": "Rücklauf unten G 1 1/2\""
       }
     ],
     "layout": {
       "symbol": "valve",
+      "render3d": "shapes",
       "size": [
         0.28,
         0.355,
         0.248
       ],
       "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.28,
-          "h": 0.355,
-          "stroke": "#111827",
-          "fill": "#F8FAFC"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": -0.04,
-          "w": 0.22,
-          "h": 0.21,
-          "stroke": "#111827",
-          "fill": "#FFFFFF"
-        },
-        {
-          "kind": "circle",
-          "x": -0.06,
-          "y": 0.11,
-          "r": 0.032,
-          "stroke": "#DC2626",
-          "fill": "#FFFFFF"
-        },
-        {
-          "kind": "circle",
-          "x": 0.06,
-          "y": 0.11,
-          "r": 0.032,
-          "stroke": "#2563EB",
-          "fill": "#FFFFFF"
-        },
-        {
-          "kind": "circle",
-          "x": -0.06,
-          "y": -0.03,
-          "r": 0.04,
-          "stroke": "#111827",
-          "fill": "#E5E7EB"
-        },
-        {
-          "kind": "rect",
-          "x": 0.04,
-          "y": -0.09,
-          "w": 0.06,
-          "h": 0.06,
-          "stroke": "#111827",
-          "fill": "#D1D5DB"
-        },
-        {
-          "kind": "text",
-          "x": -0.04,
-          "y": -0.125,
-          "text": "weishaupt",
-          "size": 0.022,
-          "stroke": "#111827"
-        }
+        {"kind": "rect", "x": 0, "y": 0, "z": -0.124, "w": 0.248, "h": 0.34, "d": 0.24, "stroke": "#111827", "fill": "#F8FAFC", "roughness": 0.35},
+        {"kind": "rect", "x": 0, "y": -0.035, "z": -0.002, "w": 0.20, "h": 0.205, "d": 0.012, "fill": "#E5E7EB", "roughness": 0.4},
+        {"kind": "circle", "x": -0.06, "y": 0.11, "z": 0.006, "r": 0.032, "d": 0.016, "fill": "#DC2626", "roughness": 0.3},
+        {"kind": "circle", "x": -0.06, "y": 0.11, "z": 0.015, "r": 0.024, "d": 0.004, "fill": "#FFFFFF", "roughness": 0.2},
+        {"kind": "circle", "x": 0.06, "y": 0.11, "z": 0.006, "r": 0.032, "d": 0.016, "fill": "#2563EB", "roughness": 0.3},
+        {"kind": "circle", "x": 0.06, "y": 0.11, "z": 0.015, "r": 0.024, "d": 0.004, "fill": "#FFFFFF", "roughness": 0.2},
+        {"kind": "circle", "x": -0.055, "y": -0.02, "z": 0.01, "r": 0.04, "d": 0.022, "fill": "#374151", "roughness": 0.35},
+        {"kind": "circle", "x": -0.055, "y": -0.02, "z": 0.022, "r": 0.018, "d": 0.006, "fill": "#111827", "roughness": 0.4},
+        {"kind": "rect", "x": 0.048, "y": -0.075, "z": 0.014, "w": 0.062, "h": 0.062, "d": 0.03, "fill": "#475569", "roughness": 0.35},
+        {"kind": "circle", "x": 0.048, "y": -0.075, "z": 0.031, "r": 0.014, "d": 0.006, "fill": "#F59E0B", "roughness": 0.3},
+        {"kind": "rect", "x": -0.06, "y": -0.194, "z": -0.139, "w": 0.034, "h": 0.048, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
+        {"kind": "rect", "x": -0.06, "y": -0.205, "z": -0.139, "w": 0.046, "h": 0.02, "cyl": "y", "fill": "#B8860B", "metalness": 0.65, "roughness": 0.3},
+        {"kind": "rect", "x": 0.06, "y": -0.194, "z": -0.139, "w": 0.034, "h": 0.048, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
+        {"kind": "rect", "x": 0.06, "y": -0.205, "z": -0.139, "w": 0.046, "h": 0.02, "cyl": "y", "fill": "#B8860B", "metalness": 0.65, "roughness": 0.3},
+        {"kind": "rect", "x": -0.06, "y": 0.189, "z": -0.139, "w": 0.032, "h": 0.038, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
+        {"kind": "rect", "x": 0.06, "y": 0.189, "z": -0.139, "w": 0.032, "h": 0.038, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
+        {"kind": "text", "x": 0, "y": -0.145, "z": 0.006, "text": "WHI mix", "size": 0.024, "stroke": "#B91C1C"}
       ]
     }
   }

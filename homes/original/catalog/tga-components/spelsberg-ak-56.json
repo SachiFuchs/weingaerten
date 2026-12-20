@@ -6,9 +6,12 @@
   "system_type": "Stromkreis",
   "params": {
     "terminal_type": "distribution_board",
-    "mounting": "surface"
+    "mounting": "surface",
+    "width": 0.3,
+    "height": 0.75,
+    "depth": 0.142
   },
-  "note": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "note": "Herstellerdaten laut Spelsberg 73545601 (Beleg 10007385, Pos. 004)",
   "connection": {
     "line": "power",
     "accepts": [
@@ -20,5 +23,219 @@
       "PE"
     ]
   },
-  "catalog_material": "material:spelsberg-ak-56"
+  "catalog_material": "material:spelsberg-ak-56",
+  "description": "Spelsberg Aufputz-Kleinverteiler AK 56 (4-reihig, 56 TE, IP65, 300 × 750 × 142 mm)",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Verteiler / Schutzgeräte",
+    "shape": "box",
+    "size": [
+      0.3,
+      0.75,
+      0.142
+    ],
+    "ports": [
+      {
+        "id": "top",
+        "pos": [
+          0.0,
+          0.375,
+          0.0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "power",
+        "dn": 5,
+        "gender": "any",
+        "angle": "any",
+        "label": "Einführung oben (DMS M20)"
+      },
+      {
+        "id": "bottom",
+        "pos": [
+          0.0,
+          -0.375,
+          0.0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 5,
+        "gender": "any",
+        "angle": "any",
+        "label": "Einführung unten (Zuleitung)"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [
+        0.3,
+        0.75,
+        0.142
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.3,
+          "h": 0.75,
+          "stroke": "#111827",
+          "fill": "#E5E7EB"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.27,
+          "h": 0.68,
+          "stroke": "#374151",
+          "fill": "#F8FAFC"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.225,
+          "w": 0.24,
+          "h": 0.095,
+          "stroke": "#4B5563",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "line",
+          "x": -0.115,
+          "y": 0.225,
+          "x2": 0.115,
+          "y2": 0.225,
+          "stroke": "#6B7280"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.075,
+          "w": 0.24,
+          "h": 0.095,
+          "stroke": "#4B5563",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "line",
+          "x": -0.115,
+          "y": 0.075,
+          "x2": 0.115,
+          "y2": 0.075,
+          "stroke": "#6B7280"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.075,
+          "w": 0.24,
+          "h": 0.095,
+          "stroke": "#4B5563",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "line",
+          "x": -0.115,
+          "y": -0.075,
+          "x2": 0.115,
+          "y2": -0.075,
+          "stroke": "#6B7280"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": -0.225,
+          "w": 0.24,
+          "h": 0.095,
+          "stroke": "#4B5563",
+          "fill": "#D1D5DB"
+        },
+        {
+          "kind": "line",
+          "x": -0.115,
+          "y": -0.225,
+          "x2": 0.115,
+          "y2": -0.225,
+          "stroke": "#6B7280"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.325,
+          "text": "Spelsberg AK 56 (IP65)",
+          "size": 0.022,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "width": {
+      "value": 0.3,
+      "unit": "m",
+      "source": "datasheet:Spelsberg 73545601",
+      "raw": "Breite: 300 mm"
+    },
+    "height": {
+      "value": 0.75,
+      "unit": "m",
+      "source": "datasheet:Spelsberg 73545601",
+      "raw": "Höhe: 750 mm"
+    },
+    "depth": {
+      "value": 0.142,
+      "unit": "m",
+      "source": "datasheet:Spelsberg 73545601",
+      "raw": "Tiefe: 142 mm"
+    },
+    "nominal_voltage": {
+      "value": 400,
+      "unit": "V",
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "protection_rating": {
+      "value": "IP65",
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "mounting": {
+      "value": "Aufputz",
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "manufacturer_article_no": {
+      "value": "73545601",
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "datasheet:Spelsberg 73545601"
+    }
+  },
+  "photos": [
+    "spelsberg-ak-56_1.jpg",
+    "spelsberg-ak-56_2.webp"
+  ]
 }

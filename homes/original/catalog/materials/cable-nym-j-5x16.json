@@ -5,7 +5,7 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Mantelleitung NYM-J 5 × 16 mm² nach DIN VDE 0250-204 (Hauptzuleitung Zählerplatz – Unterverteilung), PVC-Mantel grau, mehrdrähtige Cu-Leiter, Nennspannung 300/500 V, Ø ca. 22,5 mm",
   "product": {
     "offers": [
       {
@@ -17,6 +17,100 @@
         "source": "Rechnung 10007385, Pos. 011, je m",
         "document": "document:2023-04-03-speidel-10007385-uv-zaehlerplatz"
       }
-    ]
-  }
+    ],
+    "model": "NYM-J 5 × 16 mm²",
+    "details": {
+      "product_data": [
+        {
+          "label": "Leitungstyp",
+          "value": "NYM-J (Mantelleitung für feste Verlegung)"
+        },
+        {
+          "label": "Aderzahl × Querschnitt",
+          "value": "5 × 16 mm² (L1, L2, L3, N, PE)"
+        },
+        {
+          "label": "Norm",
+          "value": "DIN VDE 0250-204"
+        },
+        {
+          "label": "Nennspannung U0/U",
+          "value": "300 / 500 V AC"
+        },
+        {
+          "label": "CPR-Brandklasse",
+          "value": "Eca"
+        },
+        {
+          "label": "Temperaturbereich",
+          "value": "fest verlegt -40 °C bis +70 °C"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Außendurchmesser",
+          "value": "ca. 22,5 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "ca. 1,10 kg/m"
+        }
+      ]
+    }
+  },
+  "values_source": "Normdatenblatt NYM-J 5×16 mm² nach DIN VDE 0250-204 (Dez 2026)",
+  "properties": {
+    "outer_diameter": {
+      "value": 0.0225,
+      "unit": "m",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16",
+      "raw": "ca. 22,5 mm"
+    },
+    "weight": {
+      "value": 1.1,
+      "unit": "kg",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16",
+      "raw": "ca. 1,1 kg/m"
+    },
+    "nominal_voltage": {
+      "value": 500,
+      "unit": "V",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16"
+    },
+    "conductor_cross_section": {
+      "value": 16,
+      "unit": "mm²",
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16"
+    },
+    "cable_type": {
+      "value": "NYM-J",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16"
+    },
+    "cores": {
+      "value": "5",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16"
+    },
+    "standard": {
+      "value": "DIN VDE 0250-204",
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Innenwand",
+        "Decke",
+        "Keller",
+        "Feuchtraum"
+      ],
+      "unit": null,
+      "source": "datasheet:DIN VDE 0250-204 NYM-J 5x16"
+    }
+  },
+  "photos": [
+    "cable-nym-j-5x16_1.jpg",
+    "cable-nym-j-5x16_2.webp"
+  ]
 }

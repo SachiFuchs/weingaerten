@@ -4,5 +4,10 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Baustoffgroßhandel & Baufachmärkte",
+  "contact": "F. Henkel",
+  "address": "Untere Schloßstr. 104\n73553 Alfdorf",
+  "phone": "+49 (0)7172-308-0",
+  "email": "info@wiedmann-baustoffe.com",
+  "web": "https://www.wiedmann-baustoffe.com"
 }

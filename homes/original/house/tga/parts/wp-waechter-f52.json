@@ -1,0 +1,19 @@
+{
+  "id": "wp-waechter-f52",
+  "component": "tga-component:weishaupt-pumpenabschaltung-fbh",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.15,
+  "z": 1.88,
+  "depth": 0.11,
+  "rot": {},
+  "system": "electrical-wp",
+  "planned": true,
+  "open_ok": [
+    "pwr"
+  ],
+  "note": "Temperaturwächter F52 (Pumpenabschaltung EG-FBH) am Vorlauf HK2; 2. Wächter F51 für DG-Lehmwandheizung empfohlen"
+}

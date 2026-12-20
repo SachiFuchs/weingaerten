@@ -1,0 +1,28 @@
+{
+  "id": "wp-schutzgitter",
+  "component": "tga-component:weishaupt-schutzgitter-wsb",
+  "storey": "ground",
+  "position": [
+    7.42,
+    5.6,
+    0.683
+  ],
+  "axes": {
+    "x": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "system": "heating-wp",
+  "planned": true,
+  "open_ok": [
+    "mount"
+  ],
+  "note": "(1) Verdampfer-Schutzgitter rückseitig am Außengerät"
+}

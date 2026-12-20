@@ -1,0 +1,13 @@
+{
+  "id": "kaelberer-heizsysteme",
+  "name": "Kälberer Heizsysteme GmbH",
+  "roles": [
+    "craftsman",
+    "supplier"
+  ],
+  "description": "Wandheizung",
+  "address": "Brückenstraße 34\n73037 Göppingen",
+  "phone": "+49 (0) 7161 / 81 90 61",
+  "email": "info@kaelberer-heizsysteme.de",
+  "web": "https://www.kaelberer-heizsysteme.de/"
+}

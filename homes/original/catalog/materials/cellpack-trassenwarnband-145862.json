@@ -8,7 +8,7 @@
     "hatch": "none"
   },
   "product": {
-    "model": "Cellpack 145862",
+    "model": "Trassenwarnband Nr. 26 (145862)",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -16,6 +16,89 @@
         "price": 22.64,
         "price_basis": "net"
       }
-    ]
-  }
+    ],
+    "manufacturer": "company:cellpack",
+    "article_no": "145862",
+    "ean": "4010311015125",
+    "url": "https://www.voelkner.de/search/search.html?keywords=Cellpack+145862",
+    "details": {
+      "product_data": [
+        {
+          "label": "Typ",
+          "value": "Nr. 26 / 'Achtung Kabel'"
+        },
+        {
+          "label": "Material",
+          "value": "PE-Verbundfolie, abriebgeschützt, alterungs- und kältebeständig"
+        },
+        {
+          "label": "Farbe",
+          "value": "Gelb mit schwarzem Aufdruck"
+        },
+        {
+          "label": "Dehnfähigkeit",
+          "value": "> 400 %"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite × Länge",
+          "value": "40 mm × 250 m (Rolle)"
+        },
+        {
+          "label": "Materialstärke",
+          "value": "0,15 mm"
+        }
+      ]
+    }
+  },
+  "description": "BBC Cellpack Trassenwarnband Nr. 26 'Achtung Kabel' (Art.-Nr. 145862), PE-Verbundfolie gelb mit abriebgeschütztem Druck, Breite 40 mm, Stärke 0,15 mm, Rolle 250 m, Dehnfähigkeit > 400 %, für erdverlegte Stromkabel",
+  "values_source": "Herstellerdatenblatt BBC Cellpack 145862 / cellpack.com (Dez 2026)",
+  "properties": {
+    "width": {
+      "value": 0.04,
+      "unit": "m",
+      "source": "datasheet:Cellpack 145862",
+      "raw": "Breite: 40 mm"
+    },
+    "length": {
+      "value": 250.0,
+      "unit": "m",
+      "source": "datasheet:Cellpack 145862",
+      "raw": "Rollenlänge: 250 m"
+    },
+    "thickness": {
+      "value": 0.00015,
+      "unit": "m",
+      "source": "datasheet:Cellpack 145862",
+      "raw": "Stärke: 0,15 mm"
+    },
+    "material": {
+      "value": "PE-Verbundfolie",
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    },
+    "colour": {
+      "value": "Gelb",
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    },
+    "manufacturer_article_no": {
+      "value": "145862",
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    },
+    "suitable_for": {
+      "value": [
+        "Außenbereich",
+        "Boden"
+      ],
+      "unit": null,
+      "source": "datasheet:Cellpack 145862"
+    }
+  },
+  "photos": [
+    "cellpack-trassenwarnband-145862_1.jpg",
+    "cellpack-trassenwarnband-145862_2.webp"
+  ]
 }

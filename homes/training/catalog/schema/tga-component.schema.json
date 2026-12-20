@@ -821,6 +821,277 @@
                   }
                 }
               }
+            },
+            "model3d": {
+              "type": "object",
+              "description": "3D-Modellierung aus Basiselementen im lokalen Teil-Koordinatensystem (x, y in Wandebene, w aus der Wand)",
+              "required": [
+                "version",
+                "primitives"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "version": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1
+                },
+                "active": {
+                  "type": "boolean",
+                  "description": "true (Standard) = 3D-Modell wird in 3D- und 2D-Ansichten verwendet"
+                },
+                "primitives": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "kind"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "enum": [
+                          "box",
+                          "cylinder",
+                          "cone",
+                          "ring",
+                          "sphere",
+                          "tube",
+                          "prism",
+                          "text"
+                        ]
+                      },
+                      "pos": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "rot": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "size": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "description": "box: Seitenlängen [dx, dy, dw] > 0 in m"
+                      },
+                      "axis": {
+                        "enum": [
+                          "x",
+                          "y",
+                          "w"
+                        ]
+                      },
+                      "r": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      },
+                      "h": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      },
+                      "arc_start": {
+                        "type": "number",
+                        "minimum": -360,
+                        "maximum": 360
+                      },
+                      "arc_angle": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 360
+                      },
+                      "cut_start": {
+                        "type": "number",
+                        "minimum": -60,
+                        "maximum": 60
+                      },
+                      "cut_end": {
+                        "type": "number",
+                        "minimum": -60,
+                        "maximum": 60
+                      },
+                      "r_bottom": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "r_top": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "profile": {
+                        "enum": [
+                          "flat",
+                          "round"
+                        ]
+                      },
+                      "r_outer": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      },
+                      "r_inner": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "phi_start": {
+                        "type": "number",
+                        "minimum": -360,
+                        "maximum": 360
+                      },
+                      "phi_length": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 360
+                      },
+                      "theta_start": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 180
+                      },
+                      "theta_length": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 180
+                      },
+                      "from": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "to": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 3,
+                          "maxItems": 3
+                        }
+                      },
+                      "smooth": {
+                        "type": "boolean"
+                      },
+                      "closed": {
+                        "type": "boolean"
+                      },
+                      "sides": {
+                        "type": "integer",
+                        "minimum": 3,
+                        "maximum": 24
+                      },
+                      "polygon": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      },
+                      "face": {
+                        "enum": [
+                          "front",
+                          "back",
+                          "top",
+                          "bottom",
+                          "left",
+                          "right"
+                        ]
+                      },
+                      "text": {
+                        "type": "string"
+                      },
+                      "font_size": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      },
+                      "color": {
+                        "type": "string",
+                        "pattern": "^#[0-9A-Fa-f]{6}$"
+                      },
+                      "stroke": {
+                        "type": "string",
+                        "pattern": "^#[0-9A-Fa-f]{6}$"
+                      },
+                      "pattern": {
+                        "enum": [
+                          "solid",
+                          "stripes",
+                          "hatch",
+                          "grid",
+                          "dots",
+                          "ribs",
+                          "brushed"
+                        ]
+                      },
+                      "pattern_color": {
+                        "type": "string",
+                        "pattern": "^#[0-9A-Fa-f]{6}$"
+                      },
+                      "pattern_scale": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      },
+                      "pattern_angle": {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      },
+                      "material": {
+                        "enum": [
+                          "matte",
+                          "plastic",
+                          "metal",
+                          "brass",
+                          "copper",
+                          "chrome",
+                          "glass",
+                          "custom"
+                        ]
+                      },
+                      "metalness": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "roughness": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "opacity": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      }
+                    }
+                  }
+                }
+              }
             }
           }
         },
@@ -935,6 +1206,10 @@
           }
         }
       }
+    },
+    "planned": {
+      "type": "boolean",
+      "description": "Geplant (Plan) – noch nicht installiert/verbaut"
     }
   }
 }

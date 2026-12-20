@@ -24,6 +24,6 @@
   ],
   "system": "electrical-keller",
   "estimated": true,
-  "note": "Sicherungskasten im Keller an Kellerwand Süd neben dem Schacht (UK 1,30 m über Boden, B 50 × H 60 × T 15 cm, alle Zuleitungen von oben)",
+  "note": "Sicherungskasten im Keller (Spelsberg AK 56) an Kellerwand Süd neben dem Schacht (UK 1,07 m / Mitte 1,37 m über Boden, B 50 × H 60 × T 15 cm, alle Zuleitungen von oben). Bestückung laut Foto & Dussmann-/Speidel-Belegen: 9× Siemens FI/LS B16 30 mA (R1: Bad EG, DG, Küche, Wohnzimmer, Keller, Klärwerk; R3: gesperrt/AUS, Aussen, Reserve + 6 gelbe Klemmen), 2× Siemens LS 3-polig (R2: Boiler, Herd), 1× Hager Hauptschalter 63 A (R4), 2× Siemens Phasenschiene, 3× HLAK25. Geplante WP-Integration (Plan): alter 3-pol. Boiler-LS entfällt (~23 TE frei); neu ~18 TE: FI Typ B (4 TE), LS Außengerät 1-pol. (1 TE), LS Steuerung/EM-HK 1-pol. (1 TE), LS Heizstab 3-pol. + Schütze K1/K2 (7 TE), LS Speicher E9 3-pol. (3 TE), §14a EnWG Koppelrelais (2 TE).",
   "rot": {}
 }

@@ -4,5 +4,9 @@
   "roles": [
     "supplier"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)",
+  "address": "Wildparkstraße 11\n09247 Chemnitz",
+  "phone": "+49 3722 4613989",
+  "email": "kontakt@nexterio.de",
+  "web": "https://www.nexterio.de"
 }

@@ -33,8 +33,8 @@
   ],
   "system": "heating-dg",
   "medium": "heating_supply",
-  "note": "Primärleitung durch Schacht in den Keller (wpvl)",
-  "open_ok": [
-    "b"
-  ]
+  "connections": {
+    "b": "wp-uebergang-hk1-vl.a"
+  },
+  "note": "Primärleitung durch Schacht in den Keller (wpvl)"
 }

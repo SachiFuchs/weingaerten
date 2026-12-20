@@ -1,0 +1,20 @@
+{
+  "id": "wp-em-hk",
+  "component": "tga-component:weishaupt-em-hk",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-sued",
+    "face": "inside"
+  },
+  "u": 0.6,
+  "z": 1.37,
+  "depth": 0.055,
+  "rot": {},
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "pwr": "wp-el-em-hk.b",
+    "bus": "wp-bus-can.b"
+  },
+  "note": "Erweiterungsmodul WP-EM HK an Südwand zwischen SO-Eck und Spelsberg AK 56"
+}

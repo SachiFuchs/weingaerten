@@ -1,0 +1,52 @@
+{
+  "id": "wp-km-aussen",
+  "component": "tga-component:weishaupt-kaeltemittelleitung-wsb-10m",
+  "storey": "basement",
+  "position": [
+    7.798,
+    6.083,
+    0.463
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.813
+    ],
+    [
+      -0.448,
+      -0.953,
+      -0.813
+    ],
+    [
+      -0.448,
+      -0.953,
+      -2.413
+    ],
+    [
+      -0.789,
+      -0.953,
+      -2.413
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "refrigerant",
+  "connections": {
+    "a": "wp-aussengeraet.km2",
+    "b": "wp-hrd-150.in"
+  },
+  "note": "Kältemittelleitung außen (1/4\" & 5/8\" isoliert) von Außengerät (1) durch Erdreich/Wand zu HRD 150"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "wp-prim-vl",
+  "component": "tga-component:cu-rohr-28x1-5",
+  "storey": "basement",
+  "position": [
+    6.71,
+    2.96,
+    -1.195
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.045
+    ],
+    [
+      0.0,
+      1.32,
+      -0.045
+    ],
+    [
+      0.0,
+      1.32,
+      0.072
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "medium": "heating_supply",
+  "connections": {
+    "a": "wp-innengeraet.vl",
+    "b": "wp-verteilerbalken.invl"
+  },
+  "note": "Primärkreis Heizen Vorlauf Cu 28x1,5 (100 % gedämmt) von (2) zu Balken (4)"
+}

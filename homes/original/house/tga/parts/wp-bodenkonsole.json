@@ -1,0 +1,28 @@
+{
+  "id": "wp-bodenkonsole",
+  "component": "tga-component:weishaupt-bodenkonsole-wsb",
+  "storey": "ground",
+  "position": [
+    7.87,
+    5.6,
+    -0.15
+  ],
+  "axes": {
+    "x": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "system": "heating-wp",
+  "planned": true,
+  "open_ok": [
+    "top"
+  ],
+  "note": "(1) Bodenkonsole WSB auf Kies-/Sickerbett außen Ost, >= 1,0 m südlich Lichtschacht ls-ost"
+}

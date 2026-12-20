@@ -5,7 +5,206 @@
   "din276": "444",
   "system_type": "Elektro",
   "params": {
-    "part_type": "terminal"
+    "part_type": "terminal",
+    "size": "20 × 41,5 × 43,9 mm (25/16 mm²)"
   },
-  "catalog_material": "material:hlak25-1-2-m2-grau"
+  "catalog_material": "material:hlak25-1-2-m2-grau",
+  "description": "Pollmann Hauptleitungsabzweigklemme HLAK 25-1/2 M2 grau (2080136), 1-polig, 2×25 mm² / 2×16 mm², 130 A, IP20 (20 × 41,5 × 43,9 mm)",
+  "note": "Herstellerdaten laut Pollmann Elektrotechnik 2080136 (Beleg 10101973, Pos. 011)",
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "power",
+    "poles": 4,
+    "cross_section": [
+      1.5,
+      25
+    ],
+    "may_be_end": true,
+    "partial_use": true,
+    "note": "2 Eingänge bis 25 mm², 2 Abgänge bis 16 mm², 1-polig grau"
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Klemmen",
+    "shape": "box",
+    "size": [
+      0.02,
+      0.0415,
+      0.0439
+    ],
+    "ports": [
+      {
+        "id": "in",
+        "pos": [
+          0.0,
+          0.0208,
+          0.0
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "power",
+        "dn": 25,
+        "gender": "any",
+        "angle": "any",
+        "label": "Zugang 2×25 mm²"
+      },
+      {
+        "id": "out",
+        "pos": [
+          0.0,
+          -0.0208,
+          0.0
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "power",
+        "dn": 16,
+        "gender": "any",
+        "angle": "any",
+        "label": "Abgang 2×16 mm²"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [
+        0.02,
+        0.0415,
+        0.0439
+      ],
+      "max_connections": 4,
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.02,
+          "h": 0.0415,
+          "stroke": "#111827",
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "circle",
+          "x": -0.0045,
+          "y": 0.013,
+          "r": 0.0032,
+          "stroke": "#111827",
+          "fill": "#D97706"
+        },
+        {
+          "kind": "circle",
+          "x": 0.0045,
+          "y": 0.013,
+          "r": 0.0032,
+          "stroke": "#111827",
+          "fill": "#D97706"
+        },
+        {
+          "kind": "circle",
+          "x": -0.0045,
+          "y": -0.013,
+          "r": 0.0032,
+          "stroke": "#111827",
+          "fill": "#D97706"
+        },
+        {
+          "kind": "circle",
+          "x": 0.0045,
+          "y": -0.013,
+          "r": 0.0032,
+          "stroke": "#111827",
+          "fill": "#D97706"
+        },
+        {
+          "kind": "text",
+          "x": 0.0,
+          "y": 0.0,
+          "text": "HLAK25",
+          "size": 0.005,
+          "stroke": "#111827"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "width": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Breite: 20 mm"
+    },
+    "height": {
+      "value": 0.0415,
+      "unit": "m",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Höhe: 41,5 mm"
+    },
+    "depth": {
+      "value": 0.0439,
+      "unit": "m",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Tiefe: 43,9 mm"
+    },
+    "nominal_voltage": {
+      "value": 1000,
+      "unit": "V",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Bemessungs-Isolationsspannung: 1000 V"
+    },
+    "conductor_cross_section": {
+      "value": 25,
+      "unit": "mm²",
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Max. Querschnitt: 25 mm²"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Schutzart: IP20"
+    },
+    "standard": {
+      "value": "VDE 0603-2 / EN 60998-1",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Norm: VDE 0603-2"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Montageart: DIN-Tragschiene 35 mm"
+    },
+    "manufacturer_article_no": {
+      "value": "2080136",
+      "unit": null,
+      "source": "datasheet:Pollmann 2080136",
+      "raw": "Herstellerartikelnummer: 2080136"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "hlak25-1-2-m2-grau_1.jpg",
+    "hlak25-1-2-m2-grau_2.webp",
+    "hlak25-1-2-m2-grau_3.png"
+  ]
 }

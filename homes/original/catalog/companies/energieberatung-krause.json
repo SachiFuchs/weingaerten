@@ -2,7 +2,13 @@
   "id": "energieberatung-krause",
   "name": "Ihre Energieberatung – Kai Krause",
   "roles": [
-    "supplier"
+    "supplier",
+    "planner"
   ],
-  "description": "Lieferant/Handwerker aus den Belegen (catalog/imported_documents)"
+  "description": "Energieberatung, energetische Fachplanung und BEG-Baubegleitung",
+  "contact": "Kai Krause",
+  "address": "Fasanenweg 41\n73054 Eislingen/Fils",
+  "phone": "07161 / 3545137",
+  "email": "info@ihre-energieberatung.info",
+  "web": "https://www.ihre-energieberatung.info"
 }

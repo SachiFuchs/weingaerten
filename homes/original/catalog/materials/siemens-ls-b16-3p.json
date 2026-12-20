@@ -5,10 +5,10 @@
   "appearance": {
     "color": "#D9D9D9"
   },
-  "description": "aus Beleg (catalog/documents), Maße/Parameter offen",
+  "description": "Siemens SENTRON Leitungsschutzschalter (MCB) 5SL6316-6, 3-polig, Charakteristik B, Bemessungsstrom 16 A, Schaltvermögen 6 kA, 3 TE (54 × 90 × 76 mm), Hutschienenmontage",
   "product": {
     "manufacturer": "company:siemens",
-    "model": "Siemens LS-Schalter B16 3-polig",
+    "model": "SENTRON 5SL6316-6",
     "offers": [
       {
         "supplier": "company:dussmann-speidel-elektro",
@@ -19,6 +19,143 @@
         "source": "Rechnung 10101973, Pos. 005, je Stk",
         "document": "document:2023-10-17-speidel-10101973-verteiler-haus-garten"
       }
-    ]
-  }
+    ],
+    "article_no": "5SL6316-6",
+    "ean": "4001869388861",
+    "url": "https://www.voelkner.de/products/195830/Siemens-5SL63166-5SL6316-6-Leitungsschutzschalter-3polig-16-A-400-V-1-St..html",
+    "details": {
+      "product_data": [
+        {
+          "label": "Serie",
+          "value": "Siemens SENTRON 5SL6"
+        },
+        {
+          "label": "Polzahl",
+          "value": "3-polig (3 TE)"
+        },
+        {
+          "label": "Bemessungsstrom",
+          "value": "16 A"
+        },
+        {
+          "label": "Auslösecharakteristik",
+          "value": "B"
+        },
+        {
+          "label": "Bemessungsschaltvermögen Icn",
+          "value": "6 kA (EN 60898 / IEC 60947-2)"
+        },
+        {
+          "label": "Bemessungsspannung",
+          "value": "400 V AC"
+        },
+        {
+          "label": "Energiebegrenzungsklasse",
+          "value": "3"
+        },
+        {
+          "label": "Anschlussquerschnitt",
+          "value": "0,75–25 mm² (Anzugsdrehmoment 2,5–3,0 Nm)"
+        },
+        {
+          "label": "Schutzart",
+          "value": "IP20"
+        }
+      ],
+      "dimensions_weight": [
+        {
+          "label": "Breite",
+          "value": "54 mm (3 TE)"
+        },
+        {
+          "label": "Höhe",
+          "value": "90 mm"
+        },
+        {
+          "label": "Tiefe / Einbautiefe",
+          "value": "76 mm / 70 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "375 g"
+        }
+      ]
+    }
+  },
+  "values_source": "Herstellerdatenblatt Siemens SENTRON 5SL6316-6 / voelkner.de (Dez 2026); Referenztyp für Belegangabe 'Siemens Automat B16A 3pol'",
+  "properties": {
+    "width": {
+      "value": 0.054,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Breite: 54 mm (3 TE)"
+    },
+    "height": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Höhe: 90 mm"
+    },
+    "depth": {
+      "value": 0.076,
+      "unit": "m",
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Tiefe: 76 mm (Einbautiefe 70 mm)"
+    },
+    "weight": {
+      "value": 0.375,
+      "unit": "kg",
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Gewicht: ca. 375 g"
+    },
+    "nominal_voltage": {
+      "value": 400,
+      "unit": "V",
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Bemessungsspannung: 400 V AC"
+    },
+    "protection_rating": {
+      "value": "IP20",
+      "unit": null,
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Schutzart: IP20"
+    },
+    "standard": {
+      "value": "EN 60898 / IEC 60947-2",
+      "unit": null,
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Norm: EN 60898 / IEC 60947-2"
+    },
+    "series": {
+      "value": "SENTRON 5SL6",
+      "unit": null,
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Serie: SENTRON 5SL6"
+    },
+    "mounting": {
+      "value": "Hutschiene (DIN 35 mm)",
+      "unit": null,
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Montageart: DIN-Tragschiene 35 mm"
+    },
+    "manufacturer_article_no": {
+      "value": "5SL6316-6",
+      "unit": null,
+      "source": "datasheet:Siemens 5SL6316-6",
+      "raw": "Herstellerartikelnummer: 5SL6316-6"
+    },
+    "suitable_for": {
+      "value": [
+        "Innenbereich",
+        "Keller"
+      ],
+      "unit": null,
+      "source": "estimate:Elektro-Verteiler/Installation"
+    }
+  },
+  "photos": [
+    "siemens-ls-b16-3p_1.jpg",
+    "siemens-ls-b16-3p_2.webp",
+    "siemens-ls-b16-3p_skizze.webp"
+  ]
 }
