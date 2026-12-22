@@ -1,0 +1,131 @@
+{
+  "id": "hue-smart-plug-lom007",
+  "name": "Hue smart plug (LOM007)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "socket",
+    "mounting": "surface",
+    "width": 0.052,
+    "height": 0.084,
+    "depth": 0.052
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell LOM007).",
+  "properties": {
+    "width": {
+      "value": 0.052,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.084,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.052,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "LOM007",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.052,
+      0.084,
+      0.052
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "schuko",
+        "dn": 16,
+        "gender": "spigot"
+      },
+      {
+        "id": "p2",
+        "pos": [
+          0.0,
+          0.0,
+          0.052
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "line": "schuko",
+        "dn": 16,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "body",
+            "name": "Smart Plug Gehäuse",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              0.025
+            ],
+            "size": [
+              0.052,
+              0.084,
+              0.05
+            ],
+            "color": "#FFFFFF",
+            "material": "plastic"
+          },
+          {
+            "id": "outlet",
+            "name": "Steckdose",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.048
+            ],
+            "r": 0.019,
+            "h": 0.008,
+            "color": "#D8DDE3",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hue-smart-plug-lom007",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

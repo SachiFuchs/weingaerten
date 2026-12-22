@@ -135,6 +135,7 @@ class Haus3dPage:
         body.append('<script type="application/json" id="defaultviewpoint">%s</script>' % HtmlTools.embed_json(default_viewpoint))
         body.append('<script type="application/json" id="housephotos">%s</script>' % HtmlTools.embed_json(photos))
         body.append('<script type="application/json" id="housephotorefs">%s</script>' % HtmlTools.embed_json(photo_refs))
+        body.append('<script type="application/json" id="smarttga">%s</script>' % HtmlTools.embed_json(self._smart_tga_meta(context)))
         body.append('<script>%s</script>' % context.assets.text("tip.js"))
         body.append('<script>%s</script>' % context.assets.text("detail3d.js"))
         body.append('<script>%s</script>' % context.assets.text("waste3d.js"))
@@ -189,7 +190,8 @@ class Haus3dPage:
                 '<label><input type="checkbox" id="moebel3d"> Möbel</label>'
                 '<label><input type="checkbox" id="details3d"> Details</label>'
                 '<label><input type="checkbox" id="fotos3d"> Fotos</label>'
-                '<label><input type="checkbox" id="photomarker3d" checked> Kamera-Marker</label></fieldset>')
+                '<label><input type="checkbox" id="photomarker3d" checked> Kamera-Marker</label>'
+                '<label><input type="checkbox" id="huelicht3d"> Beleuchtung</label></fieldset>')
 
     @staticmethod
     def _standort_fieldset() -> str:
@@ -226,6 +228,25 @@ class Haus3dPage:
             return '<label><input type="checkbox" id="dach3d" checked> Dach</label>'
         return ('<label title="noch nicht vorhanden"><input type="checkbox" disabled> Dach</label>'
                 '<span class="note">(Dach noch nicht vorhanden)</span>')
+
+    @staticmethod
+    def _smart_tga_meta(context: PageContext) -> Dict[str, Any]:
+        """Return Smart Home TGA component IDs and 1:1 part links for 3D lighting and popups."""
+        ids, part_links = set(), {}
+        for ref, entry in context.all_elements().items():
+            if not ref.startswith("tga-component:"):
+                continue
+            el = entry.get("element") or {}
+            if el.get("system_type") == "Smart Home" or (el.get("install") or {}).get("group") == "Smart Home":
+                ids.add(ref.split(":", 1)[1])
+        if context.smarthome is not None:
+            summary = context.smarthome.status_summary() or {}
+            for link in (summary.get("catalog_links") or {}).values():
+                tga_ref = str((link or {}).get("tga_ref") or "")
+                if tga_ref.startswith("tga-component:"):
+                    ids.add(tga_ref.split(":", 1)[1])
+            part_links = dict(summary.get("part_links") or {})
+        return {"tga_ids": sorted(ids), "part_links": part_links}
 
     def _libraries_present(self) -> bool:
         lib_dir = self._context.settings.lib_dir

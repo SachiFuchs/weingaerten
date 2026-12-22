@@ -1,0 +1,43 @@
+{
+  "id": "el-dg-schlaf-kabel-sued-tuer",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    3.975,
+    9.5475,
+    3.4825
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      1.3975
+    ],
+    [
+      -1.2525,
+      0.0,
+      1.3975
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-schlaf-dose-sued-mitte.top3",
+    "b": "el-dg-schlaf-dose-tuer-oben.left2"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Hauptleitung NYM-J 3×2,5 mm² zwischen Fenster und Balkontür hoch und über Balkontür zur Verteilerdose Tür oben"
+}

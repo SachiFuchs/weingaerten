@@ -24,9 +24,13 @@ MENU = [("Start", "/", 0),
         ("Katalog", "/katalog", 0),
         ("Materialien", "/katalog/materialien", 1), ("Aufbauten", "/katalog/aufbauten", 1),
         ("Bauteile", "/katalog/bauteile", 1),
-        ("Klassen", "/katalog/klassen", 1), ("Firmen", "/katalog/firmen", 1),
-        ("Adressen", "/katalog/adressen", 1),
+        ("Klassen", "/katalog/klassen", 1), ("Firmen & Adressen", "/katalog/firmen", 1),
         ("Dokumente", "/katalog/dokumente", 1), ("TGA", "/katalog/tga", 1),
+        ("Smart Home", "/smarthome", 0),
+        ("Geräte", "/smarthome/geraete", 1),
+        ("Räume, Zonen & Szenen", "/smarthome/raeume", 1),
+        ("Katalog-Abgleich", "/smarthome/katalog", 1),
+        ("Verbindungen", "/smarthome/verbindungen", 1),
         ("Auswertungen", "/auswertungen", 0),
         ("Mengen", "/mengen", 1), ("Kosten", "/kosten", 1),
         ("Administration", "/administration", 0),
@@ -40,7 +44,10 @@ CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufb
                  "firmen": ("company", "Firmen", "+ Firma"),
                  "dokumente": ("document", "Dokumente", "")}  # documents are read-only: no "new" button
 
-REDIRECTS = {"/start": "/", "/administration": "/homes", "/doku": "/handbuch"}
+REDIRECTS = {"/start": "/", "/administration": "/homes", "/doku": "/handbuch",
+             "/katalog/adressen": "/katalog/firmen",
+             "/katalog/smarthome": "/smarthome/geraete",
+             "/smarthome/hue": "/smarthome/geraete"}
 
 HOME_API_ROUTES = ("/api/homes/list", "/api/homes/switch", "/api/homes/rename",
                    "/api/homes/clone", "/api/homes/create", "/api/homes/delete")
@@ -48,6 +55,13 @@ VIEWPOINT_API_ROUTES = ("/api/viewpoints/list", "/api/viewpoints/save",
                         "/api/viewpoints/delete", "/api/viewpoints/set_default")
 PHOTO_API_ROUTES = ("/api/photos/list", "/api/photos/upload", "/api/photos/update",
                     "/api/photos/camera", "/api/photos/thumb", "/api/photos/delete")
+SMARTHOME_API_ROUTES = ("/api/smarthome/status", "/api/smarthome/config/save",
+                        "/api/smarthome/credentials/reveal", "/api/smarthome/credentials/delete",
+                        "/api/smarthome/pair", "/api/smarthome/inventory",
+                        "/api/smarthome/control", "/api/smarthome/device/rename",
+                        "/api/smarthome/catalog/sync",
+                        "/api/smarthome/catalog/link", "/api/smarthome/part/link",
+                        "/api/smarthome/lights/state")
 
 API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve": "RESOLVE",
                 "/api/validate": "VALIDATE", "/api/bom": "BOM", "/api/usage": "USAGE",

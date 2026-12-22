@@ -1,0 +1,24 @@
+{
+  "id": "ikea-color-temperature-light-tradfri-bulb-e27-ws-globe-1055l",
+  "name": "IKEA TRADFRI bulb E27 WS globe 1055l",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Color temperature light, Modell TRADFRI bulb E27 WS globe 1055l) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Color temperature light",
+    "article_no": "TRADFRI bulb E27 WS globe 1055l"
+  },
+  "appearance": {
+    "color": "#FFF6DF",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "TRADFRI bulb E27 WS globe 1055l",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

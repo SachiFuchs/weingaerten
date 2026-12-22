@@ -15,6 +15,22 @@
       "description": "Funktionen: manufacturer = Hersteller, supplier = Lieferant, craftsman = Handwerker, planner = Planer/Berater, utility_authority = Versorger/Behörde"
     },
     "contact":     { "type": "string", "description": "Ansprechpartner" },
+    "contacts": {
+      "type": "array",
+      "description": "Ansprechpartner innerhalb der Firma",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name":  { "type": "string", "minLength": 1 },
+          "role":  { "type": "string" },
+          "phone": { "type": "string" },
+          "email": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
     "description": { "type": "string" },
     "address":     { "type": "string" },
     "phone":       { "type": "string" },

@@ -2157,16 +2157,7 @@
         ]
       ],
       "estimated": true,
-      "note": "Nummer und Nutzung geschätzt (Migration Rechteck → Polygon)",
-      "coverings": [
-        {
-          "id": "bel-1",
-          "surface": "floor",
-          "assembly": "assembly:covering-fliese-boden",
-          "area": "room",
-          "name": "Fliese 1"
-        }
-      ]
+      "note": "Nummer und Nutzung geschätzt (Migration Rechteck → Polygon)"
     }
   ],
   "structure": [

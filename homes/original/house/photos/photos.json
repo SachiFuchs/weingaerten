@@ -7050,19 +7050,36 @@
       },
       "camera": {
         "pos": [
-          0.65,
-          4.15,
-          3.3
+          3.6581,
+          3.5998,
+          28.6597
         ],
         "focus": [
-          3.2,
-          1.4,
-          2.85
+          7.0583,
+          0.536,
+          4.0563
         ],
-        "zoom": 0.85,
-        "source": "ai",
-        "confidence": 0.9,
-        "note": "Treppe EG–DG: Blick vom oberen Treppenpodest im Treppenzimmer nach Osten die Holztreppe hinab Richtung Flur"
+        "zoom": 1.0,
+        "source": "manual",
+        "confidence": null,
+        "note": "Treppe EG–DG: Blick vom oberen Treppenpodest im Treppenzimmer nach Osten die Holztreppe hinab Richtung Flur",
+        "layers": {
+          "storeys": {
+            "ground": true,
+            "upper": true,
+            "basement": false
+          },
+          "decke": true,
+          "dachstuhl": true,
+          "dach": true,
+          "transp": false,
+          "technik": {
+            "heizung": false,
+            "abwasser": false,
+            "zuwasser": false,
+            "elektrik": false
+          }
+        }
       }
     },
     {

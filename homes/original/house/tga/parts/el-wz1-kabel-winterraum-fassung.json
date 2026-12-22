@@ -1,0 +1,48 @@
+{
+  "id": "el-wz1-kabel-winterraum-fassung",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7395,
+    9.9495,
+    2.42
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      -1.0895,
+      0.0,
+      0.0
+    ],
+    [
+      -1.0895,
+      0.0,
+      0.0625
+    ],
+    [
+      -1.0895,
+      1.3935,
+      0.0625
+    ]
+  ],
+  "connections": {
+    "a": "el-wz1-dose-winterraum.left2",
+    "b": "el-wz1-fassung-winterraum.top"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Lampenleitung NYM-J 3×2,5 mm² von Verteilerdose Winterraum entlang Nordwand und Decke zur E27-Lampenfassung"
+}

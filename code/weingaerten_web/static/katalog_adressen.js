@@ -1,4 +1,4 @@
-// Catalog address book (/katalog/adressen): list, name search, function filter, document links and editor.
+// Unified companies & address book (/katalog/firmen): list, search, filters, contacts, documents, usage and editor.
 (function(){
  const dataEl=document.getElementById('adrdata');
  if(!dataEl)return;
@@ -7,7 +7,7 @@
  const BY_REF=Object.fromEntries(RECORDS.map(r=>[r.ref,r]));
  const ROLE_OPTS=D.role_options||[['supplier','Lieferant'],['manufacturer','Hersteller']];
  const ROLE_DE=Object.fromEntries(ROLE_OPTS);
- const SELK='weingaerten.katalog.sel.adressen';
+ const SELK='weingaerten.katalog.sel.firmen';
 
  const list=document.getElementById('katlist');
  const root=document.getElementById('katdetail');
@@ -27,7 +27,8 @@
  function matchName(rec,q){
   const words=String(q||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
   if(!words.length)return true;
-  const raw=[rec.name,rec.contact,rec.id].join(' ');
+  const cText=(rec.contacts||[]).map(c=>[c.name,c.role,c.email].join(' ')).join(' ');
+  const raw=[rec.name,rec.contact,cText,rec.id].join(' ');
   const low=raw.toLowerCase(),sl=slugify(raw);
   return words.every(w=>{if(low.includes(w))return true;const sw=slugify(w);return sw&&sl.includes(sw)});
  }
@@ -110,7 +111,7 @@
 
  function empty(){
   root.textContent='';headName.textContent='';btnBox.style.display='none';KatLayout.photos(null);
-  root.appendChild(h('p',{class:'note',text:'Adresse links auswählen'}));
+  root.appendChild(h('p',{class:'note',text:'Firma links auswählen'}));
  }
 
  function card(ref,rec,isNew){
@@ -118,7 +119,7 @@
   const c=h('div',{class:'kdet','data-ref':ref});
   c.appendChild(h('div',{class:'kbody'}));
   root.appendChild(c);
-  headName.textContent=isNew?'Neue Adresse':rec.name;
+  headName.textContent=isNew?'Neue Firma':rec.name;
   KatLayout.photos(isNew?null:rec);
   if(isNew)edit(c,rec,true);else view(c,rec);
   return c;
@@ -145,15 +146,24 @@
   body.append(kv([
    ['Name',rec.name],
    ['Funktionen',rec.roles&&rec.roles.length?roleBox:'–'],
-   ['Ansprechpartner',rec.contact||'–'],
+   (!rec.contacts||!rec.contacts.length)&&rec.contact?['Ansprechpartner',rec.contact]:null,
    ['Tätigkeit / Beschreibung',rec.description||'–'],
    ['Adresse',multilineNode(rec.address)],
    ['Telefon',phoneNode(rec.phone)],
    ['E-Mail',emailNode(rec.email)],
    ['Internet',webNode(rec.web)],
-   ['Katalog-Eintrag',h('a',{href:'/katalog/firmen#'+encodeURIComponent(rec.ref),text:rec.ref})],
+   ['Referenz',rec.ref],
    ['Datei',rec.file||'–'],
   ]));
+
+  const contacts=rec.contacts||[];
+  if(contacts.length){
+   body.appendChild(h('h4',{text:'Ansprechpartner ('+contacts.length+')'}));
+   body.appendChild(table(
+    ['Name','Funktion','Telefon','E-Mail','Notiz'],
+    contacts.map(ct=>[ct.name,ct.role||'–',phoneNode(ct.phone),emailNode(ct.email),ct.notes||'–'])
+   ));
+  }
 
   const docs=rec.documents||[];
   body.appendChild(h('h4',{text:'Dokumente ('+docs.length+')'}));
@@ -170,10 +180,21 @@
     ])
    ));
   }else{
-   body.appendChild(h('p',{class:'note',text:'Keine Dokumente mit dieser Adresse verknüpft.'}));
+   body.appendChild(h('p',{class:'note',text:'Keine Dokumente mit dieser Firma verknüpft.'}));
   }
 
   const used=[...new Set((D.usage||{})[rec.ref]||[])];
+  const nonDocUsed=used.filter(u=>!u.startsWith('document:'));
+  if(nonDocUsed.length){
+   const ulinks=D.usage_links||{};
+   body.appendChild(h('h4',{text:'Verwendung im Katalog ('+nonDocUsed.length+')'}));
+   const ul=h('ul',{style:'margin:.3rem 0;padding-left:1.2rem'});
+   nonDocUsed.forEach(u=>{
+    const info=ulinks[u];
+    ul.appendChild(h('li',{},info?h('a',{href:info.url,text:info.label}):u));
+   });
+   body.appendChild(ul);
+  }
   const del=h('button',{class:'btn2',text:'Löschen',onclick:()=>{
    if(!confirm('„'+rec.name+'“ ('+rec.ref+') löschen? Die Datei wird entfernt.'))return;
    post('/api/element/delete',{ref:rec.ref}).then(({ok,j})=>{
@@ -234,7 +255,7 @@
 
   form.append(
    field('Funktionen',rbox,roleHint),rm,
-   field('Ansprechpartner',contactI),
+   field('Ansprechpartner (Kurzfeld)',contactI,'Optionales Einzel-Feld; für mehrere Kontakte Liste unten nutzen'),
    field('Tätigkeit / Beschreibung',descI),
    field('Adresse',adrI,'Straße, PLZ Ort (mehrzeilig möglich)'),
    field('Telefon',phoneI),
@@ -242,16 +263,64 @@
    field('Internet / Web',webI)
   );
 
+  // Dynamic list of structured contacts
+  const contactsBox=h('div',{style:'display:flex;flex-direction:column;gap:6px'});
+  const contactErr=h('small',{style:'color:#C62828'});
+  const contactRows=[];
+  function addContactRow(ct){
+   const item=ct||{};
+   const rName=inp(item.name||'',{placeholder:'Name *'});
+   const rRole=inp(item.role||'',{placeholder:'Funktion'});
+   const rPhone=inp(item.phone||'',{placeholder:'Telefon'});
+   const rEmail=inp(item.email||'',{type:'email',placeholder:'E-Mail'});
+   const rNotes=inp(item.notes||'',{placeholder:'Notiz'});
+   const rowEl=h('div',{style:'display:grid;grid-template-columns:1.2fr 1fr 1fr 1.2fr 1fr auto;gap:4px;align-items:center'});
+   const entry={rowEl,rName,rRole,rPhone,rEmail,rNotes};
+   const rmBtn=h('button',{type:'button',class:'btn2',text:'×',title:'Kontakt entfernen',onclick:()=>{
+    const idx=contactRows.indexOf(entry);
+    if(idx>=0)contactRows.splice(idx,1);
+    rowEl.remove();
+    if(editing)editing.dirty=true;
+   }});
+   rowEl.append(rName,rRole,rPhone,rEmail,rNotes,rmBtn);
+   contactRows.push(entry);
+   contactsBox.appendChild(rowEl);
+  }
+  (rec.contacts||[]).forEach(addContactRow);
+  const addCtBtn=h('button',{type:'button',class:'btn2',text:'+ Kontakt',style:'margin-top:4px;align-self:flex-start',onclick:()=>{
+   addContactRow({});
+   if(editing)editing.dirty=true;
+  }});
+  form.append(field('Ansprechpartner (Liste)',h('div',{},contactsBox,addCtBtn,contactErr),'Mehrere Ansprechpartner mit eigener Funktion, Telefon & E-Mail'));
+
   const req=i=>msg(i,i.value.trim()?'':'Pflichtfeld');
   const save=h('button',{class:'btn',text:'Speichern',onclick:()=>{
    let ok=req(nameI);
    rm.textContent='';
+   contactErr.textContent='';
    if(!roles.size){rm.textContent='Mindestens eine Funktion auswählen';ok=0}
    else if(rec.doc_count>0&&!roles.has('supplier')){
     rm.textContent='Funktion „Lieferant“ muss aktiv bleiben, solange Dokumente verknüpft sind';ok=0;
    }
    const id=isNew?idI.value.trim():rec.id;
    if(isNew&&!msg(idI,/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)?'':'nur a–z, 0–9 und -'))ok=0;
+
+   const cleanedContacts=[];
+   for(const entry of contactRows){
+    const ctName=entry.rName.value.trim();
+    const ctRole=entry.rRole.value.trim();
+    const ctPhone=entry.rPhone.value.trim();
+    const ctEmail=entry.rEmail.value.trim();
+    const ctNotes=entry.rNotes.value.trim();
+    if(!ctName&&!ctRole&&!ctPhone&&!ctEmail&&!ctNotes)continue;
+    if(!ctName){contactErr.textContent='Jeder ausgefüllte Kontakt benötigt einen Namen';ok=0;break}
+    const obj={name:ctName};
+    if(ctRole)obj.role=ctRole;
+    if(ctPhone)obj.phone=ctPhone;
+    if(ctEmail)obj.email=ctEmail;
+    if(ctNotes)obj.notes=ctNotes;
+    cleanedContacts.push(obj);
+   }
    if(!ok)return;
 
    const out={
@@ -262,6 +331,7 @@
    if(rec.photos&&rec.photos.length)out.photos=rec.photos.slice();
    [['contact',contactI],['description',descI],['address',adrI],['phone',phoneI],['email',emailI],['web',webI]]
     .forEach(([k,elIn])=>{const v=elIn.value.trim();if(v)out[k]=v});
+   if(cleanedContacts.length)out.contacts=cleanedContacts;
 
    const ref='company:'+id;
    post('/api/element/save',{ref,element:out,create:isNew}).then(({ok:saved,j})=>{
@@ -289,15 +359,16 @@
   roleSel.appendChild(h('option',{value:k,text:lbl+' ('+cnt+')'}));
  });
 
- const scopeSel=h('select',{id:'adrfilter-scope',title:'Nach Dokumenten oder Adresse filtern'});
- [['','Alle Einträge'],['with_docs','Mit Dokumenten'],['no_docs','Ohne Dokumente'],['with_addr','Mit Adresse'],['no_addr','Ohne Adresse']]
+ const scopeSel=h('select',{id:'adrfilter-scope',title:'Nach Kontakt, Dokumenten oder Adresse filtern'});
+ [['','Alle Einträge'],['with_contact','Mit Kontakt/Adresse'],['with_docs','Mit Dokumenten'],['no_docs','Ohne Dokumente'],['with_addr','Mit Adresse'],['no_addr','Ohne Adresse']]
   .forEach(([v,t])=>scopeSel.appendChild(h('option',{value:v,text:t})));
  filtersBox.append(roleSel,scopeSel);
 
  function buildRow(rec){
   const row=h('div',{class:'katrow','data-ref':rec.ref});
   const docTxt=rec.doc_count===1?'1 Dok.':rec.doc_count+' Dok.';
-  const loc=rec.address?rec.address.split(/\r?\n/).slice(-1)[0]:rec.contact;
+  const ctFirst=(rec.contacts&&rec.contacts.length)?rec.contacts[0].name:rec.contact;
+  const loc=rec.address?rec.address.split(/\r?\n/).slice(-1)[0]:ctFirst;
   row.append(
    h('b',{text:rec.name}),
    ...(rec.roles||[]).map(rolePill),
@@ -311,7 +382,7 @@
  function renderList(){
   list.textContent='';
   if(!RECORDS.length){
-   list.appendChild(h('p',{class:'note',text:'Noch keine Adressen vorhanden.'}));
+   list.appendChild(h('p',{class:'note',text:'Noch keine Firmen vorhanden.'}));
   }else{
    RECORDS.forEach(rec=>list.appendChild(buildRow(rec)));
   }
@@ -328,21 +399,22 @@
    const rec=BY_REF[row.dataset.ref];
    let ok=matchName(rec,q);
    if(ok&&role)ok=(rec.roles||[]).includes(role);
-   if(ok&&scope==='with_docs')ok=rec.doc_count>0;
+   if(ok&&scope==='with_contact')ok=!!rec.has_contact;
+   else if(ok&&scope==='with_docs')ok=rec.doc_count>0;
    else if(ok&&scope==='no_docs')ok=rec.doc_count===0;
    else if(ok&&scope==='with_addr')ok=rec.has_address;
    else if(ok&&scope==='no_addr')ok=!rec.has_address;
    row.style.display=ok?'':'none';
    if(ok)shown++;
   });
-  countEl.textContent=(shown<rows.length?shown+' von ':'')+rows.length+' Adressen';
+  countEl.textContent=(shown<rows.length?shown+' von ':'')+rows.length+' Firmen';
  }
 
  newBtn.onclick=()=>{
   if(!mayLeave())return;
   editing=null;
   const keep=curRef;curRef=null;mark();curRef=keep;
-  card('company:neu-'+Date.now(),{id:'',name:'',roles:['craftsman'],documents:[],doc_count:0},true);
+  card('company:neu-'+Date.now(),{id:'',name:'',roles:['craftsman'],contacts:[],documents:[],doc_count:0},true);
  };
 
  searchIn.oninput=applyFilter;
@@ -359,7 +431,7 @@
   select(rows[j].dataset.ref);
  });
 
- KatLayout.init('adressen');
+ KatLayout.init('firmen');
  renderList();
  const tm=sessionStorage.getItem('weingaerten.toast');
  if(tm){sessionStorage.removeItem('weingaerten.toast');toast(tm)}

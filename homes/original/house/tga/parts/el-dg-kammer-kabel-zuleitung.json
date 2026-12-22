@@ -1,0 +1,48 @@
+{
+  "id": "el-dg-kammer-kabel-zuleitung",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    0.2035,
+    9.5525,
+    3.845
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.23,
+      0.0
+    ],
+    [
+      0.015,
+      0.23,
+      0.0
+    ],
+    [
+      0.015,
+      0.485,
+      0.0
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-schlaf-dose-sw.left1",
+    "b": "el-dg-kammer-dose-nw.right1"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Zuleitung NYM-J 3×2,5 mm² durch die Wand Schlafzimmer/Balkonzimmer von Verteilerdose West Kniestock SW zu Verteiler Kammer"
+}

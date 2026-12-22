@@ -1,0 +1,25 @@
+{
+  "id": "hue-ambiance-spot-ltg005",
+  "name": "Hue ambiance spot (LTG005)",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Hue ambiance spot, Modell LTG005) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Hue ambiance spot",
+    "manufacturer": "company:philips-hue",
+    "article_no": "LTG005"
+  },
+  "appearance": {
+    "color": "#E6E8EC",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "LTG005",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

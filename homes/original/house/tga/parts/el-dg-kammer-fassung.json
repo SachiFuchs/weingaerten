@@ -1,0 +1,31 @@
+{
+  "id": "el-dg-kammer-fassung",
+  "component": "tga-component:lampenfassung-e27",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    2.4,
+    11.0,
+    5.335
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "connections": {
+    "top": "el-dg-kammer-kabel-fassung-kammer.b",
+    "front": "el-dg-kammer-lampe.p1"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Balkonzimmer Deckenleuchte – Lampenfassung E27 ca. 1 m südlich der Verteilerdose Zimmerkante"
+}

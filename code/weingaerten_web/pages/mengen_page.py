@@ -15,6 +15,7 @@ from .waste_water_tables import WasteWaterTables
 from .water_supply_tables import WaterSupplyTables
 from .electrical_tables import ElectricalTables
 from .installation_tables import InstallationTables
+from .mengen_tabs import MengenTabs
 from .railing_table import RailingTable
 
 logger = logging.getLogger(__name__)
@@ -48,32 +49,17 @@ class MengenPage:
             return context.core_missing_page(TITLE, URL, TITLE)
         validation = context.core.ask("VALIDATE")
         bom = context.core.ask("BOM")
-        body = ["<h1>Mengen</h1>"] + self._validation(validation)
+        body = ["<h1>Mengen</h1>", self._validation_summary(validation)]
+        tabs = self._validation_tabs(validation)
         valid, error_count = validation.get("ok", True), len(validation.get("errors", []))
         if "error" in bom:
+            if tabs:
+                body.append(MengenTabs.render(tabs))
             body.append("<p>%s</p>" % escape(bom["error"]))
             body.append(self._focus3d_script())
             return context.layout.render(TITLE, URL, "".join(body), valid, error_count)
-        body += [self._materials(bom), self._walls(bom), self._components(bom), RoomTables.rooms(bom["rooms"])]
-        for key, fn in (("coverings", RoomTables.coverings),
-                        ("ceilings", self._ceilings), ("structure", self._structure),
-                        ("outdoor_areas", self._outdoor_areas), ("roof_structure", self._roof_structure)):
-            if bom.get(key):
-                body.append(fn(bom[key]))
-        for covering in bom.get("roof_covering", []):
-            body.append(self._roof_covering(covering))
-        for facade in bom.get("facade", []):
-            body.append(FacadeTable.render(facade))
-        for key, fn in (("linings", LiningTable.render), ("stairs", self._stairs), ("light_wells", self._light_wells),
-                        ("railings", RailingTable.render), ("floors", FloorHeatingTables.floors),
-                        ("heating", FloorHeatingTables.heating), ("wall_heating", WallHeatingTables.render)):
-            if bom.get(key):
-                body.append(fn(bom[key]))
-        for key, fn in (("waste_water", WasteWaterTables.render), ("water_supply", WaterSupplyTables.render),
-                        ("electrical", ElectricalTables.render), ("installation", InstallationTables.render)):
-            if bom.get(key):
-                body.append(fn(bom[key], bom["totals"]))
-        body.append(self._totals(bom["totals"]))
+        tabs.extend(self._bom_tabs(bom))
+        body.append(MengenTabs.render(tabs))
         body.append(self._focus3d_script())
         return context.layout.render(TITLE, URL, "".join(body), valid, error_count)
 
@@ -84,6 +70,7 @@ class MengenPage:
                 'let activeRows=[];'
                 'function clearRows(){activeRows.forEach(function(tr){tr.style.background="";tr.style.outline=""});activeRows=[]}'
                 'function markRows(rows,scroll){clearRows();activeRows=rows.filter(Boolean);'
+                'if(activeRows[0]&&window.__mengenShowTabForElement)window.__mengenShowTabForElement(activeRows[0]);'
                 'activeRows.forEach(function(tr){tr.style.background="#FFE0B2";tr.style.outline="2px solid #FF6D00"});'
                 'if(scroll&&activeRows[0])activeRows[0].scrollIntoView({block:"center",behavior:"smooth"})}'
                 'function markWhere(where,scroll){'
@@ -118,18 +105,78 @@ class MengenPage:
         return "".join('<tr><td><code>%s</code></td><td>%s</td><td style="white-space:nowrap">%s</td></tr>' % (
             escape(x["where"]), escape(x["message"]), cls._haus3d_link(x["where"])) for x in issues)
 
-    def _validation(self, validation: Dict[str, Any]) -> List[str]:
+    @staticmethod
+    def _validation_summary(validation: Dict[str, Any]) -> str:
         counts = validation.get("counts", {})
         summary = ", ".join("%s %d" % (label, counts.get(key, 0)) for label, key in COUNT_LABELS)
         if validation.get("ok"):
-            parts = ['<p class="ok"><b>Modell gültig</b> – %s</p>' % escape(summary)]
-        else:
-            parts = ['<div class="bad"><b>Modell ungültig</b> – %s<table><tr><th>Ort</th><th>Meldung</th><th>3D</th></tr>%s</table></div>'
-                     % (escape(summary), self._issue_rows(validation.get("errors", [])))]
-        if validation.get("warnings"):
-            parts.append('<h3>Warnungen</h3><table class="warn"><tr><th>Ort</th><th>Meldung</th><th>3D</th></tr>%s</table>'
-                         % self._issue_rows(validation["warnings"]))
-        return parts
+            return '<p class="ok"><b>Modell gültig</b> – %s</p>' % escape(summary)
+        return '<p class="bad"><b>Modell ungültig</b> – %s</p>' % escape(summary)
+
+    def _validation_tabs(self, validation: Dict[str, Any]) -> List[tuple]:
+        tabs: List[tuple] = []
+        errors = validation.get("errors", [])
+        if errors:
+            tabs.append((
+                "errors",
+                "Fehler (%d)" % len(errors),
+                '<h2>Fehler</h2><table class="bad"><tr><th>Ort</th><th>Meldung</th><th>3D</th></tr>%s</table>'
+                % self._issue_rows(errors),
+            ))
+        warnings = validation.get("warnings", [])
+        if warnings:
+            tabs.append((
+                "warnings",
+                "Warnungen (%d)" % len(warnings),
+                '<h2>Warnungen</h2><table class="warn"><tr><th>Ort</th><th>Meldung</th><th>3D</th></tr>%s</table>'
+                % self._issue_rows(warnings),
+            ))
+        return tabs
+
+    def _bom_tabs(self, bom: Dict[str, Any]) -> List[tuple]:
+        tabs: List[tuple] = [
+            ("materials", "Materialien", self._materials(bom)),
+            ("walls", "Wände", self._walls(bom)),
+            ("components", "Bauteile", self._components(bom)),
+            ("rooms", "Räume", RoomTables.rooms(bom["rooms"])),
+        ]
+        optional = (
+            ("coverings", "Beläge", RoomTables.coverings),
+            ("ceilings", "Decken", self._ceilings),
+            ("structure", "Tragwerk", self._structure),
+            ("outdoor_areas", "Außenflächen", self._outdoor_areas),
+            ("roof_structure", "Dachstuhl", self._roof_structure),
+        )
+        for key, label, fn in optional:
+            if bom.get(key):
+                tabs.append((key, label, fn(bom[key])))
+        if bom.get("roof_covering"):
+            tabs.append(("roof_covering", "Dach", "".join(self._roof_covering(c) for c in bom["roof_covering"])))
+        if bom.get("facade"):
+            tabs.append(("facade", "Fassade", "".join(FacadeTable.render(f) for f in bom["facade"])))
+        detail_tabs = (
+            ("linings", "Innendämmung", LiningTable.render),
+            ("stairs", "Treppe", self._stairs),
+            ("light_wells", "Lichtschächte", self._light_wells),
+            ("railings", "Geländer", RailingTable.render),
+            ("floors", "Fußboden", FloorHeatingTables.floors),
+            ("heating", "Fußbodenheizung", FloorHeatingTables.heating),
+            ("wall_heating", "Wandheizung", WallHeatingTables.render),
+        )
+        for key, label, fn in detail_tabs:
+            if bom.get(key):
+                tabs.append((key, label, fn(bom[key])))
+        tga_tabs = (
+            ("waste_water", "Abwasser", WasteWaterTables.render),
+            ("water_supply", "Trinkwasser", WaterSupplyTables.render),
+            ("electrical", "Elektro", ElectricalTables.render),
+            ("installation", "Installation", InstallationTables.render),
+        )
+        for key, label, fn in tga_tabs:
+            if bom.get(key):
+                tabs.append((key, label, fn(bom[key], bom["totals"])))
+        tabs.append(("totals", "Summen", self._totals(bom["totals"])))
+        return tabs
 
     @staticmethod
     def _materials(bom: Dict[str, Any]) -> str:

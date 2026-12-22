@@ -1,6 +1,6 @@
 @echo off
 rem Start, stop, restart, or manage the Weingaerten web server as a Windows service.
-rem Usage: start.cmd [-port ####] [-home original^|training^|kauf^|<path>] [-start | -stop | -restart | -service start|stop|restart|auto|manual|status|uninstall]   (default port 8008)
+rem Usage: start.cmd [-port ####] [-home original^|training^|kauf^|<path>] [-browser | -b] [-start | -stop | -s | -restart | -r | -service start|stop|restart|auto|manual|status|uninstall]   (default port 8008, -start is default)
 rem The generated server code lives in code\weingaerten_web (run weingaerten-web.md once to create it).
 setlocal
 set "HERE=%~dp0"
@@ -10,6 +10,7 @@ set "PORT_EXPLICIT=0"
 set "HOME_ARG=original"
 set "ACTION="
 set "SERVICE_CMD="
+set "OPEN_BROWSER=0"
 :args
 if "%~1"=="" goto argsdone
 if /i "%~1"=="-port" (
@@ -37,7 +38,19 @@ if /i "%~1"=="-stop" (
   shift
   goto args
 )
+if /i "%~1"=="-s" (
+  if not "%ACTION%"=="" goto usage
+  set "ACTION=stop"
+  shift
+  goto args
+)
 if /i "%~1"=="-restart" (
+  if not "%ACTION%"=="" goto usage
+  set "ACTION=restart"
+  shift
+  goto args
+)
+if /i "%~1"=="-r" (
   if not "%ACTION%"=="" goto usage
   set "ACTION=restart"
   shift
@@ -51,9 +64,19 @@ if /i "%~1"=="-service" (
   shift & shift
   goto args
 )
+if /i "%~1"=="-browser" (
+  set "OPEN_BROWSER=1"
+  shift
+  goto args
+)
+if /i "%~1"=="-b" (
+  set "OPEN_BROWSER=1"
+  shift
+  goto args
+)
 goto usage
 :usage
-echo Usage: start.cmd [-port ####] [-home original^|training^|kauf^|^<path^>] [-start ^| -stop ^| -restart ^| -service start^|stop^|restart^|auto]
+echo Usage: start.cmd [-port ####] [-home original^|training^|kauf^|^<path^>] [-browser ^| -b] [-start ^| -stop ^| -s ^| -restart ^| -r ^| -service start^|stop^|restart^|auto]
 exit /b 1
 :argsdone
 if "%ACTION%"=="" set "ACTION=start"
@@ -102,10 +125,23 @@ if not exist "%WEINGAERTEN_HOME%" (
 )
 set "PYTHON=python"
 if exist "%HERE%\.env\Scripts\python.exe" set "PYTHON=%HERE%\.env\Scripts\python.exe"
+set "PYTHONW="
+if exist "%HERE%\.env\Scripts\pythonw.exe" (
+  set "PYTHONW=%HERE%\.env\Scripts\pythonw.exe"
+) else (
+  where pythonw >nul 2>&1 && set "PYTHONW=pythonw"
+)
 "%PYTHON%" "%SERVER%" --check-lock
 if errorlevel 1 exit /b 1
-start "Weingaerten web :%PORT% (%HOME_ARG%)" /D "%HERE%" /min "%PYTHON%" "%SERVER%" %PORT%
+if not "%PYTHONW%"=="" (
+  start "" /D "%HERE%" "%PYTHONW%" "%SERVER%" %PORT%
+) else (
+  powershell -NoProfile -ExecutionPolicy Bypass -Command "Start-Process -FilePath '%PYTHON%' -ArgumentList '\"%SERVER%\" %PORT%' -WorkingDirectory '%HERE%' -WindowStyle Hidden"
+)
 echo Weingaerten web server starting on http://localhost:%PORT%/haus3d [home=%WEINGAERTEN_HOME%]
+if "%OPEN_BROWSER%"=="1" (
+  powershell -NoProfile -ExecutionPolicy Bypass -Command "$port = %PORT%; $url = 'http://localhost:' + $port; $opened = @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowTitle -and ($_.MainWindowTitle -match ('Weing|localhost:' + $port)) }); if ($opened.Count -eq 0) { Start-Process $url }"
+)
 endlocal
 exit /b 0
 

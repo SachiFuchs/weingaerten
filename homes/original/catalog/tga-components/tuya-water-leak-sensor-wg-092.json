@@ -1,0 +1,81 @@
+{
+  "id": "tuya-water-leak-sensor-wg-092",
+  "name": "Tuya Water Leak Sensor (WG-092)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "sensor",
+    "mounting": "surface",
+    "width": 0.050,
+    "height": 0.050,
+    "depth": 0.018
+  },
+  "note": "Smart Home Wassersensor (Tuya WG-092).",
+  "properties": {
+    "width": {
+      "value": 0.050,
+      "unit": "m",
+      "source": "estimate:smart-home"
+    },
+    "height": {
+      "value": 0.050,
+      "unit": "m",
+      "source": "estimate:smart-home"
+    },
+    "depth": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "estimate:smart-home"
+    },
+    "manufacturer_article_no": {
+      "value": "WG-092",
+      "unit": null,
+      "source": "manual:tuya"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [0.050, 0.050, 0.018],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [0.0, 0.0, 0.0],
+        "dir": [0.0, 0.0, -1.0],
+        "line": "other",
+        "dn": 1,
+        "gender": "any"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "body",
+            "name": "Gehäuse",
+            "kind": "cylinder",
+            "pos": [0.0, 0.0, 0.009],
+            "r": 0.025,
+            "h": 0.018,
+            "color": "#F5F6F8",
+            "material": "plastic"
+          },
+          {
+            "id": "led",
+            "name": "Status-LED",
+            "kind": "cylinder",
+            "pos": [0.0, 0.0, 0.0185],
+            "r": 0.004,
+            "h": 0.001,
+            "color": "#3B82F6",
+            "material": "matte"
+          }
+        ]
+      }
+    }
+  }
+}

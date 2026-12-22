@@ -1,6 +1,6 @@
 {
   "id": "wp-el-speicher-e9",
-  "component": "tga-component:mantelleitung-nym-j-5-x-2-5-grau-5-m",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m",
   "storey": "basement",
   "position": [
     6.16,
@@ -22,18 +22,48 @@
   "path": [
     [
       0.0,
-      0.0,
-      -1.66
+      0.058,
+      0.0
     ],
     [
       0.0,
+      0.058,
+      0.035
+    ],
+    [
+      0.644,
+      0.058,
+      0.035
+    ],
+    [
+      0.644,
+      0.058,
+      -1.28
+    ],
+    [
+      0.644,
+      -2.81,
+      -1.28
+    ],
+    [
+      0.02,
+      -2.81,
+      -1.28
+    ],
+    [
+      0.02,
+      -2.81,
+      -1.53
+    ],
+    [
+      0.02,
       -2.056,
-      -1.66
+      -1.53
     ],
     [
       -0.36,
       -2.056,
-      -1.66
+      -1.53
     ],
     [
       -0.36,
@@ -49,5 +79,5 @@
   "open_ok": [
     "a"
   ],
-  "note": "Zuleitung AK 56 -> Flanschheizung E9 (400 V 3~, 3,5 kW) am unteren Revisionsflansch WAS 200 LE (~4,3 m)"
+  "note": "Zuleitung AK 56 an Süd-/Ost-/Nordwand entlang (über AK 56, ohne Bodenführung) -> Flanschheizung E9 (400 V 3~, 3,5 kW) am unteren Revisionsflansch WAS 200 LE"
 }

@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "providers": {
+    "hue": {
+      "enabled": true,
+      "host": "192.168.2.33",
+      "label": "Philips Hue Bridge",
+      "bridge_id": "ecb5fafffe992a0a",
+      "last_sync": "2026-12-22T09:25:25"
+    },
+    "tuya": {
+      "enabled": true,
+      "host": "https://openapi.tuyaeu.com",
+      "label": "Tuya Cloud (Central Europe)",
+      "bridge_id": "bay1766521892297AA6A",
+      "last_sync": "2026-12-22T09:25:25"
+    }
+  },
+  "catalog_links": {
+    "hue:tradfri-bulb-e27-ws-globe-1055l": {
+      "material_ref": "material:ikea-color-temperature-light-tradfri-bulb-e27-ws-globe-1055l",
+      "tga_ref": "tga-component:ikea-color-temperature-light-tradfri-bulb-e27-ws-globe-1055l"
+    },
+    "hue:lwa017": {
+      "material_ref": "material:philips-hue-e27-led-lampe-4er-pack-b099nrqj9g",
+      "tga_ref": "tga-component:hue-white-lamp-lwa017"
+    },
+    "hue:lwa028": {
+      "material_ref": "material:philips-hue-e27-led-lampe-4er-pack-b099nrqj9g",
+      "tga_ref": "tga-component:hue-white-lamp-lwa028"
+    },
+    "hue:lta004": {
+      "material_ref": "material:philips-hue-white-color-ambiance-e27-led-lampen-2-er-b099nrdql4",
+      "tga_ref": "tga-component:hue-ambiance-lamp-lta004"
+    },
+    "hue:rwl022": {
+      "material_ref": "material:philips-hue-dimmschalter-fuer-hue-lichtsysteme-smart-b08pkmt2dv",
+      "tga_ref": "tga-component:hue-dimmer-switch-rwl022"
+    },
+    "hue:lwa024": {
+      "material_ref": "material:philips-hue-e27-led-lampe-4er-pack-b099nrqj9g",
+      "tga_ref": "tga-component:hue-white-lamp-lwa024"
+    },
+    "hue:soc001": {
+      "material_ref": "material:philips-hue-kontaktsensor-secure-2er-pack-weiss-6364137",
+      "tga_ref": "tga-component:hue-secure-contact-sensor-soc001"
+    },
+    "hue:lca016": {
+      "material_ref": "material:philips-hue-e27-led-lampe-4er-pack-b099nrqj9g",
+      "tga_ref": "tga-component:hue-essential-lamp-lca016"
+    },
+    "hue:ltg005": {
+      "material_ref": "material:hue-ambiance-spot-ltg005",
+      "tga_ref": "tga-component:hue-ambiance-spot-ltg005"
+    },
+    "hue:color-temperature-light": {
+      "material_ref": "material:philips-hue-white-color-ambiance-e27-led-lampen-2-er-b099nrdql4",
+      "tga_ref": "tga-component:hue-color-temperature-light-std"
+    },
+    "hue:tradfri-bulb-e27-cws-806lm": {
+      "material_ref": "material:ikea-extended-color-light-tradfri-bulb-e27-cws-806lm",
+      "tga_ref": "tga-component:ikea-extended-color-light-tradfri-bulb-e27-cws-806lm"
+    },
+    "hue:lte002": {
+      "material_ref": "material:hue-ambiance-candle-lte002",
+      "tga_ref": "tga-component:hue-ambiance-candle-lte002"
+    },
+    "hue:tradfri-control-outlet": {
+      "material_ref": "material:ikea-on-off-plug-tradfri-control-outlet",
+      "tga_ref": "tga-component:ikea-on-off-plug-tradfri-control-outlet"
+    },
+    "hue:tretakt-smart-plug": {
+      "material_ref": "material:ikea-on-off-plug-tretakt-smart-plug",
+      "tga_ref": "tga-component:ikea-on-off-plug-tretakt-smart-plug"
+    },
+    "hue:inspelning-smart-plug": {
+      "material_ref": "material:ikea-on-off-plug-inspelning-smart-plug",
+      "tga_ref": "tga-component:ikea-on-off-plug-inspelning-smart-plug"
+    },
+    "hue:lca001": {
+      "material_ref": "material:philips-hue-white-color-ambiance-e27-led-lampen-2-er-b099nrdql4",
+      "tga_ref": "tga-component:hue-color-lamp-lca001"
+    },
+    "hue:sml003": {
+      "material_ref": "material:hue-motion-sensor-sml003",
+      "tga_ref": "tga-component:hue-motion-sensor-sml003"
+    },
+    "hue:lta009": {
+      "material_ref": "material:philips-hue-white-color-ambiance-e27-led-lampen-2-er-b099nrdql4",
+      "tga_ref": "tga-component:hue-ambiance-lamp-lta009"
+    },
+    "hue:rom001": {
+      "material_ref": "material:hue-smart-button-rom001",
+      "tga_ref": "tga-component:hue-smart-button-rom001"
+    },
+    "hue:bsb002": {
+      "material_ref": "material:hue-bridge-bsb002",
+      "tga_ref": "tga-component:hue-bridge-bsb002"
+    },
+    "hue:cmw001": {
+      "material_ref": "material:philips-hue-secure-kabelgebundene-smart-home-ueberwa-b0cdm81y2f",
+      "tga_ref": "tga-component:hue-secure-wired-camera-cmw001"
+    },
+    "tuya:1ugtmglvvnwlun4a": {
+      "material_ref": "material:tuya-temperatur-feuchtesensor-1ugtmglvvnwlun4a",
+      "tga_ref": "tga-component:tuya-temperatur-feuchtesensor-1ugtmglvvnwlun4a"
+    },
+    "tuya:th01-cb3s": {
+      "material_ref": "material:tuya-th01cb3s-th01-cb3s",
+      "tga_ref": "tga-component:tuya-th01cb3s-th01-cb3s"
+    },
+    "tuya:rjzon9kyxpoeksj3": {
+      "material_ref": "material:wifi-bewegungssensor-intelligenter-bewegungsmelder-f-b0cly2h1h6",
+      "tga_ref": "tga-component:tuya-bewegungsmelder-rjzon9kyxpoeksj3"
+    },
+    "tuya:aw201-cbu": {
+      "material_ref": "material:tuya-wifi-door-and-window-sensors-smart-alarm-with-f-b08tmt9mcp",
+      "tga_ref": "tga-component:tuya-tuer-fensterkontakt-aw201-cbu"
+    },
+    "tuya:wg-092": {
+      "material_ref": "material:wangcl-smart-wassersensor-wifi-wasserlecksucher-komp-b0ckyxhv6w",
+      "tga_ref": "tga-component:tuya-water-leak-sensor-wg-092"
+    }
+  },
+  "part_links": {
+    "el-wz1-lampe-schrank": "c2425c3c-bf11-48b0-aed8-6607db4c27ca",
+    "el-wz1-lampe-esstisch": "b7de6d8e-0c26-4df9-91ca-e21bd4185322",
+    "el-dg-schlaf-lampe-decke": "2dd39061-e334-4cc1-867e-362c5ecf22f2",
+    "el-wz1-lampe-couch": "5726d80e-db07-43cf-9fdf-032486c5fefa",
+    "el-dg-balkon-lampe": "23e91975-16aa-4614-bd86-78064e296f47",
+    "el-dg-kammer-lampe": "1088e12c-8597-45ee-a723-158e9c747193",
+    "el-wz1-lampe-terrasse": "7bda7ad5-dc54-4e69-8491-f8474ece9d53",
+    "el-wz1-lampe-winterraum": "bfff44cc-3cd7-4652-9cd2-3a3617cdb51e"
+  }
+}

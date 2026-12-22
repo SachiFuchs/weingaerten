@@ -17,6 +17,7 @@ from ..pages.mengen_page import MengenPage
 from ..pages.doc_tree_page import DocTreePage
 from ..pages.raeume_page import RaeumePage
 from ..pages.section_overview_page import SectionOverviewPage
+from ..pages.smarthome_page import SmartHomePage
 from ..pages.start_page import StartPage
 from ..pages.tga_katalog_page import TgaKatalogPage
 from ..pages.waende_page import WaendePage
@@ -41,10 +42,15 @@ KATALOG_OVERVIEW_ITEMS = (
     ("Aufbauten", "/katalog/aufbauten", "Mehrschichtige Wand-, Boden-, Decken- und Dachaufbauten aus Materialien."),
     ("Bauteile", "/katalog/bauteile", "Wiederverwendbare Bauteile wie Fenster, Türen, Treppen und Geländer."),
     ("Klassen", "/katalog/klassen", "Klassifizierung und Gruppierung von Katalogelementen."),
-    ("Firmen", "/katalog/firmen", "Hersteller, Lieferanten und Handwerksbetriebe."),
-    ("Adressen", "/katalog/adressen", "Adressbuch aller Firmen und Kontakte aus Dokumenten mit Funktionen, Kontaktdaten und Belegliste."),
+    ("Firmen & Adressen", "/katalog/firmen", "Hersteller, Lieferanten, Handwerker und Adressbuch mit Ansprechpartnern, Kontaktdaten und Belegliste."),
     ("Dokumente", "/katalog/dokumente", "Erfasste Rechnungen, Angebote, Belege und Pläne."),
     ("TGA", "/katalog/tga", "Technische Gebäudeausrüstung (Elektro, Wasser, Abwasser, Heizung) inkl. Klassen und Bauteile."),
+)
+SMARTHOME_OVERVIEW_ITEMS = (
+    ("Geräte", "/smarthome/geraete", "Alle Smart-Home-Geräte & Sensoren (Philips Hue, Tuya / Smart Life) mit Live-Zustand, Steuerung und Detailansicht."),
+    ("Räume, Zonen & Szenen", "/smarthome/raeume", "Steuerung und Szenen-Aufruf pro Raum und Zone inkl. direktem Filter-Link zu den Geräten."),
+    ("Katalog-Abgleich", "/smarthome/katalog", "Abgleich erkannter Gerätetypen mit Materialien und TGA-Komponenten inkl. 3D-Geometrie."),
+    ("Verbindungen", "/smarthome/verbindungen", "Provider-Konfiguration (Philips Hue Bridge, Tuya Cloud) und Zugangsdaten im Windows Keystore."),
 )
 AUSWERTUNGEN_OVERVIEW_ITEMS = (
     ("Mengen", "/mengen", "Mengen- und Stücklisten (BOM), Flächen- und Volumenauswertungen sowie Modellvalidierung."),
@@ -87,10 +93,20 @@ class PageRegistry:
             "/handbuch": DocTreePage(context, "/handbuch", "Benutzerhandbuch", "weingaerten-handbuch.md"),
             "/techdoku": DocTreePage(context, "/techdoku", "Tech.Doku", "weingaerten-techdoku.md"),
             "/about": AboutPage(context), "/katalog/tga": TgaKatalogPage(context),
-            "/katalog/adressen": AdressenPage(context),
+            "/smarthome": SectionOverviewPage(
+                context, "Smart Home", "/smarthome",
+                "Smart-Home-Systeme, lokale Geräte, Credentials im Windows Keystore, Steuerung sowie Katalog- und TGA-Abgleich.",
+                SMARTHOME_OVERVIEW_ITEMS,
+            ),
+            "/smarthome/geraete": SmartHomePage(context, view="geraete"),
+            "/smarthome/raeume": SmartHomePage(context, view="raeume"),
+            "/smarthome/katalog": SmartHomePage(context, view="katalog"),
+            "/smarthome/verbindungen": SmartHomePage(context, view="verbindungen"),
         }
         for slug in CATALOG_PAGES:
             self._pages["/katalog/" + slug] = KatalogPage(context, slug)
+        # Unified companies & address book page replaces the generic KatalogPage for /katalog/firmen
+        self._pages["/katalog/firmen"] = AdressenPage(context)
 
     def paths(self) -> List[str]:
         """Return every page url."""

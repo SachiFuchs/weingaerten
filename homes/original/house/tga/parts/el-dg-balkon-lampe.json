@@ -1,0 +1,29 @@
+{
+  "id": "el-dg-balkon-lampe",
+  "component": "tga-component:ikea-color-temperature-light-tradfri-bulb-e27-ws-globe-1055l",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    3.56,
+    10.2,
+    5.5604
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "connections": {
+    "p1": "el-dg-balkon-fassung.front"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "note": "Balkon Decke Lampe – Hue Lampe Balkon Decke (TRADFRI bulb E27 WS globe 1055l · FW 2.4.5)"
+}

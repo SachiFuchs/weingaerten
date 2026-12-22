@@ -1,0 +1,151 @@
+{
+  "id": "hue-dimmer-switch-rwl022",
+  "name": "Hue dimmer switch (RWL022)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "switch",
+    "mounting": "surface",
+    "width": 0.08,
+    "height": 0.125,
+    "depth": 0.02
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell RWL022).",
+  "properties": {
+    "width": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.125,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "RWL022",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.08,
+      0.125,
+      0.02
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "other",
+        "dn": 1,
+        "gender": "any"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "plate",
+            "name": "Wandplatte",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              0.004
+            ],
+            "size": [
+              0.08,
+              0.125,
+              0.008
+            ],
+            "color": "#F5F6F7",
+            "material": "plastic"
+          },
+          {
+            "id": "remote",
+            "name": "Dimmer-Bedienteil",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              0.012
+            ],
+            "size": [
+              0.036,
+              0.092,
+              0.01
+            ],
+            "color": "#FFFFFF",
+            "material": "plastic"
+          },
+          {
+            "id": "btn-top",
+            "name": "Ein/Aus-Taste",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.028,
+              0.018
+            ],
+            "size": [
+              0.028,
+              0.018,
+              0.002
+            ],
+            "color": "#E0E4E8",
+            "material": "plastic"
+          },
+          {
+            "id": "btn-bot",
+            "name": "Hue-Taste",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.028,
+              0.018
+            ],
+            "size": [
+              0.028,
+              0.018,
+              0.002
+            ],
+            "color": "#D0D7DE",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:philips-hue-dimmschalter-fuer-hue-lichtsysteme-smart-b08pkmt2dv",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

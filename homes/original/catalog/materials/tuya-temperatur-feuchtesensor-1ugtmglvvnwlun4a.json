@@ -1,0 +1,24 @@
+{
+  "id": "tuya-temperatur-feuchtesensor-1ugtmglvvnwlun4a",
+  "name": "Tuya 1ugtmglvvnwlun4a",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Temperatur-/Feuchtesensor, Modell 1ugtmglvvnwlun4a) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Temperatur-/Feuchtesensor",
+    "article_no": "1ugtmglvvnwlun4a"
+  },
+  "appearance": {
+    "color": "#F5F6F8",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "1ugtmglvvnwlun4a",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

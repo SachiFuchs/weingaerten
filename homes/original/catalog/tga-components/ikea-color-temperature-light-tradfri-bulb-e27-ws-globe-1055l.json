@@ -1,0 +1,128 @@
+{
+  "id": "ikea-color-temperature-light-tradfri-bulb-e27-ws-globe-1055l",
+  "name": "IKEA TRADFRI bulb E27 WS globe 1055l",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "light",
+    "mounting": "free",
+    "width": 0.06,
+    "height": 0.11,
+    "depth": 0.06
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell TRADFRI bulb E27 WS globe 1055l).",
+  "properties": {
+    "width": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.11,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.06,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "TRADFRI bulb E27 WS globe 1055l",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.06,
+      0.11,
+      0.06
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.053,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "line": "e27",
+        "dn": 27,
+        "gender": "spigot"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "socket",
+            "name": "E27-Sockel",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.04,
+              0.0
+            ],
+            "r": 0.014,
+            "h": 0.026,
+            "color": "#B8BEC6",
+            "material": "metal"
+          },
+          {
+            "id": "neck",
+            "name": "Lampenkörper",
+            "kind": "cone",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.012,
+              0.0
+            ],
+            "r_bottom": 0.028,
+            "r_top": 0.015,
+            "h": 0.032,
+            "color": "#F5F5F5",
+            "material": "plastic"
+          },
+          {
+            "id": "globe",
+            "name": "Diffusor-Kolben",
+            "kind": "sphere",
+            "pos": [
+              0.0,
+              -0.018,
+              0.0
+            ],
+            "r": 0.03,
+            "color": "#FFF6DF",
+            "material": "glass",
+            "opacity": 0.9
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:ikea-color-temperature-light-tradfri-bulb-e27-ws-globe-1055l",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

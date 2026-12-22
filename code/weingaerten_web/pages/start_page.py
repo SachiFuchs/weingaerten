@@ -33,8 +33,7 @@ START_CARDS: Tuple[_CardDef, ...] = (
         "katalog", "st-teal", "Katalog & Bauteile", "/katalog",
         "Zentrale Stammdaten: Schichtaufbauten, Bauteile, Klassen, Firmen und Adressen.",
         (("Aufbauten", "/katalog/aufbauten"), ("Bauteile", "/katalog/bauteile"),
-         ("Klassen", "/katalog/klassen"), ("Firmen", "/katalog/firmen"),
-         ("Adressen", "/katalog/adressen")),
+         ("Klassen", "/katalog/klassen"), ("Firmen & Adressen", "/katalog/firmen")),
     ),
     (
         "dokumente", "st-amber", "Dokumente", "/katalog/dokumente",
@@ -45,6 +44,11 @@ START_CARDS: Tuple[_CardDef, ...] = (
         "tga", "st-orange", "TGA", "/katalog/tga",
         "Technische Gebäudeausrüstung: Elektro, Wasser, Abwasser & Heizung im Baum und Editor.",
         (),
+    ),
+    (
+        "smarthome", "st-orange", "Smart Home", "/smarthome",
+        "Lokale Smart-Home-Systeme, Credentials, Steuerung & Katalog-/TGA-Abgleich.",
+        (("Geräte", "/smarthome/geraete"), ("Räume, Zonen & Szenen", "/smarthome/raeume"), ("Katalog-Abgleich", "/smarthome/katalog"), ("Verbindungen", "/smarthome/verbindungen")),
     ),
     (
         "mengen", "st-green", "Mengen", "/mengen",

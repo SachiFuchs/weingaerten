@@ -1,14 +1,15 @@
-"""Page /katalog/adressen: address book of document parties and contacts with roles and document links."""
+"""Page /katalog/firmen: unified companies and address book with multi-contacts, documents, and usage."""
 import logging
 from typing import Any, Dict, List
 
 from ..catalog_enums import FORM_ENUMS
 from ..rendering.html_tools import HtmlTools
 from ..rendering.page_context import PageContext
+from .katalog_page import KatalogPage
 
 logger = logging.getLogger(__name__)
 
-TITLE, URL = "Katalog – Adressen", "/katalog/adressen"
+TITLE, URL = "Katalog – Firmen & Adressen", "/katalog/firmen"
 
 DOC_TYPE_LABELS: Dict[str, str] = {
     "invoice": "Rechnung",
@@ -56,6 +57,7 @@ class AdressenPage:
             "role_options": role_options,
             "doc_types": DOC_TYPE_LABELS,
             "usage": {rec["ref"]: usage.get(rec["ref"], []) for rec in records},
+            "usage_links": KatalogPage._usage_links(house, elements),
         }
         assets = context.assets
         scripts = (
@@ -65,12 +67,12 @@ class AdressenPage:
             + assets.text("katalog_adressen.js")
         )
         body = (
-            '<h1>Katalog – Adressen</h1>'
+            '<h1>Katalog – Firmen &amp; Adressen</h1>'
             '<div id="katgrid">'
             '<div id="katside">'
             '<div id="kattool">'
-            '<button class="btn" id="adrnew">+ Adresse</button>'
-            '<input id="adrsearch" type="search" placeholder="Name suchen …">'
+            '<button class="btn" id="adrnew">+ Firma</button>'
+            '<input id="adrsearch" type="search" placeholder="Firma oder Kontakt suchen …">'
             '<span id="adrcount" class="note"></span>'
             '<div id="adrfilters" class="katfilters"></div>'
             '</div>'
@@ -93,13 +95,13 @@ class AdressenPage:
 
     @classmethod
     def collect_records(cls, elements: Dict[str, Dict[str, Any]]) -> List[Dict[str, Any]]:
-        """Collect all companies referenced by documents or carrying address/contact details.
+        """Collect all companies with their contacts, documents, and address metadata.
 
         Args:
             elements: mapping of catalog ref to element dictionary.
 
         Returns:
-            Sorted list of address record dictionaries with embedded document references.
+            Sorted list of company/address record dictionaries with embedded document references.
         """
         role_labels = dict(FORM_ENUMS.get("company_roles") or [])
         docs_by_company = cls._group_documents(elements)
@@ -109,8 +111,6 @@ class AdressenPage:
             if not ref.startswith("company:"):
                 continue
             docs = docs_by_company.get(ref, [])
-            if not docs and not cls._has_contact_data(elem):
-                continue
             records.append(cls._build_record(ref, elem, docs, role_labels))
 
         records.sort(key=lambda item: (item["name"].casefold(), item["ref"]))
@@ -146,20 +146,45 @@ class AdressenPage:
         return grouped
 
     @staticmethod
-    def _has_contact_data(company: Dict[str, Any]) -> bool:
-        """Return True if any contact or address field on the company is non-empty."""
+    def _normalize_contacts(raw_contacts: Any) -> List[Dict[str, str]]:
+        """Normalize structured company contacts into clean string dictionaries."""
+        normalized: List[Dict[str, str]] = []
+        if not isinstance(raw_contacts, list):
+            return normalized
+        for entry in raw_contacts:
+            if not isinstance(entry, dict):
+                continue
+            name = str(entry.get("name") or "").strip()
+            if not name:
+                continue
+            normalized.append({
+                "name": name,
+                "role": str(entry.get("role") or "").strip(),
+                "phone": str(entry.get("phone") or "").strip(),
+                "email": str(entry.get("email") or "").strip(),
+                "notes": str(entry.get("notes") or "").strip(),
+            })
+        return normalized
+
+    @classmethod
+    def _has_contact_data(cls, company: Dict[str, Any]) -> bool:
+        """Return True if any contact, contacts list, or address field on the company is non-empty."""
+        if cls._normalize_contacts(company.get("contacts")):
+            return True
         return any(str(company.get(field) or "").strip() for field in CONTACT_FIELDS)
 
-    @staticmethod
+    @classmethod
     def _build_record(
+        cls,
         ref: str,
         company: Dict[str, Any],
         docs: List[Dict[str, Any]],
         role_labels: Dict[str, str],
     ) -> Dict[str, Any]:
-        """Build one normalized address book entry from a company element and its documents."""
+        """Build one normalized company/address entry from a company element and its documents."""
         roles = [str(role) for role in (company.get("roles") or []) if role]
         address = str(company.get("address") or "").strip()
+        contacts = cls._normalize_contacts(company.get("contacts"))
         return {
             "ref": ref,
             "id": str(company.get("id") or ref.split(":", 1)[-1]),
@@ -167,6 +192,7 @@ class AdressenPage:
             "roles": roles,
             "role_labels": [role_labels.get(role, role) for role in roles],
             "contact": str(company.get("contact") or "").strip(),
+            "contacts": contacts,
             "description": str(company.get("description") or "").strip(),
             "address": address,
             "phone": str(company.get("phone") or "").strip(),
@@ -177,4 +203,5 @@ class AdressenPage:
             "documents": docs,
             "doc_count": len(docs),
             "has_address": bool(address),
+            "has_contact": cls._has_contact_data(company),
         }

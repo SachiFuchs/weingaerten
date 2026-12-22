@@ -12,6 +12,7 @@ from .server.home_manager import HomeManager
 from .server.house_photo_store import HousePhotoStore
 from .server.viewpoint_store import ViewpointStore
 from .server_settings import ServerSettings
+from .smarthome.smart_home_manager import SmartHomeManager
 from .static_assets import StaticAssets
 
 logger = logging.getLogger(__name__)
@@ -35,7 +36,8 @@ class WebApplication:
         self.homes = HomeManager(settings, active_lock)
         self.viewpoints = ViewpointStore(settings)
         self.photos = HousePhotoStore(settings)
+        self.smarthome = SmartHomeManager(settings, self.core)
         self.layout = PageLayout(self.assets, settings.instance_info)
         self.pages = PageRegistry(PageContext(settings, self.core, self.assets, self.layout,
-                                              self.homes, self.viewpoints, self.photos))
-        self.api = ApiRouter(self.core, self.homes, self.viewpoints, self.photos)
+                                              self.homes, self.viewpoints, self.photos, self.smarthome))
+        self.api = ApiRouter(self.core, self.homes, self.viewpoints, self.photos, self.smarthome)

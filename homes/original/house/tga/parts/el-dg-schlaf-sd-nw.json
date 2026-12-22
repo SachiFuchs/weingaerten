@@ -1,0 +1,30 @@
+{
+  "id": "el-dg-schlaf-sd-nw",
+  "component": "tga-component:jung-ls990-steckdose-2-fach-hohlwand",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    0.185,
+    5.63,
+    3.0
+  ],
+  "axes": {
+    "x": [
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "connections": {
+    "right": "el-dg-schlaf-kabel-sd-nw.b"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Schlafzimmer Westwand Nordwest unten – 2-fach Steckdose mit Unterputzdose neben Heizplatte I/K"
+}

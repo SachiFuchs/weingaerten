@@ -36,6 +36,10 @@ _ICON_PATHS: Dict[str, str] = {
     "tga": (
         '<path d="M13 2 5 13h6l-1 9 9-12h-6l0-8z"/>'
     ),
+    "smarthome": (
+        '<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z"/>'
+        '<path d="M9 15a4 4 0 0 1 6 0M12 18h.01"/>'
+    ),
     "mengen": (
         '<path d="M4 20h16M6 16v-5M11 16V7M16 16v-8M20 16v-3"/>'
     ),

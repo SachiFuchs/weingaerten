@@ -10,6 +10,7 @@
   "z": 2.525,
   "depth": 0.035,
   "connections": {
+    "top2": "el-wz1-kabel-fassung-esstisch.a",
     "left2": "el-wz1-kabel-wz-ost1.b",
     "right2": "el-wz1-kabel-wz-ost2.a",
     "bot2": "el-wz1-rohr-mitte-1.a"

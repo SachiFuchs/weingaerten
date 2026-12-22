@@ -422,17 +422,83 @@ window.TgaModel3dGeom=(()=>{
   });
   return new T.Mesh(geo,mat);
  }
+ const EMITTER_IDS=new Set(['globe','lens','strip-glow','bulb','diffuser']);
+ function isEmitterPrimitive(prim){
+  if(!prim||prim.kind==='text')return false;
+  if(prim.role==='emitter'||prim.emissive===true)return true;
+  const id=String(prim.id||'').toLowerCase();
+  return EMITTER_IDS.has(id)||prim.material==='glass';
+ }
+ function kelvinToHex(kelvin){
+  const t=Math.max(1500,Math.min(10000,Number(kelvin)||3000))/100;
+  let r,g,b;
+  if(t<=66){
+   r=255;
+   g=99.4708025861*Math.log(Math.max(1,t))-161.1195681661;
+   b=t<=19?0:138.5177312231*Math.log(Math.max(1,t-10))-305.0447927307;
+  }else{
+   r=329.698727446*Math.pow(t-60,-0.1332047592);
+   g=288.1221695283*Math.pow(t-60,-0.0755148492);
+   b=255;
+  }
+  const hx=v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0');
+  return '#'+hx(r)+hx(g)+hx(b);
+ }
+ function resolveLightHex(st){
+  if(!st)return '#FFD27D';
+  const raw=String(st.color_hex||'').trim();
+  if(/^#[0-9a-fA-F]{6}$/.test(raw))return raw;
+  if(st.color_temp_k)return kelvinToHex(st.color_temp_k);
+  return '#FFD27D';
+ }
+ function applyLightState(T,target,lightState){
+  if(!target)return;
+  const meshes=[];
+  if(Array.isArray(target))target.forEach(m=>{if(m&&m.isMesh)meshes.push(m)});
+  else if(target.traverse)target.traverse(o=>{if(o.isMesh)meshes.push(o)});
+  const hex=resolveLightHex(lightState);
+  const bri=lightState&&lightState.brightness!=null?Math.max(0.05,Math.min(1,Number(lightState.brightness)/100)):1;
+  meshes.forEach(m=>{
+   const u=m.userData||{},mat=m.material;
+   if(!u.isEmitter||!mat||!mat.emissive)return;
+   if(!lightState){
+    mat.color.set(u.origColor||'#FFF6DF');
+    mat.emissive.set('#000000');
+    mat.emissiveIntensity=0;
+    const op=u.origOpacity!=null?u.origOpacity:0.9;
+    mat.opacity=op;mat.transparent=op<0.999;mat.depthWrite=op>=0.999;
+    mat.needsUpdate=true;
+    return;
+   }
+   if(lightState.on){
+    mat.color.set(hex);
+    mat.emissive.set(hex);
+    mat.emissiveIntensity=0.35+bri*1.45;
+    const op=Math.min(1,0.78+bri*0.22);
+    mat.opacity=op;mat.transparent=op<0.999;mat.depthWrite=op>=0.999;
+   }else{
+    mat.color.set('#B8BEC6');
+    mat.emissive.set('#000000');
+    mat.emissiveIntensity=0;
+    const op=Math.max(0.55,(u.origOpacity!=null?u.origOpacity:0.9)*0.75);
+    mat.opacity=op;mat.transparent=op<0.999;mat.depthWrite=op>=0.999;
+   }
+   mat.needsUpdate=true;
+  });
+ }
  function buildThreeGroup(T,model3d,ports,opts){
   const g=new T.Group(),prims=(model3d&&model3d.primitives)||[],o=opts||{};
   prims.forEach((prim,idx)=>{
    const m=buildPrimitiveMesh(T,prim,ports,o);
    if(!m)return;
-   m.userData={primIndex:idx,primId:prim.id||null};
+   const mp=resolveMatProps(prim);
+   m.userData={primIndex:idx,primId:prim.id||null,isEmitter:isEmitterPrimitive(prim),origColor:mp.color,origOpacity:mp.opacity*(o.transparent?0.65:1)};
    if(o.selectedIndex===idx&&m.material&&m.material.emissive){
     m.material.emissive=new T.Color('#1C69D4');m.material.emissiveIntensity=0.45;
    }
    g.add(m);
   });
+  if(o.lightState)applyLightState(T,g,o.lightState);
   return g;
  }
  // Places model3d into /haus3d or /waende 3D scene using part's exact origin + (ax.x, ax.y, ax.w) basis.
@@ -449,11 +515,12 @@ window.TgaModel3dGeom=(()=>{
   });
   const sub=buildThreeGroup(T,model3d,localPorts,opts);
   sub.children.slice().forEach(m=>{
-   m.userData={kind:'ip_part',p};
+   m.userData=Object.assign(m.userData||{},{kind:'ip_part',p});
    holder.add(m);
    pick.push(m);
   });
   group.add(holder);
+  return holder;
  }
 
  // --- 2D orthographic projection (for 6-view editor AND /waende 2D wall elevation) ----------------------------------
@@ -653,6 +720,7 @@ window.TgaModel3dGeom=(()=>{
  return {
   VIEWS,VIEW_ORDER,PRIMITIVE_LABELS,PATTERNS,MATERIAL_PRESETS,
   isActive,resolveMatProps,makeMeshData,buildThreeGroup,addPartMeshes,
+  isEmitterPrimitive,kelvinToHex,resolveLightHex,applyLightState,
   projectPt,unprojectDelta,projectPrimitive,drawProjected2d,drawWallPart2d,
   computeBounds,importFromLegacy,tubeControlPoints,resolvePortPos
  };

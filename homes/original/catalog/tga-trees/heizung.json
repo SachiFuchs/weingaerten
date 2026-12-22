@@ -85,8 +85,7 @@
           "nodes": [
             {"id": "weishaupt-was-200-le", "ref": "tga-component:weishaupt-was-200-le"},
             {"id": "weishaupt-weh-f180-3-5", "ref": "tga-component:weishaupt-weh-f180-3-5"},
-            {"id": "weishaupt-aqua-anschlussgruppe", "ref": "tga-component:weishaupt-aqua-anschlussgruppe"},
-            {"id": "trinkwasser-mag-18", "ref": "tga-component:trinkwasser-mag-18"}
+            {"id": "weishaupt-aqua-anschlussgruppe", "ref": "tga-component:weishaupt-aqua-anschlussgruppe"}
           ]
         },
         {

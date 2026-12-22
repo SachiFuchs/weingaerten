@@ -1,0 +1,24 @@
+{
+  "id": "tuya-th01cb3s-th01-cb3s",
+  "name": "Tuya TH01 CB3S",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (TH01CB3S, Modell TH01 CB3S) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "TH01CB3S",
+    "article_no": "TH01 CB3S"
+  },
+  "appearance": {
+    "color": "#F5F6F8",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "TH01 CB3S",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

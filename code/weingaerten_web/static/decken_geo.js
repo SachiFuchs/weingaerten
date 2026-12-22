@@ -193,9 +193,31 @@ const DeckenGeo = (() => {
     return bestValid || bestAny || evalCandidate(rx0, ry0, rx1, ry1);
   }
 
+  function resizeRectCorner(rect, cornerIdx, targetPt, minSize = 0.05) {
+    const [x0, y0, w, h] = rect;
+    const x1 = x0 + w, y1 = y0 + h;
+    if (cornerIdx === 0) {
+      const nx = Math.min(targetPt[0], x1 - minSize), ny = Math.min(targetPt[1], y1 - minSize);
+      return [nx, ny, x1 - nx, y1 - ny];
+    }
+    if (cornerIdx === 1) {
+      const nx = Math.max(targetPt[0], x0 + minSize), ny = Math.min(targetPt[1], y1 - minSize);
+      return [x0, ny, nx - x0, y1 - ny];
+    }
+    if (cornerIdx === 2) {
+      const nx = Math.max(targetPt[0], x0 + minSize), ny = Math.max(targetPt[1], y0 + minSize);
+      return [x0, y0, nx - x0, ny - y0];
+    }
+    if (cornerIdx === 3) {
+      const nx = Math.min(targetPt[0], x1 - minSize), ny = Math.max(targetPt[1], y0 + minSize);
+      return [nx, y0, x1 - nx, ny - y0];
+    }
+    return [x0, y0, w, h];
+  }
+
   return {
     CONTACT_TOL, SNAP_SUPPORT, SNAP_AREA,
-    rectFromPoly, polyFromRect, bboxOfPoly, axisForOrientation, beamEnds,
+    rectFromPoly, polyFromRect, bboxOfPoly, axisForOrientation, beamEnds, resizeRectCorner,
     wallSegments, edgeCovered, rectInsidePoly, rectOverlap, snapEndpoint, magneticArea,
   };
 })();

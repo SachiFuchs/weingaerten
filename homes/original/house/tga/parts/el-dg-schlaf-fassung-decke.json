@@ -1,0 +1,31 @@
+{
+  "id": "el-dg-schlaf-fassung-decke",
+  "component": "tga-component:lampenfassung-e27",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    3.56,
+    7.975,
+    5.1
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "connections": {
+    "top": "el-dg-schlaf-kabel-fassung-decke.b",
+    "front": "el-dg-schlaf-lampe-decke.p1"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Schlafzimmer Deckenleuchte – Lampenfassung E27 mittig am Kehlbalken"
+}

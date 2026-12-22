@@ -4,8 +4,8 @@
   "storey": "basement",
   "host": null,
   "position": [
-    6.7975,
-    5.19,
+    6.805,
+    5.215,
     -0.37
   ],
   "axes": {
@@ -20,7 +20,7 @@
       1
     ]
   },
-  "length": 0.055,
+  "length": 0.08,
   "connections": {
     "a": "el-dg-bad-1-bogen-kg-h.b",
     "b": "el-dg-bad-1-bogen-kg-v.a"

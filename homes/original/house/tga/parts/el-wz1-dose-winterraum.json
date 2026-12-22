@@ -6,11 +6,13 @@
     "wall": "iw-wz-z2",
     "face": "right"
   },
-  "u": 2.86,
-  "z": 2.525,
+  "u": 2.6,
+  "z": 2.42,
   "depth": 0.035,
   "connections": {
-    "right2": "el-wz1-kabel-winterraum.b"
+    "top2": "el-wz1-kabel-winterraum.b",
+    "bot2": "el-wz1-kabel-winterraum-sd.a",
+    "left2": "el-wz1-kabel-winterraum-fassung.a"
   },
   "system": "electrical-wohnzimmer-1",
   "circuit": "Wohnzimmer 1",

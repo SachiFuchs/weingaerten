@@ -11,7 +11,8 @@
   "depth": 0.155,
   "connections": {
     "bot1": "el-dg-bad-1-rohr-steig-o.b",
-    "bot3": "el-dg-bad-2-rohr-steig-o.b"
+    "bot3": "el-dg-bad-2-rohr-steig-o.b",
+    "right2": "el-dg-schlaf-kabel-zuleitung.a"
   },
   "system": "electrical-dg-bad",
   "circuit": "DG Bad",

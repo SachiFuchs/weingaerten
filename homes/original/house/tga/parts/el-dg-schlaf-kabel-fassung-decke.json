@@ -1,0 +1,48 @@
+{
+  "id": "el-dg-schlaf-kabel-fassung-decke",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    2.68,
+    9.5475,
+    4.9225
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      -0.66,
+      0.0,
+      0.1705
+    ],
+    [
+      -0.66,
+      -1.5795,
+      0.1705
+    ],
+    [
+      0.88,
+      -1.5795,
+      0.1705
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-schlaf-dose-tuer-oben.top2",
+    "b": "el-dg-schlaf-fassung-decke.top"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Lampenleitung NYM-J 3×2,5 mm² von Verteilerdose Tür oben entlang Dachschräge und Kehlbalken zur E27-Lampenfassung"
+}

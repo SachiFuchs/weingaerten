@@ -54,6 +54,12 @@
       },
       "cutouts": [
         [
+          0.308,
+          2.335,
+          2.764,
+          1.07
+        ],
+        [
           6.462,
           4.985,
           0.35,
@@ -435,6 +441,23 @@
       "z_top": 2.5
     },
     {
+      "id": "b-terrasse",
+      "name": "Unterzug Terrasse",
+      "kind": "beam",
+      "material": "material:spruce-wood",
+      "width": 0.12,
+      "height": 0.2,
+      "start": [
+        0.12,
+        12.92
+      ],
+      "end": [
+        4.182,
+        12.92
+      ],
+      "z_top": 2.5
+    },
+    {
       "id": "p-terrasse",
       "name": "Stütze Terrasse",
       "kind": "post",
@@ -446,7 +469,7 @@
         12.92
       ],
       "z0": 0,
-      "z1": 2.5
+      "z1": 2.3
     },
     {
       "id": "kamin-eg",

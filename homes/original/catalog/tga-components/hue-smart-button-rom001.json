@@ -1,0 +1,115 @@
+{
+  "id": "hue-smart-button-rom001",
+  "name": "Hue Smart button (ROM001)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "switch",
+    "mounting": "surface",
+    "width": 0.076,
+    "height": 0.076,
+    "depth": 0.018
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell ROM001).",
+  "properties": {
+    "width": {
+      "value": 0.076,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.076,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.018,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "ROM001",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.076,
+      0.076,
+      0.018
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "other",
+        "dn": 1,
+        "gender": "any"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "base",
+            "name": "Wandplatte",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              0.003
+            ],
+            "size": [
+              0.076,
+              0.076,
+              0.006
+            ],
+            "color": "#F4F5F7",
+            "material": "plastic"
+          },
+          {
+            "id": "btn",
+            "name": "Smart Button",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.011
+            ],
+            "r": 0.016,
+            "h": 0.012,
+            "color": "#FFFFFF",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hue-smart-button-rom001",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

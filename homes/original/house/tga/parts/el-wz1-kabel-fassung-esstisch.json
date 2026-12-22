@@ -1,0 +1,43 @@
+{
+  "id": "el-wz1-kabel-fassung-esstisch",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7945,
+    8.055,
+    2.5675
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.038,
+      -0.085
+    ],
+    [
+      -1.2445,
+      0.038,
+      -0.085
+    ]
+  ],
+  "connections": {
+    "a": "el-wz1-dose-wz-ost1.top2",
+    "b": "el-wz1-fassung-esstisch.top"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Lampenleitung NYM-J 3×2,5 mm² von Verteilerdose Ostwand entlang Decke zur E27-Lampenfassung Esstisch"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "el-wz1-sd-winterraum",
+  "component": "tga-component:jung-ls990-steckdose-2-fach-hohlwand",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.782,
+    9.932,
+    0.4
+  ],
+  "axes": {
+    "x": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "y": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "connections": {
+    "right": "el-wz1-kabel-winterraum-sd.b"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Winterraum Nordwand Ost (unter Verteilerdose) – 2-fach Steckdose"
+}

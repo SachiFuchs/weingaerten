@@ -1,0 +1,29 @@
+{
+  "id": "el-dg-schlaf-lampe-decke",
+  "component": "tga-component:hue-color-lamp-lca001",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    3.56,
+    7.975,
+    4.855
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "connections": {
+    "p1": "el-dg-schlaf-fassung-decke.front"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "note": "Schlafzimmer Lampe – Lampe Schlafzimmer (LCA001 · FW 1.163.6)"
+}

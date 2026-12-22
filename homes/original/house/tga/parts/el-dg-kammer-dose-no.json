@@ -1,0 +1,21 @@
+{
+  "id": "el-dg-kammer-dose-no",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "upper",
+  "host": {
+    "wall": "iw-dg-schlaf-kammer2",
+    "face": "right"
+  },
+  "u": 2.28,
+  "z": 2.58,
+  "depth": 0.036,
+  "connections": {
+    "left2": "el-dg-kammer-kabel-schraege.b",
+    "right2": "el-dg-kammer-kabel-firstpfette.a",
+    "bot2": "el-dg-kammer-kabel-fassung-kammer.a"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Kammer bei Balkon (Balkonzimmer) Zimmerkante Nordost oben – Verteilerdose (AP 85×85, 3-fach WAGO) mit Abgang Lampe Balkonzimmer und Firstpfette Balkon"
+}

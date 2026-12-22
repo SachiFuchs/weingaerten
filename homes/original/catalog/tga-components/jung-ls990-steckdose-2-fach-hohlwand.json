@@ -60,7 +60,173 @@
         "front": 2
       },
       "max_connections": 2,
-      "symbol": "socket"
+      "symbol": "socket",
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "dose-1",
+            "name": "Kaiser 9252-22 Kammer 1",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.0355, 0.0, -0.0245],
+            "r": 0.034,
+            "h": 0.049,
+            "color": "#EB6A1A",
+            "material": "plastic"
+          },
+          {
+            "id": "dose-2",
+            "name": "Kaiser 9252-22 Kammer 2",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0355, 0.0, -0.0245],
+            "r": 0.034,
+            "h": 0.049,
+            "color": "#EB6A1A",
+            "material": "plastic"
+          },
+          {
+            "id": "dose-steg",
+            "name": "Kaiser 9252-22 Verbindungssteg",
+            "kind": "box",
+            "pos": [0.0, 0.0, -0.0245],
+            "size": [0.071, 0.036, 0.045],
+            "color": "#EB6A1A",
+            "material": "plastic"
+          },
+          {
+            "id": "rahmen",
+            "name": "Jung LS990 Abdeckrahmen 2-fach Alpinweiß",
+            "kind": "box",
+            "pos": [0.0, 0.0, 0.0055],
+            "size": [0.152, 0.081, 0.011],
+            "color": "#F8F8F6",
+            "material": "plastic"
+          },
+          {
+            "id": "sd1-platte",
+            "name": "Jung LS 1520 WW Zentralplatte 1",
+            "kind": "box",
+            "pos": [-0.0355, 0.0, 0.006],
+            "size": [0.068, 0.07, 0.012],
+            "color": "#FFFFFF",
+            "material": "plastic"
+          },
+          {
+            "id": "sd1-topf",
+            "name": "Stecktopf 1",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.0355, 0.0, 0.0105],
+            "r": 0.0215,
+            "h": 0.004,
+            "color": "#ECECE8",
+            "material": "plastic"
+          },
+          {
+            "id": "sd1-pol-l",
+            "name": "Steckdose 1 Pol links",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.045, 0.0, 0.0105],
+            "r": 0.0024,
+            "h": 0.005,
+            "color": "#2B2F36",
+            "material": "matte"
+          },
+          {
+            "id": "sd1-pol-r",
+            "name": "Steckdose 1 Pol rechts",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.026, 0.0, 0.0105],
+            "r": 0.0024,
+            "h": 0.005,
+            "color": "#2B2F36",
+            "material": "matte"
+          },
+          {
+            "id": "sd1-pe-oben",
+            "name": "Steckdose 1 Schutzkontakt oben",
+            "kind": "box",
+            "pos": [-0.0355, 0.0195, 0.0105],
+            "size": [0.004, 0.006, 0.005],
+            "color": "#C8CCD0",
+            "material": "metal"
+          },
+          {
+            "id": "sd1-pe-unten",
+            "name": "Steckdose 1 Schutzkontakt unten",
+            "kind": "box",
+            "pos": [-0.0355, -0.0195, 0.0105],
+            "size": [0.004, 0.006, 0.005],
+            "color": "#C8CCD0",
+            "material": "metal"
+          },
+          {
+            "id": "sd2-platte",
+            "name": "Jung LS 1520 WW Zentralplatte 2",
+            "kind": "box",
+            "pos": [0.0355, 0.0, 0.006],
+            "size": [0.068, 0.07, 0.012],
+            "color": "#FFFFFF",
+            "material": "plastic"
+          },
+          {
+            "id": "sd2-topf",
+            "name": "Stecktopf 2",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0355, 0.0, 0.0105],
+            "r": 0.0215,
+            "h": 0.004,
+            "color": "#ECECE8",
+            "material": "plastic"
+          },
+          {
+            "id": "sd2-pol-l",
+            "name": "Steckdose 2 Pol links",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.026, 0.0, 0.0105],
+            "r": 0.0024,
+            "h": 0.005,
+            "color": "#2B2F36",
+            "material": "matte"
+          },
+          {
+            "id": "sd2-pol-r",
+            "name": "Steckdose 2 Pol rechts",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.045, 0.0, 0.0105],
+            "r": 0.0024,
+            "h": 0.005,
+            "color": "#2B2F36",
+            "material": "matte"
+          },
+          {
+            "id": "sd2-pe-oben",
+            "name": "Steckdose 2 Schutzkontakt oben",
+            "kind": "box",
+            "pos": [0.0355, 0.0195, 0.0105],
+            "size": [0.004, 0.006, 0.005],
+            "color": "#C8CCD0",
+            "material": "metal"
+          },
+          {
+            "id": "sd2-pe-unten",
+            "name": "Steckdose 2 Schutzkontakt unten",
+            "kind": "box",
+            "pos": [0.0355, -0.0195, 0.0105],
+            "size": [0.004, 0.006, 0.005],
+            "color": "#C8CCD0",
+            "material": "metal"
+          }
+        ]
+      }
     },
     "ports": [
       {
@@ -146,6 +312,8 @@
     ]
   },
   "photos": [
-    "obi-5841507_1.jpg"
+    "obi-5841507_1.jpg",
+    "hornbach-5628540_1.jpg",
+    "B08WPYVYC3_1.jpg"
   ]
 }

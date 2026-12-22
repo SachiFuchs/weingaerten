@@ -3,9 +3,9 @@
   "component": "tga-component:cu-rohr-22x1-5",
   "storey": "basement",
   "position": [
-    6.739,
-    3.8,
-    -1.4
+    6.651,
+    3.46,
+    -1.52
   ],
   "axes": {
     "x": [
@@ -23,22 +23,37 @@
     [
       0.0,
       0.0,
-      -0.17
+      0.072
     ],
     [
       0.0,
-      -1.339,
-      -0.17
+      0.0,
+      -0.05
     ],
     [
-      -0.939,
-      -1.339,
-      -0.17
+      0.064,
+      0.0,
+      -0.05
     ],
     [
-      -0.939,
-      -1.339,
-      -0.6885
+      0.064,
+      -0.999,
+      -0.05
+    ],
+    [
+      -0.701,
+      -0.999,
+      -0.05
+    ],
+    [
+      -0.701,
+      -0.999,
+      -0.5685
+    ],
+    [
+      -0.851,
+      -0.999,
+      -0.5685
     ]
   ],
   "system": "water-supply-kg",
@@ -50,5 +65,5 @@
   "open_ok": [
     "a"
   ],
-  "note": "Kaltwasser-Zulauf nach SYR Drufi über Aqua-Gruppe & TW-MAG zum Speicher (3)"
+  "note": "Kaltwasser-Zulauf ab Schlauchhahn (tw-kg-schlauchhahn) über Aqua-Gruppe zum Speicher (3)"
 }

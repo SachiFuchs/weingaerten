@@ -1,0 +1,22 @@
+{
+  "id": "el-dg-schlaf-dose-sw",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-5-polig",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-west",
+    "face": "inside"
+  },
+  "u": 0.43,
+  "z": 1.17,
+  "depth": 0.036,
+  "connections": {
+    "left1": "el-dg-kammer-kabel-zuleitung.a",
+    "left2": "el-dg-schlaf-kabel-sued-west.b",
+    "bot2": "el-dg-schlaf-kabel-sd-sw.a",
+    "right2": "el-dg-schlaf-kabel-west.a"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Schlafzimmer Westwand Südwest-Ecke – Verteilerdose (AP 85×85, 5-fach WAGO, Abgang in Kammer bei Balkon)"
+}

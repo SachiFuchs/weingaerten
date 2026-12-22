@@ -4,8 +4,8 @@
   "storey": "ground",
   "host": null,
   "position": [
-    6.7745,
-    9.5425,
+    6.7945,
+    9.4975,
     2.525
   ],
   "axes": {
@@ -23,21 +23,26 @@
   "path": [
     [
       0.0,
-      0.387,
+      0.452,
       0.0
     ],
     [
-      -0.032,
-      0.387,
+      -0.0125,
+      0.452,
       0.0
+    ],
+    [
+      -0.0125,
+      0.452,
+      -0.0625
     ]
   ],
   "connections": {
     "a": "el-wz1-dose-wz-ost2.right2",
-    "b": "el-wz1-dose-winterraum.right2"
+    "b": "el-wz1-dose-winterraum.top2"
   },
   "system": "electrical-wohnzimmer-1",
   "circuit": "Wohnzimmer 1",
   "estimated": true,
-  "note": "Verbindung NYM-J 3×2,5 mm² von der 5er-Verteilerdose im Wohnzimmer durch die Wand in den Winterraum zur gegenüberliegenden Verteilerdose"
+  "note": "Verbindung NYM-J 3×2,5 mm² von der 5er-Verteilerdose im Wohnzimmer Süd/Ost-Eck durch die Wand in den Winterraum zur Verteilerdose"
 }

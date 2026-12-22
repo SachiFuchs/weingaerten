@@ -1,0 +1,113 @@
+{
+  "id": "hue-motion-sensor-sml003",
+  "name": "Hue motion sensor (SML003)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "switch",
+    "mounting": "surface",
+    "width": 0.055,
+    "height": 0.055,
+    "depth": 0.036
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell SML003).",
+  "properties": {
+    "width": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.036,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "SML003",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.055,
+      0.055,
+      0.036
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "other",
+        "dn": 1,
+        "gender": "any"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "body",
+            "name": "Sensorgehäuse",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              0.012
+            ],
+            "size": [
+              0.055,
+              0.055,
+              0.024
+            ],
+            "color": "#F5F6F8",
+            "material": "plastic"
+          },
+          {
+            "id": "dome",
+            "name": "PIR-Linse",
+            "kind": "sphere",
+            "pos": [
+              0.0,
+              0.0,
+              0.024
+            ],
+            "r": 0.016,
+            "color": "#E9ECEF",
+            "material": "matte"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hue-motion-sensor-sml003",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

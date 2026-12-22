@@ -1,0 +1,20 @@
+{
+  "id": "el-dg-schlaf-dose-nw",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-west",
+    "face": "inside"
+  },
+  "u": 4.31,
+  "z": 1.17,
+  "depth": 0.036,
+  "connections": {
+    "left2": "el-dg-schlaf-kabel-west.b",
+    "bot2": "el-dg-schlaf-kabel-sd-nw.a"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Schlafzimmer Westwand Nordwest-Ecke – Verteilerdose (AP 85×85, 3-fach WAGO)"
+}

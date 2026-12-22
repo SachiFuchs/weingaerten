@@ -21,6 +21,7 @@
     ]
   },
   "connections": {
+    "top2": "el-wz1-fassung-couch.top",
     "right2": "el-wz1-rohr-mitte-2.b"
   },
   "system": "electrical-wohnzimmer-1",

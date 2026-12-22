@@ -16,6 +16,8 @@
     newAreaType: 'wood',
     activeContext: 'remainder',
     selectedBeamId: null,
+    selectedOpeningId: null,
+    selectedOpeningCorner: null,
     defaultTimber: '',
     tryStructureIds: new Set(),
     draft: null,
@@ -58,6 +60,8 @@
     st.editing = false;
     st.dirty = false;
     st.draft = null;
+    st.selectedOpeningId = null;
+    st.selectedOpeningCorner = null;
     st.statusMsg = '';
   }
 
@@ -101,6 +105,8 @@
     };
     st.activeContext = 'remainder';
     st.selectedBeamId = beams.length ? beams[0].id : null;
+    st.selectedOpeningId = null;
+    st.selectedOpeningCorner = null;
     st.tool = 'move';
     st.dirty = false;
     st.savedWoodDraft = null;
@@ -175,32 +181,47 @@
   }
 
   const svgApi = {
-    onSelectBeam(bid) { st.selectedBeamId = bid; render(); },
+    onSelectBeam(bid) { st.selectedBeamId = bid; DeckenSvg.refreshScene(st); },
+    onSelectOpening(oid) { st.selectedOpeningId = oid; st.selectedOpeningCorner = null; render(); },
+    onSelectOpeningCorner(oid, ci) {
+      st.selectedOpeningId = oid;
+      st.selectedOpeningCorner = ci;
+      DeckenSvg.refreshScene(st);
+    },
+    dragOpeningCorner(oid, ci, origRect, pt) {
+      const o = st.draft.openings.find(x => x.id === oid);
+      if (!o) return;
+      const next = DeckenGeo.resizeRectCorner(origRect, ci, pt);
+      o.polygon = DeckenGeo.polyFromRect(next);
+      st.dirty = true;
+      DeckenSvg.refreshScene(st);
+    },
     dragBeam(bid, origPoly, dx, dy) {
       const b = st.draft.beams.find(x => x.id === bid);
       if (!b) return;
       b.polygon = origPoly.map(p => [p[0] + dx, p[1] + dy]);
       st.dirty = true;
-      const wrap = document.getElementById('dk-svg-wrap');
-      if (wrap) wrap.innerHTML = DeckenSvg.renderPlanBlock(st).match(/<svg[\s\S]*<\/svg>/)[0];
+      DeckenSvg.refreshScene(st);
     },
-    dragBeamEnd(bid, ei, pt) {
+    dragBeamEnd(bid, ei, pt, fixedAxis) {
       const b = st.draft.beams.find(x => x.id === bid);
       if (!b) return;
       const r = DeckenGeo.rectFromPoly(b.polygon);
       if (!r) return;
       const info = DeckenGeo.beamEnds(r, b.width);
+      const axis = fixedAxis || info.axis;
+      const minLen = Math.max(0.15, (b.width || 0.1) + 0.02);
       const zBeam = (st.storey.elevation || 0) + st.draft.z + (b.z_offset || 0);
-      const snap = DeckenGeo.snapEndpoint(pt[0], pt[1], info.axis, zBeam, st.storey.walls, activeGirders());
+      const snap = DeckenGeo.snapEndpoint(pt[0], pt[1], axis, zBeam, st.storey.walls, activeGirders());
       const tx = snap ? snap.x : pt[0], ty = snap ? snap.y : pt[1];
       let [x, y, w, h] = r;
-      if (info.axis === 'x') {
-        const x0 = ei === 0 ? Math.min(tx, x + w - 0.1) : x;
-        const x1 = ei === 1 ? Math.max(tx, x + 0.1) : x + w;
+      if (axis === 'x') {
+        const x0 = ei === 0 ? Math.min(tx, x + w - minLen) : x;
+        const x1 = ei === 1 ? Math.max(tx, x + minLen) : x + w;
         b.polygon = DeckenGeo.polyFromRect([x0, y, x1 - x0, h]);
       } else {
-        const y0 = ei === 0 ? Math.min(ty, y + h - 0.1) : y;
-        const y1 = ei === 1 ? Math.max(ty, y + 0.1) : y + h;
+        const y0 = ei === 0 ? Math.min(ty, y + h - minLen) : y;
+        const y1 = ei === 1 ? Math.max(ty, y + minLen) : y + h;
         b.polygon = DeckenGeo.polyFromRect([x, y0, w, y1 - y0]);
       }
       b.supports = b.supports || [null, null];
@@ -208,6 +229,7 @@
       b.supports[ei] = snap ? snap.support : null;
       if (snap) b.free_ends[ei] = false;
       st.dirty = true;
+      DeckenSvg.refreshScene(st);
     },
     finishDrag() { revalidateContacts(); render(); },
     createBeam(p0, p1) {
@@ -221,10 +243,12 @@
       const w = stock.width;
       let rect;
       if (axis === 'x') {
-        const x0 = Math.min(p0[0], p1[0]), len = Math.min(stock.length, Math.max(0.2, Math.abs(p1[0] - p0[0])));
+        const len = Math.min(stock.length, Math.max(0.2, Math.abs(p1[0] - p0[0])));
+        const x0 = p1[0] >= p0[0] ? p0[0] : p0[0] - len;
         rect = [x0, (p0[1] + p1[1]) / 2 - w / 2, len, w];
       } else {
-        const y0 = Math.min(p0[1], p1[1]), len = Math.min(stock.length, Math.max(0.2, Math.abs(p1[1] - p0[1])));
+        const len = Math.min(stock.length, Math.max(0.2, Math.abs(p1[1] - p0[1])));
+        const y0 = p1[1] >= p0[1] ? p0[1] : p0[1] - len;
         rect = [(p0[0] + p1[0]) / 2 - w / 2, y0, w, len];
       }
       const id = nextId('balken', st.draft.beams);
@@ -280,6 +304,8 @@
       const entry = { id, polygon: DeckenGeo.polyFromRect([x0, y0, x1 - x0, y1 - y0]) };
       if (st.activeContext !== 'remainder') entry.area = st.activeContext;
       st.draft.openings.push(entry);
+      st.selectedOpeningId = id;
+      st.selectedOpeningCorner = null;
       st.dirty = true;
       announce(`Aussparung ${id} angelegt.`);
       render();
@@ -516,8 +542,16 @@
         if (g && m?.timber_stock) { g.material = sel.value; g.width = m.timber_stock.width; g.height = m.timber_stock.height; st.dirty = true; }
       };
     });
+    document.querySelectorAll('[data-sel-opening]').forEach(el => {
+      el.onclick = () => { st.selectedOpeningId = el.dataset.selOpening; st.selectedOpeningCorner = null; render(); };
+    });
     document.querySelectorAll('[data-del-opening]').forEach(b => {
-      b.onclick = () => { st.draft.openings = st.draft.openings.filter(o => o.id !== b.dataset.delOpening); st.dirty = true; render(); };
+      b.onclick = () => {
+        const oid = b.dataset.delOpening;
+        st.draft.openings = st.draft.openings.filter(o => o.id !== oid);
+        if (st.selectedOpeningId === oid) { st.selectedOpeningId = null; st.selectedOpeningCorner = null; }
+        st.dirty = true; render();
+      };
     });
     document.querySelectorAll('.dk-free-cb').forEach(cb => {
       cb.onchange = () => {

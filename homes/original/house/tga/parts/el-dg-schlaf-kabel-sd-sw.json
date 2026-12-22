@@ -1,0 +1,48 @@
+{
+  "id": "el-dg-schlaf-kabel-sd-sw",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    0.2035,
+    9.51,
+    3.8275
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      -0.0,
+      0.0795,
+      0.0
+    ],
+    [
+      0.1065,
+      0.0795,
+      0.0
+    ],
+    [
+      0.1065,
+      0.0795,
+      -0.708
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-schlaf-dose-sw.bot2",
+    "b": "el-dg-schlaf-sd-sw.right"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Abgang NYM-J 3×2,5 mm² von Verteilerdose SW zur 2-fach Steckdose SW-Ecke"
+}

@@ -6,33 +6,42 @@
   "system_type": "Stromkreis",
   "params": {
     "part_type": "other",
-    "mounting": "flush",
+    "mounting": "surface",
     "box_function": "device",
-    "size": "40 × 60 × 40 mm"
+    "size": "40 × 40 × 194 mm"
   },
-  "estimated": true,
-  "note": "Platzhalter: Birnenfassung E27 mit Zuleitung von oben (3-adrig), Maße geschätzt",
+  "note": "Weiße E27-Lampenfassung (OBI Art.-Nr. 8290363) mit Anschlusskabel, Zugentlastung und 2-poliger Leuchtklemme (max. 60 W, 230 V, 4 A).",
+  "photos": [
+    "obi-8290363-lampenfassung-e27-weiss.jpg"
+  ],
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "8290363",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/8290363/lampenfassung-e27-weiss"
+    }
+  },
   "install": {
     "trade": "electrical",
     "group": "Fassungen",
     "shape": "box",
     "size": [
       0.04,
-      0.06,
-      0.04
+      0.04,
+      0.194
     ],
     "ports": [
       {
         "id": "top",
         "pos": [
-          0,
-          0.03,
-          0
+          0.0,
+          0.007,
+          0.007
         ],
         "dir": [
-          0,
-          1,
-          0
+          0.0,
+          1.0,
+          0.0
         ],
         "line": "conduit",
         "dn": 20,
@@ -44,21 +53,175 @@
       {
         "id": "front",
         "pos": [
-          0,
-          0,
-          0.02
+          0.0,
+          0.0,
+          0.192
         ],
         "dir": [
-          0,
-          0,
-          1
+          0.0,
+          0.0,
+          1.0
         ],
         "line": "e27",
-        "dn": 1,
+        "dn": 27,
         "gender": "socket",
         "label": "Birnenfassung E27"
       }
-    ]
+    ],
+    "layout": {
+      "symbol": "lamp",
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "terminal-block",
+            "name": "Leuchtklemme (2-polig)",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              0.007
+            ],
+            "size": [
+              0.018,
+              0.014,
+              0.014
+            ],
+            "color": "#F2EFE9",
+            "material": "plastic"
+          },
+          {
+            "id": "terminal-wire-n",
+            "name": "Ader Blau in Klemme",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.004,
+              0.0,
+              0.007
+            ],
+            "r": 0.0018,
+            "h": 0.016,
+            "color": "#1B6EC2",
+            "material": "plastic"
+          },
+          {
+            "id": "strain-relief-loop",
+            "name": "Aufhängeöse / Zugentlastung",
+            "kind": "ring",
+            "axis": "y",
+            "profile": "flat",
+            "pos": [
+              0.0,
+              0.0,
+              0.016
+            ],
+            "r_outer": 0.009,
+            "r_inner": 0.0045,
+            "h": 0.003,
+            "color": "#F5F5F3",
+            "material": "plastic"
+          },
+          {
+            "id": "cable",
+            "name": "Anschlusskabel",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.064
+            ],
+            "r": 0.0032,
+            "h": 0.1,
+            "color": "#F5F5F3",
+            "material": "plastic"
+          },
+          {
+            "id": "strain-relief-cone",
+            "name": "Knickschutztülle",
+            "kind": "cone",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.123
+            ],
+            "r_bottom": 0.0055,
+            "r_top": 0.009,
+            "h": 0.018,
+            "color": "#F2F2F0",
+            "material": "plastic",
+            "pattern": "ribs",
+            "pattern_color": "#DCDCD8"
+          },
+          {
+            "id": "socket-cap",
+            "name": "Fassungskappe",
+            "kind": "cone",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.139
+            ],
+            "r_bottom": 0.011,
+            "r_top": 0.02,
+            "h": 0.014,
+            "color": "#F5F5F3",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-body",
+            "name": "E27-Fassungsmantel",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.169
+            ],
+            "r": 0.02,
+            "h": 0.046,
+            "color": "#F5F5F3",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-rim",
+            "name": "Fassungsrand",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0.0,
+              0.0,
+              0.192
+            ],
+            "r_outer": 0.02,
+            "r_inner": 0.014,
+            "h": 0.004,
+            "color": "#EAEAE6",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-thread",
+            "name": "E27-Gewindeeinsatz",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.178
+            ],
+            "r": 0.014,
+            "h": 0.024,
+            "color": "#C8CCD0",
+            "material": "metal"
+          }
+        ]
+      }
+    }
   },
   "connection": {
     "line": "power",
@@ -75,8 +238,7 @@
     ],
     "modes": [
       "in"
-    ],
-    "estimated": true
+    ]
   },
   "catalog_material": "material:lampenfassung-e27"
 }

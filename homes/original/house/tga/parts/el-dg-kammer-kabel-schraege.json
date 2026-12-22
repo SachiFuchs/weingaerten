@@ -1,0 +1,48 @@
+{
+  "id": "el-dg-kammer-kabel-schraege",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    0.2185,
+    10.08,
+    3.9125
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.095
+    ],
+    [
+      0.0,
+      -0.1295,
+      0.095
+    ],
+    [
+      2.204,
+      -0.1295,
+      1.3675
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-kammer-dose-nw.top2",
+    "b": "el-dg-kammer-dose-no.left2"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Leitung NYM-J 3×2,5 mm² von Verteiler Kammer schräg hoch entlang der Dachschräge zur Verteilerdose an der Zimmerkante Nordost"
+}

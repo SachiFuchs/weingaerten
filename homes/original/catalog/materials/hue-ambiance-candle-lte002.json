@@ -1,0 +1,25 @@
+{
+  "id": "hue-ambiance-candle-lte002",
+  "name": "Hue ambiance candle (LTE002)",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Hue ambiance candle, Modell LTE002) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Hue ambiance candle",
+    "manufacturer": "company:philips-hue",
+    "article_no": "LTE002"
+  },
+  "appearance": {
+    "color": "#FFF6DF",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "LTE002",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

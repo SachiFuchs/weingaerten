@@ -62,6 +62,9 @@ class PageLayout:
         elif url == "/katalog" and active.startswith("/katalog/"):
             # the group heading is highlighted while one of its sub pages is open
             classes.append("grp")
+        elif url == "/smarthome" and active.startswith("/smarthome/"):
+            # the group heading is highlighted while one of its sub pages is open
+            classes.append("grp")
         elif url == "/auswertungen" and active in AUSWERTUNGEN_URLS:
             # the group heading is highlighted while one of its sub pages is open
             classes.append("grp")

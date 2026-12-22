@@ -3,7 +3,28 @@
   "name": "Lampenfassung E27",
   "category": "Elektro/Elektronik",
   "appearance": {
-    "color": "#D9D9D9"
+    "color": "#F5F5F3"
   },
-  "description": "Platzhalter: Birnenfassung E27 mit Zuleitung von oben (3-adrig), Maße geschätzt"
+  "description": "Weiße E27-Lampenfassung (Renovierungsfassung) mit kurzem Anschlusskabel, Zugentlastung/Aufhängeöse und 2-poliger Leuchtklemme (bis 60 W, 230 V, 4 A).",
+  "photos": [
+    "obi-8290363-lampenfassung-e27-weiss.jpg"
+  ],
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "8290363",
+      "unit": null,
+      "source": "shop:https://www.obi.de/p/8290363/lampenfassung-e27-weiss"
+    }
+  },
+  "product": {
+    "model": "Lampenfassung E27 Weiß",
+    "article_no": "8290363",
+    "url": "https://www.obi.de/p/8290363/lampenfassung-e27-weiss",
+    "offers": [
+      {
+        "supplier": "company:obi",
+        "source": "shop:https://www.obi.de/p/8290363/lampenfassung-e27-weiss"
+      }
+    ]
+  }
 }

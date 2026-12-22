@@ -1,0 +1,29 @@
+{
+  "id": "el-wz1-lampe-couch",
+  "component": "tga-component:hue-color-lamp-lca001",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    2.1,
+    8.1495,
+    2.2445
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "connections": {
+    "p1": "el-wz1-fassung-couch.front"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "note": "Wohnzimmer Couch – Hue Zone Wohnzimmer (Mitte-West, LCA001 · FW 1.163.6)"
+}

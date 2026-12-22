@@ -1,0 +1,30 @@
+{
+  "id": "el-dg-schlaf-sd-sued-mitte",
+  "component": "tga-component:jung-ls990-steckdose-1-fach-hohlwand",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    4.14,
+    9.565,
+    3.75
+  ],
+  "axes": {
+    "x": [
+      -0.0,
+      0.0,
+      1.0
+    ],
+    "y": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "connections": {
+    "left": "el-dg-schlaf-kabel-sd-sued-mitte.b"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Schlafzimmer Südwand zwischen Fenster und Balkontür – 1-fach Steckdose mit Unterputzdose"
+}

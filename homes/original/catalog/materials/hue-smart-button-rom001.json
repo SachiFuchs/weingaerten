@@ -1,0 +1,25 @@
+{
+  "id": "hue-smart-button-rom001",
+  "name": "Hue Smart button (ROM001)",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Hue Smart button, Modell ROM001) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Hue Smart button",
+    "manufacturer": "company:philips-hue",
+    "article_no": "ROM001"
+  },
+  "appearance": {
+    "color": "#FFFFFF",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "ROM001",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

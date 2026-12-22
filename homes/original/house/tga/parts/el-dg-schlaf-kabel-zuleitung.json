@@ -1,0 +1,48 @@
+{
+  "id": "el-dg-schlaf-kabel-zuleitung",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    6.7975,
+    5.1425,
+    3.4
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.119,
+      0.0,
+      0.0
+    ],
+    [
+      0.119,
+      0.0,
+      0.47
+    ],
+    [
+      0.119,
+      0.405,
+      0.47
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-bad-dose.right2",
+    "b": "el-dg-schlaf-dose-no.left2"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Zuleitung NYM-J 3×2,5 mm² von Verteilerdose Bad DG durch Innenwand iw-dg-durchgang-schlaf zur Verteilerdose NO Schlafzimmer"
+}

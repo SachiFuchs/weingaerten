@@ -1,0 +1,24 @@
+{
+  "id": "ikea-on-off-plug-tradfri-control-outlet",
+  "name": "IKEA TRADFRI control outlet",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (On/Off plug, Modell TRADFRI control outlet) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "On/Off plug",
+    "article_no": "TRADFRI control outlet"
+  },
+  "appearance": {
+    "color": "#FFFFFF",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "TRADFRI control outlet",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

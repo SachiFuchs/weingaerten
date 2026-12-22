@@ -93,3 +93,8 @@ Apply these rules whenever you write or edit Python code in this workspace.
 - Recognize existing Gherkin steps (lines starting with `Given`, `When`, `Then`, `And`, `But`, case-insensitive) and keep them as-is, one checklist item per step.
 - If the raw input is plain, non-Gherkin text (e.g. free-form bullet points), auto-wrap it into a single Given/When/Then scenario so acceptance criteria are consistently behavior-driven rather than left as flat statements.
 - Keep this logic in a small, pure, testable helper function (e.g. `_build_acceptance_criteria_items`) with type hints and a docstring per the rules above.
+
+## 7. Analysis & Non-Application Markdown Files
+- All Markdown (`.md`) files that are **not required by the application** (e.g. analyses, effort estimations, audits, evaluations, comparisons, or one-off reports) MUST be placed in `docs/analysis/`.
+- Do NOT place such analysis `.md` files in the repository root.
+- Application-required Markdown files (such as `README.md`, `AGENTS.md`, `weingaerten-*.md`, `guidelines/*.md`, and `.agents/skills/*/SKILL.md`) stay in their designated locations.

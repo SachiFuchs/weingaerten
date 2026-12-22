@@ -1,0 +1,24 @@
+{
+  "id": "ikea-extended-color-light-tradfri-bulb-e27-cws-806lm",
+  "name": "IKEA TRADFRI bulb E27 CWS 806lm",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Extended color light, Modell TRADFRI bulb E27 CWS 806lm) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Extended color light",
+    "article_no": "TRADFRI bulb E27 CWS 806lm"
+  },
+  "appearance": {
+    "color": "#FFF6DF",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "TRADFRI bulb E27 CWS 806lm",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

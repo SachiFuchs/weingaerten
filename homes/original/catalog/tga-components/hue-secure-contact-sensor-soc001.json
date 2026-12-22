@@ -1,0 +1,117 @@
+{
+  "id": "hue-secure-contact-sensor-soc001",
+  "name": "Hue secure contact sensor (SOC001)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "switch",
+    "mounting": "surface",
+    "width": 0.048,
+    "height": 0.07,
+    "depth": 0.02
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell SOC001).",
+  "properties": {
+    "width": {
+      "value": 0.048,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.07,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.02,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "SOC001",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.048,
+      0.07,
+      0.02
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "other",
+        "dn": 1,
+        "gender": "any"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "sensor",
+            "name": "Kontaktsensor",
+            "kind": "box",
+            "pos": [
+              -0.012,
+              0.0,
+              0.01
+            ],
+            "size": [
+              0.022,
+              0.07,
+              0.02
+            ],
+            "color": "#FFFFFF",
+            "material": "plastic"
+          },
+          {
+            "id": "magnet",
+            "name": "Magnet",
+            "kind": "box",
+            "pos": [
+              0.016,
+              0.0,
+              0.008
+            ],
+            "size": [
+              0.012,
+              0.04,
+              0.014
+            ],
+            "color": "#ECEFF2",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:philips-hue-kontaktsensor-secure-2er-pack-weiss-6364137",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

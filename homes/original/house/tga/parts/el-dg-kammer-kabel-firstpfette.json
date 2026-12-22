@@ -1,0 +1,53 @@
+{
+  "id": "el-dg-kammer-kabel-firstpfette",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    2.5075,
+    9.9505,
+    5.28
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.1725,
+      0.0,
+      0.0
+    ],
+    [
+      0.1725,
+      0.2425,
+      0.11
+    ],
+    [
+      0.9825,
+      0.2425,
+      0.578
+    ],
+    [
+      1.0525,
+      0.2425,
+      0.5184
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-kammer-dose-no.right2",
+    "b": "el-dg-balkon-fassung.top"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Lampenleitung NYM-J 3×2,5 mm² von Verteilerdose Zimmerkante durch Außenwand Balkonzimmer schräg hoch entlang Dachschräge zur Firstpfette (Lampenfassung Balkon)"
+}

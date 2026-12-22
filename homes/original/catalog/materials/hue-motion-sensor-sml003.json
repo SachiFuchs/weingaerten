@@ -1,0 +1,25 @@
+{
+  "id": "hue-motion-sensor-sml003",
+  "name": "Hue motion sensor (SML003)",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Hue motion sensor, Modell SML003) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Hue motion sensor",
+    "manufacturer": "company:philips-hue",
+    "article_no": "SML003"
+  },
+  "appearance": {
+    "color": "#F5F6F8",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "SML003",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

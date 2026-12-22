@@ -114,7 +114,25 @@ window.Parts3d=(function(){
    const layout=p.layout||(catByRef.get(p.component)||{}).layout,shapes=(layout&&layout.shapes)||[];
    const hasModel3d=Boolean(window.TgaModel3dGeom&&TgaModel3dGeom.isActive(layout));
    const custom3d=!hasModel3d&&Boolean(layout&&layout.render3d==='shapes'&&shapes.length);
-   if(hasModel3d){TgaModel3dGeom.addPartMeshes(T,group,pick,p,layout.model3d,o)}
+   if(hasModel3d){
+    const holder=TgaModel3dGeom.addPartMeshes(T,group,pick,p,layout.model3d,o);
+    if(o.lightRegistry&&holder){
+     const emitters=holder.children.filter(m=>m.isMesh&&m.userData&&m.userData.isEmitter);
+     if(emitters.length){
+      const lp=v3(T,p.origin);
+      // offset light slightly below/outward from socket so it does not clip inside ceiling/fixture
+      const emBox=new T.Box3();
+      emitters.forEach(m=>{m.geometry.computeBoundingBox();if(m.geometry.boundingBox)emBox.union(m.geometry.boundingBox)});
+      if(!emBox.isEmpty()){
+       const c=new T.Vector3();emBox.getCenter(c);c.applyMatrix4(holder.matrix);lp.copy(c);
+      }
+      const ptLight=new T.PointLight('#FFD27D',0,5.5,1.5);
+      ptLight.position.copy(lp);ptLight.visible=false;
+      group.add(ptLight);
+      o.lightRegistry.set(p.id,{part:p,meshes:emitters,light:ptLight});
+     }
+    }
+   }
    else if(custom3d){addCustomShapes(T,group,pick,p,shapes,o)}
    else if(p.shape==='box'||p.shape==='insert'||p.shape==='panel'){
     const b=body(T,p,o,shapes);add(group,pick,b.mesh,{kind:'ip_part',p});
@@ -138,5 +156,33 @@ window.Parts3d=(function(){
    q.connected_to?'an '+q.connected_to:q.line.toUpperCase()+' DN '+q.dn);return [lines,PORT[q.status]]}
   const open=p.ports.filter(q=>q.status==='open').length;if(open)lines.push(open+' offene Anschlüsse');
   return [lines,p.color]}
+ function applyLightStates(T,lightRegistry,stateByPart,active){
+  if(!lightRegistry||!window.TgaModel3dGeom)return;
+  lightRegistry.forEach((h,partId)=>{
+   if(!active){
+    TgaModel3dGeom.applyLightState(T,h.meshes,null);
+    if(h.light){h.light.visible=false;h.light.intensity=0}
+    return;
+   }
+   const st=stateByPart&&stateByPart[partId];
+   if(!st){
+    TgaModel3dGeom.applyLightState(T,h.meshes,{on:false});
+    if(h.light){h.light.visible=false;h.light.intensity=0}
+    return;
+   }
+   TgaModel3dGeom.applyLightState(T,h.meshes,st);
+   if(h.light){
+    if(st.on){
+     const hex=TgaModel3dGeom.resolveLightHex(st);
+     const bri=Math.max(0.05,Math.min(1,(st.brightness!=null?Number(st.brightness):100)/100));
+     h.light.color.set(hex);
+     h.light.intensity=0.45+bri*3.4;
+     h.light.visible=true;
+    }else{
+     h.light.visible=false;h.light.intensity=0;
+    }
+   }
+  });
+ }
  // catalog ref of the TGA component behind a pick (tooltip link)
- return {build,tip,KINDS:['ip_part','ip_port'],COMP_OF:{ip_part:u=>u.p.component,ip_port:u=>u.p.component}}})();
+ return {build,applyLightStates,tip,KINDS:['ip_part','ip_port'],COMP_OF:{ip_part:u=>u.p.component,ip_port:u=>u.p.component}}})();

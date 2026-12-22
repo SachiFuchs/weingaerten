@@ -21,6 +21,7 @@
     ]
   },
   "connections": {
+    "top2": "el-wz1-fassung-schrank.top",
     "left2": "el-wz1-rohr-nord-1.b",
     "right2": "el-wz1-rohr-nord-2.a"
   },

@@ -1,0 +1,127 @@
+{
+  "id": "hue-secure-wired-camera-cmw001",
+  "name": "Philips Hue Secure wired camera (CMW001)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "switch",
+    "mounting": "surface",
+    "width": 0.064,
+    "height": 0.064,
+    "depth": 0.082
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell CMW001).",
+  "properties": {
+    "width": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.082,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "CMW001",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.064,
+      0.064,
+      0.082
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "power",
+        "dn": 2,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "stand",
+            "name": "Halterung",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.015
+            ],
+            "r": 0.024,
+            "h": 0.03,
+            "color": "#2C3036",
+            "material": "plastic"
+          },
+          {
+            "id": "head",
+            "name": "Kamerakopf",
+            "kind": "sphere",
+            "pos": [
+              0.0,
+              0.0,
+              0.048
+            ],
+            "r": 0.032,
+            "color": "#1F2328",
+            "material": "plastic"
+          },
+          {
+            "id": "lens",
+            "name": "Objektiv",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.076
+            ],
+            "r": 0.014,
+            "h": 0.008,
+            "color": "#111418",
+            "material": "glass",
+            "opacity": 0.7
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:philips-hue-secure-kabelgebundene-smart-home-ueberwa-b0cdm81y2f",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

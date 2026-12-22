@@ -1,0 +1,25 @@
+{
+  "id": "hue-tap-dial-switch-rdm002",
+  "name": "Hue tap dial switch (RDM002)",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Hue tap dial switch, Modell RDM002) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Hue tap dial switch",
+    "manufacturer": "company:philips-hue",
+    "article_no": "RDM002"
+  },
+  "appearance": {
+    "color": "#F5F6F7",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "RDM002",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

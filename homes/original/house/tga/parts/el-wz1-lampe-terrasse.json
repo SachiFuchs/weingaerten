@@ -1,0 +1,29 @@
+{
+  "id": "el-wz1-lampe-terrasse",
+  "component": "tga-component:hue-ambiance-lamp-lta009",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    2.48,
+    10.65,
+    2.2445
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "connections": {
+    "p1": "el-wz1-fassung-terrasse.front"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "note": "Terrasse Decke – Hue Lampe Terrasse (LTA009)"
+}

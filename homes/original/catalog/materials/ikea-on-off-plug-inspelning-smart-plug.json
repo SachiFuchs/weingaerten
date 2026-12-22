@@ -1,0 +1,24 @@
+{
+  "id": "ikea-on-off-plug-inspelning-smart-plug",
+  "name": "IKEA INSPELNING Smart plug",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (On/Off plug, Modell INSPELNING Smart plug) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "On/Off plug",
+    "article_no": "INSPELNING Smart plug"
+  },
+  "appearance": {
+    "color": "#FFFFFF",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "INSPELNING Smart plug",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

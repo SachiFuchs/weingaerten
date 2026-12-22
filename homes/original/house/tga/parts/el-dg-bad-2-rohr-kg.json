@@ -5,7 +5,7 @@
   "host": null,
   "position": [
     5.83,
-    5.265,
+    5.275,
     -0.41
   ],
   "axes": {
@@ -20,7 +20,7 @@
       1
     ]
   },
-  "length": 0.9075,
+  "length": 0.915,
   "connections": {
     "a": "el-dg-bad-2-kabel-kg.b",
     "b": "el-dg-bad-2-bogen-kg-h.a"

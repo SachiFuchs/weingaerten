@@ -1,6 +1,9 @@
 // /haus3d: three.js scene of the house  walls, floors, roof, stairs, coverings, heating and the other TGA layers, tooltips.
 import * as THREE from 'three';
 const H=JSON.parse(document.getElementById('house').textContent);
+const SMART_RAW=JSON.parse((document.getElementById('smarttga')||{}).textContent||'{}');
+const SMART_TGA=new Set(Array.isArray(SMART_RAW)?SMART_RAW:(SMART_RAW.tga_ids||[]));
+let PART_LINKS=(!Array.isArray(SMART_RAW)&&SMART_RAW.part_links)?SMART_RAW.part_links:{};
 const box=document.getElementById('scene3d');
 const hk='weingaerten.scene3d.height';
 box.style.height=(localStorage.getItem(hk)||Math.max(320,Math.round(innerHeight*0.6)))+'px';
@@ -297,7 +300,7 @@ function createCameraController(cam,el){
   cam.updateProjectionMatrix();requestRender()},{passive:false});
  return {aimAt,resetView,getView,setView,levelHorizon,eyeLevel,setPivotProvider}}
 const camCtrl=createCameraController(camera,renderer.domElement);
-scene.add(new THREE.HemisphereLight('#FFFFFF','#B9C4AE',0.9));
+const hemi=new THREE.HemisphereLight('#FFFFFF','#B9C4AE',0.9);scene.add(hemi);
 const sun=new THREE.DirectionalLight('#FFFFFF',1.4);
 sun.position.set(cx-span,span*1.2,cz+span);sun.target.position.set(cx,0,cz);scene.add(sun.target);
 sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);const sc=sun.shadow.camera;sc.left=sc.bottom=-span*1.2;sc.right=sc.top=span*1.2;sc.far=span*5;scene.add(sun);
@@ -373,6 +376,61 @@ const partTrade=p=>p.trade==='wall_heating'?'heating':p.trade;
 const heizOn=()=>!!(heiz&&heiz.checked);const abw=document.getElementById('abwasser3d');if(abw)abw.checked=localStorage.getItem('weingaerten.abwasser')!=='0';const zuw=document.getElementById('zuwasser3d');if(zuw)zuw.checked=localStorage.getItem('weingaerten.zuwasser')!=='0';const elk=document.getElementById('elektrik3d');if(elk)elk.checked=localStorage.getItem('weingaerten.elektrik')!=='0';
 const photoMarker=document.getElementById('photomarker3d');
 if(photoMarker)photoMarker.checked=localStorage.getItem('weingaerten.photomarker')!=='0';
+const hueLightBox=document.getElementById('huelicht3d');
+if(hueLightBox)hueLightBox.checked=localStorage.getItem('weingaerten.huelicht')==='1';
+const lightRegistry=new Map();
+let liveLights={by_part:{},by_device:{}},huePollTimer=0;
+function applyHueLighting(){
+ const active=Boolean(hueLightBox&&hueLightBox.checked);
+ scene.background.set(active?'#1E2633':'#EEF2F6');
+ hemi.intensity=active?0.24:0.9;
+ sun.intensity=active?0.28:1.4;
+ Parts3d.applyLightStates(THREE,lightRegistry,liveLights.by_part,active);
+ requestRender();
+}
+async function fetchHueLights(){
+ try{
+  const res=await fetch('/api/smarthome/lights/state',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});
+  if(!res.ok)return;
+  const data=await res.json();
+  if(data&&typeof data==='object'){
+   if(data.part_links)PART_LINKS=data.part_links;
+   liveLights={by_part:data.by_part||{},by_device:data.by_device||{}};
+   applyHueLighting();
+  }
+ }catch(_){}
+}
+function syncHueLightMode(){
+ clearInterval(huePollTimer);huePollTimer=0;
+ if(hueLightBox&&hueLightBox.checked){
+  if(elk&&!elk.checked){elk.checked=true;localStorage.setItem('weingaerten.elektrik','1');buildWalls()}
+  applyHueLighting();
+  fetchHueLights();
+  huePollTimer=setInterval(()=>{if(!document.hidden&&hueLightBox.checked)fetchHueLights()},8000);
+ }else{
+  applyHueLighting();
+ }
+}
+function handleSmartHomeMsg(msg){
+ if(!msg||typeof msg!=='object')return;
+ if(msg.type==='smarthome-light-preview'&&msg.device_id){
+  const cur=Object.assign({},liveLights.by_device[msg.device_id]||{},msg.state||{});
+  liveLights.by_device[msg.device_id]=cur;
+  Object.entries(PART_LINKS).forEach(([pid,did])=>{if(did===msg.device_id)liveLights.by_part[pid]=cur});
+  applyHueLighting();
+ }else if(msg.type==='smarthome-part-links'&&msg.part_links){
+  PART_LINKS=msg.part_links;
+  const nextByPart={};
+  Object.entries(PART_LINKS).forEach(([pid,did])=>{if(liveLights.by_device[did])nextByPart[pid]=liveLights.by_device[did]});
+  liveLights.by_part=nextByPart;
+  applyHueLighting();
+  if(hueLightBox&&hueLightBox.checked)fetchHueLights();
+ }
+}
+if(typeof BroadcastChannel!=='undefined'){
+ try{const shChan=new BroadcastChannel('weingaerten_smarthome');shChan.onmessage=ev=>handleSmartHomeMsg(ev.data)}catch(_){}
+}
+if(hueLightBox)hueLightBox.addEventListener('change',()=>{localStorage.setItem('weingaerten.huelicht',hueLightBox.checked?'1':'0');syncHueLightMode()});
 const hiddenMats=new Set((()=>{try{const a=JSON.parse(localStorage.getItem('weingaerten.hiddenMats')||'[]');return Array.isArray(a)?a:[]}catch(_){return []}})());
 const matShown=r=>!r||!hiddenMats.has(r);
 const saveHiddenMats=()=>{try{localStorage.setItem('weingaerten.hiddenMats',JSON.stringify([...hiddenMats]))}catch(_){}};
@@ -444,7 +502,7 @@ function renderLegend(){
   if(tu){s.style.backgroundImage='url("'+tu+'")';s.style.backgroundSize='cover'}s.style.backgroundColor=col(k);tr.insertCell().appendChild(s);
   tr.insertCell().textContent=mname(k);tr.insertCell().textContent=(M[k]&&M[k].category)||''});lg.appendChild(t);
 }
-function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hotMeshes=[];hoveredMat=null;if(wallGroup){scene.remove(wallGroup);wallGroup.traverse(o=>{if(o.geometry)o.geometry.dispose();
+function buildWalls(keepList){clearFocusHighlight(keepList);lightRegistry.clear();hot=null;hotMeshes=[];hoveredMat=null;if(wallGroup){scene.remove(wallGroup);wallGroup.traverse(o=>{if(o.geometry)o.geometry.dispose();
   if(o.material){if(Array.isArray(o.material))o.material.forEach(m=>m.dispose());else o.material.dispose()}});
  for(let i=pick.length-1;i>=0;i--)if(['layer','timber','part','reveal','end_cap','ceil','joist','ceil_conc','ceil_girder','ceil_infill','struct','roofm','roofc','roofo','stair','well','facade','lining','floor','pipe','manifold',...Waste3d.KINDS,...Water3d.KINDS,...Electric3d.KINDS,...Parts3d.KINDS,...Room3d.KINDS,...WallHeat3d.KINDS,...Railing3d.KINDS,...Photos3d.KINDS].includes(pick[i].userData.kind))pick.splice(i,1)}
  for(const k in opMeshes)delete opMeshes[k];updateGround();
@@ -553,13 +611,13 @@ function buildWalls(keepList){clearFocusHighlight(keepList);hot=null;hotMeshes=[
    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:p.color||col(p.material),roughness:rough(p.material),transparent:op,opacity:op?0.3:1}));
    m.castShadow=!op;m.receiveShadow=true;m.userData={kind:'lining',p};wallGroup.add(m);pick.push(m);
    if(p.layer===p._lin.layers.length-1)m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:'#333333',transparent:true,opacity:0.3})))});
-  const pOpts={transparent:op,shown,tradeOf:partTrade,showPlanned:planOn()};
+  const pOpts={transparent:op,shown,tradeOf:partTrade,showPlanned:planOn(),lightRegistry};
   buildFloors(op);if(heizOn()){buildHeating();WallHeat3d.build(THREE,wallGroup,pick,ALL,shown);Parts3d.build(THREE,wallGroup,pick,H.installation,'heating',pOpts)}if(abw&&abw.checked){Waste3d.build(THREE,wallGroup,pick,H.waste_water,pOpts);Parts3d.build(THREE,wallGroup,pick,H.installation,'waste_water',pOpts)}if(zuw&&zuw.checked){Water3d.build(THREE,wallGroup,pick,H.water_supply,pOpts);Parts3d.build(THREE,wallGroup,pick,H.installation,'water_supply',pOpts)}if(elk&&elk.checked){Electric3d.build(THREE,wallGroup,pick,H.electrical,pOpts);Parts3d.build(THREE,wallGroup,pick,H.installation,'electrical',pOpts)}
   Railing3d.build(THREE,wallGroup,pick,ALL,prism,shown,{col,mname,transparent:op});
   Room3d.build(THREE,wallGroup,pick,H,prism,shown,{col,rough,texOf,transparent:op,coverings:true});
  }
  Photos3d.build(THREE,wallGroup,pick,housePhotos,activePhotoId,!!(photoMarker&&photoMarker.checked));
- scene.add(wallGroup);renderLegend();applyMaterialVisibility()}
+ scene.add(wallGroup);renderLegend();applyMaterialVisibility();applyHueLighting()}
 // with the heating shown, the layers above the pipe level are left out so the pipes can be seen from above
 function buildFloors(op){FLOORS.filter(f=>shown(f._sid)&&planShown(f)).forEach(f=>{const heated=f.layers.findIndex(l=>l.heated);
  const cut=heizOn()&&HEAT.some(x=>x._sid===f._sid&&x.floor===f.id)&&heated>=0?heated+1:0;
@@ -834,7 +892,12 @@ function linksOf(u,hitPoint){const links=[],enc=encodeURIComponent;
  if(wa)links.push(asmLink((u.kind==='layer'||u.kind==='facade')&&!liningAsms.length?'Aufbau':'Wand-Aufbau',wa));
  liningAsms.forEach(la=>links.push(asmLink('Aufbau Dämmung',la)));
  const m=materialOf(u);if(m)links.push(['Material','/katalog/materialien?embed=1#'+enc(m)]);
- const c=COMP_OF[u.kind]&&COMP_OF[u.kind](u);if(c)links.push(['TGA-Bauteil','/katalog/tga?embed=1#'+enc(c)]);
+ const c=COMP_OF[u.kind]&&COMP_OF[u.kind](u);
+ if(c){links.push(['TGA-Bauteil','/katalog/tga?embed=1#'+enc(c)]);
+  const cid=String(c).replace(/^tga-component:/,'');
+  if(SMART_TGA.has(cid)){
+   const linkedDev=(u.p&&u.p.id&&PART_LINKS[u.p.id])||'';
+   links.push(['Smart',linkedDev?('/smarthome/geraete?embed=1#'+enc(linkedDev)):('/smarthome/geraete?embed=1&tga='+enc(cid)+'#'+enc(cid))])}}
  if(u.kind==='part'&&u.o.component)links.push(['Bauteil','/katalog/bauteile?embed=1#'+enc(u.o.component)]);
  const fc=u.kind==='facade'&&(u.p.component||u.p._f.component);if(fc)links.push(['Bauteil','/katalog/bauteile?embed=1#'+enc(fc)]);
  // a wall layer of a clad wall: the facade component of that wall
@@ -982,4 +1045,6 @@ addEventListener('hashchange',handleHash);
 addEventListener('message',e=>{
  if(e.origin!==location.origin||!e.data||typeof e.data!=='object')return;
  if(e.data.type==='haus3d-focus'&&typeof e.data.where==='string')focusWhere(e.data.where,!!e.data.fromMengen);
- else if(e.data.type==='haus3d-clear-focus')clearFocusHighlight()});
+ else if(e.data.type==='haus3d-clear-focus')clearFocusHighlight();
+ else if(e.data.type==='smarthome-light-preview'||e.data.type==='smarthome-part-links')handleSmartHomeMsg(e.data)});
+if(hueLightBox&&hueLightBox.checked)syncHueLightMode();

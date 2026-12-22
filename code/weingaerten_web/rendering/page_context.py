@@ -16,7 +16,8 @@ class PageContext:
     """Everything a page needs; every page request asks the core again, so data edits show on reload."""
 
     def __init__(self, settings: ServerSettings, core: CoreClient, assets: StaticAssets, layout: PageLayout,
-                 homes: Any = None, viewpoints: Any = None, photos: Any = None) -> None:
+                 homes: Any = None, viewpoints: Any = None, photos: Any = None,
+                 smarthome: Any = None) -> None:
         """Args:
             settings: port, paths, start time.
             core: the core client.
@@ -25,6 +26,7 @@ class PageContext:
             homes: optional HomeManager for admin home operations.
             viewpoints: optional ViewpointStore for 3D camera viewpoints of the active HOME.
             photos: optional HousePhotoStore for real house photos of the active HOME.
+            smarthome: optional SmartHomeManager for `/katalog/smarthome` and `/api/smarthome/*`.
         """
         self.settings = settings
         self.core = core
@@ -33,6 +35,7 @@ class PageContext:
         self.homes = homes
         self.viewpoints = viewpoints
         self.photos = photos
+        self.smarthome = smarthome
 
     def house_or_none(self) -> Optional[Dict[str, Any]]:
         """Return the HOUSE answer, or None if the core is missing."""

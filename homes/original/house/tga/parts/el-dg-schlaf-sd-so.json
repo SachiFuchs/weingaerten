@@ -1,0 +1,30 @@
+{
+  "id": "el-dg-schlaf-sd-so",
+  "component": "tga-component:jung-ls990-steckdose-2-fach-hohlwand",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    6.8,
+    9.565,
+    3.55
+  ],
+  "axes": {
+    "x": [
+      -0.0,
+      0.0,
+      1.0
+    ],
+    "y": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "connections": {
+    "right": "el-dg-schlaf-kabel-sd-so.b"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Schlafzimmer Südost-Ecke – 2-fach Steckdose mit Unterputzdose an Südwand oberhalb/links von Heizplatte E"
+}

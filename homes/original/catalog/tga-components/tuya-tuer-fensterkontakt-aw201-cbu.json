@@ -1,0 +1,79 @@
+{
+  "id": "tuya-tuer-fensterkontakt-aw201-cbu",
+  "name": "Tuya Tür-/Fensterkontakt (AW201_CBU)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "sensor",
+    "mounting": "surface",
+    "width": 0.024,
+    "height": 0.070,
+    "depth": 0.019
+  },
+  "note": "Smart Home Tür-/Fensterkontakt (Tuya AW201_CBU).",
+  "properties": {
+    "width": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "estimate:smart-home"
+    },
+    "height": {
+      "value": 0.070,
+      "unit": "m",
+      "source": "estimate:smart-home"
+    },
+    "depth": {
+      "value": 0.019,
+      "unit": "m",
+      "source": "estimate:smart-home"
+    },
+    "manufacturer_article_no": {
+      "value": "AW201_CBU",
+      "unit": null,
+      "source": "manual:tuya"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [0.024, 0.070, 0.019],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [0.0, 0.0, 0.0],
+        "dir": [0.0, 0.0, -1.0],
+        "line": "other",
+        "dn": 1,
+        "gender": "any"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "sensor_body",
+            "name": "Sensorteil",
+            "kind": "box",
+            "pos": [-0.008, 0.0, 0.0095],
+            "size": [0.024, 0.070, 0.019],
+            "color": "#F5F6F8",
+            "material": "plastic"
+          },
+          {
+            "id": "magnet_body",
+            "name": "Magnetteil",
+            "kind": "box",
+            "pos": [0.014, 0.0, 0.007],
+            "size": [0.012, 0.045, 0.014],
+            "color": "#E9ECEF",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hue-smart-plug-lom007",
+  "name": "Hue smart plug (LOM007)",
+  "category": "Elektro/Elektronik",
+  "description": "Smart-Home-Gerät (Hue smart plug, Modell LOM007) aus lokaler Hue Bridge übernommen.",
+  "conductivity": null,
+  "values_source": "aus lokaler Hue Bridge (CLIP API v2)",
+  "product": {
+    "model": "Hue smart plug",
+    "manufacturer": "company:philips-hue",
+    "article_no": "LOM007"
+  },
+  "appearance": {
+    "color": "#FFFFFF",
+    "roughness": 0.4,
+    "hatch": "none"
+  },
+  "properties": {
+    "manufacturer_article_no": {
+      "value": "LOM007",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "el-dg-kammer-lampe",
+  "component": "tga-component:hue-white-lamp-lwa017",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    2.4,
+    11.0,
+    5.09
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      1
+    ]
+  },
+  "connections": {
+    "p1": "el-dg-kammer-fassung.front"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "note": "Balkonzimmer Lampe – Hue Lampe Balkonzimmer (LWA017 · FW 1.163.6)"
+}

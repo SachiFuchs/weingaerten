@@ -1,0 +1,21 @@
+{
+  "id": "el-dg-schlaf-dose-tuer-oben",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "upper",
+  "host": {
+    "wall": "w-dg-south-balkon",
+    "face": "inside"
+  },
+  "u": 4.44,
+  "z": 2.18,
+  "depth": 0.102,
+  "connections": {
+    "left2": "el-dg-schlaf-kabel-sued-tuer.b",
+    "top2": "el-dg-schlaf-kabel-fassung-decke.a",
+    "bot2": "el-dg-schlaf-kabel-sued-west.a"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Schlafzimmer Südwand rechts oberhalb Balkontür – Verteilerdose (AP 85×85, 3-fach WAGO) mit Abgang Deckenlampe"
+}

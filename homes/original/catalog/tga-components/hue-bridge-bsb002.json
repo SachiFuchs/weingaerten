@@ -1,0 +1,116 @@
+{
+  "id": "hue-bridge-bsb002",
+  "name": "Hue Bridge (BSB002)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "distribution_board",
+    "mounting": "surface",
+    "width": 0.091,
+    "height": 0.091,
+    "depth": 0.028
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell BSB002).",
+  "properties": {
+    "width": {
+      "value": 0.091,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.091,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.028,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "BSB002",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.091,
+      0.091,
+      0.028
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "power",
+        "dn": 2,
+        "gender": "socket"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "chassis",
+            "name": "Hue Bridge Gehäuse",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              0.013
+            ],
+            "size": [
+              0.091,
+              0.091,
+              0.026
+            ],
+            "color": "#F7F8FA",
+            "material": "plastic"
+          },
+          {
+            "id": "link-ring",
+            "name": "Link-Button Ring",
+            "kind": "ring",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.027
+            ],
+            "r_outer": 0.018,
+            "r_inner": 0.013,
+            "h": 0.003,
+            "color": "#1C69D4",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hue-bridge-bsb002",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

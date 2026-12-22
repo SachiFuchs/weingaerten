@@ -22,7 +22,8 @@
   },
   "connections": {
     "right2": "el-wz1-rohr-sued-1.b",
-    "left2": "el-wz1-rohr-sued-2a.a"
+    "left2": "el-wz1-rohr-sued-2a.a",
+    "top2": "el-wz1-kabel-terrasse.a"
   },
   "system": "electrical-wohnzimmer-1",
   "circuit": "Wohnzimmer 1",

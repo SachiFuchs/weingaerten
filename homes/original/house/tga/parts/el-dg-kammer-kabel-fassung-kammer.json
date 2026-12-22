@@ -1,0 +1,48 @@
+{
+  "id": "el-dg-kammer-kabel-fassung-kammer",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    2.465,
+    9.9505,
+    5.2375
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.02
+    ],
+    [
+      -0.065,
+      0.0,
+      0.0905
+    ],
+    [
+      -0.065,
+      1.0425,
+      0.0905
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-kammer-dose-no.bot2",
+    "b": "el-dg-kammer-fassung.top"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Lampenleitung NYM-J 3×2,5 mm² von Verteilerdose Zimmerkante ca. 1 m Richtung Süd zur Lampenfassung Balkonzimmer"
+}

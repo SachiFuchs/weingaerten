@@ -1,0 +1,130 @@
+{
+  "id": "hue-ambiance-spot-ltg005",
+  "name": "Hue ambiance spot (LTG005)",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "light",
+    "mounting": "flush",
+    "width": 0.064,
+    "height": 0.064,
+    "depth": 0.055
+  },
+  "note": "Aus lokaler Philips Hue Bridge übernommen (Modell LTG005).",
+  "properties": {
+    "width": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "height": {
+      "value": 0.064,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "depth": {
+      "value": 0.055,
+      "unit": "m",
+      "source": "estimate:hue-template"
+    },
+    "manufacturer_article_no": {
+      "value": "LTG005",
+      "unit": null,
+      "source": "manual:hue-bridge"
+    }
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [
+      0.064,
+      0.064,
+      0.055
+    ],
+    "ports": [
+      {
+        "id": "p1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "line": "gu10",
+        "dn": 10,
+        "gender": "spigot"
+      }
+    ],
+    "layout": {
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "housing",
+            "name": "Spot-Gehäuse",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              -0.024
+            ],
+            "r": 0.025,
+            "h": 0.048,
+            "color": "#E6E8EC",
+            "material": "plastic"
+          },
+          {
+            "id": "bezel",
+            "name": "Blende",
+            "kind": "ring",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.002
+            ],
+            "r_outer": 0.032,
+            "r_inner": 0.022,
+            "h": 0.006,
+            "color": "#F8F9FA",
+            "material": "metal"
+          },
+          {
+            "id": "lens",
+            "name": "Lichtaustritt",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.001
+            ],
+            "r": 0.022,
+            "h": 0.004,
+            "color": "#FFF5D6",
+            "material": "glass",
+            "opacity": 0.85
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hue-ambiance-spot-ltg005",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  }
+}

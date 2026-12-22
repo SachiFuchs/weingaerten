@@ -1,0 +1,31 @@
+{
+  "id": "el-wz1-fassung-winterraum",
+  "component": "tga-component:lampenfassung-e27",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    5.65,
+    11.35,
+    2.4895
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "connections": {
+    "top": "el-wz1-kabel-winterraum-fassung.b",
+    "front": "el-wz1-lampe-winterraum.p1"
+  },
+  "system": "electrical-wohnzimmer-1",
+  "circuit": "Wohnzimmer 1",
+  "estimated": true,
+  "note": "Winterraum Decke – E27-Lampenfassung an der Decke"
+}

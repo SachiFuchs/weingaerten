@@ -63,7 +63,104 @@
         "front": 1
       },
       "max_connections": 2,
-      "symbol": "socket"
+      "symbol": "socket",
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "dose-1",
+            "name": "Kaiser 9263-22 Hohlwanddose",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0, 0.0, -0.0245],
+            "r": 0.034,
+            "h": 0.049,
+            "color": "#EB6A1A",
+            "material": "plastic"
+          },
+          {
+            "id": "dose-stutzen",
+            "name": "Kaiser 9064-02 Verbindungsstutzen",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [0.036, 0.0, -0.0245],
+            "r": 0.011,
+            "h": 0.014,
+            "color": "#EB6A1A",
+            "material": "plastic"
+          },
+          {
+            "id": "rahmen",
+            "name": "Jung LS990 Abdeckrahmen 1-fach Alpinweiß",
+            "kind": "box",
+            "pos": [0.0, 0.0, 0.0055],
+            "size": [0.081, 0.081, 0.011],
+            "color": "#F8F8F6",
+            "material": "plastic"
+          },
+          {
+            "id": "sd1-platte",
+            "name": "Jung LS 1520 WW Zentralplatte",
+            "kind": "box",
+            "pos": [0.0, 0.0, 0.006],
+            "size": [0.07, 0.07, 0.012],
+            "color": "#FFFFFF",
+            "material": "plastic"
+          },
+          {
+            "id": "sd1-topf",
+            "name": "Stecktopf",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0, 0.0, 0.0105],
+            "r": 0.0215,
+            "h": 0.004,
+            "color": "#ECECE8",
+            "material": "plastic"
+          },
+          {
+            "id": "sd1-pol-l",
+            "name": "Pol-Öffnung links",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.0095, 0.0, 0.0105],
+            "r": 0.0024,
+            "h": 0.005,
+            "color": "#2B2F36",
+            "material": "matte"
+          },
+          {
+            "id": "sd1-pol-r",
+            "name": "Pol-Öffnung rechts",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0095, 0.0, 0.0105],
+            "r": 0.0024,
+            "h": 0.005,
+            "color": "#2B2F36",
+            "material": "matte"
+          },
+          {
+            "id": "sd1-pe-oben",
+            "name": "Schutzkontakt oben",
+            "kind": "box",
+            "pos": [0.0, 0.0195, 0.0105],
+            "size": [0.004, 0.006, 0.005],
+            "color": "#C8CCD0",
+            "material": "metal"
+          },
+          {
+            "id": "sd1-pe-unten",
+            "name": "Schutzkontakt unten",
+            "kind": "box",
+            "pos": [0.0, -0.0195, 0.0105],
+            "size": [0.004, 0.006, 0.005],
+            "color": "#C8CCD0",
+            "material": "metal"
+          }
+        ]
+      }
     },
     "ports": [
       {
@@ -132,6 +229,9 @@
     ]
   },
   "photos": [
-    "obi-5841432_1.jpg"
+    "obi-5841432_1.jpg",
+    "hornbach-5628540_1.jpg",
+    "obi-6575203_1.jpg",
+    "hornbach-6760679_1.jpg"
   ]
 }

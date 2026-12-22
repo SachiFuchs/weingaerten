@@ -221,10 +221,20 @@ const DeckenPanels = (() => {
         <button type="button" class="btn2" data-del-girder="${esc(g.id)}">Entfernen</button></span></div>`;
     }).join('') : '<p class="note">Keine neuen Unterzüge im Entwurf.</p>';
 
-    const openRows = (d.openings || []).length ? d.openings.map(o =>
-      `<div class="dk-list-row"><span><strong>${esc(o.id)}</strong></span>
-       <button type="button" class="btn2" data-del-opening="${esc(o.id)}">Entfernen</button></div>`
-    ).join('') : '<p class="note">Keine neuen Aussparungen im Entwurf.</p>';
+    const openRows = (d.openings || []).length ? d.openings.map(o => {
+      const selO = st.selectedOpeningId === o.id;
+      const r = DeckenGeo.rectFromPoly(o.polygon);
+      const dimsTxt = r ? ` · ${num(r[2])} × ${num(r[3])} m` : '';
+      let cornerTxt = '';
+      if (selO && r && st.selectedOpeningCorner != null) {
+        const [x0, y0, w, h] = r;
+        const corners = [[x0, y0], [x0 + w, y0], [x0 + w, y0 + h], [x0, y0 + h]];
+        const c = corners[st.selectedOpeningCorner];
+        if (c) cornerTxt = ` · Eckpunkt ${st.selectedOpeningCorner + 1}: ${num(c[0])} / ${num(c[1])} m`;
+      }
+      return `<div class="dk-list-row${selO ? ' on' : ''}"><span class="dk-opening-hit" data-sel-opening="${esc(o.id)}"><strong>${esc(o.id)}</strong>${dimsTxt}${cornerTxt}</span>
+       <button type="button" class="btn2" data-del-opening="${esc(o.id)}">Entfernen</button></div>`;
+    }).join('') : '<p class="note">Keine neuen Aussparungen im Entwurf.</p>';
 
     const ctxBeams = st.activeContext === 'remainder'
       ? (d.beams || []).filter(b => !DeckenSvg.areaOfBeam(d, b.id))

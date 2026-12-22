@@ -1,0 +1,48 @@
+{
+  "id": "el-dg-schlaf-kabel-sued-west",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    2.68,
+    9.5475,
+    4.8375
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      -0.0,
+      0.0,
+      -0.9675
+    ],
+    [
+      -2.4765,
+      0.0,
+      -0.9675
+    ],
+    [
+      -2.4765,
+      0.005,
+      -0.9675
+    ]
+  ],
+  "connections": {
+    "a": "el-dg-schlaf-dose-tuer-oben.bot2",
+    "b": "el-dg-schlaf-dose-sw.left2"
+  },
+  "system": "electrical-dg-bad",
+  "circuit": "DG Bad",
+  "estimated": true,
+  "note": "Hauptleitung NYM-J 3×2,5 mm² von Verteilerdose Tür oben nach unten und oberhalb Heizplatten G/K zur Verteilerdose SW"
+}
