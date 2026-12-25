@@ -1,0 +1,23 @@
+{
+  "id": "el-kueche-sd-herd-1fach",
+  "component": "tga-component:jung-ls990-steckdose-1-fach-hohlwand",
+  "storey": "ground",
+  "host": {
+    "wall": "w-1",
+    "face": "inside"
+  },
+  "u": 1.42,
+  "z": 0.56,
+  "depth": 0.0,
+  "connections": {
+    "right": "el-herd-kabel-sd-1fach.b"
+  },
+  "open_ok": [
+    "front1",
+    "left"
+  ],
+  "system": "electrical-kueche",
+  "circuit": "Herd",
+  "estimated": true,
+  "note": "1er-Steckdose am Herd-Stromkreis (Abgang links von der Herd-Verteilerdose)"
+}

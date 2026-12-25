@@ -103,6 +103,7 @@ class WaendePage:
             '<div id="wsecbox"><div class="wb-sechead"><b>Wandquerschnitt</b>'
             '<button class="btn2 on" id="wsech" type="button">Horizontalschnitt (z)</button>'
             '<button class="btn2" id="wsecv" type="button">Vertikalschnitt (x)</button>'
+            '<button class="btn2" id="wsecp" type="button">Schichtaufbau (x, z)</button>'
             '<label>x <input id="wsecx" type="number" step="5" min="0" value="150"> cm</label>'
             '<label>z <input id="wsecz" type="number" step="5" min="0" value="120"> cm</label>'
             '<span class="note">Tabelle zeigt Aufbau am Schnittpunkt (x, z)</span></div>'

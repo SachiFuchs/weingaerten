@@ -1,0 +1,28 @@
+{
+  "id": "sh-dg-schlaf-th-sensor-2",
+  "component": "tga-component:tuya-temperatur-feuchtesensor-1ugtmglvvnwlun4a",
+  "storey": "upper",
+  "host": null,
+  "position": [
+    4.79,
+    9.66,
+    3.5
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "open_ok": [
+    "p1"
+  ],
+  "system": "smart-home",
+  "note": "T & H Sensor 2 - Schlafzimmer (Tuya WLAN-Temperatur-/Feuchtesensor auf der Fensterbank vor Fenster Schlafzimmer)"
+}

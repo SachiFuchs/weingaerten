@@ -1,0 +1,48 @@
+{
+  "id": "el-herd-kabel-schacht",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7935,
+    4.235,
+    0.52
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.32
+    ],
+    [
+      0.0,
+      0.915,
+      -0.32
+    ],
+    [
+      -0.1985,
+      0.915,
+      -0.32
+    ]
+  ],
+  "connections": {
+    "a": "el-dose-herd.top",
+    "b": "el-herd-rohr-fall.a"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Herd",
+  "estimated": true,
+  "note": "5-adriges Herdkabel (NYM-J 5×2,5 mm²) unten quer nach rechts in den Schacht am HT-Fallrohr zum Keller-Sicherungskasten"
+}

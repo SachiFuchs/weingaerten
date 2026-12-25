@@ -6,14 +6,14 @@
       "host": "192.168.2.33",
       "label": "Philips Hue Bridge",
       "bridge_id": "ecb5fafffe992a0a",
-      "last_sync": "2026-12-22T09:25:25"
+      "last_sync": "2026-12-23T22:32:11"
     },
     "tuya": {
       "enabled": true,
       "host": "https://openapi.tuyaeu.com",
       "label": "Tuya Cloud (Central Europe)",
       "bridge_id": "bay1766521892297AA6A",
-      "last_sync": "2026-12-22T09:25:25"
+      "last_sync": "2026-12-23T22:32:11"
     }
   },
   "catalog_links": {
@@ -130,6 +130,11 @@
     "el-dg-balkon-lampe": "23e91975-16aa-4614-bd86-78064e296f47",
     "el-dg-kammer-lampe": "1088e12c-8597-45ee-a723-158e9c747193",
     "el-wz1-lampe-terrasse": "7bda7ad5-dc54-4e69-8491-f8474ece9d53",
-    "el-wz1-lampe-winterraum": "bfff44cc-3cd7-4652-9cd2-3a3617cdb51e"
+    "el-wz1-lampe-winterraum": "bfff44cc-3cd7-4652-9cd2-3a3617cdb51e",
+    "el-kueche-spot-l1": "91991382-e027-4d25-9276-1428ba8ca5e6",
+    "el-kueche-spot-l2": "3ebabff5-0f1a-42f6-b75a-198ef06085f0",
+    "el-kueche-spot-r1": "e09a739a-7c97-46d4-bfe4-0532b854ef14",
+    "el-kueche-spot-r2": "8ca65511-b074-4d83-b1ea-74eefd9be153",
+    "sh-dg-schlaf-th-sensor-2": "bf8e9c2bb865512ac0gcuu"
   }
 }

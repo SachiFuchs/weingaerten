@@ -1,0 +1,38 @@
+{
+  "id": "el-kueche-kabel-ap-verteiler",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7945,
+    4.4625,
+    0.76
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      -0.185,
+      0.0
+    ]
+  ],
+  "connections": {
+    "a": "el-dose-kueche.left2",
+    "b": "el-kueche-dose-ap.right2"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Verbindung links von IP54-Dose zur AP-Verteilerdose unterhalb der Küchen-Arbeitsplatte"
+}

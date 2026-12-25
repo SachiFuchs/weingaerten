@@ -140,7 +140,7 @@ if not "%PYTHONW%"=="" (
 )
 echo Weingaerten web server starting on http://localhost:%PORT%/haus3d [home=%WEINGAERTEN_HOME%]
 if "%OPEN_BROWSER%"=="1" (
-  powershell -NoProfile -ExecutionPolicy Bypass -Command "$port = %PORT%; $url = 'http://localhost:' + $port; $opened = @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowTitle -and ($_.MainWindowTitle -match ('Weing|localhost:' + $port)) }); if ($opened.Count -eq 0) { Start-Process $url }"
+  powershell -NoProfile -ExecutionPolicy Bypass -Command "$port = %PORT%; $url = 'http://localhost:' + $port; $pat = 'Digital Twin 4 Private Homes|Weing|localhost:' + $port; $opened = @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowTitle -and ($_.MainWindowTitle -match $pat) }).Count -gt 0; if (-not $opened) { try { Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes -ErrorAction Stop; $root = [System.Windows.Automation.AutomationElement]::RootElement; $cond = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::ControlTypeProperty, [System.Windows.Automation.ControlType]::TabItem); $tabs = $root.FindAll([System.Windows.Automation.TreeScope]::Descendants, $cond); foreach ($t in $tabs) { if ($t.Current.Name -match $pat) { $opened = $true; break } } } catch {} }; if (-not $opened) { Start-Process $url }"
 )
 endlocal
 exit /b 0

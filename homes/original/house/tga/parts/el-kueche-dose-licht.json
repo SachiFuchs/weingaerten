@@ -1,0 +1,32 @@
+{
+  "id": "el-kueche-dose-licht",
+  "component": "tga-component:abzweigkasten-ap-100x100-6x-wago-5-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "w-1",
+    "face": "inside"
+  },
+  "u": 2.295,
+  "z": 2.26,
+  "depth": 0.04,
+  "connections": {
+    "bot2": "el-kueche-kabel-licht.b",
+    "left3": "el-kueche-kabel-spot-l1.a",
+    "left2": "el-kueche-kabel-spot-l2.a",
+    "left1": "el-kueche-kabel-spot-r2.a",
+    "bot1": "el-kueche-kabel-spot-r1.a",
+    "top2": "el-kueche-kabel-decke-lampe.a"
+  },
+  "open_ok": [
+    "top1",
+    "top3",
+    "bot3",
+    "right1",
+    "right2",
+    "right3"
+  ],
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Obere rechte Verteilerdose Licht (versorgt 4x GU10 Hue Spots über dem Fenster sowie E27 Deckenlampe Küche Mitte)"
+}

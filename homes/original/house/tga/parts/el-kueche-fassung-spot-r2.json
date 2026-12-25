@@ -1,0 +1,31 @@
+{
+  "id": "el-kueche-fassung-spot-r2",
+  "component": "tga-component:lampenfassung-gz10-gu10-fuer-hochvolt-halogenleuchtmittel",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.66,
+    3.835,
+    2.48
+  ],
+  "axes": {
+    "x": [
+      0,
+      1,
+      0
+    ],
+    "y": [
+      1,
+      0,
+      0
+    ]
+  },
+  "connections": {
+    "a": "el-kueche-kabel-spot-r2.b",
+    "front": "el-kueche-spot-r2.p1"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Lampenfassung GZ10/GU10 über Küchenfenster – Küche Spot (Rechts 2)"
+}

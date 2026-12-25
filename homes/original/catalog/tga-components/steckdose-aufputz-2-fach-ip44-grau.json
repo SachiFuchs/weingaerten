@@ -1,0 +1,206 @@
+{
+  "id": "steckdose-aufputz-2-fach-ip44-grau",
+  "name": "Feuchtraum-Doppelsteckdose Aufputz 2-fach Grau IP44",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "surface",
+    "box_function": "device",
+    "size": "145 × 75 × 50 mm"
+  },
+  "note": "Aufputz-Feuchtraum-Doppelsteckdose IP44 grau mit Klappdeckeln (z. B. für Geschirrspüler & Waschmaschine unter Küchen-Arbeitsplatte); 3 Kabeleinführungen (oben, links, rechts) für NYM-J 3×1,5 / 2,5 mm².",
+  "connection": {
+    "line": "power",
+    "mounting": "surface",
+    "box_function": "device",
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ]
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ],
+    "estimated": true
+  },
+  "catalog_material": "material:feuchtraum-schalterserie-basic-2-fach-grau",
+  "install": {
+    "trade": "electrical",
+    "group": "Steckdosen",
+    "shape": "box",
+    "size": [
+      0.145,
+      0.075,
+      0.05
+    ],
+    "layout": {
+      "symbol": "socket",
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "housing",
+            "name": "IP44 Aufputzgehäuse",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              -0.025
+            ],
+            "size": [
+              0.145,
+              0.075,
+              0.05
+            ],
+            "color": "#9AA0A6",
+            "material": "plastic"
+          },
+          {
+            "id": "lid-1",
+            "name": "Klappdeckel 1",
+            "kind": "box",
+            "pos": [
+              -0.034,
+              0.0,
+              0.003
+            ],
+            "size": [
+              0.06,
+              0.062,
+              0.008
+            ],
+            "color": "#7B828A",
+            "material": "plastic"
+          },
+          {
+            "id": "lid-2",
+            "name": "Klappdeckel 2",
+            "kind": "box",
+            "pos": [
+              0.034,
+              0.0,
+              0.003
+            ],
+            "size": [
+              0.06,
+              0.062,
+              0.008
+            ],
+            "color": "#7B828A",
+            "material": "plastic"
+          }
+        ]
+      }
+    },
+    "ports": [
+      {
+        "id": "front1",
+        "pos": [
+          -0.034,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Schuko IP44 1"
+      },
+      {
+        "id": "front2",
+        "pos": [
+          0.034,
+          0.0,
+          0.0
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "insert",
+        "dn": 60,
+        "gender": "socket",
+        "label": "Schuko IP44 2"
+      },
+      {
+        "id": "top",
+        "pos": [
+          0.0,
+          0.0375,
+          -0.025
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "left",
+        "pos": [
+          -0.0725,
+          0.0,
+          -0.025
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      },
+      {
+        "id": "right",
+        "pos": [
+          0.0725,
+          0.0,
+          -0.025
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ]
+      }
+    ]
+  }
+}

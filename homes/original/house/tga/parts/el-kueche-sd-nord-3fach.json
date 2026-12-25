@@ -1,0 +1,25 @@
+{
+  "id": "el-kueche-sd-nord-3fach",
+  "component": "tga-component:jung-ls990-steckdose-3-fach-kombi",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-west",
+    "face": "right"
+  },
+  "u": 4.722,
+  "z": 0.3,
+  "depth": 0.0,
+  "connections": {
+    "right": "el-kueche-kabel-sd-nord-3fach.b"
+  },
+  "open_ok": [
+    "front1",
+    "front2",
+    "front3",
+    "left"
+  ],
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "3-fach Steckdose an der Küchen-Nordwand (ca. 1 m innerhalb von der Ostwand, senkrecht unter AZD)"
+}

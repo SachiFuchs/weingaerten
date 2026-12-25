@@ -3,12 +3,23 @@
   "component": "tga-component:herd-anschlussdose-aufputz",
   "storey": "ground",
   "host": {
-    "wall": "iw-kueche-kammer",
-    "face": "left"
+    "wall": "w-1",
+    "face": "inside"
   },
-  "u": 1.985,
-  "z": 0.4,
+  "u": 2.05,
+  "z": 0.56,
   "depth": 0.037,
+  "rot": {
+    "plane": 180
+  },
+  "connections": {
+    "top": "el-herd-kabel-schacht.a",
+    "right": "el-herd-kabel-sd-1fach.a"
+  },
+  "open_ok": [
+    "front",
+    "bottom"
+  ],
   "system": "electrical-kueche",
   "circuit": "Herd",
   "clamps": [
@@ -33,14 +44,6 @@
       "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
     }
   ],
-  "open_ok": [
-    "front",
-    "bottom",
-    "right"
-  ],
   "estimated": true,
-  "note": "Aufputz-Herdanschlussdose Küche",
-  "connections": {
-    "top": "el-herd-rohr-dose.a"
-  }
+  "note": "Herd-Verteilerdose (5-adrig, Aufputz) mittig unter der rechten Fensterkante, tiefer gesetzt unterhalb der AP-Verteilerdose"
 }

@@ -1,0 +1,48 @@
+{
+  "id": "el-kueche-kabel-sd-ap-links",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7945,
+    4.1925,
+    0.76
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      -1.018,
+      0.0
+    ],
+    [
+      0.042,
+      -1.018,
+      0.0
+    ],
+    [
+      0.042,
+      -1.018,
+      0.36
+    ]
+  ],
+  "connections": {
+    "a": "el-kueche-dose-ap.left2",
+    "b": "el-kueche-sd-ap-links.right"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Abgang von AP-Verteilerdose unter der Arbeitsplatte nach links und hoch zur linken Doppelsteckdose neben dem Fenster"
+}

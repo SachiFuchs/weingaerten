@@ -1,0 +1,30 @@
+{
+  "id": "el-kueche-spot-l1",
+  "component": "tga-component:hue-ambiance-spot-ltg005",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.66,
+    3.035,
+    2.46
+  ],
+  "axes": {
+    "x": [
+      0,
+      1,
+      0
+    ],
+    "y": [
+      1,
+      0,
+      0
+    ]
+  },
+  "connections": {
+    "p1": "el-kueche-fassung-spot-l1.front"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Küche Spot (Links 1) – Philips Hue Ambiance Spot (GU10, LTG005)"
+}

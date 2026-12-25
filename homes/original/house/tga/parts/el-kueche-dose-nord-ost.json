@@ -1,0 +1,21 @@
+{
+  "id": "el-kueche-dose-nord-ost",
+  "component": "tga-component:verteilerdose-up-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-alt-nord-west",
+    "face": "right"
+  },
+  "u": 4.722,
+  "z": 2.3,
+  "depth": 0.0,
+  "connections": {
+    "right2": "el-kueche-kabel-decke.b",
+    "bot2": "el-kueche-kabel-sd-nord-3fach.a",
+    "left2": "el-kueche-kabel-nord-west.a"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "UP-Abzweigdose an der Küchen-Nordwand (ca. 1 m innerhalb von der Ostwand, Foto 20260105_170243.jpg)"
+}

@@ -492,7 +492,7 @@ window.TgaModel3dGeom=(()=>{
    const m=buildPrimitiveMesh(T,prim,ports,o);
    if(!m)return;
    const mp=resolveMatProps(prim);
-   m.userData={primIndex:idx,primId:prim.id||null,isEmitter:isEmitterPrimitive(prim),origColor:mp.color,origOpacity:mp.opacity*(o.transparent?0.65:1)};
+   m.userData={primIndex:idx,primId:prim.id||null,primName:prim.name||null,assemblyPart:prim.assembly_part||null,isEmitter:isEmitterPrimitive(prim),origColor:mp.color,origOpacity:mp.opacity*(o.transparent?0.65:1)};
    if(o.selectedIndex===idx&&m.material&&m.material.emissive){
     m.material.emissive=new T.Color('#1C69D4');m.material.emissiveIntensity=0.45;
    }

@@ -1,0 +1,24 @@
+{
+  "id": "el-kueche-dose-west-tuer",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-gang-kueche",
+    "face": "left"
+  },
+  "u": 0.95,
+  "z": 2.3,
+  "depth": 0.035,
+  "connections": {
+    "left2": "el-kueche-kabel-west-tuer.b"
+  },
+  "open_ok": [
+    "top1",
+    "top2",
+    "bot2"
+  ],
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Obere Abzweigdose an der Küchen-Westwand links neben dem Durchgang (gemäß Foto 20260105_170243.jpg, Abgang nach unten vorbereitet)"
+}

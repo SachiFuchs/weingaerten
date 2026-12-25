@@ -1,0 +1,48 @@
+{
+  "id": "el-kueche-kabel-ip44",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7945,
+    4.5475,
+    0.76
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.2375,
+      0.0
+    ],
+    [
+      -0.0075,
+      0.2375,
+      0.0
+    ],
+    [
+      -0.0075,
+      0.2375,
+      -0.0825
+    ]
+  ],
+  "connections": {
+    "a": "el-dose-kueche.right2",
+    "b": "el-kueche-sd-ip44.top"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Abgang rechts von IP54-Dose zur 2x IP44-Steckdose (Geschirrspüler & Waschmaschine)"
+}

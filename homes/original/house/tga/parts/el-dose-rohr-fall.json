@@ -7,18 +7,19 @@
     "face": "inside"
   },
   "u": 2.995,
-  "z": 0.52,
-  "depth": 0.02,
+  "z": 0.42,
+  "depth": 0.0175,
   "rot": {
     "plane": 270,
     "turn": 90
   },
-  "length": 0.85,
+  "length": 0.75,
   "connections": {
     "a": "el-dose-bogen-2.b"
   },
   "system": "electrical-kueche",
-  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
   "circuit": "Küche",
-  "estimated": true
+  "estimated": true,
+  "note": "3-adrige Zuleitung im M20-Schutzrohr aus dem Keller-Sicherungskasten (Schacht rechts)"
 }

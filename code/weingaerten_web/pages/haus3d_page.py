@@ -70,6 +70,7 @@ GUIDE_ROWS = (("Rechte Maustaste ziehen", "bewegen: vor / zurück (Maus vor / zu
               ("Pos1 / R", "Kamera und Zoom auf gespeicherte Standardansicht (sonst Gesamtansicht) zurücksetzen"),
               ("Standort (Speichern / Als Standard / Dropdown / Löschen)", "Aktuellen Standort (Ort, Blickrichtung, Zoom) benannt oder als Standard-/Initialansicht im aktiven HOME speichern, anspringen oder löschen"),
               ("Maus über Objekt", "Hinweisfeld; kurz stehen lassen = Feld friert ein, Links klickbar"),
+              ("Klick auf TGA-Bauteil", "markiert das TGA-Bauteil; ein zweiter Klick markiert enthaltene Unterelemente (z. B. Sicherung)"),
               ("Strg+C über Material", "kopiert den eindeutigen Materialnamen in die Zwischenablage"),
               ("Link im Hinweisfeld", "öffnet das Objekt im Detailfenster rechts"),
               ("Doppelklick auf Fenster / Tür", "öffnet das Bauteil im Katalog"),

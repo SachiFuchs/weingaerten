@@ -7,18 +7,20 @@
     "face": "inside"
   },
   "u": 2.965,
-  "z": 0.54,
+  "z": 0.2,
   "depth": 0.217,
   "rot": {
     "plane": 270.0,
     "turn": 90.0
   },
-  "length": 0.87,
+  "length": 0.53,
   "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-5-x-2-5-mm2-50-m",
   "circuit": "Herd",
   "system": "electrical-kueche",
-  "estimated": true,
   "connections": {
-    "a": "el-herd-bogen-3.b"
-  }
+    "a": "el-herd-kabel-schacht.b",
+    "b": "el-herd-anschluss-kg.a"
+  },
+  "estimated": true,
+  "note": "M20-Schutzrohr im Versorgungsschacht am HT-Fallrohr (5-adriges Herdkabel zum Keller-Sicherungskasten)"
 }

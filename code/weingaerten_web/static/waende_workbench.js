@@ -69,9 +69,10 @@ window.WaendeWB=(()=>{
  }
 
  // --- Cross-section controls & dragging red dotted cut lines + intersection point (x, z) -----------------
- const secH=$('wsech'),secV=$('wsecv'),secXInp=$('wsecx'),secZInp=$('wsecz');
+ const secH=$('wsech'),secV=$('wsecv'),secP=$('wsecp'),secXInp=$('wsecx'),secZInp=$('wsecz');
  if(secH)secH.onclick=()=>{secMode='H';const w=wall();renderSection(w);drawOverlays(w)};
  if(secV)secV.onclick=()=>{secMode='V';const w=wall();renderSection(w);drawOverlays(w)};
+ if(secP)secP.onclick=()=>{secMode='P';const w=wall();renderSection(w);drawOverlays(w)};
  if(secXInp)secXInp.oninput=()=>{secXCm=Math.max(0,Number(secXInp.value)||0);const w=wall();renderSection(w);drawOverlays(w)};
  if(secZInp)secZInp.oninput=()=>{secZCm=Math.max(0,Number(secZInp.value)||0);const w=wall();renderSection(w);drawOverlays(w)};
 
@@ -112,7 +113,7 @@ window.WaendeWB=(()=>{
   const clampedU=fa+Math.max(0,Math.min(fb-fa,secXCm/100));
   const cy=sz(w,clampedZ),cx=sx(w,clampedU);
   // Horizontal cut line (active = solid red dotted, secondary = shaded red dotted)
-  const hAct=secMode==='H',vAct=secMode==='V';
+  const hAct=secMode==='H'||secMode==='P',vAct=secMode==='V'||secMode==='P',pAct=secMode==='P';
   const hg=sv('g',{id:'wb-cuth',style:'cursor:ns-resize',opacity:hAct?1:0.35});
   hg.appendChild(sv('line',{x1:xL-12,y1:cy,x2:xR+12,y2:cy,stroke:'#D32F2F','stroke-width':hAct?2:1.5,'stroke-dasharray':'2 5','stroke-linecap':'round'}));
   hg.appendChild(sv('rect',{x:xR+4,y:cy-8,width:40,height:16,rx:3,fill:'#D32F2F'}));
@@ -126,8 +127,8 @@ window.WaendeWB=(()=>{
   g.appendChild(vg);
   // Intersection point marker (x, z) – draggable in both directions!
   const pg=sv('g',{id:'wb-cutpt',style:'cursor:move'});
-  pg.appendChild(sv('circle',{cx,cy,r:6.5,fill:'rgba(211,47,47,0.14)',stroke:'#D32F2F','stroke-width':1.8}));
-  pg.appendChild(sv('circle',{cx,cy,r:2.2,fill:'#D32F2F'}));
+  pg.appendChild(sv('circle',{cx,cy,r:pAct?7.5:6.5,fill:pAct?'rgba(211,47,47,0.22)':'rgba(211,47,47,0.14)',stroke:'#D32F2F','stroke-width':pAct?2.2:1.8}));
+  pg.appendChild(sv('circle',{cx,cy,r:pAct?2.8:2.2,fill:'#D32F2F'}));
   g.appendChild(pg);
   // Measuring tape overlay (#7C3AED)
   if(measureOn||(mA&&mB)){
@@ -166,93 +167,337 @@ window.WaendeWB=(()=>{
   return parts.filter(p=>{const c=catMap[p.component]||{};return c.trade==='heating'&&c.shape==='panel'}).map(p=>({p,c:catMap[p.component]||{}}));
  }
 
- // --- Numbered Cross-Section + Layer Legend Table at exact intersection point (x, z) ---------------------
- function layersAtPoint(w){
-  const [fa]=faceRange(w,view),uM=fa+secXCm/100,zM=secZCm/100;
-  const hitOp=(opsOf(w)||[]).find(o=>{const r=rough(o);return uM>=r.u0&&uM<=r.u1&&zM>=r.zb&&zM<=r.zt});
-  if(hitOp)return {opening:hitOp,layers:[{name:'Öffnung: '+matName(hitOp.component),cm:Math.round((w.thickness||0)*1000)/10,art:'Öffnung ('+hitOp.id+')',col:'#DDF0FF'}]};
-  const out=[];
-  const facRows=(ST.facades||[]).filter(f=>f.wall===w.id);
-  facRows.forEach(f=>out.push({name:f.name||matName(f.assembly||f.material),cm:Math.round((f.thickness||0.025)*1000)/10,art:'Fassade',col:'#FDE68A'}));
+ // --- Cross-Section geometry & layer stack helpers --------------------------------------------------------
+ function wallCutCoords(w){
+  const [fa,fb]=faceRange(w,view),H0=w.height||2.5;
+  const uM=fa+Math.max(0,Math.min(fb-fa,secXCm/100));
+  const zM=Math.max(0,Math.min(H0,secZCm/100));
+  return {fa,fb,faceLen:Math.max(0.01,fb-fa),H0,uM,zM};
+ }
+ function wallTopAt(w,u){
+  return typeof topAt==='function'?Math.max(0.05,topAt(w,u)):(w.height||2.5);
+ }
+ function baseWallLayers(w){
   const asmLayers=(el(w.assembly).layers)||[];
-  (w.layers||[]).forEach((l,idx)=>{
+  return (w.layers||[]).map((l,idx)=>{
    const cm=Math.round((l.thickness||0)*1000)/10;
    const isLb=!!(asmLayers[idx]&&asmLayers[idx].load_bearing);
    const art=w.timber_frame_active&&idx===Math.floor((w.layers||[]).length/2)?'Fachwerk / Tragwerk':(isLb?'Tragend':(cm>=10?'Tragwerk / Kern':'Schicht'));
-   out.push({name:matName(l.material),cm,art,col:matColor(l.material)});
+   return {key:'base:'+idx+':'+(l.material||''),name:matName(l.material),cm,art,col:matColor(l.material)};
   });
-  const nb=heatingPartsOnWall(w);
-  const lin=(ST.linings||[]).filter(l=>l.wall===w.id);
-  const hitNb=nb.find(({p,c})=>{
-   const wP=(c.size&&c.size[0])||0.625,hP=(c.size&&c.size[1])||1.05;
-   return uM>=p.u-wP/2&&uM<=p.u+wP/2&&zM>=p.z&&zM<=p.z+hP;
+ }
+ function wallExtras(w){
+  const [fa,fb]=faceRange(w,view),H0=w.height||2.5,out=[];
+  (ST.facades||[]).filter(f=>f.wall===w.id).forEach((f,fi)=>{
+   out.push({
+    kind:'facade',side:'outside',
+    u0:f.u0!=null?f.u0:fa,u1:f.u1!=null?f.u1:fb,z0:f.z0!=null?f.z0:0,z1:f.z1!=null?f.z1:H0,
+    layers:[{key:'fac:'+(f.id||fi),name:f.name||matName(f.assembly||f.material),cm:Math.round((f.thickness||0.025)*1000)/10,art:'Fassade',col:'#FDE68A'}]
+   });
   });
-  if(hitNb){
-   out.push({name:hitNb.c.name||'Naturbo Wandheizung',cm:Math.round(((hitNb.c.size&&hitNb.c.size[2])||0.07)*1000)/10,art:'Innendämmung / Wandheizung',col:'#FECACA'});
-  } else {
-   const hitLin=lin.find(l=>uM>=l.u0&&uM<=l.u1&&zM>=(l.z0||0)&&zM<=(l.z1||w.height));
-   if(hitLin){
-    const asm=el(hitLin.assembly);
-    (asm.layers||[]).forEach(ll=>out.push({name:matName(ll.material),cm:Math.round((ll.thickness||0)*1000)/10,art:'Innendämmung',col:matColor(ll.material)}));
-   }
+  (ST.linings||[]).filter(l=>l.wall===w.id).forEach(l=>{
+   const side=l.face==='left'?'outside':'inside';
+   const raw=(el(l.assembly).layers||[]).map((ll,li)=>({
+    key:'lin:'+l.assembly+':'+li+':'+(ll.material||''),
+    name:matName(ll.material),cm:Math.round((ll.thickness||0)*1000)/10,art:'Innendämmung',col:matColor(ll.material)
+   }));
+   out.push({
+    kind:'lining',side,
+    u0:l.u0,u1:l.u1,z0:l.z0||0,z1:l.z1!=null?l.z1:H0,
+    layers:side==='outside'?raw.slice().reverse():raw
+   });
+  });
+  heatingPartsOnWall(w).forEach(({p,c})=>{
+   const wP=(c.size&&c.size[0])||0.625,hP=(c.size&&c.size[1])||1.05,dP=(c.size&&c.size[2])||0.07;
+   const side=(p.host&&p.host.face==='left')?'outside':'inside';
+   out.push({
+    kind:'heating',side,
+    u0:p.u-wP/2,u1:p.u+wP/2,z0:p.z,z1:p.z+hP,
+    layers:[{key:'nb:'+(p.component||'panel'),name:c.name||'Naturbo Wandheizung',cm:Math.round(dP*1000)/10,art:'Innendämmung / Wandheizung',col:'#FECACA'}]
+   });
+  });
+  return out;
+ }
+ function layersAt(w,uM,zM,checkOpening=true,extras=null,base=null){
+  if(checkOpening){
+   const hitOp=(opsOf(w)||[]).find(o=>{const r=rough(o);return uM>=r.u0&&uM<=r.u1&&zM>=r.zb&&zM<=r.zt});
+   if(hitOp)return {
+    opening:hitOp,outsideLayers:[],baseLayers:[],insideLayers:[],
+    layers:[{key:'op:'+hitOp.id,name:'Öffnung: '+matName(hitOp.component),cm:Math.round((w.thickness||0)*1000)/10,art:'Öffnung ('+hitOp.id+')',col:'#DDF0FF'}]
+   };
   }
-  return {opening:null,layers:out};
+  const ex=extras||wallExtras(w),bLayers=base||baseWallLayers(w);
+  const hit=(side,kind)=>ex.filter(e=>e.side===side&&e.kind===kind&&uM>=e.u0-1e-4&&uM<=e.u1+1e-4&&zM>=e.z0-1e-4&&zM<=e.z1+1e-4);
+  const outsideLayers=[];
+  hit('outside','facade').forEach(e=>outsideLayers.push(...e.layers));
+  const outHeat=hit('outside','heating');
+  if(outHeat.length)outsideLayers.push(...outHeat[0].layers);
+  else hit('outside','lining').forEach(e=>outsideLayers.push(...e.layers));
+  const insideLayers=[];
+  const inHeat=hit('inside','heating');
+  if(inHeat.length)insideLayers.push(...inHeat[0].layers);
+  else hit('inside','lining').forEach(e=>insideLayers.push(...e.layers));
+  return {opening:null,outsideLayers,baseLayers:bLayers,insideLayers,layers:[...outsideLayers,...bLayers,...insideLayers]};
+ }
+ function uniqSorted(vals,lo,hi){
+  const list=vals.map(v=>Math.max(lo,Math.min(hi,v))).sort((a,b)=>a-b);
+  const res=[];
+  list.forEach(v=>{if(!res.length||v-res[res.length-1]>1e-4)res.push(v)});
+  return res;
+ }
+ function layerPxSizes(layers,pxPerCm,minPx){
+  return layers.map(l=>Math.max(minPx,(l.cm||0)*pxPerCm));
+ }
+ function sumArr(a){return a.reduce((s,v)=>s+v,0)}
+ function addSvgTitle(elSvg,text){
+  const t=sv('title',{});t.textContent=text;elSvg.appendChild(t);
+ }
+ function spreadPositions(targets,minGap){
+  const pos=targets.slice();
+  for(let i=1;i<pos.length;i++)if(pos[i]-pos[i-1]<minGap)pos[i]=pos[i-1]+minGap;
+  if(pos.length>1){
+   const shift=(targets[0]+targets[targets.length-1])/2-(pos[0]+pos[pos.length-1])/2;
+   for(let i=0;i<pos.length;i++)pos[i]+=shift;
+  }
+  return pos;
+ }
+
+ function renderHorizontalSection(w,coords,pointInfo,extras,base){
+  secSvg.setAttribute('viewBox','0 0 380 122');
+  const {fa,fb,faceLen,uM,zM}=coords,mir=mirrorOf(w,view);
+  const ox=42,rw=290,yTop=10,maxThick=78;
+  const xOfU=u=>ox+((mir?(fb-u):(u-fa))/faceLen)*rw;
+  const [lblOut,lblIn]=w.category==='exterior_wall'?['Außen','Innen']:['Links','Rechts'];
+  const cutPts=[fa,fb];
+  extras.forEach(e=>{if(zM>=e.z0-1e-4&&zM<=e.z1+1e-4)cutPts.push(e.u0,e.u1)});
+  const us=uniqSorted(cutPts,fa,fb);
+  const segs=[];
+  for(let i=0;i<us.length-1;i++){
+   const u0=us[i],u1=us[i+1],um=(u0+u1)/2;
+   const st=layersAt(w,um,zM,false,extras,base);
+   segs.push({u0,u1,um,st,totCm:sumArr(st.layers.map(l=>l.cm))});
+  }
+  const maxCm=Math.max(1,...segs.map(s=>s.totCm));
+  const pxPerCm=maxThick/maxCm,minPx=5.5;
+  const baseRaw=layerPxSizes(base,pxPerCm,minPx);
+  const maxOutRaw=Math.max(0,...segs.map(s=>sumArr(layerPxSizes(s.st.outsideLayers,pxPerCm,minPx))));
+  const maxInRaw=Math.max(0,...segs.map(s=>sumArr(layerPxSizes(s.st.insideLayers,pxPerCm,minPx))));
+  const rawSum=maxOutRaw+sumArr(baseRaw)+maxInRaw||1;
+  const k=rawSum>maxThick?maxThick/rawSum:1;
+  const basePx=baseRaw.map(v=>v*k),baseY0=yTop+maxOutRaw*k,baseY1=baseY0+sumArr(basePx);
+  const ptIdxMap=new Map();
+  if(!pointInfo.opening)pointInfo.layers.forEach((l,idx)=>{if(!ptIdxMap.has(l.key))ptIdxMap.set(l.key,idx)});
+  const hoveredKey=hoverLayer>=0&&pointInfo.layers[hoverLayer]?pointInfo.layers[hoverLayer].key:null;
+  // Draw each horizontal segment with its own outside/base/inside layers
+  const segBounds=[];
+  segs.forEach(seg=>{
+   const x0=Math.min(xOfU(seg.u0),xOfU(seg.u1)),x1=Math.max(xOfU(seg.u0),xOfU(seg.u1)),sw=Math.max(1,x1-x0);
+   const outPx=layerPxSizes(seg.st.outsideLayers,pxPerCm,minPx).map(v=>v*k);
+   const inPx=layerPxSizes(seg.st.insideLayers,pxPerCm,minPx).map(v=>v*k);
+   const drawStack=(list,sizes,startY)=>{
+    let cy=startY;
+    list.forEach((l,i)=>{
+     const lh=sizes[i],hl=hoveredKey!==null&&l.key===hoveredKey;
+     const g=sv('g',{style:'cursor:pointer'});
+     g.appendChild(sv('rect',{x:x0,y:cy,width:sw,height:lh,fill:l.col,stroke:hl?'#1C69D4':'#666','stroke-width':hl?1.8:0.65}));
+     addSvgTitle(g,l.name+' ('+num(l.cm.toFixed(1))+' cm) – '+l.art+' · Klick setzt Schnittpunkt');
+     const pIdx=ptIdxMap.has(l.key)?ptIdxMap.get(l.key):-1;
+     g.onmouseenter=()=>{if(pIdx>=0&&hoverLayer!==pIdx){hoverLayer=pIdx;renderSection(w)}};
+     g.onmouseleave=()=>{if(hoverLayer>=0){hoverLayer=-1;renderSection(w)}};
+     g.onclick=()=>{secXCm=Math.round((seg.um-fa)*100);renderSection(w);drawOverlays(w)};
+     secSvg.appendChild(g);cy+=lh;
+    });
+    return cy;
+   };
+   const segY0=baseY0-sumArr(outPx);
+   drawStack(seg.st.outsideLayers,outPx,segY0);
+   drawStack(seg.st.baseLayers,basePx,baseY0);
+   const segY1=drawStack(seg.st.insideLayers,inPx,baseY1);
+   segBounds.push({u0:seg.u0,u1:seg.u1,y0:segY0,y1:segY1});
+  });
+  // Side labels
+  const overallBot=Math.max(baseY1,...segBounds.map(b=>b.y1));
+  secSvg.appendChild(Object.assign(sv('text',{x:4,y:yTop+10,'font-size':9.5,fill:'#666'}),{textContent:lblOut}));
+  secSvg.appendChild(Object.assign(sv('text',{x:4,y:overallBot-1,'font-size':9.5,fill:'#666'}),{textContent:lblIn}));
+  // Openings cutting through z = zM
+  (opsOf(w)||[]).forEach(o=>{const r=rough(o);if(zM>=r.zb&&zM<=r.zt){
+   const x0=Math.min(xOfU(r.u0),xOfU(r.u1)),x1=Math.max(xOfU(r.u0),xOfU(r.u1)),ow=Math.max(4,x1-x0);
+   const hitSegs=segBounds.filter(b=>b.u1>r.u0+1e-4&&b.u0<r.u1-1e-4);
+   const oy0=hitSegs.length?Math.min(...hitSegs.map(b=>b.y0)):baseY0;
+   const oy1=hitSegs.length?Math.max(...hitSegs.map(b=>b.y1)):baseY1;
+   secSvg.appendChild(sv('rect',{x:x0,y:oy0-1,width:ow,height:oy1-oy0+2,fill:'#fff',stroke:'#1C69D4','stroke-width':1}));
+   secSvg.appendChild(sv('line',{x1:x0,y1:oy0+(oy1-oy0)/2,x2:x0+ow,y2:oy0+(oy1-oy0)/2,stroke:'#1C69D4','stroke-width':2}));
+  }});
+  // Layer number badges on the right for the layers present at the intersection point (x, z)
+  if(!pointInfo.opening){
+   const ptOutPx=layerPxSizes(pointInfo.outsideLayers,pxPerCm,minPx).map(v=>v*k);
+   const ptInPx=layerPxSizes(pointInfo.insideLayers,pxPerCm,minPx).map(v=>v*k);
+   const allSizes=[...ptOutPx,...basePx,...ptInPx];
+   let curY=baseY0-sumArr(ptOutPx);
+   const mids=allSizes.map(lh=>{const m=curY+lh/2;curY+=lh;return m});
+   const badgeYs=spreadPositions(mids,11.5);
+   pointInfo.layers.forEach((l,i)=>{
+    const hl=hoverLayer===i,by=badgeYs[i],my=mids[i];
+    const g=sv('g',{style:'cursor:pointer'});
+    if(Math.abs(by-my)>1.5)g.appendChild(sv('line',{x1:ox+rw+1,y1:my,x2:ox+rw+9,y2:by,stroke:hl?'#1C69D4':'#aaa','stroke-width':0.8}));
+    g.appendChild(sv('circle',{cx:ox+rw+15,cy:by,r:5.2,fill:hl?'#1C69D4':'#F2F2F2',stroke:hl?'#1C69D4':'#888','stroke-width':0.9}));
+    const t=sv('text',{x:ox+rw+15,y:by+2.8,'text-anchor':'middle','font-size':8,'font-weight':'600',fill:hl?'#fff':'#333'});t.textContent=i+1;g.appendChild(t);
+    g.onmouseenter=()=>{hoverLayer=i;renderSection(w)};g.onmouseleave=()=>{hoverLayer=-1;renderSection(w)};
+    secSvg.appendChild(g);
+   });
+  }
+  // Red dotted vertical marker for current intersection x
+  const px=xOfU(uM);
+  secSvg.appendChild(sv('line',{x1:px,y1:yTop-4,x2:px,y2:overallBot+4,stroke:'#D32F2F','stroke-width':1.5,'stroke-dasharray':'2 3'}));
+  const minCm=Math.min(...segs.map(s=>s.totCm)),maxSegCm=Math.max(...segs.map(s=>s.totCm));
+  const ptTot=sumArr(pointInfo.layers.map(l=>l.cm));
+  const rangeTxt=Math.abs(maxSegCm-minCm)>0.05?(' · Wand '+num(minCm.toFixed(1))+'–'+num(maxSegCm.toFixed(1))+' cm'):'';
+  const cap=sv('text',{x:ox+rw/2,y:overallBot+17,'text-anchor':'middle','font-size':9.5,fill:'#555'});
+  cap.textContent='Horizontalschnitt z = '+secZCm+' cm (Punkt x = '+secXCm+' cm: '+num(ptTot.toFixed(1))+' cm)'+rangeTxt;
+  secSvg.appendChild(cap);
+ }
+
+ function renderVerticalSection(w,coords,pointInfo,extras,base){
+  secSvg.setAttribute('viewBox','0 0 380 152');
+  const {uM,zM}=coords,wallH=wallTopAt(w,uM);
+  const yTop=20,yBot=124,availH=yBot-yTop,cx=190,maxThick=148;
+  const yOfZ=z=>yBot-(Math.max(0,Math.min(wallH,z))/wallH)*availH;
+  const [lblOut,lblIn]=w.category==='exterior_wall'?['Außen','Innen']:['Links','Rechts'];
+  const cutPts=[0,wallH];
+  extras.forEach(e=>{if(uM>=e.u0-1e-4&&uM<=e.u1+1e-4)cutPts.push(e.z0,e.z1)});
+  const zs=uniqSorted(cutPts,0,wallH);
+  const segs=[];
+  for(let i=0;i<zs.length-1;i++){
+   const z0=zs[i],z1=zs[i+1],zm=(z0+z1)/2;
+   const st=layersAt(w,uM,zm,false,extras,base);
+   segs.push({z0,z1,zm,st,totCm:sumArr(st.layers.map(l=>l.cm))});
+  }
+  const maxCm=Math.max(1,...segs.map(s=>s.totCm));
+  const pxPerCm=maxThick/maxCm,minPx=8;
+  const baseRaw=layerPxSizes(base,pxPerCm,minPx);
+  const maxOutRaw=Math.max(0,...segs.map(s=>sumArr(layerPxSizes(s.st.outsideLayers,pxPerCm,minPx))));
+  const maxInRaw=Math.max(0,...segs.map(s=>sumArr(layerPxSizes(s.st.insideLayers,pxPerCm,minPx))));
+  const rawSum=maxOutRaw+sumArr(baseRaw)+maxInRaw||1;
+  const k=rawSum>maxThick?maxThick/rawSum:1;
+  const basePx=baseRaw.map(v=>v*k),totalDrawW=rawSum*k;
+  const leftEdge=cx-totalDrawW/2,baseX0=leftEdge+maxOutRaw*k,baseX1=baseX0+sumArr(basePx);
+  const ptIdxMap=new Map();
+  if(!pointInfo.opening)pointInfo.layers.forEach((l,idx)=>{if(!ptIdxMap.has(l.key))ptIdxMap.set(l.key,idx)});
+  const hoveredKey=hoverLayer>=0&&pointInfo.layers[hoverLayer]?pointInfo.layers[hoverLayer].key:null;
+  // Floor baseline and height scale on the left
+  secSvg.appendChild(sv('line',{x1:leftEdge-24,y1:yBot,x2:leftEdge+totalDrawW+24,y2:yBot,stroke:'#333','stroke-width':1.8}));
+  secSvg.appendChild(sv('line',{x1:leftEdge-24,y1:yTop,x2:leftEdge-24,y2:yBot,stroke:'#bbb','stroke-width':1}));
+  secSvg.appendChild(sv('line',{x1:leftEdge-28,y1:yTop,x2:leftEdge-20,y2:yTop,stroke:'#bbb','stroke-width':1}));
+  secSvg.appendChild(sv('line',{x1:leftEdge-28,y1:yBot,x2:leftEdge-20,y2:yBot,stroke:'#bbb','stroke-width':1}));
+  secSvg.appendChild(Object.assign(sv('text',{x:leftEdge-31,y:yTop+3,'text-anchor':'end','font-size':8.5,fill:'#666'}),{textContent:Math.round(wallH*100)+' cm'}));
+  secSvg.appendChild(Object.assign(sv('text',{x:leftEdge-31,y:yBot+3,'text-anchor':'end','font-size':8.5,fill:'#666'}),{textContent:'0 cm'}));
+  secSvg.appendChild(Object.assign(sv('text',{x:leftEdge-31,y:(yTop+yBot)/2+3,'text-anchor':'end','font-size':9.5,fill:'#555'}),{textContent:lblOut}));
+  secSvg.appendChild(Object.assign(sv('text',{x:leftEdge+totalDrawW+28,y:(yTop+yBot)/2+3,'text-anchor':'start','font-size':9.5,fill:'#555'}),{textContent:lblIn}));
+  // Draw vertical segments from bottom (z0) to top (z1)
+  const segBounds=[];
+  segs.forEach(seg=>{
+   const y1=yOfZ(seg.z0),y0=yOfZ(seg.z1),sh=Math.max(1,y1-y0);
+   const outPx=layerPxSizes(seg.st.outsideLayers,pxPerCm,minPx).map(v=>v*k);
+   const inPx=layerPxSizes(seg.st.insideLayers,pxPerCm,minPx).map(v=>v*k);
+   const drawStack=(list,sizes,startX)=>{
+    let curX=startX;
+    list.forEach((l,i)=>{
+     const lw=sizes[i],hl=hoveredKey!==null&&l.key===hoveredKey;
+     const g=sv('g',{style:'cursor:pointer'});
+     g.appendChild(sv('rect',{x:curX,y:y0,width:lw,height:sh,fill:l.col,stroke:hl?'#1C69D4':'#666','stroke-width':hl?1.8:0.65}));
+     addSvgTitle(g,l.name+' ('+num(l.cm.toFixed(1))+' cm) – '+l.art+' · Klick setzt Höhe z');
+     const pIdx=ptIdxMap.has(l.key)?ptIdxMap.get(l.key):-1;
+     g.onmouseenter=()=>{if(pIdx>=0&&hoverLayer!==pIdx){hoverLayer=pIdx;renderSection(w)}};
+     g.onmouseleave=()=>{if(hoverLayer>=0){hoverLayer=-1;renderSection(w)}};
+     g.onclick=()=>{secZCm=Math.round(seg.zm*100);renderSection(w);drawOverlays(w)};
+     secSvg.appendChild(g);curX+=lw;
+    });
+    return curX;
+   };
+   const segX0=baseX0-sumArr(outPx);
+   drawStack(seg.st.outsideLayers,outPx,segX0);
+   drawStack(seg.st.baseLayers,basePx,baseX0);
+   const segX1=drawStack(seg.st.insideLayers,inPx,baseX1);
+   segBounds.push({z0:seg.z0,z1:seg.z1,x0:segX0,x1:segX1});
+  });
+  // Openings at x = uM (sill zb to lintel zt)
+  (opsOf(w)||[]).forEach(o=>{const r=rough(o);if(uM>=r.u0&&uM<=r.u1){
+   const oy0=yOfZ(Math.min(wallH,r.zt)),oy1=yOfZ(Math.max(0,r.zb)),oh=Math.max(4,oy1-oy0);
+   const hitSegs=segBounds.filter(b=>b.z1>r.zb+1e-4&&b.z0<r.zt-1e-4);
+   const ox0=hitSegs.length?Math.min(...hitSegs.map(b=>b.x0)):baseX0;
+   const ox1=hitSegs.length?Math.max(...hitSegs.map(b=>b.x1)):baseX1;
+   secSvg.appendChild(sv('rect',{x:ox0-1,y:oy0,width:ox1-ox0+2,height:oh,fill:'#fff',stroke:'#1C69D4','stroke-width':1}));
+   secSvg.appendChild(sv('line',{x1:ox0+(ox1-ox0)/2,y1:oy0,x2:ox0+(ox1-ox0)/2,y2:oy0+oh,stroke:'#1C69D4','stroke-width':2}));
+  }});
+  // Layer number badges above the vertical columns for the layers at intersection point (x, z)
+  if(!pointInfo.opening){
+   const ptOutPx=layerPxSizes(pointInfo.outsideLayers,pxPerCm,minPx).map(v=>v*k);
+   const ptInPx=layerPxSizes(pointInfo.insideLayers,pxPerCm,minPx).map(v=>v*k);
+   const allSizes=[...ptOutPx,...basePx,...ptInPx];
+   let curX=baseX0-sumArr(ptOutPx);
+   const mids=allSizes.map(lw=>{const m=curX+lw/2;curX+=lw;return m});
+   const badgeXs=spreadPositions(mids,11.5);
+   pointInfo.layers.forEach((l,i)=>{
+    const hl=hoverLayer===i,bx=badgeXs[i],mx=mids[i];
+    const g=sv('g',{style:'cursor:pointer'});
+    if(Math.abs(bx-mx)>1.5)g.appendChild(sv('line',{x1:mx,y1:yTop-1,x2:bx,y2:yTop-5,stroke:hl?'#1C69D4':'#aaa','stroke-width':0.8}));
+    g.appendChild(sv('circle',{cx:bx,cy:yTop-10,r:5.2,fill:hl?'#1C69D4':'#F2F2F2',stroke:hl?'#1C69D4':'#888','stroke-width':0.9}));
+    const t=sv('text',{x:bx,y:yTop-7.2,'text-anchor':'middle','font-size':8,'font-weight':'600',fill:hl?'#fff':'#333'});t.textContent=i+1;g.appendChild(t);
+    g.onmouseenter=()=>{hoverLayer=i;renderSection(w)};g.onmouseleave=()=>{hoverLayer=-1;renderSection(w)};
+    secSvg.appendChild(g);
+   });
+  }
+  // Red dotted horizontal marker for current intersection z
+  const py=yOfZ(zM);
+  secSvg.appendChild(sv('line',{x1:leftEdge-12,y1:py,x2:leftEdge+totalDrawW+14,y2:py,stroke:'#D32F2F','stroke-width':1.5,'stroke-dasharray':'2 3'}));
+  const zt=sv('text',{x:leftEdge+totalDrawW+18,y:py+3,'font-size':8.5,'font-weight':'600',fill:'#D32F2F'});
+  zt.textContent='z='+secZCm;secSvg.appendChild(zt);
+  const ptTot=sumArr(pointInfo.layers.map(l=>l.cm));
+  const cap=sv('text',{x:190,y:144,'text-anchor':'middle','font-size':9.5,fill:'#555'});
+  cap.textContent='Vertikalschnitt x = '+secXCm+' cm (Punkt z = '+secZCm+' cm: '+num(ptTot.toFixed(1))+' cm) · Höhe '+Math.round(wallH*100)+' cm';
+  secSvg.appendChild(cap);
+ }
+
+ function renderPointSection(w,pointInfo){
+  secSvg.setAttribute('viewBox','0 0 380 112');
+  const layers=pointInfo.layers,total=sumArr(layers.map(l=>l.cm))||1;
+  const [lblOut,lblIn]=w.category==='exterior_wall'?['Außen','Innen']:['Links','Rechts'];
+  const ox=54,totW=270,y0=22,rh=56;
+  secSvg.appendChild(Object.assign(sv('text',{x:26,y:y0+rh/2+3,'text-anchor':'middle','font-size':9.5,fill:'#555'}),{textContent:lblOut}));
+  secSvg.appendChild(Object.assign(sv('text',{x:ox+totW+28,y:y0+rh/2+3,'text-anchor':'middle','font-size':9.5,fill:'#555'}),{textContent:lblIn}));
+  const rawWs=layers.map(l=>Math.max(20,(l.cm/total)*totW));
+  const sumW=sumArr(rawWs),kW=totW/sumW;
+  let curX=ox;
+  layers.forEach((l,i)=>{
+   const lw=rawWs[i]*kW,hl=hoverLayer===i;
+   const g=sv('g',{style:'cursor:pointer'});
+   g.appendChild(sv('rect',{x:curX,y:y0,width:lw,height:rh,fill:l.col,stroke:hl?'#1C69D4':'#666','stroke-width':hl?2:0.9}));
+   addSvgTitle(g,l.name+' ('+num(l.cm.toFixed(1))+' cm) – '+l.art);
+   g.appendChild(sv('circle',{cx:curX+lw/2,cy:y0-10,r:6,fill:hl?'#1C69D4':'#F2F2F2',stroke:hl?'#1C69D4':'#888','stroke-width':0.9}));
+   const t=sv('text',{x:curX+lw/2,y:y0-7,'text-anchor':'middle','font-size':8.5,'font-weight':'600',fill:hl?'#fff':'#333'});t.textContent=i+1;g.appendChild(t);
+   const v=sv('text',{x:curX+lw/2,y:y0+rh/2+3,'text-anchor':'middle','font-size':8.5,fill:'#222'});v.textContent=num(l.cm.toFixed(1));g.appendChild(v);
+   g.onmouseenter=()=>{hoverLayer=i;renderSection(w)};g.onmouseleave=()=>{hoverLayer=-1;renderSection(w)};
+   secSvg.appendChild(g);curX+=lw;
+  });
+  const cap=sv('text',{x:ox+totW/2,y:y0+rh+18,'text-anchor':'middle','font-size':9.5,fill:'#555'});
+  cap.textContent='Schichtaufbau am Schnittpunkt (x = '+secXCm+' / z = '+secZCm+' cm) · Gesamt '+num(total.toFixed(1))+' cm';
+  secSvg.appendChild(cap);
  }
 
  function renderSection(w){
   if(!w||!secSvg||!secTabWrap)return;
-  secH.classList.toggle('on',secMode==='H');secV.classList.toggle('on',secMode==='V');
+  if(secH)secH.classList.toggle('on',secMode==='H');
+  if(secV)secV.classList.toggle('on',secMode==='V');
+  if(secP)secP.classList.toggle('on',secMode==='P');
   if(secXInp&&document.activeElement!==secXInp)secXInp.value=secXCm;
   if(secZInp&&document.activeElement!==secZInp)secZInp.value=secZCm;
-  const info=layersAtPoint(w),layers=info.layers,total=layers.reduce((s,l)=>s+l.cm,0)||1;
+  const coords=wallCutCoords(w),extras=wallExtras(w),base=baseWallLayers(w);
+  const info=layersAt(w,coords.uM,coords.zM,true,extras,base);
+  const layers=info.layers,total=sumArr(layers.map(l=>l.cm))||1;
   secSvg.textContent='';
-  if(secMode==='H'){
-   const ox=42,rw=292,y0=8,totH=62,lenM=w.length||1;
-   const rawHs=layers.map(l=>Math.max(10,(l.cm/total)*totH));
-   const sumH=rawHs.reduce((a,b)=>a+b,0),kH=sumH>82?82/sumH:1;
-   secSvg.appendChild(Object.assign(sv('text',{x:5,y:y0+10,'font-size':9.5,fill:'#666'}),{textContent:'Außen'}));
-   let curY=y0;
-   layers.forEach((l,i)=>{
-    const lh=rawHs[i]*kH,hl=hoverLayer===i;
-    const g=sv('g',{style:'cursor:pointer'});
-    g.appendChild(sv('rect',{x:ox,y:curY,width:rw,height:lh,fill:l.col,stroke:hl?'#1C69D4':'#666','stroke-width':hl?2:0.7}));
-    g.appendChild(sv('circle',{cx:ox+rw+14,cy:curY+lh/2,r:6,fill:hl?'#1C69D4':'#F2F2F2',stroke:hl?'#1C69D4':'#888','stroke-width':0.9}));
-    const t=sv('text',{x:ox+rw+14,y:curY+lh/2+3,'text-anchor':'middle','font-size':8.5,'font-weight':'600',fill:hl?'#fff':'#333'});t.textContent=i+1;g.appendChild(t);
-    g.onmouseenter=()=>{hoverLayer=i;renderSection(w)};g.onmouseleave=()=>{hoverLayer=-1;renderSection(w)};
-    secSvg.appendChild(g);curY+=lh;
-   });
-   secSvg.appendChild(Object.assign(sv('text',{x:5,y:curY-2,'font-size':9.5,fill:'#666'}),{textContent:'Innen'}));
-   const zM=secZCm/100;
-   (opsOf(w)||[]).forEach(o=>{const r=rough(o);if(zM>=r.zb&&zM<=r.zt){
-    const x0=ox+(r.u0/lenM)*rw,ow=Math.max(4,((r.u1-r.u0)/lenM)*rw);
-    secSvg.appendChild(sv('rect',{x:x0,y:y0-1,width:ow,height:curY-y0+2,fill:'#fff',stroke:'#1C69D4','stroke-width':1}));
-    secSvg.appendChild(sv('line',{x1:x0,y1:y0+(curY-y0)/2,x2:x0+ow,y2:y0+(curY-y0)/2,stroke:'#1C69D4','stroke-width':2}));
-   }});
-   // Mark the exact x-position of the intersection point in the horizontal section
-   const px=ox+Math.max(0,Math.min(1,(secXCm/100)/lenM))*rw;
-   secSvg.appendChild(sv('line',{x1:px,y1:y0-4,x2:px,y2:curY+4,stroke:'#D32F2F','stroke-width':1.5,'stroke-dasharray':'2 3'}));
-   const cap=sv('text',{x:ox+rw/2,y:curY+16,'text-anchor':'middle','font-size':9.5,fill:'#555'});
-   cap.textContent='Horizontalschnitt z = '+secZCm+' cm (Punkt x = '+secXCm+' cm) · Gesamt '+num(total.toFixed(1))+' cm';secSvg.appendChild(cap);
-  } else {
-   const ox=54,totW=270,y0=22,rh=56;
-   secSvg.appendChild(Object.assign(sv('text',{x:26,y:y0+rh/2+3,'text-anchor':'middle','font-size':9.5,fill:'#555'}),{textContent:'Außen'}));
-   secSvg.appendChild(Object.assign(sv('text',{x:ox+totW+28,y:y0+rh/2+3,'text-anchor':'middle','font-size':9.5,fill:'#555'}),{textContent:'Innen'}));
-   const rawWs=layers.map(l=>Math.max(20,(l.cm/total)*totW));
-   const sumW=rawWs.reduce((a,b)=>a+b,0),kW=totW/sumW;
-   let curX=ox;
-   layers.forEach((l,i)=>{
-    const lw=rawWs[i]*kW,hl=hoverLayer===i;
-    const g=sv('g',{style:'cursor:pointer'});
-    g.appendChild(sv('rect',{x:curX,y:y0,width:lw,height:rh,fill:l.col,stroke:hl?'#1C69D4':'#666','stroke-width':hl?2:0.9}));
-    g.appendChild(sv('circle',{cx:curX+lw/2,cy:y0-10,r:6,fill:hl?'#1C69D4':'#F2F2F2',stroke:hl?'#1C69D4':'#888','stroke-width':0.9}));
-    const t=sv('text',{x:curX+lw/2,y:y0-7,'text-anchor':'middle','font-size':8.5,'font-weight':'600',fill:hl?'#fff':'#333'});t.textContent=i+1;g.appendChild(t);
-    const v=sv('text',{x:curX+lw/2,y:y0+rh/2+3,'text-anchor':'middle','font-size':8.5,fill:'#222'});v.textContent=num(l.cm.toFixed(1));g.appendChild(v);
-    g.onmouseenter=()=>{hoverLayer=i;renderSection(w)};g.onmouseleave=()=>{hoverLayer=-1;renderSection(w)};
-    secSvg.appendChild(g);curX+=lw;
-   });
-   const cap=sv('text',{x:ox+totW/2,y:y0+rh+18,'text-anchor':'middle','font-size':9.5,fill:'#555'});
-   cap.textContent='Vertikalschnitt x = '+secXCm+' cm (Punkt z = '+secZCm+' cm) · Gesamt '+num(total.toFixed(1))+' cm';secSvg.appendChild(cap);
-  }
+  if(secMode==='H')renderHorizontalSection(w,coords,info,extras,base);
+  else if(secMode==='V')renderVerticalSection(w,coords,info,extras,base);
+  else renderPointSection(w,info);
   // Layer legend table for exact intersection point (x, z)
   secTabWrap.textContent='';
   const tbl=h('table',{class:'wb-sectab'});

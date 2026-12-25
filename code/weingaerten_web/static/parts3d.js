@@ -156,6 +156,24 @@ window.Parts3d=(function(){
    q.connected_to?'an '+q.connected_to:q.line.toUpperCase()+' DN '+q.dn);return [lines,PORT[q.status]]}
   const open=p.ports.filter(q=>q.status==='open').length;if(open)lines.push(open+' offene Anschlüsse');
   return [lines,p.color]}
+ function subInfo(p,subId){
+  if(!p||!subId)return null;
+  if(subId==='main'&&p.assembly_main){
+   return {id:'main',ref:p.assembly_main,kind:'tga',name:p.assembly_main_name||p.assembly_main,role:null,isMain:true};
+  }
+  const item=(p.assembly_items||[]).find(it=>it&&it.id===subId);
+  if(!item)return null;
+  return {id:item.id,ref:item.ref,kind:item.kind||'tga',name:item.name||item.ref||item.id,role:item.role||null,isMain:false};
+ }
+ function subTip(u,sub){
+  const p=u.p,est=p.estimated?' (geschätzt)':'',pl=p.planned?' (geplant)':'';
+  const parentName=(p.component_name||p.component)+est+pl;
+  const title=sub.name||sub.ref||sub.id;
+  const primLabel=u.primName&&u.primName!==title?u.primName:'';
+  const detail=sub.isMain?('Hauptgehäuse in '+p.id):('Unterelement '+sub.id+' in '+p.id);
+  const lines=[title,primLabel,detail,'Baugruppe: '+parentName].filter(Boolean);
+  return [lines,u.origColor||p.color];
+ }
  function applyLightStates(T,lightRegistry,stateByPart,active){
   if(!lightRegistry||!window.TgaModel3dGeom)return;
   lightRegistry.forEach((h,partId)=>{
@@ -185,4 +203,4 @@ window.Parts3d=(function(){
   });
  }
  // catalog ref of the TGA component behind a pick (tooltip link)
- return {build,applyLightStates,tip,KINDS:['ip_part','ip_port'],COMP_OF:{ip_part:u=>u.p.component,ip_port:u=>u.p.component}}})();
+ return {build,applyLightStates,tip,subInfo,subTip,KINDS:['ip_part','ip_port'],COMP_OF:{ip_part:u=>u.p.component,ip_port:u=>u.p.component}}})();

@@ -5,7 +5,7 @@
   "position": [
     6.16,
     5.21,
-    -0.52
+    -0.58
   ],
   "axes": {
     "x": [
@@ -22,62 +22,65 @@
   "path": [
     [
       0.0,
-      0.058,
-      0.0
+      0.0,
+      0.06
     ],
     [
       0.0,
       0.058,
-      0.035
+      0.06
+    ],
+    [
+      0.0,
+      0.058,
+      0.095
     ],
     [
       0.644,
       0.058,
-      0.035
+      0.095
     ],
     [
       0.644,
       0.058,
-      -1.28
+      -1.22
     ],
     [
       0.644,
       -2.81,
-      -1.28
+      -1.22
     ],
     [
       0.02,
       -2.81,
-      -1.28
+      -1.22
     ],
     [
       0.02,
       -2.81,
-      -1.53
+      -1.47
     ],
     [
       0.02,
       -2.056,
-      -1.53
+      -1.47
     ],
     [
       -0.36,
       -2.056,
-      -1.53
+      -1.47
     ],
     [
       -0.36,
       -2.056,
-      -1.4665
+      -1.4065
     ]
   ],
   "system": "electrical-wp",
   "planned": true,
   "connections": {
+    "a": "el-sicherungskasten-kg.nym54",
     "b": "wp-speicher-e9.pwr"
   },
-  "open_ok": [
-    "a"
-  ],
   "note": "Zuleitung AK 56 an Süd-/Ost-/Nordwand entlang (über AK 56, ohne Bodenführung) -> Flanschheizung E9 (400 V 3~, 3,5 kW) am unteren Revisionsflansch WAS 200 LE"
 }

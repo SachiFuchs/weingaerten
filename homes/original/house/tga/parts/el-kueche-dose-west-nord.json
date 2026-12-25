@@ -1,0 +1,23 @@
+{
+  "id": "el-kueche-dose-west-nord",
+  "component": "tga-component:verteilerdose-up-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "iw-gang-kueche",
+    "face": "left"
+  },
+  "u": 0.4,
+  "z": 2.3,
+  "depth": 0.0,
+  "connections": {
+    "left2": "el-kueche-kabel-nord-west.b",
+    "right2": "el-kueche-kabel-west-tuer.a"
+  },
+  "open_ok": [
+    "top1"
+  ],
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "UP-Abzweigdose an der Küchen-Westwand nahe NW-Ecke (Weiterführung Nordwand gemäß Foto 20260105_170243.jpg)"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "el-kueche-dose-ap",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-3-polig",
+  "storey": "ground",
+  "host": {
+    "wall": "w-1",
+    "face": "inside"
+  },
+  "u": 2.05,
+  "z": 0.76,
+  "depth": 0.035,
+  "connections": {
+    "right2": "el-kueche-kabel-ap-verteiler.b",
+    "top2": "el-kueche-kabel-sd-ap-rechts.a",
+    "left2": "el-kueche-kabel-sd-ap-links.a"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Neue AP-Verteilerdose unterhalb der späteren Küchen-Arbeitsplatte (versorgt 2x Doppelsteckdosen oberhalb AP)"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "el-kueche-sd-ap-links",
+  "component": "tga-component:jung-ls990-steckdose-2-fach-hohlwand",
+  "storey": "ground",
+  "host": {
+    "wall": "w-1",
+    "face": "inside"
+  },
+  "u": 0.92,
+  "z": 1.12,
+  "depth": 0.0,
+  "connections": {
+    "right": "el-kueche-kabel-sd-ap-links.b"
+  },
+  "open_ok": [
+    "front1",
+    "front2",
+    "left"
+  ],
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "2x Doppelsteckdose oberhalb der Küchen-Arbeitsplatte links neben dem Fenster"
+}

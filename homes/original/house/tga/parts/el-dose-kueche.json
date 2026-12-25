@@ -1,39 +1,23 @@
 {
   "id": "el-dose-kueche",
-  "component": "tga-component:abzweigkasten-aufputz-100-mm-x-100-mm-grau-ip54",
+  "component": "tga-component:abzweigkasten-ap-85x85-3x-wago-5-polig",
   "storey": "ground",
   "host": {
     "wall": "w-1",
     "face": "inside"
   },
   "u": 2.32,
-  "z": 1.08,
-  "depth": 0.04,
+  "z": 0.76,
+  "depth": 0.035,
   "connections": {
-    "bottom": "el-dose-rohr-v.a"
+    "bot2": "el-dose-rohr-v.a",
+    "right2": "el-kueche-kabel-ip44.a",
+    "left2": "el-kueche-kabel-ap-verteiler.a",
+    "top1": "el-kueche-kabel-licht.a",
+    "top3": "el-kueche-kabel-decke.a"
   },
-  "open_ok": [
-    "front",
-    "top",
-    "left",
-    "right"
-  ],
   "system": "electrical-kueche",
   "circuit": "Küche",
-  "clamps": [
-    {
-      "role": "L",
-      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
-    },
-    {
-      "role": "N",
-      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
-    },
-    {
-      "role": "PE",
-      "clamp": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck"
-    }
-  ],
   "estimated": true,
-  "note": "Küche Verteilerdose im M20-Schutzrohr aus dem Keller"
+  "note": "IP54-Abzweigdose (Zentralverteiler mit WAGO 221 5-polig, unterhalb der späteren Küchen-Arbeitsplatte)"
 }

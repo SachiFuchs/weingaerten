@@ -54,7 +54,7 @@ function updateLabels(){if(!beschr.checked||!viewW||!viewH)return;
  floors.forEach(r=>{if(!r._mesh.visible){r._label.style.display='none';return}
   v.copy(r._pos).project(camera);const vis=v.z<1;r._label.style.display=vis?'block':'none';
   if(vis){r._label.style.left=((v.x+1)/2*viewW)+'px';r._label.style.top=((1-v.y)/2*viewH)+'px'}})}
-function renderFrame(){rafId=0;renderer.render(scene,camera);updateLabels()}
+function renderFrame(){rafId=0;renderer.render(scene,camera);updateLabels();if(typeof PhotoPanel3d!=='undefined'&&PhotoPanel3d.onCameraMoved)PhotoPanel3d.onCameraMoved()}
 function requestRender(){if(!rafId)rafId=requestAnimationFrame(renderFrame)}
 // Bottom-right mouse-action HUD symbol (display only): shows the active button mode, turns/tilts the head and highlights the moved direction/wheel
 // modes: 1 = left (look around, wheel = tilt head), 2 = right (move, wheel = down/up), 3 = both (orbit around the ★ pivot), 'z' = wheel only (zoom)
@@ -451,13 +451,13 @@ function syncTragendControls(){
 }
 syncTragendControls();
 camCtrl.resetView();
-let focusHelper=null,focusTimer=0;
+let focusHelper=null,focusTimer=0,selectedTga=null;
 const focusMatOrig=new Map();
 function notifyMengen(msg){
  const df=document.getElementById('detailframe');
  if(df&&df.contentWindow)try{df.contentWindow.postMessage(msg,location.origin)}catch(_){}}
 function clearFocusHighlight(keepList){
- clearTimeout(focusTimer);focusTimer=0;
+ clearTimeout(focusTimer);focusTimer=0;selectedTga=null;
  if(focusHelper){scene.remove(focusHelper);if(focusHelper.geometry)focusHelper.geometry.dispose();if(focusHelper.material)focusHelper.material.dispose();focusHelper=null}
  if(focusMatOrig.size){
   focusMatOrig.forEach((orig,mat)=>{
@@ -465,6 +465,18 @@ function clearFocusHighlight(keepList){
    else if(orig.color&&mat.color){mat.color.copy(orig.color)}});
   focusMatOrig.clear();requestRender()}
  if(!keepList)notifyMengen({type:'mengen-clear-focus'})}
+function applyFocusVisual(matches){
+ scene.updateMatrixWorld(true);
+ const box3=new THREE.Box3();
+ matches.forEach(m=>{if(m.visible||m.userData.kind==='room')box3.expandByObject(m)});
+ if(box3.isEmpty())matches.forEach(m=>box3.expandByObject(m));
+ matches.forEach(m=>{const mat=m.material;if(!mat||focusMatOrig.has(mat))return;
+  if(mat.emissive){focusMatOrig.set(mat,{emissive:mat.emissive.clone(),emissiveIntensity:mat.emissiveIntensity});
+   mat.emissive.set('#FF6D00');mat.emissiveIntensity=0.55}
+  else if(mat.color){focusMatOrig.set(mat,{color:mat.color.clone()});mat.color.set('#FF6D00')}});
+ if(!box3.isEmpty()){focusHelper=new THREE.Box3Helper(box3,0xFF6D00);scene.add(focusHelper)}
+ requestRender();
+ return box3}
 const lg=document.getElementById('legend3d');
 const MAT_OF={layer:u=>u.l.material,timber:u=>u.part.material,part:u=>u.p.material,reveal:u=>u.rv.material,end_cap:u=>u.ec.material,found:u=>u.l.material,ceil:u=>u.l.material,
  joist:u=>(u.b&&u.b.material)||u.j.material,ceil_conc:u=>u.ca.material,ceil_girder:u=>u.g.material,ceil_infill:u=>u.mat,
@@ -772,21 +784,77 @@ function flyToRoom(roomKey){
  const cxR=rx+rw/2,cyR=ry+rh/2;
  camCtrl.setView([rx+Math.min(0.45,rw*0.2),eyeZ,ry+Math.min(0.45,rh*0.2)],[cxR,eyeZ-0.15,cyR],1.0);
  return true}
+const _photoFrustum=new THREE.Frustum(),_photoProjMat=new THREE.Matrix4(),_photoPosVec=new THREE.Vector3();
+function isPhotoMarkerVisible(p){
+ const c=p&&p.camera;
+ if(!c||!Array.isArray(c.pos)||!Array.isArray(c.focus))return false;
+ camera.updateMatrixWorld();
+ _photoProjMat.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse);
+ _photoFrustum.setFromProjectionMatrix(_photoProjMat);
+ _photoPosVec.set(c.pos[0],c.pos[1],c.pos[2]);
+ return _photoFrustum.containsPoint(_photoPosVec)}
 if(typeof PhotoPanel3d!=='undefined')PhotoPanel3d.init({
  photos:housePhotos,refs:housePhotoRefs,viewpoints,
  hooks:{getView:()=>camCtrl.getView(),setView:(pos,foc,zm)=>camCtrl.setView(pos,foc,zm),
-  getLayerState,applyLayerState,flyToRoom,toast:showCopyToast,
+  getLayerState,applyLayerState,flyToRoom,toast:showCopyToast,isPhotoVisible:isPhotoMarkerVisible,
   onPhotosChanged:(list,aid)=>{housePhotos=list||[];activePhotoId=aid||'';buildWalls()}}});
 const asm=H.assemblies||{};
 const ray=new THREE.Raycaster(),mouse=new THREE.Vector2();ray.params.Line.threshold=0.02;
 let pickRaf=0,pendingMove=null;
 function cancelPick(){if(pickRaf){cancelAnimationFrame(pickRaf);pickRaf=0}pendingMove=null}
+function activeSubOf(u){
+ if(!u||u.kind!=='ip_part'||!u.p||!selectedTga||selectedTga.partId!==u.p.id||!u.assemblyPart)return null;
+ return Parts3d.subInfo(u.p,u.assemblyPart)}
+function tgaSubMeshes(partId,subId){
+ return pick.filter(m=>m.visible&&m.userData.kind==='ip_part'&&m.userData.p&&m.userData.p.id===partId&&(!subId||m.userData.assemblyPart===subId))}
+function tgaHasSubElements(partId){
+ return pick.some(m=>m.visible&&m.userData.kind==='ip_part'&&m.userData.p&&m.userData.p.id===partId&&m.userData.assemblyPart&&Parts3d.subInfo(m.userData.p,m.userData.assemblyPart))}
+function subLinksOf(u,sub){
+ const links=[],enc=encodeURIComponent,p=u.p;
+ if(sub.isMain){
+  if(p&&p.component)links.push(['TGA','/katalog/tga?embed=1#'+enc(p.component)]);
+  return links;
+ }
+ if(sub.kind==='material'&&sub.ref){
+  links.push(['Material','/katalog/materialien?embed=1#'+enc(sub.ref)]);
+ }else if(sub.ref){
+  links.push(['TGA','/katalog/tga?embed=1#'+enc(sub.ref)]);
+  const cid=String(sub.ref).replace(/^tga-component:/,'');
+  if(SMART_TGA.has(cid))links.push(['Smart','/smarthome/geraete?embed=1&tga='+enc(cid)+'#'+enc(cid)]);
+ }
+ if(p&&p.component)links.push(['Baugruppe','/katalog/tga?embed=1#'+enc(p.component)]);
+ return links}
+function handleTgaClick(e,obj,hitPoint){
+ const u=obj.userData,p=u.p;
+ const isSamePart=Boolean(selectedTga&&selectedTga.partId===p.id);
+ const sub=isSamePart&&u.assemblyPart?Parts3d.subInfo(p,u.assemblyPart):null;
+ unhot();
+ clearFocusHighlight(true);
+ if(sub){
+  selectedTga={partId:p.id,subId:sub.id};
+  applyFocusVisual(tgaSubMeshes(p.id,sub.id));
+  const t=Parts3d.subTip(u,sub);
+  showTip(e,t[0],t[1]);
+  Detail3d.live(subLinksOf(u,sub));
+  showCopyToast('Markiert: '+(sub.name||sub.id)+' ('+sub.id+')');
+ }else{
+  selectedTga={partId:p.id,subId:null};
+  applyFocusVisual(tgaSubMeshes(p.id,null));
+  const t=Parts3d.tip(u);
+  showTip(e,t[0],t[1]);
+  Detail3d.live(linksOf(u,hitPoint));
+  const hasSub=tgaHasSubElements(p.id);
+  showCopyToast('Markiert: '+(p.component_name||p.id)+(hasSub?' – erneut klicken für Unterelement':''));
+ }}
 // Highlight the whole component/run when hovering one segment of a multi-mesh pipe, cable, or TGA part
 function hoverGroupOf(o){
  if(!o||!o.userData)return [];
  const u=o.userData;
  if(u.kind==='room')return [];
- if(u.kind==='ip_part'&&u.p)return pick.filter(m=>m.visible&&m.userData.kind==='ip_part'&&m.userData.p&&m.userData.p.id===u.p.id);
+ if(u.kind==='ip_part'&&u.p){
+  if(activeSubOf(u))return tgaSubMeshes(u.p.id,u.assemblyPart);
+  return pick.filter(m=>m.visible&&m.userData.kind==='ip_part'&&m.userData.p&&m.userData.p.id===u.p.id);
+ }
  if((u.kind==='ww_pipe'||u.kind==='tw_pipe'||u.kind==='el_cable')&&u.r)return pick.filter(m=>m.visible&&m.userData.kind===u.kind&&m.userData.r&&m.userData.r.id===u.r.id);
  if(u.kind==='wh_link'&&u.k)return pick.filter(m=>m.visible&&m.userData.kind==='wh_link'&&m.userData.k===u.k);
  return [o]}
@@ -799,10 +867,12 @@ function handleHover(e){if(dragging||e.buttons||Detail3d.held(e))return;const pr
  const hitPoint=hit?hit.point:null;
  if(hot&&hot!==o)unhot();
  if(!o){hoveredMat=null;Detail3d.idle();return}
- if(o.userData.kind!=='room'&&o!==hot){const grp=hoverGroupOf(o).filter(m=>m.material&&m.material.emissive);grp.forEach(m=>{m.material.emissive.set('#1C69D4');m.material.emissiveIntensity=0.35});if(grp.length){hotMeshes=grp;hot=o}}
- if(hot!==prevHot)requestRender();
  const u=o.userData;
- hoveredMat=materialOf(u);
+ const sub=activeSubOf(u);
+ const isAlreadyMarked=Boolean(selectedTga&&u.kind==='ip_part'&&u.p&&selectedTga.partId===u.p.id&&(selectedTga.subId?selectedTga.subId===u.assemblyPart:!sub));
+ if(u.kind!=='room'&&o!==hot&&!isAlreadyMarked){const grp=hoverGroupOf(o).filter(m=>m.material&&m.material.emissive);grp.forEach(m=>{m.material.emissive.set('#1C69D4');m.material.emissiveIntensity=0.35});if(grp.length){hotMeshes=grp;hot=o}}
+ if(hot!==prevHot)requestRender();
+ hoveredMat=(sub&&sub.kind==='material')?sub.ref:materialOf(u);
  if(u.kind==='layer')showTip(e,[u.w.name||u.w.id,(asm[u.w.assembly]||{}).name||u.w.assembly,'Schicht '+(u.i+1)+'/'+u.n+': '+mname(u.l.material),'Dicke '+cmf(u.l.thickness),wallStatusLine(u.w,hitPoint)].filter(Boolean),col(u.l.material));
  else if(u.kind==='timber')showTip(e,[u.w.name||u.w.id,'Fachwerk: '+(u.part.kind==='beam'?'Balken':'Gefach'),mname(u.part.material),wallStatusLine(u.w,hitPoint)].filter(Boolean),col(u.part.material));
  else if(u.kind==='part')showTip(e,[u.o.name||u.o.component,'Öffnung '+u.o.id+' in '+(u.w.name||u.w.id),(PART_DE[u.p.kind]||u.p.kind)+': '+mname(u.p.material),
@@ -825,10 +895,10 @@ function handleHover(e){if(dragging||e.buttons||Detail3d.held(e))return;const pr
  else if(u.kind==='well'){const w=u.p._well;showTip(e,[(w.name||w.id)+(w.estimated?' (geschätzt)':''),u.p.name+': '+mname(u.p.material),'lichte Maße '+cmf(w.width).replace(' cm','')+' × '+cmf(w.projection).replace(' cm','')+' × '+cmf(w.depth),'vor Fenster '+w.opening],col(u.p.material))}
  else if(u.kind==='floor')showTip(e,[(u.f.name||u.f.id)+' – '+u.room.name,(asm[u.f.assembly]||{}).name||u.f.assembly,'Schicht '+(u.i+1)+'/'+u.n+': '+mname(u.l.material)+(u.l.heated?' (Rohrebene)':''),'Dicke '+cmf(u.l.thickness)],u.l.color||col(u.l.material));
  else if(u.kind==='pipe')showTip(e,[u.c.name||u.c.id,'Raum '+u.c.room+' – '+u.part,(u.c.pattern==='spiral'?'Schnecke':'Mäander')+', Abstand '+cmf(u.c.spacing)+', Ø '+cmf(u.x.pipe_diameter),'Rohrlänge '+u.c.length.toFixed(1).replace('.',',')+' m'+(u.x.estimated?' (geschätzt)':'')],PIPE_COLOR);
- else if(u.kind==='manifold')showTip(e,[u.x.manifold.name||'Heizkreisverteiler',u.x.name||'',u.x.circuits.length+' Heizkreise, '+u.x.length.toFixed(1).replace('.',',')+' m Rohr'+(u.x.estimated?' (geschätzt)':'')]);else if(Waste3d.KINDS.includes(u.kind)){const t=Waste3d.tip(u);showTip(e,t[0],t[1])}else if(Water3d.KINDS.includes(u.kind)){const t=Water3d.tip(u);showTip(e,t[0],t[1])}else if(Electric3d.KINDS.includes(u.kind)){const t=Electric3d.tip(u);showTip(e,t[0],t[1])}else if(Parts3d.KINDS.includes(u.kind)){const t=Parts3d.tip(u);showTip(e,t[0],t[1])}else if(Room3d.KINDS.includes(u.kind)){const t=Room3d.tip(u);showTip(e,t[0],t[1])}else if(WallHeat3d.KINDS.includes(u.kind)){const t=WallHeat3d.tip(u);showTip(e,t[0],t[1])}else if(Railing3d.KINDS.includes(u.kind)){const t=Railing3d.tip(u);showTip(e,t[0],t[1])}else if(Photos3d.KINDS.includes(u.kind)){const t=Photos3d.tip(u);showTip(e,t[0],t[1])}
+ else if(u.kind==='manifold')showTip(e,[u.x.manifold.name||'Heizkreisverteiler',u.x.name||'',u.x.circuits.length+' Heizkreise, '+u.x.length.toFixed(1).replace('.',',')+' m Rohr'+(u.x.estimated?' (geschätzt)':'')]);else if(Waste3d.KINDS.includes(u.kind)){const t=Waste3d.tip(u);showTip(e,t[0],t[1])}else if(Water3d.KINDS.includes(u.kind)){const t=Water3d.tip(u);showTip(e,t[0],t[1])}else if(Electric3d.KINDS.includes(u.kind)){const t=Electric3d.tip(u);showTip(e,t[0],t[1])}else if(Parts3d.KINDS.includes(u.kind)){const t=sub?Parts3d.subTip(u,sub):Parts3d.tip(u);showTip(e,t[0],t[1])}else if(Room3d.KINDS.includes(u.kind)){const t=Room3d.tip(u);showTip(e,t[0],t[1])}else if(WallHeat3d.KINDS.includes(u.kind)){const t=WallHeat3d.tip(u);showTip(e,t[0],t[1])}else if(Railing3d.KINDS.includes(u.kind)){const t=Railing3d.tip(u);showTip(e,t[0],t[1])}else if(Photos3d.KINDS.includes(u.kind)){const t=Photos3d.tip(u);showTip(e,t[0],t[1])}
  else if(u.kind==='struct')showTip(e,[(STRUCT_DE[u.s.kind]||u.s.kind)+': '+(u.s.name||u.s.id),mname(u.s.material),cmf(u.s.width).replace(' cm','')+' × '+cmf(u.s.kind==='beam'?u.s.height:Math.max(...u.s.footprint.map(p=>p[1]))-Math.min(...u.s.footprint.map(p=>p[1]))),'Länge '+u.s.length.toFixed(2).replace('.',',')+' m'],col(u.s.material));
  else showTip(e,[(u.r.number?u.r.number+' ':'')+u.r.name,u.r.area.toFixed(2).replace('.',',')+' m²'+(u.r.volume?', '+u.r.volume.toFixed(1).replace('.',',')+' m³':''),u.r.usage?u.r.usage+' '+(u.r.usage_name||''):'']);
- Detail3d.live(linksOf(u,hitPoint))}
+ Detail3d.live(sub?subLinksOf(u,sub):linksOf(u,hitPoint))}
 renderer.domElement.addEventListener('pointermove',e=>{if(dragging||e.buttons)return;pendingMove=e;
  if(!pickRaf)pickRaf=requestAnimationFrame(()=>{pickRaf=0;const ev=pendingMove;pendingMove=null;if(ev)handleHover(ev)})});
 renderer.domElement.addEventListener('pointerleave',e=>{cancelPick();if(Detail3d.inTip(e.relatedTarget))return;Detail3d.idle();unhot()});
@@ -852,7 +922,9 @@ renderer.domElement.addEventListener('pointerup',e=>{if(!clickStart||e.button!==
  const r=renderer.domElement.getBoundingClientRect();
  mouse.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mouse,camera);
  const hit=ray.intersectObjects(pick,false).find(h=>h.object.visible);
- if(hit&&hit.object.userData.kind==='photo_cam'&&typeof PhotoPanel3d!=='undefined')PhotoPanel3d.showPhotoDetail(hit.object.userData.photo.id,false)});
+ if(hit&&hit.object.userData.kind==='photo_cam'&&typeof PhotoPanel3d!=='undefined'){PhotoPanel3d.showPhotoDetail(hit.object.userData.photo.id,false);return}
+ if(hit&&hit.object.userData.kind==='ip_part'&&hit.object.userData.p){handleTgaClick(e,hit.object,hit.point);return}
+ if(selectedTga){unhot();clearFocusHighlight();Detail3d.idle()}});
 // links to Wände / Aufbau / Material / Bauteil in the hover tooltip, opened in the detail panel
 // the wall an object belongs to (wall layer, opening, facade board, lining, built-in part) and its Aufbau
 const wallOf=(sid,id)=>WALLS.find(w=>w._sid===sid&&w.id===id);
@@ -877,23 +949,15 @@ function wallStatusLine(w,hitPoint){
  return pos+' – ohne Dämmung';
 }
 const asmLink=(label,ref)=>[label,'/katalog/aufbauten?embed=1#'+encodeURIComponent(ref)];
-function linksOf(u,hitPoint){const links=[],enc=encodeURIComponent;
- const hp=Parts3d.KINDS.includes(u.kind)&&u.p.host;
- const w=u.w||(u.kind==='facade'||u.kind==='lining'?wallOf(u.p._sid,u.p.wall):hp?wallOf(u.p.storey,u.p.host.wall):null);
+function linksOf(u){const links=[],enc=encodeURIComponent;
+ const w=u.w||(u.kind==='facade'||u.kind==='lining'?wallOf(u.p._sid,u.p.wall):null);
  if(u.w)links.push(['Wände','/waende?storey='+enc(u.w._sid)+'&embed=1#'+enc(u.w.id)]);
  if(u.kind==='facade'||u.kind==='lining')links.push(['Wände','/waende?storey='+enc(u.p._sid)+'&embed=1#'+enc(u.p.wall)]);
- if(hp)links.push(['Wände','/waende?storey='+enc(u.p.storey)+'&embed=1&part='+enc(u.p.id)+'#'+enc(u.p.host.wall)]);
- const ps=w?wallPointStatus(w,hitPoint):null;
- const liningAsms=[];
- if(u.kind==='lining'&&u.p._lin.assembly)liningAsms.push(u.p._lin.assembly);
- if(ps)ps.linings.forEach(l=>{if(l.assembly&&!liningAsms.includes(l.assembly))liningAsms.push(l.assembly)});
- // Aufbau of the wall: "Aufbau" on the wall itself without lining at the hit point, "Wand-Aufbau" otherwise
  const wa=(w&&w.assembly)||(u.kind==='facade'&&u.p._f.assembly);
- if(wa)links.push(asmLink((u.kind==='layer'||u.kind==='facade')&&!liningAsms.length?'Aufbau':'Wand-Aufbau',wa));
- liningAsms.forEach(la=>links.push(asmLink('Aufbau Dämmung',la)));
+ if(wa&&(u.kind==='layer'||u.kind==='facade'))links.push(asmLink('Aufbau',wa));
  const m=materialOf(u);if(m)links.push(['Material','/katalog/materialien?embed=1#'+enc(m)]);
  const c=COMP_OF[u.kind]&&COMP_OF[u.kind](u);
- if(c){links.push(['TGA-Bauteil','/katalog/tga?embed=1#'+enc(c)]);
+ if(c){links.push(['TGA','/katalog/tga?embed=1#'+enc(c)]);
   const cid=String(c).replace(/^tga-component:/,'');
   if(SMART_TGA.has(cid)){
    const linkedDev=(u.p&&u.p.id&&PART_LINKS[u.p.id])||'';
@@ -990,15 +1054,14 @@ function findMeshesForWhere(where){
   return false})}
 function focusWhere(where,fromMengen){
  if(!where)return;
+ unhot();
  clearFocusHighlight(true);
  ensureVisibleForWhere(where);
  const matches=findMeshesForWhere(where);
  if(!matches.length){notifyMengen({type:'mengen-clear-focus'});showCopyToast('Element in 3D nicht gefunden: '+where);return}
- scene.updateMatrixWorld(true);
- const box3=new THREE.Box3();
- matches.forEach(m=>{if(m.visible||m.userData.kind==='room')box3.expandByObject(m)});
- if(box3.isEmpty())matches.forEach(m=>box3.expandByObject(m));
+ const box3=applyFocusVisual(matches);
  if(box3.isEmpty()){showCopyToast('Element in 3D nicht gefunden: '+where);return}
+ if(where.startsWith('tga-part:'))selectedTga={partId:where.slice(9).split('.')[0],subId:null};
  const center=box3.getCenter(new THREE.Vector3());
  const bsize=box3.getSize(new THREE.Vector3());
  const rad=Math.max(bsize.length()/2,0.4);
@@ -1009,12 +1072,6 @@ function focusWhere(where,fromMengen){
  const camPos=new THREE.Vector3(center.x+dx*d*0.85,center.y+Math.max(0.8,d*0.5),center.z+dz*d*0.85);
  camera.zoom=1;camera.updateProjectionMatrix();
  camCtrl.aimAt(camPos,center);
- matches.forEach(m=>{const mat=m.material;if(!mat||focusMatOrig.has(mat))return;
-  if(mat.emissive){focusMatOrig.set(mat,{emissive:mat.emissive.clone(),emissiveIntensity:mat.emissiveIntensity});
-   mat.emissive.set('#FF6D00');mat.emissiveIntensity=0.55}
-  else if(mat.color){focusMatOrig.set(mat,{color:mat.color.clone()});mat.color.set('#FF6D00')}});
- focusHelper=new THREE.Box3Helper(box3,0xFF6D00);
- scene.add(focusHelper);
  showCopyToast('Markiert: '+where);
  requestRender();
  if(!fromMengen)notifyMengen({type:'mengen-highlight',where});

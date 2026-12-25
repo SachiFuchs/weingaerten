@@ -7,15 +7,16 @@
     "face": "inside"
   },
   "u": 2.38,
-  "z": 0.58,
-  "depth": 0.02,
+  "z": 0.48,
+  "depth": 0.0175,
   "length": 0.555,
   "connections": {
     "a": "el-dose-bogen-1.a",
     "b": "el-dose-bogen-2.a"
   },
   "system": "electrical-kueche",
-  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-50-m",
+  "cable": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
   "circuit": "Küche",
-  "estimated": true
+  "estimated": true,
+  "note": "M20-Schutzrohr waagerecht unterhalb der 2x IP44-Steckdose vorbei zur IP54-Abzweigdose"
 }

@@ -1,0 +1,43 @@
+{
+  "id": "el-herd-kabel-sd-1fach",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7935,
+    4.195,
+    0.56
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      -0.556,
+      0.0
+    ],
+    [
+      0.043,
+      -0.556,
+      0.0
+    ]
+  ],
+  "connections": {
+    "a": "el-dose-herd.right",
+    "b": "el-kueche-sd-herd-1fach.right"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Herd",
+  "estimated": true,
+  "note": "Abgang von Herd-Verteilerdose nach links zur 1er-Steckdose (NYM-J 3×2,5 mm²)"
+}

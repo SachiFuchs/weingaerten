@@ -1,0 +1,53 @@
+{
+  "id": "el-kueche-kabel-decke",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.7945,
+    4.53,
+    0.8025
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      1.5775
+    ],
+    [
+      0.0,
+      -2.21,
+      1.5775
+    ],
+    [
+      0.0,
+      -2.21,
+      1.4975
+    ],
+    [
+      -0.935,
+      -2.21,
+      1.4975
+    ]
+  ],
+  "connections": {
+    "a": "el-dose-kueche.top3",
+    "b": "el-kueche-dose-nord-ost.right2"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Abgang zur Decke senkrecht hoch von IP54-Dose, unter der Decke nach links zur Nordwand-Abzweigdose"
+}

@@ -935,6 +935,11 @@
                       "name": {
                         "type": "string"
                       },
+                      "assembly_part": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                        "description": "optionaler Bezug auf assembly.parts[].id oder 'main' für Unterelement-Markierung in 3D"
+                      },
                       "kind": {
                         "enum": [
                           "box",

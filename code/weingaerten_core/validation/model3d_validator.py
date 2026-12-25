@@ -36,12 +36,13 @@ class Model3dValidator:
             return ["install.layout.model3d: primitives muss eine Liste sein"]
         ports = install.get("ports") if isinstance(install.get("ports"), list) else []
         port_ids = {p.get("id") for p in ports if isinstance(p, dict) and p.get("id")}
+        assembly_part_ids = cls._assembly_part_ids(element)
         errors = cls._duplicate_id_errors(primitives)
         for index, prim in enumerate(primitives, 1):
             if not isinstance(prim, dict):
                 errors.append("install.layout.model3d.primitives %d: Objekt erwartet" % index)
                 continue
-            errors.extend(cls._primitive_errors(index, prim, port_ids))
+            errors.extend(cls._primitive_errors(index, prim, port_ids, assembly_part_ids))
         if errors:
             logger.debug("model3d validation found %d error(s) for %s", len(errors), element.get("id"))
         return errors
@@ -59,12 +60,28 @@ class Model3dValidator:
             seen.add(pid)
         return ["install.layout.model3d.primitives: id doppelt: %s" % pid for pid in sorted(dups)]
 
+    @staticmethod
+    def _assembly_part_ids(element: Dict[str, Any]) -> Set[str]:
+        asm = element.get("assembly")
+        if not isinstance(asm, dict):
+            return set()
+        ids = {item.get("id") for item in asm.get("parts") or []
+               if isinstance(item, dict) and isinstance(item.get("id"), str) and item.get("id")}
+        if asm.get("main"):
+            ids.add("main")
+        return ids
+
     @classmethod
-    def _primitive_errors(cls, index: int, prim: Dict[str, Any], port_ids: Set[str]) -> List[str]:
+    def _primitive_errors(cls, index: int, prim: Dict[str, Any], port_ids: Set[str],
+                          assembly_part_ids: Set[str]) -> List[str]:
         prefix = "install.layout.model3d.primitives %d" % index
+        errors: List[str] = []
+        assembly_part = prim.get("assembly_part")
+        if assembly_part is not None and assembly_part not in assembly_part_ids:
+            errors.append("%s: unbekanntes Unterelement assembly_part=%s" % (prefix, assembly_part))
         kind = prim.get("kind")
         if kind not in VALID_KINDS:
-            return ["%s: unbekannter Typ %r" % (prefix, kind)]
+            return errors + ["%s: unbekannter Typ %r" % (prefix, kind)]
         validators = {
             "box": cls._box_errors,
             "cylinder": cls._cylinder_errors,
@@ -75,8 +92,8 @@ class Model3dValidator:
             "text": cls._text_errors,
         }
         if kind == "tube":
-            return cls._tube_errors(prefix, prim, port_ids)
-        return validators[kind](prefix, prim)
+            return errors + cls._tube_errors(prefix, prim, port_ids)
+        return errors + validators[kind](prefix, prim)
 
     @staticmethod
     def _pos_num(value: Any) -> bool:

@@ -1,0 +1,53 @@
+{
+  "id": "el-kueche-kabel-spot-l1",
+  "component": "tga-component:installations-elektro-und-stromkabel-nym-j-3-x-1-5-mm2-50-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    6.792,
+    4.43,
+    2.29
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.05
+    ],
+    [
+      0.0,
+      -1.395,
+      0.05
+    ],
+    [
+      0.0,
+      -1.395,
+      0.21
+    ],
+    [
+      -0.097,
+      -1.395,
+      0.21
+    ]
+  ],
+  "connections": {
+    "a": "el-kueche-dose-licht.left3",
+    "b": "el-kueche-fassung-spot-l1.a"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Lampenleitung NYM-J 3×1,5 mm² von oberer Licht-Verteilerdose zur GU10-Fassung Küche Spot (Links 1)"
+}

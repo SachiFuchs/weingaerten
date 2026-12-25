@@ -1,0 +1,43 @@
+{
+  "id": "el-kueche-kabel-west-tuer",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    4.397,
+    2.6325,
+    2.3
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      0.0325,
+      0.0,
+      0.0
+    ],
+    [
+      0.0325,
+      0.46,
+      0.0
+    ]
+  ],
+  "connections": {
+    "a": "el-kueche-dose-west-nord.right2",
+    "b": "el-kueche-dose-west-tuer.left2"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Waagerechte Leitung an der Westwand Richtung Durchgang zur oberen Eck-Verteilerdose (Foto 20260105_170243.jpg)"
+}

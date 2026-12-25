@@ -1,0 +1,43 @@
+{
+  "id": "el-kueche-kabel-nord-west",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "ground",
+  "host": null,
+  "position": [
+    5.7645,
+    2.32,
+    2.3
+  ],
+  "axes": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      1,
+      0
+    ]
+  },
+  "path": [
+    [
+      -1.3675,
+      0.0,
+      0.0
+    ],
+    [
+      -1.3675,
+      0.2175,
+      0.0
+    ]
+  ],
+  "connections": {
+    "a": "el-kueche-dose-nord-ost.left2",
+    "b": "el-kueche-dose-west-nord.left2"
+  },
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "estimated": true,
+  "note": "Waagerechte Weiterführung an der Nordwand in die NW-Ecke und auf die Westwand (Foto 20260105_170243.jpg)"
+}

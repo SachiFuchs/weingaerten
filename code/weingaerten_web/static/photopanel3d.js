@@ -1,8 +1,9 @@
 // /haus3d: Right-side "Fotos" tab panel (filter, jump to 3D camera, save current 3D view, ref links, lightbox).
 const PhotoPanel3d = (function () {
   let photos = [], refs = {}, viewpoints = [], hooks = null;
-  let activePhotoId = '', pane = null, countEl = null, lbDlg = null;
+  let activePhotoId = '', pane = null, countEl = null, lbDlg = null, listWrapEl = null;
   let searchQ = '', roomFilter = '', camFilter = '', loadLayers = true, saveLayers = true;
+  let onlyVisibleCam = false, thumbSize = 'sm', camMoveTimer = 0;
 
   const roomLabel = new Map(), areaLabel = new Map(), tradeLabel = new Map(), refName = new Map();
 
@@ -157,6 +158,7 @@ const PhotoPanel3d = (function () {
       } else if (roomFilter && !(p.rooms || []).includes(roomFilter)) return false;
       if (camFilter === 'with' && !p.camera) return false;
       if (camFilter === 'without' && p.camera) return false;
+      if (onlyVisibleCam && hooks && typeof hooks.isPhotoVisible === 'function' && !hooks.isPhotoVisible(p)) return false;
       return true;
     }).sort((a, b) => (b.taken_at || '').localeCompare(a.taken_at || ''));
   }
@@ -175,6 +177,13 @@ const PhotoPanel3d = (function () {
       + '</div><div class="pp3d-row">'
       + '<select id="pp3d-room"><option value="">Alle Räume / Bereiche</option></select>'
       + '<select id="pp3d-cam"><option value="">Alle</option><option value="with">Mit 3D-Kamera</option><option value="without">Ohne Kamera</option></select>'
+      + '</div><div class="pp3d-tools">'
+      + '<button type="button" class="btn2 btn-sm' + (onlyVisibleCam ? ' on' : '') + '" id="pp3d-vis-cam" title="Zeigt nur Fotos, deren Kamera-Marker im aktuellen 3D-Bildausschnitt sichtbar ist">Nur Sichtbare Kamera-Marker</button>'
+      + '<span class="pp3d-size-grp" role="group" aria-label="Foto-Grösse">'
+      + '<button type="button" class="btn2 btn-sm' + (thumbSize === 'sm' ? ' on' : '') + '" data-size="sm" title="Klein (Standard)">Klein</button>'
+      + '<button type="button" class="btn2 btn-sm' + (thumbSize === 'md' ? ' on' : '') + '" data-size="md" title="Mittel (doppelte Grösse)">Mittel</button>'
+      + '<button type="button" class="btn2 btn-sm' + (thumbSize === 'lg' ? ' on' : '') + '" data-size="lg" title="Gross (achtfache Grösse)">Gross</button>'
+      + '</span>'
       + '</div><div class="pp3d-checks">'
       + '<label><input type="checkbox" id="pp3d-load-l"' + (loadLayers ? ' checked' : '') + '> Layer mit laden</label>'
       + '<label><input type="checkbox" id="pp3d-save-l"' + (saveLayers ? ' checked' : '') + '> Layer mitspeichern</label>'
@@ -190,11 +199,26 @@ const PhotoPanel3d = (function () {
     bar.querySelector('#pp3d-q').oninput = e => { searchQ = e.target.value; renderList(listWrap); };
     rSel.onchange = () => { roomFilter = rSel.value; renderList(listWrap); };
     cSel.onchange = () => { camFilter = cSel.value; renderList(listWrap); };
+    const visBtn = bar.querySelector('#pp3d-vis-cam');
+    visBtn.onclick = () => {
+      onlyVisibleCam = !onlyVisibleCam;
+      visBtn.classList.toggle('on', onlyVisibleCam);
+      renderList(listWrap);
+    };
+    const sizeBtns = bar.querySelectorAll('.pp3d-size-grp button');
+    sizeBtns.forEach(btn => {
+      btn.onclick = () => {
+        thumbSize = btn.dataset.size || 'sm';
+        sizeBtns.forEach(b => b.classList.toggle('on', b === btn));
+        listWrap.className = 'pp3d-list size-' + thumbSize;
+      };
+    });
     bar.querySelector('#pp3d-load-l').onchange = e => { loadLayers = e.target.checked; };
     bar.querySelector('#pp3d-save-l').onchange = e => { saveLayers = e.target.checked; };
 
     const listWrap = document.createElement('div');
-    listWrap.className = 'pp3d-list';
+    listWrap.className = 'pp3d-list size-' + thumbSize;
+    listWrapEl = listWrap;
     pane.appendChild(listWrap);
     renderList(listWrap, list);
   }
@@ -498,5 +522,14 @@ const PhotoPanel3d = (function () {
   function getPhotos() { return photos; }
   function getActiveId() { return activePhotoId; }
 
-  return { init, selectPhoto, showPhotoDetail, setViewpoints, getPhotos, getActiveId };
+  function onCameraMoved() {
+    if (!onlyVisibleCam || !listWrapEl) return;
+    if (camMoveTimer) clearTimeout(camMoveTimer);
+    camMoveTimer = setTimeout(() => {
+      camMoveTimer = 0;
+      if (onlyVisibleCam && listWrapEl) renderList(listWrapEl);
+    }, 150);
+  }
+
+  return { init, selectPhoto, showPhotoDetail, setViewpoints, getPhotos, getActiveId, onCameraMoved };
 })();

@@ -1,0 +1,26 @@
+{
+  "id": "el-kueche-sd-ip44",
+  "component": "tga-component:steckdose-aufputz-2-fach-ip44-grau",
+  "storey": "ground",
+  "host": {
+    "wall": "w-1",
+    "face": "inside"
+  },
+  "u": 2.6,
+  "z": 0.64,
+  "depth": 0.05,
+  "connections": {
+    "top": "el-kueche-kabel-ip44.b"
+  },
+  "open_ok": [
+    "front1",
+    "front2",
+    "left",
+    "right"
+  ],
+  "system": "electrical-kueche",
+  "circuit": "Küche",
+  "planned": true,
+  "estimated": true,
+  "note": "2x IP44-Feuchtraum-Aufputzsteckdose rechts unterhalb der IP54-Dose (Geschirrspüler & Waschmaschine, kommen später)"
+}

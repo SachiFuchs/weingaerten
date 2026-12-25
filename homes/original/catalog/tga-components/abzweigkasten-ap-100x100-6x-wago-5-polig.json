@@ -1,0 +1,178 @@
+{
+  "id": "abzweigkasten-ap-100x100-6x-wago-5-polig",
+  "name": "Abzweigkasten AP 100 × 100 mm IP54 mit 6 × WAGO 5-polig",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Stromkreis",
+  "params": {
+    "part_type": "box",
+    "mounting": "surface",
+    "box_function": "junction",
+    "size": "100 × 100 × 40 mm"
+  },
+  "assembly": {
+    "main": "tga-component:abzweigkasten-aufputz-100-mm-x-100-mm-grau-ip54",
+    "parts": [
+      {
+        "ref": "tga-component:wago-hebelklemme-0-2-4-mm2-5-polig-5-stueck",
+        "count": 6
+      }
+    ]
+  },
+  "note": "TGA-Baugruppe aus Aufputz-Abzweigkasten 100 × 100 × 40 mm IP54 mit 6 × 5-poliger WAGO-221-Hebelklemme (je 2 gebrückte Klemmen für L, N, PE -> bis zu 8 Leitungen); 12 Anschlusspunkte (je 3 pro Seite) für NYM-J 1,5 mm² oder 2,5 mm².",
+  "placement": {
+    "hosts": [
+      "wall",
+      "ceiling"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "connection": {
+    "line": "power",
+    "mounting": "surface",
+    "box_function": "junction"
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Verteilerdosen",
+    "shape": "box",
+    "size": [
+      0.1,
+      0.1,
+      0.04
+    ],
+    "layout": {
+      "points": {
+        "top": 3,
+        "bottom": 3,
+        "left": 3,
+        "right": 3
+      },
+      "max_connections": 8
+    },
+    "ports": [
+      {
+        "id": "top1",
+        "pos": [-0.03, 0.05, -0.02],
+        "dir": [0, 1, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "top2",
+        "pos": [0.0, 0.05, -0.02],
+        "dir": [0, 1, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "top3",
+        "pos": [0.03, 0.05, -0.02],
+        "dir": [0, 1, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "bot1",
+        "pos": [-0.03, -0.05, -0.02],
+        "dir": [0, -1, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "bot2",
+        "pos": [0.0, -0.05, -0.02],
+        "dir": [0, -1, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "bot3",
+        "pos": [0.03, -0.05, -0.02],
+        "dir": [0, -1, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "left1",
+        "pos": [-0.05, -0.03, -0.02],
+        "dir": [-1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "left2",
+        "pos": [-0.05, 0.0, -0.02],
+        "dir": [-1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "left3",
+        "pos": [-0.05, 0.03, -0.02],
+        "dir": [-1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "right1",
+        "pos": [0.05, -0.03, -0.02],
+        "dir": [1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "right2",
+        "pos": [0.05, 0.0, -0.02],
+        "dir": [1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      },
+      {
+        "id": "right3",
+        "pos": [0.05, 0.03, -0.02],
+        "dir": [1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "gender": "any",
+        "cores": [3],
+        "cable_types": ["NYM-J"]
+      }
+    ]
+  }
+}
