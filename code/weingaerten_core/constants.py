@@ -41,9 +41,9 @@ ROOM_USAGES = {"NUF1": "Wohnen und Aufenthalt", "NUF2": "Büroarbeit", "NUF3": "
 PANE_OPENING_TYPES = {"fixed", "turn_left", "turn_right", "tilt", "tilt_turn_left", "tilt_turn_right", "pivot"}
 
 READ_COMMANDS = ("CATALOG", "ELEMENT", "RESOLVE", "HOUSE", "BOM", "USAGE", "TGA_CATALOG",
-                 "CEILING_CHECK",
+                 "CEILING_CHECK", "FOUNDATION_CHECK",
                  "IFC_LIST", "IFC_DOWNLOAD", "IFC_PREVIEW", "IFC_CHECK")
 WRITE_COMMANDS = ("SAVE", "DELETE", "OPENING_SAVE", "OPENING_DELETE", "LINING_SAVE", "LINING_DELETE", "WALLS_SAVE",
                   "ROOM_SAVE", "ROOM_DELETE", "PART_SAVE", "PART_DELETE",
-                  "CEILING_FLOOR_SAVE", "CEILING_JOISTS_SAVE",
+                  "CEILING_FLOOR_SAVE", "CEILING_JOISTS_SAVE", "FOUNDATION_SAVE",
                   "IFC_EXPORT", "IFC_UPLOAD", "IFC_IMPORT", "IFC_DELETE")

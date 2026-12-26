@@ -1,0 +1,25 @@
+{
+  "id": "skv-heizkreisverteiler-7",
+  "name": "Heizkreisverteiler Edelstahl 7 Heizkreise (EG, Aufputz)",
+  "category": "Heizung",
+  "appearance": {
+    "color": "#CFD8DC",
+    "roughness": 0.32
+  },
+  "description": "Offener 7-fach Edelstahl-Heizkreisverteiler auf Befestigungskonsolen unter der Kellerdecke (Vorlaufbalken oben mit 7 Topmetern, Rücklaufbalken unten mit 7 M30×1,5-Ventilen, 2 Kugelhähne rechts, 2 KFE-Hähne links; reale Ausführung laut Foto 20261124_122804.jpg).",
+  "values_source": "Foto 20261124_122804.jpg / Böhringer Angebot 25-0023",
+  "product": {
+    "model": "SKV Edelstahl-Heizkreisverteiler 7 HK",
+    "offers": [
+      {
+        "supplier": "company:boehringer-heizungsbau",
+        "price": 612.0,
+        "currency": "EUR",
+        "price_basis": "net",
+        "date": "2025-04-14",
+        "source": "Angebot 25-0023, Pos. 3.4 (ursprünglich 5-fach kalkuliert, real als 7-fach verbaut)",
+        "document": "document:2025-04-14-boehringer-25-0023-angebot-waermepumpe"
+      }
+    ]
+  }
+}

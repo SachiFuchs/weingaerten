@@ -20,9 +20,9 @@ START_CARDS: Tuple[_CardDef, ...] = (
     ),
     (
         "planung", "st-blue", "Planung", "/planung",
-        "2D-Grundrisse, Wandansichten, Räume, Decken & reale Fotodokumentation.",
+        "2D-Grundrisse, Wandansichten, Räume, Decken & Fundament.",
         (("Grundriss", "/grundriss"), ("Wände", "/waende"), ("Räume", "/raeume"),
-         ("Decken", "/decken"), ("Fotos", "/fotos")),
+         ("Decken", "/decken"), ("Fundament", "/planung/fundament")),
     ),
     (
         "materialien", "st-teal", "Materialien", "/katalog/materialien",
@@ -31,9 +31,10 @@ START_CARDS: Tuple[_CardDef, ...] = (
     ),
     (
         "katalog", "st-teal", "Katalog & Bauteile", "/katalog",
-        "Zentrale Stammdaten: Schichtaufbauten, Bauteile, Klassen, Firmen und Adressen.",
+        "Zentrale Stammdaten: Schichtaufbauten, Bauteile, Klassen, Firmen, Adressen & Fotos.",
         (("Aufbauten", "/katalog/aufbauten"), ("Bauteile", "/katalog/bauteile"),
-         ("Klassen", "/katalog/klassen"), ("Firmen & Adressen", "/katalog/firmen")),
+         ("Klassen", "/katalog/klassen"), ("Firmen & Adressen", "/katalog/firmen"),
+         ("Fotos", "/fotos")),
     ),
     (
         "dokumente", "st-amber", "Dokumente", "/katalog/dokumente",
@@ -49,6 +50,11 @@ START_CARDS: Tuple[_CardDef, ...] = (
         "smarthome", "st-orange", "Smart Home", "/smarthome",
         "Lokale Smart-Home-Systeme, Credentials, Steuerung & Katalog-/TGA-Abgleich.",
         (("Geräte", "/smarthome/geraete"), ("Räume, Zonen & Szenen", "/smarthome/raeume"), ("Katalog-Abgleich", "/smarthome/katalog"), ("Verbindungen", "/smarthome/verbindungen")),
+    ),
+    (
+        "heizung", "st-orange", "Heizung", "/heizung",
+        "Interaktives Heizungsschema (WSB 8, Naturbo DG, Bekotec EG): Live-Monitoring, Simulation & Tagebuch.",
+        (),
     ),
     (
         "mengen", "st-green", "Mengen", "/mengen",

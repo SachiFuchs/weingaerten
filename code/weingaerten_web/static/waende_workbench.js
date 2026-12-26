@@ -208,12 +208,21 @@ window.WaendeWB=(()=>{
    });
   });
   heatingPartsOnWall(w).forEach(({p,c})=>{
-   const wP=(c.size&&c.size[0])||0.625,hP=(c.size&&c.size[1])||1.05,dP=(c.size&&c.size[2])||0.07;
+   const wRaw=(c.size&&c.size[0])||0.625,hRaw=(c.size&&c.size[1])||1.05,dP=(c.size&&c.size[2])||0.07;
+   const ang=(((p.rot||{}).plane)||0)*Math.PI/180,ca=Math.abs(Math.cos(ang)),sa=Math.abs(Math.sin(ang));
+   const wP=wRaw*ca+hRaw*sa,hP=wRaw*sa+hRaw*ca;
    const side=(p.host&&p.host.face==='left')?'outside':'inside';
+   const raw=[];
+   const adhMat=c.materials&&c.materials.adhesive;
+   const adhM=Number(c.adhesive_thickness)||0;
+   if(adhMat&&adhM>0){
+    raw.push({key:'nb-adh:'+adhMat,name:matName(adhMat),cm:Math.round(adhM*1000)/10,art:'Innendämmung / Wandheizung',col:matColor(adhMat)});
+   }
+   raw.push({key:'nb:'+(p.component||'panel'),name:c.name||'Naturbo Wandheizung',cm:Math.round(dP*1000)/10,art:'Innendämmung / Wandheizung',col:'#FECACA'});
    out.push({
     kind:'heating',side,
-    u0:p.u-wP/2,u1:p.u+wP/2,z0:p.z,z1:p.z+hP,
-    layers:[{key:'nb:'+(p.component||'panel'),name:c.name||'Naturbo Wandheizung',cm:Math.round(dP*1000)/10,art:'Innendämmung / Wandheizung',col:'#FECACA'}]
+    u0:p.u-wP/2,u1:p.u+wP/2,z0:p.z-hP/2,z1:p.z+hP/2,
+    layers:side==='outside'?raw.slice().reverse():raw
    });
   });
   return out;

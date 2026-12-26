@@ -156,7 +156,202 @@
           "size": 0.06,
           "stroke": "#263238"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "body",
+            "kind": "box",
+            "name": "Gehäuse Geschirrspüler",
+            "pos": [
+              0.0,
+              0.045,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.6,
+              0.755,
+              0.58
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#94A3B8",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "plinth",
+            "kind": "box",
+            "name": "Sockel zurückgesetzt",
+            "pos": [
+              0.0,
+              -0.3775,
+              -0.03
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.58,
+              0.09,
+              0.52
+            ],
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "door",
+            "kind": "box",
+            "name": "Fronttür",
+            "pos": [
+              0.0,
+              -0.015,
+              0.295
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.592,
+              0.625,
+              0.016
+            ],
+            "color": "#FFFFFF",
+            "stroke": "#CBD5E1",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "panel",
+            "kind": "box",
+            "name": "Bedienblende",
+            "pos": [
+              0.0,
+              0.3575,
+              0.296
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.592,
+              0.115,
+              0.018
+            ],
+            "color": "#F1F5F9",
+            "stroke": "#64748B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "handle",
+            "kind": "box",
+            "name": "Griffmulde",
+            "pos": [
+              0.0,
+              0.3525,
+              0.306
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.18,
+              0.032,
+              0.01
+            ],
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "dial",
+            "kind": "cylinder",
+            "name": "Programmwähler",
+            "pos": [
+              -0.18,
+              0.3575,
+              0.309
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.022,
+            "h": 0.012,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "chrome"
+          },
+          {
+            "id": "display",
+            "kind": "box",
+            "name": "LED-Anzeige",
+            "pos": [
+              0.17,
+              0.3575,
+              0.306
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.08,
+              0.026,
+              0.004
+            ],
+            "color": "#1E293B",
+            "stroke": "#0F172A",
+            "pattern": "solid",
+            "material": "glass"
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Marke",
+            "pos": [
+              -0.24,
+              0.3925,
+              0.307
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "BOSCH",
+            "font_size": 0.014,
+            "color": "#B91C1C"
+          }
+        ]
+      }
     }
   },
   "photos": [

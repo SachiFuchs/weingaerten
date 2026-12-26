@@ -1,0 +1,153 @@
+{
+  "id": "weishaupt-pumpenabschaltung-fbh-nachruesten",
+  "name": "Weishaupt Pumpenabschaltung F51 (NACHRÜSTEN · HK 1 DG-Wandheizung)",
+  "description": "ROT markierte Nachrüst-Komponente: Maximal-Temperaturwächter F51 am Vorlauf HK 1 zum Schutz der Naturbo-Lehmwandheizung (fehlt im Angebot Böhringer 25-0023 Pos. 1.12)",
+  "class": "tga-class:install-part",
+  "din276": "440",
+  "system_type": "Steuerung",
+  "catalog_material": "material:weishaupt-pumpenabschaltung-fbh",
+  "params": {
+    "part_type": "other",
+    "unit": "pcs",
+    "mounting": "surface"
+  },
+  "placement": {
+    "hosts": [
+      "wall"
+    ],
+    "modes": [
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Steuerung",
+    "shape": "box",
+    "size": [
+      0.08,
+      0.08,
+      0.045
+    ],
+    "ports": [
+      {
+        "id": "pwr",
+        "pos": [0, -0.04, 0],
+        "dir": [0, -1, 0],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [3],
+        "gender": "any",
+        "angle": "any",
+        "label": "Steckerkabel 3x0,75 (F51 Nachrüstung)"
+      }
+    ],
+    "layout": {
+      "symbol": "other",
+      "size": [0.08, 0.08, 0.045],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 0.08,
+          "h": 0.08,
+          "stroke": "#991B1B",
+          "fill": "#DC2626"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": 0.01,
+          "r": 0.02,
+          "stroke": "#FFFFFF",
+          "fill": "#FEE2E2"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.025,
+          "text": "F51 NACHR.",
+          "size": 0.013,
+          "stroke": "#FFFFFF"
+        }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "housing",
+            "kind": "box",
+            "name": "Thermostatgehäuse ROT (Nachrüsten)",
+            "pos": [0.0, 0.0, 0.0],
+            "rot": [0, 0, 0],
+            "size": [0.08, 0.08, 0.037],
+            "color": "#DC2626",
+            "stroke": "#7F1D1D",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "cover",
+            "kind": "box",
+            "name": "Frontdeckel ROT (Nachrüsten)",
+            "pos": [0.0, 0.0, 0.0185],
+            "rot": [0, 0, 0],
+            "size": [0.076, 0.076, 0.008],
+            "color": "#EF4444",
+            "stroke": "#991B1B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "dial",
+            "kind": "cylinder",
+            "name": "Temperatur-Einstellrad",
+            "pos": [0.0, 0.006, 0.0285],
+            "rot": [0, 0, 0],
+            "axis": "w",
+            "r": 0.018,
+            "h": 0.012,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#FFFFFF",
+            "stroke": "#991B1B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "gland",
+            "kind": "cylinder",
+            "name": "Kabelverschraubung",
+            "pos": [0.0, -0.046, 0.0],
+            "rot": [0, 0, 0],
+            "axis": "y",
+            "r": 0.007,
+            "h": 0.012,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#991B1B",
+            "stroke": "#7F1D1D",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Beschriftung Nachrüsten",
+            "pos": [0.0, -0.024, 0.0245],
+            "rot": [0, 0, 0],
+            "face": "front",
+            "text": "F51 NACHR.",
+            "font_size": 0.008,
+            "color": "#FFFFFF"
+          }
+        ]
+      }
+    }
+  }
+}

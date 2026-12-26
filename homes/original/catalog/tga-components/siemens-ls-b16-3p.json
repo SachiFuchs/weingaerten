@@ -180,7 +180,399 @@
           "size": 0.009,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "body-rear",
+            "kind": "box",
+            "name": "Gehäuse Rückteil",
+            "pos": [
+              0.0,
+              0.0,
+              -0.0137
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.054,
+              0.09,
+              0.0486
+            ],
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "body-mid",
+            "kind": "box",
+            "name": "Gehäuse Mittelstufe",
+            "pos": [
+              0.0,
+              0.0,
+              0.0198
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.054,
+              0.0648,
+              0.0182
+            ],
+            "color": "#F1F5F9",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "body-front",
+            "kind": "box",
+            "name": "Frontblende",
+            "pos": [
+              0.0,
+              0.0,
+              0.0334
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.054,
+              0.045,
+              0.0091
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#334155",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "din-clip",
+            "kind": "box",
+            "name": "Hutschienen-Rastclip",
+            "pos": [
+              0.0,
+              -0.0288,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.0243,
+              0.012,
+              0.004
+            ],
+            "color": "#64748B",
+            "stroke": "#334155",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "screw-top-1",
+            "kind": "cylinder",
+            "name": "Klemmschraube oben 1",
+            "pos": [
+              -0.018,
+              0.036,
+              0.0033
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.004,
+            "h": 0.008,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "screw-bot-1",
+            "kind": "cylinder",
+            "name": "Klemmschraube unten 1",
+            "pos": [
+              -0.018,
+              -0.036,
+              0.0033
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.004,
+            "h": 0.008,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "screw-top-2",
+            "kind": "cylinder",
+            "name": "Klemmschraube oben 2",
+            "pos": [
+              -0.0,
+              0.036,
+              0.0033
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.004,
+            "h": 0.008,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "screw-bot-2",
+            "kind": "cylinder",
+            "name": "Klemmschraube unten 2",
+            "pos": [
+              -0.0,
+              -0.036,
+              0.0033
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.004,
+            "h": 0.008,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "screw-top-3",
+            "kind": "cylinder",
+            "name": "Klemmschraube oben 3",
+            "pos": [
+              0.018,
+              0.036,
+              0.0033
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.004,
+            "h": 0.008,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "screw-bot-3",
+            "kind": "cylinder",
+            "name": "Klemmschraube unten 3",
+            "pos": [
+              0.018,
+              -0.036,
+              0.0033
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.004,
+            "h": 0.008,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "toggle-base",
+            "kind": "box",
+            "name": "Kipphebel-Aufnahme",
+            "pos": [
+              0.0,
+              -0.004,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.0443,
+              0.014,
+              0.006
+            ],
+            "color": "#334155",
+            "stroke": "#0F172A",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "toggle-lever",
+            "kind": "box",
+            "name": "Schalthebel",
+            "pos": [
+              0.0,
+              -0.008,
+              0.047
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.0443,
+              0.008,
+              0.01
+            ],
+            "color": "#1E293B",
+            "stroke": "#0F172A",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "status-ind",
+            "kind": "box",
+            "name": "Schaltstellungsanzeige",
+            "pos": [
+              0.0,
+              0.008,
+              0.039
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.012,
+              0.005,
+              0.002
+            ],
+            "color": "#16A34A",
+            "stroke": "#14532D",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "accent",
+            "kind": "box",
+            "name": "Farbstreifen",
+            "pos": [
+              0.0,
+              0.018,
+              0.039
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.0475,
+              0.004,
+              0.0015
+            ],
+            "color": "#0F766E",
+            "stroke": "#0F766E",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "lbl-main",
+            "kind": "text",
+            "name": "Typbezeichnung",
+            "pos": [
+              0.0,
+              0.014,
+              0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "SIEMENS",
+            "font_size": 0.007,
+            "color": "#0F172A"
+          },
+          {
+            "id": "lbl-sub",
+            "kind": "text",
+            "name": "Nennwert",
+            "pos": [
+              0.0,
+              -0.018,
+              0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "B16 3P",
+            "font_size": 0.0055,
+            "color": "#334155"
+          }
+        ]
+      }
     }
   },
   "properties": {

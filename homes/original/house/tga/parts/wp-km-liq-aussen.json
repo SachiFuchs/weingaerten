@@ -1,0 +1,52 @@
+{
+  "id": "wp-km-liq-aussen",
+  "component": "tga-component:weishaupt-kaeltemittelleitung-wsb-10m-liq",
+  "storey": "basement",
+  "position": [
+    7.798,
+    6.083,
+    0.363
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.763
+    ],
+    [
+      -0.408,
+      -0.911,
+      -0.763
+    ],
+    [
+      -0.408,
+      -0.911,
+      -2.313
+    ],
+    [
+      -0.789,
+      -0.911,
+      -2.313
+    ]
+  ],
+  "system": "heating-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-aussengeraet.km1",
+    "b": "wp-hrd-150.km1in"
+  },
+  "note": "Kältemittel-Flüssigkeitsleitung 1/4\" außen von Außengerät (1) zu HRD 150",
+  "medium": "refrigerant"
+}

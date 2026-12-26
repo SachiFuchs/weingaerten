@@ -1,0 +1,62 @@
+{
+  "id": "wp-tw-kw-aqua-zulauf",
+  "component": "tga-component:cu-rohr-22x1-5",
+  "storey": "basement",
+  "position": [
+    6.651,
+    3.46,
+    -1.52
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      -0.05
+    ],
+    [
+      0.064,
+      0.0,
+      -0.05
+    ],
+    [
+      0.064,
+      -0.999,
+      -0.05
+    ],
+    [
+      -1.331,
+      -0.999,
+      -0.05
+    ],
+    [
+      -1.331,
+      -0.999,
+      -0.28
+    ],
+    [
+      -1.261,
+      -0.999,
+      -0.28
+    ]
+  ],
+  "system": "water-supply-kg",
+  "planned": true,
+  "connections": {
+    "a": "wp-tw-kw-t-abzweig.b",
+    "b": "wp-aqua-gruppe.in"
+  },
+  "note": "Kaltwasser-Zulauf Cu 22x1,5 ab T-Abzweig Schlauchhahn zur Weishaupt Aqua-Anschlussgruppe",
+  "medium": "cold_water"
+}

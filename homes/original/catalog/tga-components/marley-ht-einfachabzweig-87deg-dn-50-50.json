@@ -120,122 +120,315 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.06,
-          "h": 0.05,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "circle",
-          "x": -0.0008,
-          "y": 0.015,
-          "r": 0.025,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "circle",
-          "x": -0.0012,
-          "y": 0.0234,
-          "r": 0.0284,
-          "stroke": "#37474F",
-          "fill": "#9AA0A6"
-        },
-        {
-          "kind": "line",
-          "x": -0.025,
-          "y": -0.0013,
-          "x2": -0.0265,
-          "y2": 0.0287,
-          "stroke": "#455A64"
-        },
-        {
-          "kind": "line",
-          "x": 0.025,
-          "y": 0.0013,
-          "x2": 0.0234,
-          "y2": 0.0313,
-          "stroke": "#455A64"
-        },
-        {
-          "kind": "line",
-          "x": 0.0321,
-          "y": 0.0317,
-          "x2": -0.0353,
-          "y2": 0.0282,
-          "stroke": "#37474F"
-        },
-        {
-          "kind": "rect",
-          "x": -0.0217,
-          "y": 0,
-          "w": 0.0165,
-          "h": 0.0675,
-          "stroke": "#37474F",
-          "fill": "#9AA0A6"
-        },
-        {
-          "kind": "line",
-          "x": -0.0135,
-          "y": 0.0,
-          "x2": 0.0195,
-          "y2": 0.0,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.0195,
-          "y": 0.0,
-          "x2": 0.0075,
-          "y2": 0.0084,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.0195,
-          "y": 0.0,
-          "x2": 0.0075,
-          "y2": -0.0084,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": -0.0013,
-          "y": 0.0255,
-          "x2": -0.0004,
-          "y2": 0.0075,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": -0.0004,
-          "y": 0.0075,
-          "x2": 0.0048,
-          "y2": 0.0159,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": -0.0004,
-          "y": 0.0075,
-          "x2": -0.0065,
-          "y2": 0.0153,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": -0.0558,
-          "text": "HT 50/50 87°",
-          "size": 0.018,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "main-body",
+            "name": "Hauptrohr HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.002,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.025,
+            "h": 0.056,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "branch-stub",
+            "name": "Abzweigstutzen HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0011,
+              0.0205,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              93.0
+            ],
+            "r": 0.025,
+            "h": 0.041,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-sleeve",
+            "name": "Steckmuffe HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.022,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0285,
+            "h": 0.016,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-bead",
+            "name": "Dichtsicke HT DN 50",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              -0.0255,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.031,
+            "r_inner": 0.0268,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-seal",
+            "name": "Lippendichtung EPDM HT DN 50",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.0282,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.026,
+            "r_inner": 0.0218,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0032
+          },
+          {
+            "id": "socket-a-bore",
+            "name": "Muffenöffnung HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0288,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0213,
+            "h": 0.0016,
+            "color": "#2B3238",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "socket-a-trans",
+            "name": "Muffenübergang HT DN 50",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              -0.011,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_bottom": 0.025,
+            "r_top": 0.0285,
+            "h": 0.006,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-c-sleeve",
+            "name": "Steckmuffe HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0017,
+              0.0334,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              93.0
+            ],
+            "r": 0.0285,
+            "h": 0.015,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-c-bead",
+            "name": "Dichtsicke HT DN 50",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              -0.0019,
+              0.0367,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              93.0
+            ],
+            "r_outer": 0.031,
+            "r_inner": 0.0268,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-c-seal",
+            "name": "Lippendichtung EPDM HT DN 50",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.002,
+              0.0391,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              93.0
+            ],
+            "r_outer": 0.026,
+            "r_inner": 0.0218,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0032
+          },
+          {
+            "id": "socket-c-bore",
+            "name": "Muffenöffnung HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.002,
+              0.0397,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              93.0
+            ],
+            "r": 0.0213,
+            "h": 0.0016,
+            "color": "#2B3238",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "socket-c-trans",
+            "name": "Muffenübergang HT DN 50",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              -0.0012,
+              0.0234,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              93.0
+            ],
+            "r_bottom": 0.025,
+            "r_top": 0.0285,
+            "h": 0.005,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-chamfer",
+            "name": "Spitzende Fase HT DN 50",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.028,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.025,
+            "r_top": 0.0233,
+            "h": 0.004,
+            "color": "#B6BCC2",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-bore",
+            "name": "Rohröffnung HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0292,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.021,
+            "h": 0.0012,
+            "color": "#2B3238",
+            "stroke": "#111827",
+            "material": "matte"
+          }
+        ]
+      }
     }
   }
 }

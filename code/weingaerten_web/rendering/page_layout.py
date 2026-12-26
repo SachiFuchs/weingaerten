@@ -2,7 +2,7 @@
 import logging
 from typing import Callable, Dict, Optional
 
-from ..constants import ADMIN_URLS, AUSWERTUNGEN_URLS, MENU, PLANUNG_URLS
+from ..constants import ADMIN_URLS, AUSWERTUNGEN_URLS, KATALOG_URLS, MENU, PLANUNG_URLS
 from ..static_assets import StaticAssets
 from .html_tools import HtmlTools
 
@@ -59,7 +59,7 @@ class PageLayout:
         elif url == "/planung" and active in PLANUNG_URLS:
             # the group heading is highlighted while one of its sub pages is open
             classes.append("grp")
-        elif url == "/katalog" and active.startswith("/katalog/"):
+        elif url == "/katalog" and (active.startswith("/katalog/") or active in KATALOG_URLS):
             # the group heading is highlighted while one of its sub pages is open
             classes.append("grp")
         elif url == "/smarthome" and active.startswith("/smarthome/"):

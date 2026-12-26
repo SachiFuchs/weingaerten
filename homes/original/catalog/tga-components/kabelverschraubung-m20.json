@@ -110,7 +110,136 @@
           "size": 0.007,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "thread-m20",
+            "kind": "cylinder",
+            "name": "Anschlussgewinde M20",
+            "pos": [
+              0.0,
+              -0.0135,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.01,
+            "h": 0.01,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#9CA3AF",
+            "stroke": "#4B5563",
+            "pattern": "ribs",
+            "material": "plastic"
+          },
+          {
+            "id": "hex-body",
+            "kind": "prism",
+            "name": "Sechskantkörper",
+            "pos": [
+              0.0,
+              -0.0045,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "sides": 6,
+            "r": 0.0135,
+            "h": 0.008,
+            "color": "#D1D5DB",
+            "stroke": "#374151",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "seal-ring",
+            "kind": "ring",
+            "name": "Dichtring",
+            "pos": [
+              0.0,
+              -0.0085,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "profile": "flat",
+            "r_outer": 0.013,
+            "r_inner": 0.01,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "pattern": "solid",
+            "material": "matte",
+            "h": 0.002
+          },
+          {
+            "id": "dome-nut",
+            "kind": "prism",
+            "name": "Hutmutter",
+            "pos": [
+              0.0,
+              0.0075,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "sides": 6,
+            "r": 0.0125,
+            "h": 0.014,
+            "color": "#E5E7EB",
+            "stroke": "#374151",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "dome-tip",
+            "kind": "cone",
+            "name": "Zugentlastung",
+            "pos": [
+              0.0,
+              0.0165,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r_bottom": 0.011,
+            "r_top": 0.007,
+            "h": 0.005,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#D1D5DB",
+            "stroke": "#374151",
+            "pattern": "solid",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   },
   "properties": {

@@ -1,0 +1,100 @@
+{
+  "id": "hmip-wth-1",
+  "name": "Homematic IP Wandthermostat mit Luftfeuchtigkeitssensor (HmIP-WTH-1)",
+  "description": "Funk-Wandthermostat (868 MHz) mit beleuchtetem Display, Drehrad sowie Temperatur- und Luftfeuchtigkeitssensor für Einzelraumregelung im DG (Schlafzimmer, Bad DG, Treppenzimmer).",
+  "class": "tga-class:terminal",
+  "din276": "420",
+  "system_type": "Wandheizung",
+  "params": {
+    "terminal_type": "switch",
+    "mounting": "surface",
+    "width": 0.086,
+    "height": 0.086,
+    "depth": 0.025
+  },
+  "note": "Geplante Funk-Raumthermostate (3× Stück: Schlafzimmer [HK1+HK2], Bad DG [HK3], Treppenzimmer [HK4]).",
+  "properties": {
+    "width": { "value": 0.086, "unit": "m", "source": "datasheet:homematic-ip-hmip-wth-1" },
+    "height": { "value": 0.086, "unit": "m", "source": "datasheet:homematic-ip-hmip-wth-1" },
+    "depth": { "value": 0.025, "unit": "m", "source": "datasheet:homematic-ip-hmip-wth-1" },
+    "manufacturer_article_no": { "value": "156669A0", "unit": null, "source": "datasheet:homematic-ip-hmip-wth-1" }
+  },
+  "placement": {
+    "hosts": ["wall"],
+    "modes": ["on"]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Regelung",
+    "shape": "box",
+    "size": [0.086, 0.086, 0.025],
+    "ports": [
+      {
+        "id": "rf",
+        "pos": [0.0, 0.0, -0.025],
+        "dir": [0, 0, -1],
+        "line": "other",
+        "dn": 1,
+        "gender": "any",
+        "label": "Funk 868 MHz (Batterie 2× AAA)"
+      }
+    ],
+    "layout": {
+      "symbol": "switch",
+      "size": [0.086, 0.086, 0.025],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "frame",
+            "name": "Wechselrahmen 86×86 mm",
+            "kind": "box",
+            "pos": [0.0, 0.0, -0.02],
+            "rot": [0, 0, 0],
+            "size": [0.086, 0.086, 0.01],
+            "color": "#F8FAFC",
+            "stroke": "#B0BEC5",
+            "material": "plastic"
+          },
+          {
+            "id": "module",
+            "name": "Thermostat-Einsatz 55×55 mm",
+            "kind": "box",
+            "pos": [0.0, 0.0, -0.009],
+            "rot": [0, 0, 0],
+            "size": [0.055, 0.055, 0.014],
+            "color": "#FFFFFF",
+            "stroke": "#90A4AE",
+            "material": "plastic"
+          },
+          {
+            "id": "lcd",
+            "name": "LC-Display (Temp / rF)",
+            "kind": "box",
+            "pos": [0.0, 0.008, -0.001],
+            "rot": [0, 0, 0],
+            "size": [0.038, 0.024, 0.002],
+            "color": "#DCE5EC",
+            "stroke": "#455A64",
+            "material": "glass"
+          },
+          {
+            "id": "dial",
+            "name": "Dreh-/Drück-Stellrad",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0, -0.014, 0.002],
+            "rot": [0, 0, 0],
+            "r": 0.01,
+            "h": 0.006,
+            "color": "#ECEFF1",
+            "stroke": "#78909C",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hmip-wth-1"
+}

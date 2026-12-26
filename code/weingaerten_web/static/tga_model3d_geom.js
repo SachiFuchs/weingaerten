@@ -634,9 +634,11 @@ window.TgaModel3dGeom=(()=>{
     t.textContent=it.prim.text||'';g.appendChild(t);return;
    }
    const fill=ensureSvgPattern(sv,defs,mp,Math.max(6,(S||200)*0.015),'m3w');
+   // In 2D wall elevation, keep panel plaster/board boxes translucent so internal heating tubes stay visible for planning.
+   const fillOp=(p.shape==='panel'&&it.prim.kind==='box')?Math.min(mp.opacity,0.35):mp.opacity;
    if(it.vis&&it.vis.length){
     const dStr=it.vis.map(f=>'M'+f.pts.map(q=>q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' L')+' Z').join(' ');
-    g.appendChild(sv('path',{d:dStr,fill,'fill-opacity':mp.opacity,stroke:isCur?'#1C69D4':'none','stroke-width':isCur?1.2:0}));
+    g.appendChild(sv('path',{d:dStr,fill,'fill-opacity':fillOp,stroke:isCur?'#1C69D4':'none','stroke-width':isCur?1.2:0}));
     g.appendChild(sv('path',{d:dStr,fill:'none',stroke,'stroke-width':isCur?1.5:0.7,'stroke-opacity':it.prim.kind==='box'||it.prim.kind==='prism'?0.9:0.25,'stroke-dasharray':dash}));
    }
    if(it.creases&&it.creases.length){

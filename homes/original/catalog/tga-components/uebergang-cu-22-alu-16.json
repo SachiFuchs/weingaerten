@@ -85,26 +85,121 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0.01,
-          "w": 0.024,
-          "h": 0.02,
-          "stroke": "#455A64",
-          "fill": "#CFD8DC"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": -0.01,
-          "w": 0.03,
-          "h": 0.02,
-          "stroke": "#795548",
-          "fill": "#C8A14B"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "brass-hex",
+            "name": "Messing-Sechskant Übergang",
+            "kind": "prism",
+            "axis": "w",
+            "sides": 6,
+            "pos": [
+              0,
+              0,
+              -0.001
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.01,
+            "color": "#C8A14B",
+            "stroke": "#795548",
+            "material": "brass"
+          },
+          {
+            "id": "cu-socket",
+            "name": "Kupfer-Pressmuffe 22 mm",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0,
+              0,
+              -0.013
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0132,
+            "h": 0.014,
+            "color": "#B87333",
+            "stroke": "#6D4C2F",
+            "material": "copper"
+          },
+          {
+            "id": "cu-bead",
+            "name": "Presswulst Kupfer 22 mm",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "round",
+            "pos": [
+              0,
+              0,
+              -0.0175
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.0152,
+            "r_inner": 0.0118,
+            "color": "#B87333",
+            "stroke": "#6D4C2F",
+            "material": "copper"
+          },
+          {
+            "id": "stop-ring-alu",
+            "name": "Anschlagring Alu-Verbund 16 mm",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0,
+              0,
+              0.0052
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.0116,
+            "r_inner": 0.0082,
+            "h": 0.0024,
+            "color": "#ECEFF1",
+            "stroke": "#263238",
+            "material": "plastic"
+          },
+          {
+            "id": "alu-sleeve",
+            "name": "Edelstahl-Presshülse 16 mm",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0,
+              0,
+              0.0132
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0102,
+            "h": 0.0136,
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "chrome"
+          }
+        ]
+      }
     }
   }
 }

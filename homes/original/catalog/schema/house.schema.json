@@ -73,6 +73,117 @@
         "plinth": {
           "type": "object",
           "description": "später: { assembly, height }"
+        },
+        "site": {
+          "type": "object",
+          "description": "Standort-, Baugrund- und Wasserdaten (DIN 1054 / DIN 18533 / StrlSchG)",
+          "additionalProperties": false,
+          "properties": {
+            "soil_type": { "type": "string" },
+            "frost_depth": { "type": "number", "minimum": 0.4, "maximum": 2.5 },
+            "water_class": { "enum": ["W1-E", "W2.1-E", "W2.2-E", "W3-E", "W4-E", "unknown"] },
+            "design_water_level": { "type": ["number", "null"] },
+            "gok": { "type": "number" },
+            "gok_sides": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "north": { "type": "number" },
+                "east": { "type": "number" },
+                "south": { "type": "number" },
+                "west": { "type": "number" }
+              }
+            },
+            "backflow_level": { "type": ["number", "null"] },
+            "radon_zone": { "enum": ["none", "elevated", "precaution_area"] },
+            "geotechnical_report": { "type": "boolean" },
+            "note": { "type": "string" }
+          }
+        },
+        "zones": {
+          "type": "array",
+          "description": "Gründungszonen (KG 320, z. B. Teilkeller-Sohle, nicht unterkellerte Bereiche, Terrasse)",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "kind", "z_top"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+              "name": { "type": "string", "minLength": 1 },
+              "kind": { "enum": ["basement_slab", "base_slab", "strip_with_slab", "crawl_space", "terrace_slab", "transition"] },
+              "verification": { "enum": ["assumed", "plan_only", "probed", "engineered"] },
+              "build_phase": { "type": "string" },
+              "rect": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+              "polygon": {
+                "type": "array",
+                "minItems": 3,
+                "items": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+              },
+              "z_top": { "type": "number" },
+              "assembly": { "type": ["string", "null"], "pattern": "^assembly:[a-z0-9]+(-[a-z0-9]+)*$" },
+              "layers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["material", "thickness"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "material": { "type": "string", "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$" },
+                    "thickness": { "type": "number", "exclusiveMinimum": 0 },
+                    "role": { "type": "string" }
+                  }
+                }
+              },
+              "waterproofing": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "present": { "type": "boolean" },
+                  "kind": { "type": "string" },
+                  "note": { "type": "string" }
+                }
+              },
+              "storey_floor_ref": {
+                "type": ["object", "null"],
+                "required": ["storey", "floor"],
+                "additionalProperties": false,
+                "properties": {
+                  "storey": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+                  "floor": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+                }
+              },
+              "cutouts": {
+                "type": "array",
+                "items": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 }
+              },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "footings": {
+          "type": "array",
+          "description": "Streifen-, Einzel- und Frostschürzenfundamente (IfcFooting, KG 322)",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "kind", "material", "z_top", "z_bottom"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+              "name": { "type": "string", "minLength": 1 },
+              "kind": { "enum": ["strip", "pad", "frost_apron"] },
+              "verification": { "enum": ["assumed", "plan_only", "probed", "engineered"] },
+              "material": { "type": "string", "pattern": "^material:[a-z0-9]+(-[a-z0-9]+)*$" },
+              "rect": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+              "polygon": {
+                "type": "array",
+                "minItems": 3,
+                "items": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+              },
+              "z_top": { "type": "number" },
+              "z_bottom": { "type": "number" },
+              "note": { "type": "string" }
+            }
+          }
         }
       }
     },

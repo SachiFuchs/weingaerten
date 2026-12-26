@@ -82,77 +82,203 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.018,
-          "h": 0.018,
-          "stroke": "#795548",
-          "fill": "#C8A14B"
-        },
-        {
-          "kind": "rect",
-          "x": -0.015,
-          "y": 0,
-          "w": 0.0158,
-          "h": 0.016,
-          "stroke": "#455A64",
-          "fill": "#CFD8DC"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0.015,
-          "w": 0.016,
-          "h": 0.0158,
-          "stroke": "#455A64",
-          "fill": "#CFD8DC"
-        },
-        {
-          "kind": "rect",
-          "x": -0.0075,
-          "y": 0,
-          "w": 0.003,
-          "h": 0.018,
-          "stroke": "#263238",
-          "fill": "#ECEFF1"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0.0075,
-          "w": 0.018,
-          "h": 0.003,
-          "stroke": "#263238",
-          "fill": "#ECEFF1"
-        },
-        {
-          "kind": "circle",
-          "x": -0.0114,
-          "y": 0,
-          "r": 0.0022,
-          "stroke": "#263238",
-          "fill": "#FFFFFF"
-        },
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0.0114,
-          "r": 0.0022,
-          "stroke": "#263238",
-          "fill": "#FFFFFF"
-        },
-        {
-          "kind": "text",
-          "x": 0.0144,
-          "y": -0.0144,
-          "text": "90° 11,6",
-          "size": 0.008,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "elbow-corner",
+            "name": "Messing-Winkelkörper 90°",
+            "kind": "sphere",
+            "pos": [
+              0,
+              0,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.009,
+            "color": "#C8A14B",
+            "stroke": "#795548",
+            "material": "brass"
+          },
+          {
+            "id": "elbow-leg-a",
+            "name": "Messing-Stutzen 11.6 mm",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.004,
+              0,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0088,
+            "h": 0.008,
+            "color": "#C8A14B",
+            "stroke": "#795548",
+            "material": "brass"
+          },
+          {
+            "id": "elbow-leg-b",
+            "name": "Messing-Stutzen 11.6 mm",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0,
+              0.004,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0088,
+            "h": 0.008,
+            "color": "#C8A14B",
+            "stroke": "#795548",
+            "material": "brass"
+          },
+          {
+            "id": "stop-ring-a",
+            "name": "Anschlagring 11.6 mm",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.0085,
+              0,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.0092,
+            "r_inner": 0.0068,
+            "h": 0.0024,
+            "color": "#ECEFF1",
+            "stroke": "#263238",
+            "material": "plastic"
+          },
+          {
+            "id": "stop-ring-b",
+            "name": "Anschlagring 11.6 mm",
+            "kind": "ring",
+            "axis": "y",
+            "profile": "flat",
+            "pos": [
+              0,
+              0.0085,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.0092,
+            "r_inner": 0.0068,
+            "h": 0.0024,
+            "color": "#ECEFF1",
+            "stroke": "#263238",
+            "material": "plastic"
+          },
+          {
+            "id": "sleeve-a",
+            "name": "Edelstahl-Presshülse 11.6 mm",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0158,
+              0,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.008,
+            "h": 0.0124,
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "sleeve-b",
+            "name": "Edelstahl-Presshülse 11.6 mm",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0,
+              0.0158,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.008,
+            "h": 0.0124,
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "window-a",
+            "name": "Kontrollfenster a",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.0115,
+              0,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0018,
+            "h": 0.0166,
+            "color": "#263238",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "window-b",
+            "name": "Kontrollfenster b",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0,
+              0.0115,
+              0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0018,
+            "h": 0.0166,
+            "color": "#263238",
+            "stroke": "#111827",
+            "material": "matte"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:naturbo-presskupplung-11-6-90"

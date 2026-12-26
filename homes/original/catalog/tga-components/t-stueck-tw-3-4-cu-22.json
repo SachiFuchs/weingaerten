@@ -1,0 +1,92 @@
+{
+  "id": "t-stueck-tw-3-4-cu-22",
+  "name": "Trinkwasser T-Abzweig 3/4\" IG auf 2× Cu 22 mm",
+  "description": "Messing-Übergangs-T-Stück vom Hauswasser-Schlauchhahn (3/4\" Gewinde) auf Kaltwasser-Zulauf Speicher (Cu 22) und Kaltwasser-Steigleitung Schacht (Cu 22)",
+  "class": "tga-class:pipe-fitting",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "catalog_material": "material:cu-rohr-22x1-5",
+  "params": {
+    "fitting_type": "branch",
+    "system_line": "metal",
+    "dn": 22,
+    "dn_branch": 22
+  },
+  "placement": {
+    "hosts": ["wall"],
+    "modes": ["on"]
+  },
+  "install": {
+    "trade": "water_supply",
+    "group": "Formteile",
+    "shape": "fitting",
+    "outer_diameter": 0.028,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [0, 0, 0.036],
+        "dir": [0, 0, 1],
+        "line": "thread",
+        "dn": 20,
+        "gender": "any",
+        "angle": "any",
+        "label": "Eingang 3/4\" Gewinde (Schlauchhahn)"
+      },
+      {
+        "id": "b",
+        "pos": [0, 0, -0.036],
+        "dir": [0, 0, -1],
+        "line": "metal",
+        "dn": 22,
+        "gender": "any",
+        "angle": "any",
+        "label": "Abgang Cu 22 (Speicher/Aqua-Gruppe)"
+      },
+      {
+        "id": "c",
+        "pos": [0.036, 0, 0],
+        "dir": [1, 0, 0],
+        "line": "metal",
+        "dn": 22,
+        "gender": "any",
+        "angle": "any",
+        "label": "Abgang Cu 22 (KW-Schacht)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "body-v",
+            "kind": "cylinder",
+            "name": "T-Körper vertikal",
+            "axis": "w",
+            "pos": [0, 0, 0],
+            "rot": [0, 0, 0],
+            "r": 0.015,
+            "h": 0.072,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "material": "brass"
+          },
+          {
+            "id": "body-h",
+            "kind": "cylinder",
+            "name": "T-Abzweig horizontal",
+            "axis": "x",
+            "pos": [0.018, 0, 0],
+            "rot": [0, 0, 0],
+            "r": 0.014,
+            "h": 0.036,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "material": "brass"
+          }
+        ]
+      }
+    }
+  }
+}

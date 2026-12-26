@@ -1,0 +1,31 @@
+{
+  "id": "wp-ve-t-abzweig",
+  "component": "tga-component:cu-t-stueck-22-18-22",
+  "storey": "basement",
+  "position": [
+    6.772,
+    3.88,
+    -1.52
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "system": "water-supply-kg",
+  "medium": "cold_water",
+  "planned": true,
+  "connections": {
+    "a": "wp-tw-kw-schacht-1.b",
+    "b": "wp-tw-kw-schacht.a",
+    "c": "wp-ve-zulauf.a"
+  },
+  "note": "Kupfer Press-T-Stück 22x18x22 mm für Kaltwasser-Abzweig zur VE-Nachfüllstation BESTE easyfil VE"
+}

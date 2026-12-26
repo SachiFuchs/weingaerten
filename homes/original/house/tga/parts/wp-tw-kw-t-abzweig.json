@@ -1,0 +1,31 @@
+{
+  "id": "wp-tw-kw-t-abzweig",
+  "component": "tga-component:t-stueck-tw-3-4-cu-22",
+  "storey": "basement",
+  "position": [
+    6.651,
+    3.46,
+    -1.484
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "system": "water-supply-kg",
+  "medium": "cold_water",
+  "planned": true,
+  "connections": {
+    "a": "tw-kg-schlauchhahn.b",
+    "b": "wp-tw-kw-aqua-zulauf.a",
+    "c": "wp-tw-kw-schacht-1.a"
+  },
+  "note": "Trinkwasser-T-Abzweig 3/4\" auf 2x Cu 22 am Schlauchhahn hinter SYR Drufi (Speicher + KW-Steigleitung)"
+}

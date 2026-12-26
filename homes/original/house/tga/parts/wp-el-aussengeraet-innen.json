@@ -1,0 +1,56 @@
+{
+  "id": "wp-el-aussengeraet-innen",
+  "component": "tga-component:emskabel-feuchtraumleitung-nym-j-3-x-2-5-mm2-grau-25-m",
+  "storey": "basement",
+  "position": [
+    5.8575,
+    5.21,
+    -0.58
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.045,
+      0.0
+    ],
+    [
+      0.9325,
+      0.045,
+      0.0
+    ],
+    [
+      0.9325,
+      0.045,
+      -1.3336
+    ],
+    [
+      0.9325,
+      -0.059,
+      -1.3336
+    ],
+    [
+      1.0715,
+      -0.059,
+      -1.3336
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "el-sicherungskasten-kg.nym311",
+    "b": "wp-hrd-150.pwrout"
+  },
+  "note": "Zuleitung 230 V Außengerät innen (NYM-J 3x2,5 mm²): AK 56 -> HRD 150"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "hmip-vdmot",
+  "name": "Homematic IP Stellantrieb motorisch inkl. VA80 (HmIP-VDMOT)",
+  "category": "Heizung",
+  "planned": true,
+  "appearance": {
+    "color": "#F5F6F8",
+    "roughness": 0.45
+  },
+  "description": "Motorischer Stellantrieb (3,3 VDC SELV) für HmIP-FALMOT-C12 mit stufenloser Ventilpositionierung, 90 cm RJ10-Anschlusskabel und beiliegendem Ventiladapter VA80 (M30 × 1,5 – passend auf Kermi x-net Heizkreisverteiler).",
+  "values_source": "Herstellerdatenblatt eQ-3 / Homematic IP",
+  "product": {
+    "manufacturer": "company:eq-3-homematic-ip",
+    "model": "HmIP-VDMOT",
+    "article_no": "153309A0",
+    "url": "https://homematic-ip.com/de/produkt/stellantrieb-motorisch",
+    "details": {
+      "product_data": [
+        { "label": "Versorgungsspannung", "value": "3,3 VDC SELV (über HmIP-FALMOT-C12)" },
+        { "label": "Stromaufnahme", "value": "max. 120 mA (Ruhe < 0,2 W)" },
+        { "label": "Ventilgewinde", "value": "M30 × 1,5 mm (inkl. Adapter VA80)" },
+        { "label": "Kabellänge", "value": "0,90 m (RJ10-Steckkabel)" },
+        { "label": "Schutzart", "value": "IP20" }
+      ],
+      "dimensions_weight": [
+        { "label": "Abmessungen (B × H × T)", "value": "44 × 54 × 50 mm (ohne Kabel)" }
+      ]
+    }
+  }
+}

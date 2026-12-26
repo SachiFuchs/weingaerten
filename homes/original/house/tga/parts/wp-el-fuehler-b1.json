@@ -1,0 +1,61 @@
+{
+  "id": "wp-el-fuehler-b1",
+  "component": "tga-component:cable-liycy-2x0-75",
+  "storey": "basement",
+  "position": [
+    6.759,
+    3.28,
+    -1.195
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.039,
+      0.0,
+      0.0
+    ],
+    [
+      0.039,
+      -0.87,
+      0.0
+    ],
+    [
+      -1.169,
+      -0.87,
+      0.0
+    ],
+    [
+      -1.169,
+      -0.87,
+      0.895
+    ],
+    [
+      -1.169,
+      -3.32,
+      0.895
+    ],
+    [
+      -1.169,
+      -3.32,
+      3.005
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-innengeraet.b1",
+    "b": "wp-fuehler-b1.bus"
+  },
+  "note": "Fühlerleitung Außenfühler B1 (NTC 2k): Innengerät (2) -> Nordwand außen EG"
+}

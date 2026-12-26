@@ -34,6 +34,8 @@ class ApiArguments:
             return ApiArguments._parts(path, request)
         if path.startswith("/api/ceiling/"):
             return ApiArguments._ceiling(path, request)
+        if path.startswith("/api/foundation/"):
+            return ApiArguments._foundation(path, request)
         if path.startswith("/api/ifc/"):
             return ApiArguments._ifc(path, request)
         return {}
@@ -64,6 +66,27 @@ class ApiArguments:
                     out[opt] = request[opt]
             return out
         return None
+
+    @staticmethod
+    def _foundation(path: str, request: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        out: Dict[str, Any] = {}
+        if path == "/api/foundation/save":
+            expected = request.get("expected")
+            if not isinstance(expected, str) or not expected:
+                return None
+            out["expected"] = expected
+        elif path != "/api/foundation/check":
+            return None
+        if "site" in request:
+            if request["site"] is not None and not isinstance(request["site"], dict):
+                return None
+            out["site"] = request["site"]
+        for key in ("zones", "footings"):
+            if key in request:
+                if request[key] is not None and not isinstance(request[key], list):
+                    return None
+                out[key] = request[key]
+        return out
 
     @staticmethod
     def _parts(path: str, request: Dict[str, Any]) -> Optional[Dict[str, Any]]:

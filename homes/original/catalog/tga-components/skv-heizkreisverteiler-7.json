@@ -1,7 +1,7 @@
 {
   "id": "skv-heizkreisverteiler-7",
-  "name": "Heizkreisverteiler Edelstahl 7 Heizkreise (Aufputz, ohne Schrank)",
-  "description": "Offener 7-fach Edelstahl-Heizkreisverteiler auf Befestigungskonsolen unter der Kellerdecke (Vorlaufbalken oben mit 7 Durchflussmessern/Topmetern, Rücklaufbalken unten mit 7 Handrädern/Ventilkappen, 2 Kugelhähne rechts, 2 KFE-Hähne links, Abgänge nach oben mit orangen Schutzhülsen; Foto 20261124_122804.jpg).",
+  "name": "Heizkreisverteiler Edelstahl 7 Heizkreise (EG, smarte Baugruppe)",
+  "description": "TGA-Baugruppe: Offener 7-fach Edelstahl-Heizkreisverteiler auf Befestigungskonsolen unter der Kellerdecke (Vorlaufbalken oben mit 7 Topmetern, Rücklaufbalken unten mit 7 einzeln markierbaren motorischen Stellantrieben HmIP-VDMOT + VA80, smarter Homematic-IP-Regelleiste HmIP-FALMOT-C12 inkl. 230-V-Stromanschluss und 7 RJ10-Verbindungen; Basis laut Foto 20261124_122804.jpg).",
   "class": "tga-class:terminal",
   "din276": "420",
   "system_type": "Heizung",
@@ -70,8 +70,16 @@
       },
       {
         "id": "hk1vl",
-        "pos": [-0.27, 0.24, -0.04],
-        "dir": [0, 1, 0],
+        "pos": [
+          -0.27,
+          0.24,
+          -0.04
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -80,8 +88,16 @@
       },
       {
         "id": "hk1rl",
-        "pos": [-0.27, 0.24, -0.068],
-        "dir": [0, 1, 0],
+        "pos": [
+          -0.27,
+          0.24,
+          -0.068
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -90,8 +106,16 @@
       },
       {
         "id": "hk2vl",
-        "pos": [-0.18, 0.24, -0.04],
-        "dir": [0, 1, 0],
+        "pos": [
+          -0.18,
+          0.24,
+          -0.04
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -100,8 +124,16 @@
       },
       {
         "id": "hk2rl",
-        "pos": [-0.18, 0.24, -0.068],
-        "dir": [0, 1, 0],
+        "pos": [
+          -0.18,
+          0.24,
+          -0.068
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -110,8 +142,16 @@
       },
       {
         "id": "hk3vl",
-        "pos": [-0.09, 0.24, -0.04],
-        "dir": [0, 1, 0],
+        "pos": [
+          -0.09,
+          0.24,
+          -0.04
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -120,8 +160,16 @@
       },
       {
         "id": "hk3rl",
-        "pos": [-0.09, 0.24, -0.068],
-        "dir": [0, 1, 0],
+        "pos": [
+          -0.09,
+          0.24,
+          -0.068
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -130,8 +178,16 @@
       },
       {
         "id": "hk4vl",
-        "pos": [0.0, 0.24, -0.04],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.0,
+          0.24,
+          -0.04
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -140,8 +196,16 @@
       },
       {
         "id": "hk4rl",
-        "pos": [0.0, 0.24, -0.068],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.0,
+          0.24,
+          -0.068
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -150,8 +214,16 @@
       },
       {
         "id": "hk5vl",
-        "pos": [0.09, 0.24, -0.04],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.09,
+          0.24,
+          -0.04
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -160,8 +232,16 @@
       },
       {
         "id": "hk5rl",
-        "pos": [0.09, 0.24, -0.068],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.09,
+          0.24,
+          -0.068
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -170,8 +250,16 @@
       },
       {
         "id": "hk6vl",
-        "pos": [0.18, 0.24, -0.04],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.18,
+          0.24,
+          -0.04
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -180,8 +268,16 @@
       },
       {
         "id": "hk6rl",
-        "pos": [0.18, 0.24, -0.068],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.18,
+          0.24,
+          -0.068
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -190,8 +286,16 @@
       },
       {
         "id": "hk7vl",
-        "pos": [0.27, 0.24, -0.04],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.27,
+          0.24,
+          -0.04
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
@@ -200,13 +304,45 @@
       },
       {
         "id": "hk7rl",
-        "pos": [0.27, 0.24, -0.068],
-        "dir": [0, 1, 0],
+        "pos": [
+          0.27,
+          0.24,
+          -0.068
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
         "line": "alu_composite",
         "dn": 14,
         "gender": "any",
         "angle": "any",
         "label": "HK7 Rücklauf"
+      },
+      {
+        "id": "pwr",
+        "pos": [
+          0.121,
+          -0.195,
+          -0.095
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "cores": [
+          3
+        ],
+        "cable_types": [
+          "NYM-J"
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "230 V Stromanschluss smarte Regelleiste (NYM-J 3×1,5)"
       }
     ],
     "layout": {
@@ -216,34 +352,6 @@
         0.45,
         0.129
       ],
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0.0,
-          "y": 0.075,
-          "w": 0.68,
-          "h": 0.036,
-          "stroke": "#455A64",
-          "fill": "#CFD8DC"
-        },
-        {
-          "kind": "rect",
-          "x": 0.0,
-          "y": -0.075,
-          "w": 0.68,
-          "h": 0.036,
-          "stroke": "#455A64",
-          "fill": "#CFD8DC"
-        },
-        {
-          "kind": "text",
-          "x": 0.0,
-          "y": 0.0,
-          "text": "HKV 7× EG",
-          "size": 0.045,
-          "stroke": "#263238"
-        }
-      ],
       "model3d": {
         "version": 1,
         "active": true,
@@ -252,981 +360,1613 @@
             "id": "bracket-l-wall",
             "name": "Wandkonsole links",
             "kind": "box",
-            "pos": [-0.24, 0.0, -0.119],
-            "rot": [0, 0, 0],
-            "size": [0.028, 0.34, 0.018],
+            "pos": [
+              -0.24,
+              0.0,
+              -0.119
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.028,
+              0.34,
+              0.018
+            ],
             "color": "#9AA3AB",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bracket-r-wall",
             "name": "Wandkonsole rechts",
             "kind": "box",
-            "pos": [0.24, 0.0, -0.119],
-            "rot": [0, 0, 0],
-            "size": [0.028, 0.34, 0.018],
+            "pos": [
+              0.24,
+              0.0,
+              -0.119
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.028,
+              0.34,
+              0.018
+            ],
             "color": "#9AA3AB",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bracket-l-top",
             "name": "Konsolenarm links oben",
             "kind": "box",
-            "pos": [-0.24, 0.075, -0.08],
-            "rot": [0, 0, 0],
-            "size": [0.024, 0.024, 0.078],
+            "pos": [
+              -0.24,
+              0.075,
+              -0.08
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.078
+            ],
             "color": "#9AA3AB",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bracket-l-bot",
             "name": "Konsolenarm links unten",
             "kind": "box",
-            "pos": [-0.24, -0.075, -0.08],
-            "rot": [0, 0, 0],
-            "size": [0.024, 0.024, 0.078],
+            "pos": [
+              -0.24,
+              -0.075,
+              -0.08
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.078
+            ],
             "color": "#9AA3AB",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bracket-r-top",
             "name": "Konsolenarm rechts oben",
             "kind": "box",
-            "pos": [0.24, 0.075, -0.08],
-            "rot": [0, 0, 0],
-            "size": [0.024, 0.024, 0.078],
+            "pos": [
+              0.24,
+              0.075,
+              -0.08
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.078
+            ],
             "color": "#9AA3AB",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bracket-r-bot",
             "name": "Konsolenarm rechts unten",
             "kind": "box",
-            "pos": [0.24, -0.075, -0.08],
-            "rot": [0, 0, 0],
-            "size": [0.024, 0.024, 0.078],
+            "pos": [
+              0.24,
+              -0.075,
+              -0.08
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.078
+            ],
             "color": "#9AA3AB",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "clamp-l-top",
             "name": "Rohrschelle links oben",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [-0.24, 0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.24,
+              0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.022,
             "h": 0.02,
             "color": "#262B30",
-            "material": "matte"
+            "material": "matte",
+            "assembly_part": "verteiler"
           },
           {
             "id": "clamp-l-bot",
             "name": "Rohrschelle links unten",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [-0.24, -0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.24,
+              -0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.022,
             "h": 0.02,
             "color": "#262B30",
-            "material": "matte"
+            "material": "matte",
+            "assembly_part": "verteiler"
           },
           {
             "id": "clamp-r-top",
             "name": "Rohrschelle rechts oben",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [0.24, 0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.24,
+              0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.022,
             "h": 0.02,
             "color": "#262B30",
-            "material": "matte"
+            "material": "matte",
+            "assembly_part": "verteiler"
           },
           {
             "id": "clamp-r-bot",
             "name": "Rohrschelle rechts unten",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [0.24, -0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.24,
+              -0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.022,
             "h": 0.02,
             "color": "#262B30",
-            "material": "matte"
+            "material": "matte",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bar-vl",
             "name": "Vorlaufbalken Edelstahl",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [-0.01, 0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.01,
+              0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.019,
             "h": 0.66,
             "color": "#D4D9DF",
-            "material": "chrome"
+            "material": "chrome",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bar-rl",
             "name": "Rücklaufbalken Edelstahl",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [-0.01, -0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.01,
+              -0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.019,
             "h": 0.66,
             "color": "#D4D9DF",
-            "material": "chrome"
+            "material": "chrome",
+            "assembly_part": "verteiler"
           },
           {
             "id": "cap-vl-l",
             "name": "Endstopfen Vorlauf links",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [-0.345, 0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.345,
+              0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.021,
             "h": 0.016,
             "color": "#C5CCD3",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "cap-rl-l",
             "name": "Endstopfen Rücklauf links",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [-0.345, -0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.345,
+              -0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.021,
             "h": 0.016,
             "color": "#C5CCD3",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "kfe-vl",
             "name": "KFE-Hahn / Entlüfter Vorlauf links",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.315, 0.112, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.315,
+              0.112,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.042,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "kfe-rl",
             "name": "KFE-Hahn Rücklauf links",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.315, -0.112, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.315,
+              -0.112,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.042,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bv-vl-body",
             "name": "Kugelhahn Vorlauf rechts",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [0.36, 0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.36,
+              0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.022,
             "h": 0.08,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bv-vl-handle",
             "name": "Griff Kugelhahn Vorlauf",
             "kind": "box",
-            "pos": [0.365, 0.104, -0.04],
-            "rot": [0, 0, 0],
-            "size": [0.042, 0.014, 0.014],
+            "pos": [
+              0.365,
+              0.104,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.042,
+              0.014,
+              0.014
+            ],
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bv-rl-body",
             "name": "Kugelhahn Rücklauf rechts",
             "kind": "cylinder",
             "axis": "x",
-            "pos": [0.36, -0.075, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.36,
+              -0.075,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.022,
             "h": 0.08,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "bv-rl-handle",
             "name": "Griff Kugelhahn Rücklauf",
             "kind": "box",
-            "pos": [0.365, -0.046, -0.04],
-            "rot": [0, 0, 0],
-            "size": [0.042, 0.014, 0.014],
+            "pos": [
+              0.365,
+              -0.046,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.042,
+              0.014,
+              0.014
+            ],
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-fit-1",
             "name": "HK1 Vorlauf Verschraubung",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, 0.118, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              0.118,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.013,
             "h": 0.048,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-pipe-1",
             "name": "HK1 Vorlauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, 0.165, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              0.165,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.05,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-sleeve-1",
             "name": "HK1 Vorlauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, 0.21, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              0.21,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-1",
             "name": "HK1 Durchflussmesser (Topmeter)",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, 0.036, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              0.036,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.009,
             "h": 0.042,
             "color": "#E3F2FD",
-            "material": "glass"
+            "material": "glass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-ring-1",
             "name": "HK1 Schwebekörper",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, 0.034, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              0.034,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.006,
             "h": 0.009,
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-fit-1",
             "name": "HK1 Rücklauf Ventil",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, -0.038, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              -0.038,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.012,
             "h": 0.04,
             "color": "#C8A14B",
-            "material": "brass"
-          },
-          {
-            "id": "rl-cap-1",
-            "name": "HK1 Handrad weiß",
-            "kind": "cylinder",
-            "axis": "w",
-            "pos": [-0.27, -0.022, -0.018],
-            "rot": [0, 0, 0],
-            "r": 0.015,
-            "h": 0.018,
-            "color": "#F5F5F5",
-            "material": "plastic"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-pipe-1",
             "name": "HK1 Rücklauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, 0.085, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              0.085,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.21,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-sleeve-1",
             "name": "HK1 Rücklauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.27, 0.21, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.27,
+              0.21,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-fit-2",
             "name": "HK2 Vorlauf Verschraubung",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, 0.118, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              0.118,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.013,
             "h": 0.048,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-pipe-2",
             "name": "HK2 Vorlauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, 0.165, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              0.165,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.05,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-sleeve-2",
             "name": "HK2 Vorlauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, 0.21, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              0.21,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-2",
             "name": "HK2 Durchflussmesser (Topmeter)",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, 0.036, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              0.036,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.009,
             "h": 0.042,
             "color": "#E3F2FD",
-            "material": "glass"
+            "material": "glass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-ring-2",
             "name": "HK2 Schwebekörper",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, 0.034, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              0.034,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.006,
             "h": 0.009,
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-fit-2",
             "name": "HK2 Rücklauf Ventil",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, -0.038, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              -0.038,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.012,
             "h": 0.04,
             "color": "#C8A14B",
-            "material": "brass"
-          },
-          {
-            "id": "rl-cap-2",
-            "name": "HK2 Handrad weiß",
-            "kind": "cylinder",
-            "axis": "w",
-            "pos": [-0.18, -0.022, -0.018],
-            "rot": [0, 0, 0],
-            "r": 0.015,
-            "h": 0.018,
-            "color": "#F5F5F5",
-            "material": "plastic"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-pipe-2",
             "name": "HK2 Rücklauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, 0.085, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              0.085,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.21,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-sleeve-2",
             "name": "HK2 Rücklauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.18, 0.21, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.18,
+              0.21,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-fit-3",
             "name": "HK3 Vorlauf Verschraubung",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, 0.118, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              0.118,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.013,
             "h": 0.048,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-pipe-3",
             "name": "HK3 Vorlauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, 0.165, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              0.165,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.05,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-sleeve-3",
             "name": "HK3 Vorlauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, 0.21, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              0.21,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-3",
             "name": "HK3 Durchflussmesser (Topmeter)",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, 0.036, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              0.036,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.009,
             "h": 0.042,
             "color": "#E3F2FD",
-            "material": "glass"
+            "material": "glass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-ring-3",
             "name": "HK3 Schwebekörper",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, 0.034, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              0.034,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.006,
             "h": 0.009,
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-fit-3",
             "name": "HK3 Rücklauf Ventil",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, -0.038, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              -0.038,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.012,
             "h": 0.04,
             "color": "#C8A14B",
-            "material": "brass"
-          },
-          {
-            "id": "rl-cap-3",
-            "name": "HK3 Handrad weiß",
-            "kind": "cylinder",
-            "axis": "w",
-            "pos": [-0.09, -0.022, -0.018],
-            "rot": [0, 0, 0],
-            "r": 0.015,
-            "h": 0.018,
-            "color": "#F5F5F5",
-            "material": "plastic"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-pipe-3",
             "name": "HK3 Rücklauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, 0.085, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              0.085,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.21,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-sleeve-3",
             "name": "HK3 Rücklauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [-0.09, 0.21, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              -0.09,
+              0.21,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-fit-4",
             "name": "HK4 Vorlauf Verschraubung",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, 0.118, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              0.118,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.013,
             "h": 0.048,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-pipe-4",
             "name": "HK4 Vorlauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, 0.165, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              0.165,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.05,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-sleeve-4",
             "name": "HK4 Vorlauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, 0.21, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              0.21,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-4",
             "name": "HK4 Durchflussmesser (Topmeter)",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, 0.036, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              0.036,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.009,
             "h": 0.042,
             "color": "#E3F2FD",
-            "material": "glass"
+            "material": "glass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-ring-4",
             "name": "HK4 Schwebekörper",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, 0.034, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              0.034,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.006,
             "h": 0.009,
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-fit-4",
             "name": "HK4 Rücklauf Ventil",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, -0.038, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              -0.038,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.012,
             "h": 0.04,
             "color": "#C8A14B",
-            "material": "brass"
-          },
-          {
-            "id": "rl-cap-4",
-            "name": "HK4 Handrad weiß",
-            "kind": "cylinder",
-            "axis": "w",
-            "pos": [0.0, -0.022, -0.018],
-            "rot": [0, 0, 0],
-            "r": 0.015,
-            "h": 0.018,
-            "color": "#F5F5F5",
-            "material": "plastic"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-pipe-4",
             "name": "HK4 Rücklauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, 0.085, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              0.085,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.21,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-sleeve-4",
             "name": "HK4 Rücklauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.0, 0.21, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.0,
+              0.21,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-fit-5",
             "name": "HK5 Vorlauf Verschraubung",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, 0.118, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              0.118,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.013,
             "h": 0.048,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-pipe-5",
             "name": "HK5 Vorlauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, 0.165, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              0.165,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.05,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-sleeve-5",
             "name": "HK5 Vorlauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, 0.21, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              0.21,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-5",
             "name": "HK5 Durchflussmesser (Topmeter)",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, 0.036, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              0.036,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.009,
             "h": 0.042,
             "color": "#E3F2FD",
-            "material": "glass"
+            "material": "glass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-ring-5",
             "name": "HK5 Schwebekörper",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, 0.034, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              0.034,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.006,
             "h": 0.009,
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-fit-5",
             "name": "HK5 Rücklauf Ventil",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, -0.038, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              -0.038,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.012,
             "h": 0.04,
             "color": "#C8A14B",
-            "material": "brass"
-          },
-          {
-            "id": "rl-cap-5",
-            "name": "HK5 Handrad weiß",
-            "kind": "cylinder",
-            "axis": "w",
-            "pos": [0.09, -0.022, -0.018],
-            "rot": [0, 0, 0],
-            "r": 0.015,
-            "h": 0.018,
-            "color": "#F5F5F5",
-            "material": "plastic"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-pipe-5",
             "name": "HK5 Rücklauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, 0.085, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              0.085,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.21,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-sleeve-5",
             "name": "HK5 Rücklauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.09, 0.21, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.09,
+              0.21,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-fit-6",
             "name": "HK6 Vorlauf Verschraubung",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, 0.118, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              0.118,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.013,
             "h": 0.048,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-pipe-6",
             "name": "HK6 Vorlauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, 0.165, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              0.165,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.05,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-sleeve-6",
             "name": "HK6 Vorlauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, 0.21, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              0.21,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-6",
             "name": "HK6 Durchflussmesser (Topmeter)",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, 0.036, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              0.036,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.009,
             "h": 0.042,
             "color": "#E3F2FD",
-            "material": "glass"
+            "material": "glass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-ring-6",
             "name": "HK6 Schwebekörper",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, 0.034, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              0.034,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.006,
             "h": 0.009,
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-fit-6",
             "name": "HK6 Rücklauf Ventil",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, -0.038, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              -0.038,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.012,
             "h": 0.04,
             "color": "#C8A14B",
-            "material": "brass"
-          },
-          {
-            "id": "rl-cap-6",
-            "name": "HK6 Handrad weiß",
-            "kind": "cylinder",
-            "axis": "w",
-            "pos": [0.18, -0.022, -0.018],
-            "rot": [0, 0, 0],
-            "r": 0.015,
-            "h": 0.018,
-            "color": "#F5F5F5",
-            "material": "plastic"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-pipe-6",
             "name": "HK6 Rücklauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, 0.085, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              0.085,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.21,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-sleeve-6",
             "name": "HK6 Rücklauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.18, 0.21, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.18,
+              0.21,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-fit-7",
             "name": "HK7 Vorlauf Verschraubung",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, 0.118, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              0.118,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.013,
             "h": 0.048,
             "color": "#C8A14B",
-            "material": "brass"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-pipe-7",
             "name": "HK7 Vorlauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, 0.165, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              0.165,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.05,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "vl-sleeve-7",
             "name": "HK7 Vorlauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, 0.21, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              0.21,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-7",
             "name": "HK7 Durchflussmesser (Topmeter)",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, 0.036, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              0.036,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.009,
             "h": 0.042,
             "color": "#E3F2FD",
-            "material": "glass"
+            "material": "glass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "fm-ring-7",
             "name": "HK7 Schwebekörper",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, 0.034, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              0.034,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.006,
             "h": 0.009,
             "color": "#D32F2F",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-fit-7",
             "name": "HK7 Rücklauf Ventil",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, -0.038, -0.04],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              -0.038,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.012,
             "h": 0.04,
             "color": "#C8A14B",
-            "material": "brass"
-          },
-          {
-            "id": "rl-cap-7",
-            "name": "HK7 Handrad weiß",
-            "kind": "cylinder",
-            "axis": "w",
-            "pos": [0.27, -0.022, -0.018],
-            "rot": [0, 0, 0],
-            "r": 0.015,
-            "h": 0.018,
-            "color": "#F5F5F5",
-            "material": "plastic"
+            "material": "brass",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-pipe-7",
             "name": "HK7 Rücklauf Rohr",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, 0.085, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              0.085,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.007,
             "h": 0.21,
             "color": "#B0B7BF",
-            "material": "metal"
+            "material": "metal",
+            "assembly_part": "verteiler"
           },
           {
             "id": "rl-sleeve-7",
             "name": "HK7 Rücklauf Schutzhülse orange",
             "kind": "cylinder",
             "axis": "y",
-            "pos": [0.27, 0.21, -0.068],
-            "rot": [0, 0, 0],
+            "pos": [
+              0.27,
+              0.21,
+              -0.068
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
             "r": 0.011,
             "h": 0.06,
             "color": "#FF5722",
-            "material": "plastic"
+            "material": "plastic",
+            "assembly_part": "verteiler"
           },
           {
             "id": "sensor-cable-top",
@@ -1237,11 +1977,28 @@
             "color": "#1F2328",
             "material": "matte",
             "points": [
-              [-0.31, 0.082, -0.018],
-              [-0.12, 0.072, -0.017],
-              [0.12, 0.074, -0.017],
-              [0.32, 0.082, -0.018]
-            ]
+              [
+                -0.31,
+                0.082,
+                -0.018
+              ],
+              [
+                -0.12,
+                0.072,
+                -0.017
+              ],
+              [
+                0.12,
+                0.074,
+                -0.017
+              ],
+              [
+                0.32,
+                0.082,
+                -0.018
+              ]
+            ],
+            "assembly_part": "verteiler"
           },
           {
             "id": "sensor-cable-bot",
@@ -1252,14 +2009,1044 @@
             "color": "#1F2328",
             "material": "matte",
             "points": [
-              [-0.31, -0.088, -0.018],
-              [-0.10, -0.082, -0.017],
-              [0.12, -0.086, -0.017],
-              [0.29, -0.078, -0.018]
-            ]
+              [
+                -0.31,
+                -0.088,
+                -0.018
+              ],
+              [
+                -0.1,
+                -0.082,
+                -0.017
+              ],
+              [
+                0.12,
+                -0.086,
+                -0.017
+              ],
+              [
+                0.29,
+                -0.078,
+                -0.018
+              ]
+            ],
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-ctrl-body",
+            "name": "Smarte Regelleiste HmIP-FALMOT-C12 (EG)",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.195,
+              -0.095
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.242,
+              0.085,
+              0.048
+            ],
+            "color": "#F4F6F8",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-cover",
+            "name": "Klarsicht-Abdeckung Regelleiste",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.193,
+              -0.069
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.228,
+              0.072,
+              0.005
+            ],
+            "color": "#EEF4F8",
+            "stroke": "#94A3B8",
+            "material": "glass",
+            "opacity": 0.45,
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-clip-l",
+            "name": "Hutschienen-Clip links",
+            "kind": "box",
+            "pos": [
+              -0.126,
+              -0.195,
+              -0.1
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.012,
+              0.062,
+              0.026
+            ],
+            "color": "#65A30D",
+            "stroke": "#4D7C0F",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-clip-r",
+            "name": "Hutschienen-Clip rechts",
+            "kind": "box",
+            "pos": [
+              0.126,
+              -0.195,
+              -0.1
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.012,
+              0.062,
+              0.026
+            ],
+            "color": "#65A30D",
+            "stroke": "#4D7C0F",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-display",
+            "name": "Statusdisplay & Funkmodul (868 MHz)",
+            "kind": "box",
+            "pos": [
+              -0.055,
+              -0.188,
+              -0.072
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.056,
+              0.028,
+              0.004
+            ],
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "glass",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-ledbar",
+            "name": "LED-Funktionsanzeige Smart-Regelleiste",
+            "kind": "box",
+            "pos": [
+              0.035,
+              -0.168,
+              -0.072
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.095,
+              0.008,
+              0.003
+            ],
+            "color": "#22C55E",
+            "stroke": "#15803D",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-rj10",
+            "name": "Buchsenleiste 12× RJ10 (3,3 V SELV)",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.155,
+              -0.095
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.185,
+              0.012,
+              0.02
+            ],
+            "color": "#37474F",
+            "stroke": "#263238",
+            "material": "matte",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-pwr-gland",
+            "name": "230-V-Stromanschluss Kabelverschraubung",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.121,
+              -0.195,
+              -0.095
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.009,
+            "h": 0.018,
+            "color": "#37474F",
+            "stroke": "#263238",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "sa1-va80",
+            "name": "HK1 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.27,
+              -0.022,
+              -0.026
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "sa1-body",
+            "name": "Stellantrieb EG HK1 (HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.27,
+              -0.022,
+              -0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0185,
+            "h": 0.036,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "sa1-ring",
+            "name": "HK1 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.27,
+              -0.022,
+              0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "sa1-cable",
+            "name": "HK1 Steuerleitung RJ10 (Regelleiste → sa1)",
+            "kind": "tube",
+            "points": [
+              [
+                -0.078,
+                -0.152,
+                -0.095
+              ],
+              [
+                -0.174,
+                -0.125,
+                -0.092
+              ],
+              [
+                -0.27,
+                -0.098,
+                -0.068
+              ],
+              [
+                -0.27,
+                -0.055,
+                -0.032
+              ],
+              [
+                -0.27,
+                -0.022,
+                -0.012
+              ]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "sa2-va80",
+            "name": "HK2 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.18,
+              -0.022,
+              -0.026
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "sa2-body",
+            "name": "Stellantrieb EG HK2 (HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.18,
+              -0.022,
+              -0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0185,
+            "h": 0.036,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "sa2-ring",
+            "name": "HK2 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.18,
+              -0.022,
+              0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "sa2-cable",
+            "name": "HK2 Steuerleitung RJ10 (Regelleiste → sa2)",
+            "kind": "tube",
+            "points": [
+              [
+                -0.052,
+                -0.152,
+                -0.095
+              ],
+              [
+                -0.116,
+                -0.125,
+                -0.092
+              ],
+              [
+                -0.18,
+                -0.098,
+                -0.068
+              ],
+              [
+                -0.18,
+                -0.055,
+                -0.032
+              ],
+              [
+                -0.18,
+                -0.022,
+                -0.012
+              ]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "sa3-va80",
+            "name": "HK3 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.09,
+              -0.022,
+              -0.026
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "sa3-body",
+            "name": "Stellantrieb EG HK3 (HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.09,
+              -0.022,
+              -0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0185,
+            "h": 0.036,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "sa3-ring",
+            "name": "HK3 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.09,
+              -0.022,
+              0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "sa3-cable",
+            "name": "HK3 Steuerleitung RJ10 (Regelleiste → sa3)",
+            "kind": "tube",
+            "points": [
+              [
+                -0.026,
+                -0.152,
+                -0.095
+              ],
+              [
+                -0.058,
+                -0.125,
+                -0.092
+              ],
+              [
+                -0.09,
+                -0.098,
+                -0.068
+              ],
+              [
+                -0.09,
+                -0.055,
+                -0.032
+              ],
+              [
+                -0.09,
+                -0.022,
+                -0.012
+              ]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "sa4-va80",
+            "name": "HK4 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              -0.022,
+              -0.026
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "sa4-body",
+            "name": "Stellantrieb EG HK4 (HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              -0.022,
+              -0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0185,
+            "h": 0.036,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "sa4-ring",
+            "name": "HK4 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              -0.022,
+              0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "sa4-cable",
+            "name": "HK4 Steuerleitung RJ10 (Regelleiste → sa4)",
+            "kind": "tube",
+            "points": [
+              [
+                0.0,
+                -0.152,
+                -0.095
+              ],
+              [
+                0.0,
+                -0.125,
+                -0.092
+              ],
+              [
+                0.0,
+                -0.098,
+                -0.068
+              ],
+              [
+                0.0,
+                -0.055,
+                -0.032
+              ],
+              [
+                0.0,
+                -0.022,
+                -0.012
+              ]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "sa5-va80",
+            "name": "HK5 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.09,
+              -0.022,
+              -0.026
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa5"
+          },
+          {
+            "id": "sa5-body",
+            "name": "Stellantrieb EG HK5 (HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.09,
+              -0.022,
+              -0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0185,
+            "h": 0.036,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa5"
+          },
+          {
+            "id": "sa5-ring",
+            "name": "HK5 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.09,
+              -0.022,
+              0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa5"
+          },
+          {
+            "id": "sa5-cable",
+            "name": "HK5 Steuerleitung RJ10 (Regelleiste → sa5)",
+            "kind": "tube",
+            "points": [
+              [
+                0.026,
+                -0.152,
+                -0.095
+              ],
+              [
+                0.058,
+                -0.125,
+                -0.092
+              ],
+              [
+                0.09,
+                -0.098,
+                -0.068
+              ],
+              [
+                0.09,
+                -0.055,
+                -0.032
+              ],
+              [
+                0.09,
+                -0.022,
+                -0.012
+              ]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa5"
+          },
+          {
+            "id": "sa6-va80",
+            "name": "HK6 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.18,
+              -0.022,
+              -0.026
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa6"
+          },
+          {
+            "id": "sa6-body",
+            "name": "Stellantrieb EG HK6 (HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.18,
+              -0.022,
+              -0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0185,
+            "h": 0.036,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa6"
+          },
+          {
+            "id": "sa6-ring",
+            "name": "HK6 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.18,
+              -0.022,
+              0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa6"
+          },
+          {
+            "id": "sa6-cable",
+            "name": "HK6 Steuerleitung RJ10 (Regelleiste → sa6)",
+            "kind": "tube",
+            "points": [
+              [
+                0.052,
+                -0.152,
+                -0.095
+              ],
+              [
+                0.116,
+                -0.125,
+                -0.092
+              ],
+              [
+                0.18,
+                -0.098,
+                -0.068
+              ],
+              [
+                0.18,
+                -0.055,
+                -0.032
+              ],
+              [
+                0.18,
+                -0.022,
+                -0.012
+              ]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa6"
+          },
+          {
+            "id": "sa7-va80",
+            "name": "HK7 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.27,
+              -0.022,
+              -0.026
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0165,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa7"
+          },
+          {
+            "id": "sa7-body",
+            "name": "Stellantrieb EG HK7 (HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.27,
+              -0.022,
+              -0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0185,
+            "h": 0.036,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa7"
+          },
+          {
+            "id": "sa7-ring",
+            "name": "HK7 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.27,
+              -0.022,
+              0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa7"
+          },
+          {
+            "id": "sa7-cable",
+            "name": "HK7 Steuerleitung RJ10 (Regelleiste → sa7)",
+            "kind": "tube",
+            "points": [
+              [
+                0.078,
+                -0.152,
+                -0.095
+              ],
+              [
+                0.174,
+                -0.125,
+                -0.092
+              ],
+              [
+                0.27,
+                -0.098,
+                -0.068
+              ],
+              [
+                0.27,
+                -0.055,
+                -0.032
+              ],
+              [
+                0.27,
+                -0.022,
+                -0.012
+              ]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa7"
           }
         ]
       }
     }
+  },
+  "assembly": {
+    "parts": [
+      {
+        "id": "verteiler",
+        "ref": "material:skv-heizkreisverteiler-7"
+      },
+      {
+        "id": "regelleiste",
+        "ref": "tga-component:hmip-falmot-c12"
+      },
+      {
+        "id": "sa1",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa2",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa3",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa4",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa5",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa6",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa7",
+        "ref": "tga-component:hmip-vdmot"
+      }
+    ],
+    "connections": [
+      {
+        "from": "pwr",
+        "to": "regelleiste",
+        "conductors": [
+          "L",
+          "N",
+          "PE"
+        ],
+        "note": "230 V Stromanschluss smarte Regelleiste EG (NYM-J 3×1,5 mm²)"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa1",
+        "note": "Kanal 1 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – EG HK 1"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa2",
+        "note": "Kanal 2 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – EG HK 2"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa3",
+        "note": "Kanal 3 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – EG HK 3"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa4",
+        "note": "Kanal 4 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – EG HK 4"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa5",
+        "note": "Kanal 5 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – EG HK 5"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa6",
+        "note": "Kanal 6 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – EG HK 6"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa7",
+        "note": "Kanal 7 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – EG HK 7"
+      }
+    ]
   }
 }

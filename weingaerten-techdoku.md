@@ -52,6 +52,7 @@ Alle Markdown-Dateien des Projekts und ihre Rolle:
 |---|---|---|
 | `weingaerten-core.md` | Spezifikation (Programm) | Beschreibt den Core: Datenmodell, Prüfregeln, Geometrie, Befehle. Abschnitt `## Core specification` ist die Quelle des Pakets `weingaerten_core`. |
 | `weingaerten-web.md` | Spezifikation (Programm) | Beschreibt Server, Seiten, Layout, API und Sicherheit. `## Server specification` erzeugt `weingaerten_web`, `## Library specification` beschreibt three.js (Version, URL, SHA-256). |
+| `weingaerten-styleguide.md` | Styleguide (verbindlich) | Definiert Design-Tokens (`--wg-*`), Standards (WCAG 2.2 AA, ISO 9241-110, WAI-ARIA APG, DIN 5008), 6 Seiten-Archetypen, Komponenten, Ergonomie und Generierungsregeln für eine einheitliche Web-Oberfläche. |
 | `weingaerten-doku.md` | Dokumentation | fachliches Modell (Referenzkette, Klassen, Öffnungen, Regeln, KG 300/400, IFC), angezeigt im Knoten **Fachliches Modell** dieser Seite. |
 | `weingaerten-handbuch.md` | Dokumentation | Benutzerhandbuch (Bedienungsanleitung), eigener Menüpunkt `/handbuch` mit Baum; `/doku` leitet dorthin um. |
 | `weingaerten-techdoku.md` | Dokumentation | diese technische Dokumentation, angezeigt unter `/techdoku`; der Teil „Code“ wird beim Aufruf aus dem Quellcode erzeugt. |

@@ -103,7 +103,113 @@
           "stroke": "#795548",
           "fill": "#C8A14B"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "ppr-socket",
+            "kind": "cylinder",
+            "name": "PP-R Schweißmuffe DN 20",
+            "pos": [
+              0.0,
+              0.0,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.015,
+            "h": 0.018,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#2E7D32",
+            "stroke": "#1B5E20",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "brass-hex",
+            "kind": "prism",
+            "name": "Messing-Sechskant",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "sides": 6,
+            "r": 0.016,
+            "h": 0.008,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "cu-press",
+            "kind": "cylinder",
+            "name": "Kupfer-Übergang 22 mm",
+            "pos": [
+              0.0,
+              0.0,
+              -0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.013,
+            "h": 0.018,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#B87333",
+            "stroke": "#7C2D12",
+            "pattern": "solid",
+            "material": "copper"
+          },
+          {
+            "id": "press-bead",
+            "kind": "ring",
+            "name": "Presssicke",
+            "pos": [
+              0.0,
+              0.0,
+              -0.016
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "profile": "round",
+            "r_outer": 0.0145,
+            "r_inner": 0.011,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#D97706",
+            "stroke": "#7C2D12",
+            "pattern": "solid",
+            "material": "copper"
+          }
+        ]
+      }
     }
   }
 }

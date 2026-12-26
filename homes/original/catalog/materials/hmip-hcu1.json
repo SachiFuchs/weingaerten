@@ -1,0 +1,30 @@
+{
+  "id": "hmip-hcu1",
+  "name": "Homematic IP Home Control Unit (HmIP-HCU1)",
+  "category": "Smart Home",
+  "planned": true,
+  "appearance": {
+    "color": "#F8FAFC",
+    "roughness": 0.4
+  },
+  "description": "Lokale Smart-Home-Zentrale für Homematic IP (868 MHz) mit App-Betrieb, Offline-Modus, LAN/WLAN, Philips-Hue-Bridge-Integration, EEBUS-Schnittstelle für Wärmepumpen/Energiemanagement und lokaler Plugin-API.",
+  "values_source": "Herstellerdatenblatt eQ-3 / Homematic IP",
+  "product": {
+    "manufacturer": "company:eq-3-homematic-ip",
+    "model": "HmIP-HCU1",
+    "article_no": "160322A0",
+    "url": "https://homematic-ip.com/de/produkt/home-control-unit",
+    "details": {
+      "product_data": [
+        { "label": "Versorgungsspannung", "value": "5,1 VDC SELV über Steckernetzteil" },
+        { "label": "Leistungsaufnahme (Ruhe)", "value": "2,0 W" },
+        { "label": "Netzwerk & Schnittstellen", "value": "LAN (10/100 MBit/s), WLAN 2,4/5 GHz, 2× USB, EEBUS" },
+        { "label": "Funkfrequenz", "value": "868,0–868,6 MHz / 869,4–869,65 MHz" },
+        { "label": "Schutzart", "value": "IP20" }
+      ],
+      "dimensions_weight": [
+        { "label": "Abmessungen (B × H × T)", "value": "96 × 173 × 96 mm" }
+      ]
+    }
+  }
+}

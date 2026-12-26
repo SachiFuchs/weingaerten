@@ -12,6 +12,7 @@
   "system": "heating-dg-hk01",
   "note": "01_DG_Schlafzimmer 01 DA Wand West (HK 01) – Platte I (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
   "connections": {
-    "a": "wh-dg-w01-hk01-c3.a"
+    "a": "wh-dg-w01-hk01-c3.a",
+    "b": "wh-dg-hk01-l1-e1.a"
   }
 }

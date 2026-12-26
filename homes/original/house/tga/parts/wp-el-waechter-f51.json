@@ -1,0 +1,51 @@
+{
+  "id": "wp-el-waechter-f51",
+  "component": "tga-component:installations-elektro-und-stromkabel-nym-j-3-x-1-5-mm2-50-m",
+  "storey": "basement",
+  "position": [
+    6.759,
+    3.1,
+    -1.195
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.047,
+      0.0,
+      0.0
+    ],
+    [
+      0.047,
+      1.46,
+      0.0
+    ],
+    [
+      0.047,
+      1.46,
+      0.785
+    ],
+    [
+      -0.05,
+      1.46,
+      0.785
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-innengeraet.f51",
+    "b": "wp-waechter-f51.pwr"
+  },
+  "note": "NACHRÜSTEN: Abschaltleitung Temperaturwächter F51 (HK 1 DG) -> Innengerät (2)"
+}

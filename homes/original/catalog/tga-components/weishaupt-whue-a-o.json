@@ -67,17 +67,197 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "render3d": "shapes",
       "size": [
         0.56,
         0.12,
         0.08
       ],
-      "shapes": [
-        {"kind": "rect", "x": 0, "y": 0, "z": -0.02, "w": 0.54, "h": 0.08, "d": 0.03, "fill": "#6B7280", "metalness": 0.5, "roughness": 0.45},
-        {"kind": "rect", "x": -0.22, "y": 0, "z": -0.005, "w": 0.04, "h": 0.11, "d": 0.05, "fill": "#4B5563", "metalness": 0.55, "roughness": 0.4},
-        {"kind": "rect", "x": 0.22, "y": 0, "z": -0.005, "w": 0.04, "h": 0.11, "d": 0.05, "fill": "#4B5563", "metalness": 0.55, "roughness": 0.4}
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "wall-flange",
+            "name": "Wandbefestigungsplatte",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.015,
+              -0.074
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.54,
+              0.09,
+              0.01
+            ],
+            "color": "#6B7280",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "top-shelf",
+            "name": "Tragblech oben",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.026,
+              -0.04
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.54,
+              0.008,
+              0.078
+            ],
+            "color": "#8B95A1",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "gusset-l",
+            "name": "Seitenwinkel links",
+            "kind": "box",
+            "pos": [
+              -0.24,
+              -0.012,
+              -0.042
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.012,
+              0.082,
+              0.072
+            ],
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "gusset-r",
+            "name": "Seitenwinkel rechts",
+            "kind": "box",
+            "pos": [
+              0.24,
+              -0.012,
+              -0.042
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.012,
+              0.082,
+              0.072
+            ],
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "hole-a",
+            "name": "Durchführung Vorlauf",
+            "kind": "ring",
+            "axis": "y",
+            "profile": "flat",
+            "pos": [
+              -0.2,
+              0.03,
+              -0.015
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.02,
+            "r_inner": 0.013,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass",
+            "h": 0.01
+          },
+          {
+            "id": "hole-b",
+            "name": "Durchführung Rücklauf",
+            "kind": "ring",
+            "axis": "y",
+            "profile": "flat",
+            "pos": [
+              -0.1,
+              0.03,
+              -0.015
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.02,
+            "r_inner": 0.013,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass",
+            "h": 0.01
+          },
+          {
+            "id": "collar-a",
+            "name": "Übergangsstutzen Vorlauf",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.2,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.015,
+            "h": 0.036,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "collar-b",
+            "name": "Übergangsstutzen Rücklauf",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.1,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.015,
+            "h": 0.036,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          }
+        ]
+      }
     }
   }
 }

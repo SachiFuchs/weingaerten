@@ -7,8 +7,10 @@ from ..pages.about_page import AboutPage
 from ..pages.adressen_page import AdressenPage
 from ..pages.decken_page import DeckenPage
 from ..pages.fotos_page import FotosPage
+from ..pages.fundament_page import FundamentPage
 from ..pages.grundriss_page import GrundrissPage
 from ..pages.haus3d_page import Haus3dPage
+from ..pages.heizung_page import HeizungPage
 from ..pages.homes_page import HomesPage
 from ..pages.ifc_page import IfcPage
 from ..pages.katalog_page import KatalogPage
@@ -35,7 +37,7 @@ PLANUNG_OVERVIEW_ITEMS = (
     ("Wände", "/waende", "Wandansichten, Schichtenaufbauten, Öffnungen, Bekleidungen und wandgebundene Installationen."),
     ("Räume", "/raeume", "Raumübersicht je Geschoss mit Flächen, Oberflächen, Boden- und Deckenaufbauten."),
     ("Decken", "/decken", "Bodenaufbau, Tragwerk und Deckenaufbau gemeinsam betrachten und bearbeiten."),
-    ("Fotos", "/fotos", "Reale Haus- und Renovierungsfotos mit Raumzuordnung und 3D-Kameraperspektiven."),
+    ("Fundament", "/planung/fundament", "Gründungszonen, Streifen- und Einzelfundamente, Standortdaten, Schnitte und Plausibilitätsprüfungen (KG 320)."),
 )
 KATALOG_OVERVIEW_ITEMS = (
     ("Materialien", "/katalog/materialien", "Baustoffe und Produkte mit Eigenschaften, Preisen und Herstellerbezug."),
@@ -44,6 +46,7 @@ KATALOG_OVERVIEW_ITEMS = (
     ("Klassen", "/katalog/klassen", "Klassifizierung und Gruppierung von Katalogelementen."),
     ("Firmen & Adressen", "/katalog/firmen", "Hersteller, Lieferanten, Handwerker und Adressbuch mit Ansprechpartnern, Kontaktdaten und Belegliste."),
     ("Dokumente", "/katalog/dokumente", "Erfasste Rechnungen, Angebote, Belege und Pläne."),
+    ("Fotos", "/fotos", "Reale Haus- und Renovierungsfotos mit Raumzuordnung und 3D-Kameraperspektiven."),
     ("TGA", "/katalog/tga", "Technische Gebäudeausrüstung (Elektro, Wasser, Abwasser, Heizung) inkl. Klassen und Bauteile."),
 )
 SMARTHOME_OVERVIEW_ITEMS = (
@@ -71,17 +74,18 @@ class PageRegistry:
             "/haus3d": Haus3dPage(context),
             "/planung": SectionOverviewPage(
                 context, "Planung", "/planung",
-                "Übersicht über die Planungsansichten des Gebäudes – von 2D-Grundrissen über Wände und Räume bis zur Fotodokumentation.",
+                "Übersicht über die Planungsansichten des Gebäudes – von 2D-Grundrissen über Wände, Räume und Decken bis zum Fundament.",
                 PLANUNG_OVERVIEW_ITEMS,
             ),
             "/grundriss": GrundrissPage(context),
             "/waende": WaendePage(context), "/raeume": RaeumePage(context), "/decken": DeckenPage(context),
-            "/fotos": FotosPage(context),
+            "/planung/fundament": FundamentPage(context),
             "/katalog": SectionOverviewPage(
                 context, "Katalog", "/katalog",
-                "Zentrale Stammdaten und Bauelemente für das Gebäudemodell – Materialien, Aufbauten, Bauteile, Klassen, Firmen, Dokumente und TGA.",
+                "Zentrale Stammdaten und Bauelemente für das Gebäudemodell – Materialien, Aufbauten, Bauteile, Klassen, Firmen, Dokumente, Fotos und TGA.",
                 KATALOG_OVERVIEW_ITEMS,
             ),
+            "/fotos": FotosPage(context),
             "/auswertungen": SectionOverviewPage(
                 context, "Auswertungen", "/auswertungen",
                 "Auswertungen und Zusammenstellungen auf Basis des aktuellen Gebäudemodells.",
@@ -102,6 +106,7 @@ class PageRegistry:
             "/smarthome/raeume": SmartHomePage(context, view="raeume"),
             "/smarthome/katalog": SmartHomePage(context, view="katalog"),
             "/smarthome/verbindungen": SmartHomePage(context, view="verbindungen"),
+            "/heizung": HeizungPage(context),
         }
         for slug in CATALOG_PAGES:
             self._pages["/katalog/" + slug] = KatalogPage(context, slug)

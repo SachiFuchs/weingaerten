@@ -14772,6 +14772,56 @@
           }
         }
       }
+    },
+    {
+      "id": "p-92ad2fccca",
+      "file": "20261225_hkv_dg_angeschlossen.jpg",
+      "title": "Heizkreisverteiler DG (Kermi x-net 4-fach, angeschlossen)",
+      "comment": "Kermi x-net 4-fach Edelstahl-Heizkreisverteiler im weißen Aufputzschrank im Bad DG: alle 4 Wandheizungskreise (HK1-HK4) angeschlossen, weiße Bauschutzkappen am oberen RL-Balken, 4 Topmeter am unteren VL-Balken, Druckprüf-Manometer (~2,2 bar) am linken VL-Abgang; rechts WC-Spülkasten, links Lehm-Wandheizung.",
+      "taken_at": "2026-12-25",
+      "added_at": "2026-12-25T21:39:10",
+      "width": 1048,
+      "height": 590,
+      "orientation": 1,
+      "sha256": "6527cc74eaa1dd9437aa0ac47c573201561c927fae6844885da41ac494e0e34d",
+      "rooms": [
+        "storey:upper/room-dg-bad"
+      ],
+      "areas": [],
+      "refs": {
+        "materials": [],
+        "companies": [],
+        "components": [],
+        "tga_trades": [],
+        "tga_components": [
+          "tga-component:kermi-x-net-verteiler-4"
+        ],
+        "tga_instances": [
+          "wh-dg-hkv"
+        ],
+        "documents": []
+      },
+      "camera": {
+        "pos": [
+          6.35,
+          3.88,
+          4.1
+        ],
+        "focus": [
+          6.32,
+          3.44,
+          5.28
+        ],
+        "zoom": 0.9,
+        "source": "ai",
+        "confidence": 0.91,
+        "note": "Bad DG: Frontalblick leicht von oben nach Süden auf geöffneten Kermi-x-net-Heizkreisverteiler (4 Kreise angeschlossen, Druckprüf-Manometer) links neben WC-Spülkasten",
+        "layers": {
+          "technik": {
+            "heizung": true
+          }
+        }
+      }
     }
   ]
 }

@@ -59,50 +59,122 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0.0192,
-          "y": 0,
-          "w": 0.0385,
-          "h": 0.11,
-          "stroke": "#7A3814",
-          "fill": "#D97A43"
-        },
-        {
-          "kind": "rect",
-          "x": 0.0433,
-          "y": 0,
-          "w": 0.0096,
-          "h": 0.1375,
-          "stroke": "#5D290C",
-          "fill": "#C0602A"
-        },
-        {
-          "kind": "line",
-          "x": 0.0096,
-          "y": -0.0385,
-          "x2": 0.0308,
-          "y2": 0.0385,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.0096,
-          "y": 0.0385,
-          "x2": 0.0308,
-          "y2": -0.0385,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "text",
-          "x": 0.0192,
-          "y": 0.0996,
-          "text": "KG Stopfen DN 110",
-          "size": 0.03,
-          "stroke": "#4A1F08"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "plug-chamfer",
+            "name": "Einsteckfase KG DN 110",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.002,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.0512,
+            "r_top": 0.055,
+            "h": 0.004,
+            "color": "#DF824E",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-barrel",
+            "name": "Stopfenkörper KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0218,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.055,
+            "h": 0.0356,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-flange",
+            "name": "Anschlagflansch KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0431,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0633,
+            "h": 0.007,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-end-rim",
+            "name": "Stirnrand",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              0.0476,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0578,
+            "r_inner": 0.0429,
+            "color": "#DF824E",
+            "stroke": "#5D290C",
+            "material": "plastic",
+            "h": 0.0025
+          },
+          {
+            "id": "plug-grip-bar",
+            "name": "Griffsteg",
+            "kind": "box",
+            "pos": [
+              0.0496,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size": [
+              0.006,
+              0.0605,
+              0.0121
+            ],
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:kg-plug-110"

@@ -67,50 +67,122 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0.0219,
-          "y": 0,
-          "w": 0.0437,
-          "h": 0.125,
-          "stroke": "#7A3814",
-          "fill": "#D97A43"
-        },
-        {
-          "kind": "rect",
-          "x": 0.0491,
-          "y": 0,
-          "w": 0.0109,
-          "h": 0.1562,
-          "stroke": "#5D290C",
-          "fill": "#C0602A"
-        },
-        {
-          "kind": "line",
-          "x": 0.0109,
-          "y": -0.0437,
-          "x2": 0.035,
-          "y2": 0.0437,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.0109,
-          "y": 0.0437,
-          "x2": 0.035,
-          "y2": -0.0437,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "text",
-          "x": 0.0219,
-          "y": 0.1131,
-          "text": "KG Stopfen DN 125",
-          "size": 0.03,
-          "stroke": "#4A1F08"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "plug-chamfer",
+            "name": "Einsteckfase KG DN 125",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.002,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.0581,
+            "r_top": 0.0625,
+            "h": 0.004,
+            "color": "#DF824E",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-barrel",
+            "name": "Stopfenkörper KG DN 125",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0245,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0625,
+            "h": 0.041,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-flange",
+            "name": "Anschlagflansch KG DN 125",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0485,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0719,
+            "h": 0.007,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-end-rim",
+            "name": "Stirnrand",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              0.053,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0656,
+            "r_inner": 0.0488,
+            "color": "#DF824E",
+            "stroke": "#5D290C",
+            "material": "plastic",
+            "h": 0.0025
+          },
+          {
+            "id": "plug-grip-bar",
+            "name": "Griffsteg",
+            "kind": "box",
+            "pos": [
+              0.055,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size": [
+              0.006,
+              0.0688,
+              0.0138
+            ],
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   }
 }

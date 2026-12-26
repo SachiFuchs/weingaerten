@@ -12,6 +12,7 @@
   "system": "heating-dg-hk01",
   "note": "01_DG_Schlafzimmer 02 DA Wand Kniestock West Gruppe 2 (HK 01) – Platte D (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
   "connections": {
-    "a": "wh-dg-w02-g2-c1.a"
+    "a": "wh-dg-w02-g2-c1.a",
+    "b": "wh-dg-hk01-l2-e2.a"
   }
 }

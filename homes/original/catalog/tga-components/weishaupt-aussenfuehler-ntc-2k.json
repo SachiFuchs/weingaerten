@@ -41,8 +41,11 @@
           -1,
           0
         ],
-        "line": "power",
-        "dn": 2,
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          2
+        ],
         "gender": "any",
         "angle": "any",
         "label": "Fühlerleitung 2-adrig"
@@ -73,7 +76,106 @@
           "size": 0.016,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "housing",
+            "kind": "box",
+            "name": "Gehäuse IP65",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.06,
+              0.08,
+              0.032
+            ],
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "cover",
+            "kind": "box",
+            "name": "Deckel",
+            "pos": [
+              0.0,
+              0.0,
+              0.016
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.056,
+              0.076,
+              0.008
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "gland",
+            "kind": "cylinder",
+            "name": "Kabelverschraubung",
+            "pos": [
+              0.0,
+              -0.046,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.007,
+            "h": 0.012,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#94A3B8",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Typ",
+            "pos": [
+              0.0,
+              0.005,
+              0.022
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "NTC 2k",
+            "font_size": 0.009,
+            "color": "#1E293B"
+          }
+        ]
+      }
     }
   }
 }

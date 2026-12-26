@@ -316,7 +316,7 @@ function texOf(r){const url=texUrl(r);if(!url)return null;if(texCache.has(url))r
  texCache.set(url,tx);return tx}
 const mname=r=>(M[r]&&M[r].name)||r||'–';
 const cmf=t=>{let s=(t*100).toFixed(2).replace(/0+$/,'').replace(/\.$/,'');return s.replace('.',',')+' cm'};
-const F=H.foundation;const groundY=F?Math.min(...F.layers.map(l=>l.z0))-0.01:-0.3;
+const F=H.foundation;const groundY=F&&F.site&&F.site.gok!=null?F.site.gok-0.01:(F&&F.layers&&F.layers.length?Math.min(...F.layers.map(l=>l.z0))-0.01:-0.3);
 const g=new THREE.Mesh(new THREE.PlaneGeometry(span*8,span*8),new THREE.MeshStandardMaterial({color:'#DDE8D0',roughness:1}));
 g.rotation.x=-Math.PI/2;g.position.set(cx,groundY,cz);g.receiveShadow=true;scene.add(g);
 // a shown storey below the foundation top (basement) is seen through a transparent ground
@@ -325,9 +325,17 @@ const below=ALL.filter(s=>s.elevation<(F?F.top:0)-1e-6);
 const foundMeshes=[];const above=ALL.filter(s=>!below.includes(s));
 function updateGround(){const see=below.some(s=>shown(s.id));const fv=!below.length||above.some(s=>shown(s.id));const lbOnly=!!(tragend&&tragend.checked);foundMeshes.forEach(m=>m.visible=fv&&(!lbOnly||isLoadBearing(m.userData.l.material))&&matShown(m.userData.l.material));g.material.transparent=see;g.material.opacity=see?0.35:1;g.material.depthWrite=!see;g.material.needsUpdate=true}
 const pick=[];
-if(F){const fp=F.polygon||(()=>{const [x,y,w,h]=F.rect;return [[x,y],[x+w,y],[x+w,y+h],[x,y+h]]})();F.layers.forEach(l=>{const m=new THREE.Mesh(prism(fp,l.z0,l.z1-l.z0,null,null,F.cutouts),
+if(F){if(F.zoned){(F.zones||[]).forEach(z=>{if(z.storey_floor_ref)return;(z.layers||[]).forEach(l=>{const m=new THREE.Mesh(prism(z.polygon,l.z0,l.z1-l.z0,null,null,z.cutouts),
  new THREE.MeshStandardMaterial({color:col(l.material),roughness:rough(l.material)}));
- m.receiveShadow=true;m.userData={kind:'found',l};scene.add(m);pick.push(m);foundMeshes.push(m)})}
+ m.receiveShadow=true;m.userData={kind:'found',l,zone:z};scene.add(m);pick.push(m);foundMeshes.push(m)})});
+ (F.footings||[]).forEach(ft=>{const m=new THREE.Mesh(prism(ft.polygon,ft.z_bottom,ft.z_top-ft.z_bottom),
+  new THREE.MeshStandardMaterial({color:col(ft.material),roughness:rough(ft.material)}));
+  m.receiveShadow=true;m.userData={kind:'found',l:{material:ft.material,thickness:ft.height},footing:ft};
+  m.add(new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry),new THREE.LineBasicMaterial({color:0x333333,transparent:true,opacity:0.35})));
+  scene.add(m);pick.push(m);foundMeshes.push(m)})}
+ else{const fp=F.polygon||(()=>{const [x,y,w,h]=F.rect;return [[x,y],[x+w,y],[x+w,y+h],[x,y+h]]})();F.layers.forEach(l=>{const m=new THREE.Mesh(prism(fp,l.z0,l.z1-l.z0,null,null,F.cutouts),
+  new THREE.MeshStandardMaterial({color:col(l.material),roughness:rough(l.material)}));
+  m.receiveShadow=true;m.userData={kind:'found',l};scene.add(m);pick.push(m);foundMeshes.push(m)})}}
 const floors=ALL.flatMap(s=>[...(s.rooms||[]),...(s.outdoor_areas||[])].map(r=>{const fl=floorOf(s,r.name);
  return Object.assign(r,{_z:r.polygon?r.floor_top:(fl?fl.z_top:s.elevation),_sid:s.id,_fl:fl,_heated:!!(s.heating&&(s.floors||[]).some(f=>f.id===s.heating.floor&&f.rooms.some(x=>x.name===r.name)))})}));
 // rooms are polygons: plane = the polygon, label in its largest rect (inside L-shaped rooms)
@@ -879,7 +887,7 @@ function handleHover(e){if(dragging||e.buttons||Detail3d.held(e))return;const pr
   cmf(u.o.params.width).replace(' cm','')+' × '+cmf(u.o.params.height)],col(u.p.material));
  else if(u.kind==='reveal')showTip(e,['Laibung','Öffnung '+u.o.id+' in '+(u.w.name||u.w.id),mname(u.rv.material)],col(u.rv.material));
  else if(u.kind==='end_cap')showTip(e,['Stirnseite Wand',u.w.name||u.w.id,mname(u.ec.material),'Fläche '+u.ec.area.toFixed(2).replace('.',',')+' m²'],col(u.ec.material));
- else if(u.kind==='found')showTip(e,['Bodenplatte',mname(u.l.material),'Dicke '+cmf(u.l.thickness)],col(u.l.material));
+ else if(u.kind==='found'){if(u.footing)showTip(e,[u.footing.name,mname(u.footing.material),'UK '+u.footing.z_bottom.toFixed(2).replace('.',',')+' m, Höhe '+cmf(u.footing.height)],col(u.footing.material));else if(u.zone)showTip(e,[u.zone.name,mname(u.l.material),'Dicke '+cmf(u.l.thickness)+', OK '+u.zone.z_top.toFixed(2).replace('.',',')+' m'],col(u.l.material));else showTip(e,['Bodenplatte',mname(u.l.material),'Dicke '+cmf(u.l.thickness)],col(u.l.material))}
  else if(u.kind==='ceil')showTip(e,[u.c.name||u.c.id,(asm[u.c.assembly]||{}).name||u.c.assembly,'Schicht '+(u.i+1)+'/'+u.n+': '+mname(u.l.material),'Dicke '+cmf(u.l.thickness)+(u.l.direction?(u.l.direction==='south_north'?', Süd-Nord':', West-Ost'):'')],col(u.l.material));
  else if(u.kind==='joist'){const bm=(u.b&&u.b.material)||u.j.material,bw=(u.b&&u.b.width)||u.j.width,bh=(u.b&&u.b.height)||u.j.height;showTip(e,['Deckenbalken '+(u.b&&u.b.id?u.b.id:((u.i+1)+'/'+u.j.count))+(u.j.estimated?' (geschätzt)':''),mname(bm),cmf(bw).replace(' cm','')+' × '+cmf(bh),'Länge '+u.b.length.toFixed(2).replace('.',',')+' m'],col(bm))}
  else if(u.kind==='ceil_conc')showTip(e,['Betondecke: '+(u.ca.name||u.ca.id),mname(u.ca.material),'Dicke '+cmf(u.ca.thickness)+', Fläche '+u.ca.area.toFixed(2).replace('.',',')+' m²'],col(u.ca.material));
@@ -953,6 +961,7 @@ function linksOf(u){const links=[],enc=encodeURIComponent;
  const w=u.w||(u.kind==='facade'||u.kind==='lining'?wallOf(u.p._sid,u.p.wall):null);
  if(u.w)links.push(['Wände','/waende?storey='+enc(u.w._sid)+'&embed=1#'+enc(u.w.id)]);
  if(u.kind==='facade'||u.kind==='lining')links.push(['Wände','/waende?storey='+enc(u.p._sid)+'&embed=1#'+enc(u.p.wall)]);
+ if(Parts3d.KINDS.includes(u.kind)&&u.p&&u.p.host&&u.p.host.wall&&u.p.storey)links.push(['Wände','/waende?storey='+enc(u.p.storey)+'&embed=1#'+enc(u.p.host.wall)]);
  const wa=(w&&w.assembly)||(u.kind==='facade'&&u.p._f.assembly);
  if(wa&&(u.kind==='layer'||u.kind==='facade'))links.push(asmLink('Aufbau',wa));
  const m=materialOf(u);if(m)links.push(['Material','/katalog/materialien?embed=1#'+enc(m)]);

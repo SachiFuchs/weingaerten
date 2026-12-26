@@ -16,7 +16,9 @@
     "vlbot": "wp-verteilerbalken.hk2vl",
     "rlbot": "wp-verteilerbalken.hk2rl",
     "vltop": "wp-hk2-eg-vl.a",
-    "rltop": "wp-hk2-eg-rl.a"
+    "rltop": "wp-hk2-eg-rl.a",
+    "m22": "wp-el-pumpe-m22.b",
+    "mm2": "wp-el-mischer-mm2.b"
   },
   "note": "(5) Mischergruppe WHI mix (links über Balken 4 mit sichtbaren Anschlüssen) – HK2 gemischt für EG-FBH"
 }

@@ -3,8 +3,8 @@
   "component": "tga-component:cable-liycy-2x0-75",
   "storey": "basement",
   "position": [
-    6.71,
-    3.37,
+    6.759,
+    3.34,
     -1.195
   ],
   "axes": {
@@ -21,56 +21,31 @@
   },
   "path": [
     [
+      0.033,
       0.0,
+      0.0
+    ],
+    [
+      0.033,
       0.0,
-      -0.01
+      -0.755
     ],
     [
-      0.072,
-      0.0,
-      -0.01
+      0.033,
+      1.748,
+      -0.755
     ],
     [
-      0.072,
-      0.0,
-      -0.715
-    ],
-    [
-      0.072,
-      1.76,
-      -0.715
-    ],
-    [
-      0.67,
-      1.76,
-      -0.715
-    ],
-    [
-      0.67,
-      1.76,
-      0.845
-    ],
-    [
-      0.67,
-      2.713,
-      0.845
-    ],
-    [
-      1.088,
-      2.713,
-      0.845
-    ],
-    [
-      1.088,
-      2.713,
-      1.975
+      0.17,
+      1.748,
+      -0.755
     ]
   ],
   "system": "electrical-wp",
   "planned": true,
-  "open_ok": [
-    "a",
-    "b"
-  ],
-  "note": "Geschirmte Steuerleitung LIYCY 2x0,75 mm² (+ 230 V NYM 3x2,5 Außengerät) durch HRD 150"
+  "connections": {
+    "a": "wp-innengeraet.liycy",
+    "b": "wp-hrd-150.busout"
+  },
+  "note": "Steuerleitung LIYCY 2x0,75 mm² innen: Innengerät (2) -> HRD 150"
 }

@@ -189,7 +189,113 @@
           "w": 0.088,
           "h": 0.096
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "box-up",
+            "kind": "box",
+            "name": "Unterputz-Kasten schwarz",
+            "pos": [
+              0.0,
+              0.0,
+              -0.0235
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.089,
+              0.089,
+              0.047
+            ],
+            "color": "#1F2937",
+            "stroke": "#0F172A",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "cover",
+            "kind": "box",
+            "name": "Abdeckplatte weiß",
+            "pos": [
+              0.0,
+              0.0,
+              0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.095,
+              0.095,
+              0.004
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#CBD5E1",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "scr-tl",
+            "kind": "cylinder",
+            "name": "Deckelschraube",
+            "pos": [
+              -0.038,
+              0.038,
+              0.0045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.002,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#64748B",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "scr-br",
+            "kind": "cylinder",
+            "name": "Deckelschraube",
+            "pos": [
+              0.038,
+              -0.038,
+              0.0045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.002,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#CBD5E1",
+            "stroke": "#64748B",
+            "pattern": "solid",
+            "material": "metal"
+          }
+        ]
+      }
     }
   },
   "placement": {

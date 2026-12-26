@@ -3,9 +3,9 @@
   "component": "tga-component:cu-rohr-18x1-0",
   "storey": "basement",
   "position": [
-    6.759,
+    6.772,
     3.88,
-    -1.36
+    -1.49
   ],
   "axes": {
     "x": [
@@ -23,17 +23,25 @@
     [
       0.0,
       0.0,
-      0.1
+      0.13
+    ],
+    [
+      -0.013,
+      0.0,
+      0.13
+    ],
+    [
+      -0.013,
+      0.0,
+      0.23
     ]
   ],
   "system": "heating-wp",
   "planned": true,
-  "medium": "cold_water",
   "connections": {
+    "a": "wp-ve-t-abzweig.c",
     "b": "wp-easyfil-ve.in"
   },
-  "open_ok": [
-    "a"
-  ],
-  "note": "Kaltwasser-Abzweig nach SYR Drufi (u=1,80) zur Nachfüllstation BESTE easyfil VE"
+  "note": "Kaltwasser-Zulauf Cu 18x1,0 ab VE-T-Stück zur Nachfüllstation BESTE easyfil VE",
+  "medium": "cold_water"
 }

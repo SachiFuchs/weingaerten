@@ -117,7 +117,226 @@
           "size": 0.006,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "ceramic",
+            "kind": "box",
+            "name": "Steatit-Keramikkörper",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.021,
+              0.048,
+              0.042
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "pattern": "solid",
+            "material": "matte"
+          },
+          {
+            "id": "plate-top",
+            "kind": "box",
+            "name": "Deckplatte oben",
+            "pos": [
+              0.0,
+              0.025,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.022,
+              0.003,
+              0.044
+            ],
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "plate-bot",
+            "kind": "box",
+            "name": "Deckplatte unten",
+            "pos": [
+              0.0,
+              -0.025,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.022,
+              0.003,
+              0.044
+            ],
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "blade-top",
+            "kind": "box",
+            "name": "Messerkontakt oben",
+            "pos": [
+              0.0,
+              0.033,
+              -0.008
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.006,
+              0.015,
+              0.015
+            ],
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "chrome"
+          },
+          {
+            "id": "blade-bot",
+            "kind": "box",
+            "name": "Messerkontakt unten",
+            "pos": [
+              0.0,
+              -0.033,
+              -0.008
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.006,
+              0.015,
+              0.015
+            ],
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "chrome"
+          },
+          {
+            "id": "lug-top",
+            "kind": "box",
+            "name": "Grifflasche oben",
+            "pos": [
+              0.0,
+              0.026,
+              0.024
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.012,
+              0.004,
+              0.007
+            ],
+            "color": "#94A3B8",
+            "stroke": "#334155",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "lug-bot",
+            "kind": "box",
+            "name": "Grifflasche unten",
+            "pos": [
+              0.0,
+              -0.026,
+              0.024
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.012,
+              0.004,
+              0.007
+            ],
+            "color": "#94A3B8",
+            "stroke": "#334155",
+            "pattern": "solid",
+            "material": "metal"
+          },
+          {
+            "id": "indicator",
+            "kind": "cylinder",
+            "name": "Kennmelder",
+            "pos": [
+              0.0,
+              0.0,
+              0.022
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0035,
+            "h": 0.003,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#EF4444",
+            "stroke": "#991B1B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Nennstrom",
+            "pos": [
+              0.0,
+              -0.01,
+              0.022
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "50A",
+            "font_size": 0.006,
+            "color": "#111827"
+          }
+        ]
+      }
     }
   },
   "properties": {

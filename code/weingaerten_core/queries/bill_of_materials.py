@@ -7,6 +7,7 @@ from ..json_values import JsonValues
 from .ceiling_tally import CeilingTally
 from .covering_tally import CoveringTally
 from .floor_heating_tally import FloorHeatingTally
+from .foundation_tally import FoundationTally
 from .lining_tally import LiningTally
 from .material_tally import MaterialTally
 from .waste_water_tally import WasteWaterTally
@@ -78,7 +79,8 @@ class BillOfMaterials:
             facades += self._facade(storey)
             linings += self._linings.rows(storey)
             coverings += self._coverings.rows(storey)
-        self._add_foundation()
+        foundation_bom = FoundationTally(self._materials, self._totals).add(self._model.get("foundation"))
+        installation = PartTally(self._totals, self._model, self._materials).block(self._model.get("installation"))
         materials = self._materials.sorted_entries()
         self._add_prices()
         self._totals["component_count"] = sum(c["count"] for c in self._components.values())
@@ -90,8 +92,9 @@ class BillOfMaterials:
             "facade": facades, "linings": linings, "waste_water": WasteWaterTally(self._totals).block(self._model.get("waste_water")),
             "water_supply": WaterSupplyTally(self._totals).block(self._model.get("water_supply")),
             "electrical": ElectricalTally(self._totals).block(self._model.get("electrical")),
-            "installation": PartTally(self._totals, self._model).block(self._model.get("installation")),
+            "installation": installation,
             "coverings": coverings,
+            "foundation": foundation_bom,
             "totals": dict(self._totals)}, 3)
 
     def _facade(self, storey: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -251,11 +254,6 @@ class BillOfMaterials:
                 component["glass_area"] += part["size"][0] * part["size"][2]
         for reveal in opening["reveals"]:
             self._materials.add(reveal["material"], "area_reveal", reveal["area"])
-
-    def _add_foundation(self) -> None:
-        for layer in (self._model["foundation"] or {}).get("layers") or []:
-            self._materials.add(layer["material"], "volume", layer["volume"])
-            self._totals["foundation_volume"] += layer["volume"]
 
     def _add_prices(self) -> None:
         # the price of a component is its cheapest offer; only EUR prices are summed

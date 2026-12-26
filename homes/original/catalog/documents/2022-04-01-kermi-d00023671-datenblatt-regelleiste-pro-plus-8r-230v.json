@@ -1,0 +1,29 @@
+{
+  "id": "2022-04-01-kermi-d00023671-datenblatt-regelleiste-pro-plus-8r-230v",
+  "name": "Kermi D00023671_1 – Datenblatt x-net Regelleiste pro plus 8R 230 V",
+  "doc_type": "datasheet",
+  "supplier": "company:kermi",
+  "date": "2022-04-01",
+  "number": "D00023671_1 / SFERL001230",
+  "customer_number": null,
+  "category": "heizung-kamin",
+  "object": "weingaerten-8",
+  "project": "Produktdokumentation Kermi x-net Regelung (DIS Nr. D00023671_1, Stand April 2022, 5 Seiten)",
+  "description": "Technisches Datenblatt und Verdrahtungsschema der Kermi x-net Regelleiste pro plus 8R 230 V (Art.-Nr. SFERL001230, TÜV Rheinland zertifiziert ID 0000072544 für automatischen hydraulischen Abgleich). Kabelgebundene 230-V-Anschlusseinheit (kein Funk/WLAN/App) für bis zu 8 Raumtemperaturregler (NC, z. B. SFEER001230–SFEER006230, Anschluss NYM-J/NYM-O bis 5×1,5 mm²) und bis zu 17 thermische Stellantriebe Kermi x-net 230 V (SFESA230000, max. 24 W gesamt). Integrierter Chipsatz für zeitversetztes Takten (Lastausgleich / automatischer Abgleich, Start nach 30 min Inbetriebnahmemodus; erfordert PWM-Regler). Funktionen: Pumpenabschaltung (Relais 2 A / 200 VA), Wärmeerzeuger-Anforderung, potentialfreier Change-Over-Eingang (Heizen/Kühlen mit Wirksinnumkehr, Kühlsperre je Zone via DIP-Schalter), potentialfreier Eingang Sicherheitstemperaturwächter/Taupunktwächter, LED-Funktionsanzeigen, schraublose Klemmen (0,2–1,5 mm²), Absicherung T4AH, Leerlauf < 1 W, Schutzart IP20, Schutzklasse II. Abmessungen: Gehäuse 327 × 80 × 52 mm; inkl. Hutschienen-Schnellfixierungsset (grüne Magnetbügel) 404 × 90 × 81 mm.",
+  "prices_are_net": true,
+  "items": [],
+  "subtotal_net": null,
+  "discount_net": null,
+  "shipping_net": null,
+  "total_net": null,
+  "vat_rate": null,
+  "vat_amount": null,
+  "total_gross": null,
+  "currency": "EUR",
+  "pdf": "imported_documents/2022-04-01 Kermi x-net Regelleiste pro plus 8R 230V D00023671_1.pdf",
+  "source_sha256": "7095f958e129aa2bd17004756bcdacd2e373b81c44e959224c6b25932e201231",
+  "original_filename": "Kermi_x-net_Regelleiste_pro_plus_8R_230V_D00023671_1.pdf",
+  "related": [
+    "document:2026-03-20-boehringer-26-0015-wandheizung-dg"
+  ]
+}

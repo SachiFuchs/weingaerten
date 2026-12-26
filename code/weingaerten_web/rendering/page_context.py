@@ -17,7 +17,7 @@ class PageContext:
 
     def __init__(self, settings: ServerSettings, core: CoreClient, assets: StaticAssets, layout: PageLayout,
                  homes: Any = None, viewpoints: Any = None, photos: Any = None,
-                 smarthome: Any = None) -> None:
+                 smarthome: Any = None, heating: Any = None) -> None:
         """Args:
             settings: port, paths, start time.
             core: the core client.
@@ -27,6 +27,7 @@ class PageContext:
             viewpoints: optional ViewpointStore for 3D camera viewpoints of the active HOME.
             photos: optional HousePhotoStore for real house photos of the active HOME.
             smarthome: optional SmartHomeManager for `/katalog/smarthome` and `/api/smarthome/*`.
+            heating: optional HeatingManager for `/heizung` and `/api/heating/*`.
         """
         self.settings = settings
         self.core = core
@@ -36,6 +37,7 @@ class PageContext:
         self.viewpoints = viewpoints
         self.photos = photos
         self.smarthome = smarthome
+        self.heating = heating
 
     def house_or_none(self) -> Optional[Dict[str, Any]]:
         """Return the HOUSE answer, or None if the core is missing."""

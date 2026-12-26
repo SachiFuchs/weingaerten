@@ -23,12 +23,24 @@
     "trade": "heating",
     "group": "Armaturen & Aufbereitung",
     "shape": "box",
-    "size": [0.18, 0.32, 0.12],
+    "size": [
+      0.18,
+      0.32,
+      0.12
+    ],
     "ports": [
       {
         "id": "in",
-        "pos": [0, -0.16, -0.06],
-        "dir": [0, -1, 0],
+        "pos": [
+          0,
+          -0.16,
+          -0.06
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
         "line": "metal",
         "dn": 18,
         "gender": "any",
@@ -37,8 +49,16 @@
       },
       {
         "id": "out",
-        "pos": [0.09, 0.1, -0.06],
-        "dir": [1, 0, 0],
+        "pos": [
+          0.09,
+          0.1,
+          -0.06
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
         "line": "metal",
         "dn": 18,
         "gender": "any",
@@ -48,13 +68,340 @@
     ],
     "layout": {
       "symbol": "other",
-      "render3d": "shapes",
-      "size": [0.18, 0.32, 0.12],
-      "shapes": [
-        {"kind": "rect", "x": 0, "y": 0.11, "z": -0.06, "w": 0.18, "h": 0.08, "d": 0.08, "fill": "#D4AF37", "metalness": 0.4, "roughness": 0.4},
-        {"kind": "rect", "x": 0, "y": -0.04, "z": -0.06, "w": 0.1, "h": 0.22, "cyl": "y", "fill": "#2E7D32", "roughness": 0.35},
-        {"kind": "text", "x": 0, "y": 0.11, "z": -0.015, "text": "easyfil VE", "size": 0.025, "stroke": "#111827"}
-      ]
+      "size": [
+        0.18,
+        0.32,
+        0.12
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "wall-bracket",
+            "name": "Wandhalterung",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.08,
+              -0.112
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.14,
+              0.14,
+              0.012
+            ],
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "ba-block",
+            "name": "Systemtrenner BA Gehäuse",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.1,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.15,
+              0.072,
+              0.068
+            ],
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "port-out-stub",
+            "name": "Ausgangs-Verschraubung VE",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.082,
+              0.1,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.013,
+            "h": 0.018,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "port-out-nut",
+            "name": "Überwurfmutter Ausgang",
+            "kind": "prism",
+            "axis": "x",
+            "sides": 6,
+            "pos": [
+              0.086,
+              0.1,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.017,
+            "h": 0.01,
+            "color": "#C8A14B",
+            "stroke": "#6D4C2F",
+            "material": "brass"
+          },
+          {
+            "id": "manometer-bezel",
+            "name": "Manometer Gehäuse",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.042,
+              0.105,
+              -0.018
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.022,
+            "h": 0.016,
+            "color": "#263238",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "manometer-dial",
+            "name": "Manometer Skala",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.042,
+              0.105,
+              -0.009
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.018,
+            "h": 0.003,
+            "color": "#F8FAFC",
+            "stroke": "#455A64",
+            "material": "glass",
+            "opacity": 0.85
+          },
+          {
+            "id": "shutoff-knob",
+            "name": "Absperrgriff",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.055,
+              0.142,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.014,
+            "h": 0.016,
+            "color": "#1E40AF",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "ba-funnel",
+            "name": "Ablauftrichter Systemtrenner",
+            "kind": "cone",
+            "axis": "y",
+            "pos": [
+              -0.05,
+              0.048,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_bottom": 0.01,
+            "r_top": 0.02,
+            "h": 0.032,
+            "color": "#374151",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "cartridge-collar",
+            "name": "Kartuschen-Kopfgewinde",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.058,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.052,
+            "h": 0.022,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "plastic",
+            "pattern": "ribs",
+            "pattern_color": "#111827"
+          },
+          {
+            "id": "cartridge-body",
+            "name": "Vollentsalzungskartusche VE",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.042,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.048,
+            "h": 0.184,
+            "color": "#2E7D32",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "cartridge-ring-top",
+            "name": "Dichtring oben",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.042,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.05,
+            "h": 0.008,
+            "color": "#1B5E20",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "cartridge-cap-bot",
+            "name": "Bodenkappe Kartusche",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.142,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.046,
+            "h": 0.018,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "port-in-stub",
+            "name": "Zulauf-Anschluss unten",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.155,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.013,
+            "h": 0.014,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "port-in-nut",
+            "name": "Überwurfmutter Zulauf",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [
+              0.0,
+              -0.155,
+              -0.06
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.017,
+            "h": 0.009,
+            "color": "#C8A14B",
+            "stroke": "#6D4C2F",
+            "material": "brass"
+          },
+          {
+            "id": "lbl-easyfil",
+            "name": "Beschriftung easyfil VE",
+            "kind": "text",
+            "face": "front",
+            "pos": [
+              -0.018,
+              0.105,
+              -0.023
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "text": "easyfil VE",
+            "font_size": 0.018,
+            "color": "#111827"
+          }
+        ]
+      }
     }
   }
 }

@@ -3,6 +3,7 @@ import logging
 from typing import Optional
 
 from .core_client import CoreClient
+from .heating.heating_manager import HeatingManager
 from .rendering.page_context import PageContext
 from .rendering.page_layout import PageLayout
 from .rendering.page_registry import PageRegistry
@@ -37,7 +38,10 @@ class WebApplication:
         self.viewpoints = ViewpointStore(settings)
         self.photos = HousePhotoStore(settings)
         self.smarthome = SmartHomeManager(settings, self.core)
+        self.heating = HeatingManager(settings, self.smarthome)
         self.layout = PageLayout(self.assets, settings.instance_info)
         self.pages = PageRegistry(PageContext(settings, self.core, self.assets, self.layout,
-                                              self.homes, self.viewpoints, self.photos, self.smarthome))
-        self.api = ApiRouter(self.core, self.homes, self.viewpoints, self.photos, self.smarthome)
+                                              self.homes, self.viewpoints, self.photos,
+                                              self.smarthome, self.heating))
+        self.api = ApiRouter(self.core, self.homes, self.viewpoints, self.photos,
+                             self.smarthome, self.heating)

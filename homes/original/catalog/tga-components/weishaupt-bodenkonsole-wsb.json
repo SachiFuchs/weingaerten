@@ -50,17 +50,262 @@
     ],
     "layout": {
       "symbol": "other",
-      "render3d": "shapes",
       "size": [
         0.755,
         0.8,
         0.5
       ],
-      "shapes": [
-        {"kind": "rect", "x": 0, "y": 0.36, "z": -0.25, "w": 0.755, "h": 0.06, "d": 0.44, "fill": "#9CA3AF", "metalness": 0.6, "roughness": 0.35},
-        {"kind": "rect", "x": -0.32, "y": -0.02, "z": -0.25, "w": 0.06, "h": 0.74, "d": 0.42, "fill": "#6B7280", "metalness": 0.55, "roughness": 0.4},
-        {"kind": "rect", "x": 0.32, "y": -0.02, "z": -0.25, "w": 0.06, "h": 0.74, "d": 0.42, "fill": "#6B7280", "metalness": 0.55, "roughness": 0.4}
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "leg-fl",
+            "name": "Standfuß vorne links",
+            "kind": "box",
+            "pos": [
+              -0.355,
+              -0.03,
+              -0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.045,
+              0.74,
+              0.045
+            ],
+            "color": "#7B8591",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "leg-bl",
+            "name": "Standfuß hinten links",
+            "kind": "box",
+            "pos": [
+              -0.355,
+              -0.03,
+              -0.455
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.045,
+              0.74,
+              0.045
+            ],
+            "color": "#7B8591",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "leg-fr",
+            "name": "Standfuß vorne rechts",
+            "kind": "box",
+            "pos": [
+              0.355,
+              -0.03,
+              -0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.045,
+              0.74,
+              0.045
+            ],
+            "color": "#7B8591",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "leg-br",
+            "name": "Standfuß hinten rechts",
+            "kind": "box",
+            "pos": [
+              0.355,
+              -0.03,
+              -0.455
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.045,
+              0.74,
+              0.045
+            ],
+            "color": "#7B8591",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "beam-l",
+            "name": "Auflageholm links",
+            "kind": "box",
+            "pos": [
+              -0.355,
+              0.36,
+              -0.25
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.048,
+              0.048,
+              0.46
+            ],
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "beam-r",
+            "name": "Auflageholm rechts",
+            "kind": "box",
+            "pos": [
+              0.355,
+              0.36,
+              -0.25
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.048,
+              0.048,
+              0.46
+            ],
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "crossbar",
+            "name": "Querverbindung Mitte",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.355,
+              -0.25
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.665,
+              0.042,
+              0.048
+            ],
+            "color": "#8B95A1",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "damper-fl",
+            "name": "Schwingungsdämpfer vorne links",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.355,
+              0.394,
+              -0.065
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.024,
+            "h": 0.02,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "damper-bl",
+            "name": "Schwingungsdämpfer hinten links",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.355,
+              0.394,
+              -0.435
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.024,
+            "h": 0.02,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "damper-fr",
+            "name": "Schwingungsdämpfer vorne rechts",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.355,
+              0.394,
+              -0.065
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.024,
+            "h": 0.02,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "damper-br",
+            "name": "Schwingungsdämpfer hinten rechts",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.355,
+              0.394,
+              -0.435
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.024,
+            "h": 0.02,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte"
+          }
+        ]
+      }
     }
   }
 }

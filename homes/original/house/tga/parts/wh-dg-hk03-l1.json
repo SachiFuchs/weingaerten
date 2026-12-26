@@ -4,7 +4,7 @@
   "storey": "upper",
   "position": [
     5.539,
-    2.325,
+    2.328,
     2.756
   ],
   "axes": {
@@ -26,17 +26,21 @@
   },
   "path": [
     [
-      1.336,
+      1.333,
       0.0,
       0.0
     ],
     [
-      1.336,
-      1.357,
+      1.333,
+      1.354,
       0.0
     ]
   ],
   "system": "heating-dg-hk03",
   "medium": "heating_supply",
-  "note": "11,6-mm-Verbindung wh-dg-w04-i -> wh-dg-w05-l"
+  "note": "11,6-mm-Verbindung wh-dg-w04-i -> wh-dg-w05-l",
+  "connections": {
+    "a": "wh-dg-hk03-l1-e1.b",
+    "b": "wh-dg-hk03-l1-e2.b"
+  }
 }

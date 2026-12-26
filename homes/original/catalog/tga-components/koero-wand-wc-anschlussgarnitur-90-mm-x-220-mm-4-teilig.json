@@ -114,67 +114,184 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.22,
-          "h": 0.09,
-          "stroke": "#455A64",
-          "fill": "#ECEFF1"
-        },
-        {
-          "kind": "rect",
-          "x": -0.09,
-          "y": 0,
-          "w": 0.04,
-          "h": 0.115,
-          "stroke": "#263238",
-          "fill": "#546E7A"
-        },
-        {
-          "kind": "rect",
-          "x": 0.09,
-          "y": 0,
-          "w": 0.04,
-          "h": 0.09,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "line",
-          "x": -0.045,
-          "y": 0.0,
-          "x2": 0.045,
-          "y2": 0.0,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.045,
-          "y": 0.0,
-          "x2": 0.027,
-          "y2": 0.0126,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.045,
-          "y": 0.0,
-          "x2": 0.027,
-          "y2": -0.0126,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": 0.085,
-          "text": "WC-Anschluss DN 90",
-          "size": 0.025,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "wc-cuff-flange",
+            "name": "WC-Manschettenkragen",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.098,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.06,
+            "h": 0.024,
+            "color": "#1B1F24",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "wc-cuff-neck",
+            "name": "WC-Anschlussmuffe DN 90",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.074,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.054,
+            "h": 0.024,
+            "color": "#23272D",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "wc-lip-seal",
+            "name": "WC-Lippendichtung innen",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.107,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.053,
+            "r_inner": 0.041,
+            "color": "#111827",
+            "stroke": "#000000",
+            "material": "matte",
+            "h": 0.005
+          },
+          {
+            "id": "wc-bore-a",
+            "name": "WC-Einlassöffnung",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.108,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.04,
+            "h": 0.002,
+            "color": "#0B0F14",
+            "stroke": "#000000",
+            "material": "matte"
+          },
+          {
+            "id": "wc-step",
+            "name": "Übergangskonus",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              -0.057,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.054,
+            "r_top": 0.045,
+            "h": 0.01,
+            "color": "#23272D",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "wc-barrel",
+            "name": "Ablaufstutzen PP schwarz DN 90",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.026,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.045,
+            "h": 0.156,
+            "color": "#23272D",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-chamfer",
+            "name": "Spitzende Fase DN 90",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.107,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.045,
+            "r_top": 0.0418,
+            "h": 0.006,
+            "color": "#343A42",
+            "stroke": "#111827",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-bore",
+            "name": "Rohröffnung DN 90",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.1092,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0378,
+            "h": 0.0012,
+            "color": "#0F1216",
+            "stroke": "#111827",
+            "material": "matte"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:koero-wand-wc-anschlussgarnitur-90-mm-x-220-mm-4-teilig"

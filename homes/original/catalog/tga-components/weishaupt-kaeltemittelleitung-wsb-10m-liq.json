@@ -1,0 +1,96 @@
+{
+  "id": "weishaupt-kaeltemittelleitung-wsb-10m-liq",
+  "name": "Weishaupt Kältemittelleitung 1/4\" Flüssigkeit (Set WSB 8/10)",
+  "description": "Isolierte Kupfer-Flüssigkeitsleitung 1/4\" (6 mm) des Kältemittel-Sets WSB 8/10",
+  "class": "tga-class:pipe",
+  "din276": "420",
+  "system_type": "Heizung",
+  "catalog_material": "material:weishaupt-kaeltemittelleitung-wsb-10m",
+  "params": {
+    "nominal_size_dn": 6,
+    "outer_diameter": 0.018,
+    "medium": "refrigerant",
+    "system_line": "none"
+  },
+  "cut": {
+    "max_length": 10.0,
+    "default_length": 5.0
+  },
+  "placement": {
+    "hosts": [
+      "wall",
+      "floor",
+      "ceiling"
+    ],
+    "modes": [
+      "in",
+      "on"
+    ]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Rohre",
+    "shape": "pipe",
+    "outer_diameter": 0.018,
+    "stretch": {
+      "max_length": 10.0,
+      "default_length": 5.0
+    },
+    "ports": [
+      {
+        "id": "a",
+        "pos": [0, 0, 0],
+        "dir": [-1, 0, 0],
+        "line": "metal",
+        "dn": 6,
+        "gender": "any",
+        "angle": "any",
+        "label": "Anschluss 1/4\" Seite A"
+      },
+      {
+        "id": "b",
+        "pos": [0, 0, 0],
+        "dir": [1, 0, 0],
+        "line": "metal",
+        "dn": 6,
+        "gender": "any",
+        "angle": "any",
+        "at_length": true,
+        "label": "Anschluss 1/4\" Seite B"
+      }
+    ],
+    "layout": {
+      "symbol": "pipe",
+      "shapes": [
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 0,
+          "x2": 1.0,
+          "y2": 0,
+          "stroke": "#65A30D"
+        }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "insul-liq",
+            "kind": "tube",
+            "name": "Kältemittel-Flüssigkeitsleitung 1/4\" gedämmt",
+            "r": 0.009,
+            "smooth": false,
+            "closed": false,
+            "color": "#4D7C0F",
+            "stroke": "#365314",
+            "pattern": "solid",
+            "material": "matte",
+            "from": "a",
+            "to": "b"
+          }
+        ]
+      }
+    }
+  }
+}

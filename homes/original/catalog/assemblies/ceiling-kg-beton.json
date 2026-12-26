@@ -1,0 +1,23 @@
+{
+  "id": "ceiling-kg-beton",
+  "name": "Kellerdecke Stahlbeton 25 cm (Anstrich weiß)",
+  "ifc": { "entity": "IfcSlab", "predefined_type": "FLOOR" },
+  "category": "slab",
+  "din276": "351",
+  "description": "Tragende Stahlbeton-Kellerdecke 25 cm über dem Teilkeller mit unterseitigem weißem Silikatanstrich (KG 350, sauber getrennt von der erdberührten Gründung KG 320).",
+  "layer_order": "top_down",
+  "layers": [
+    {
+      "material": "material:concrete-c25",
+      "thickness": 0.25
+    },
+    {
+      "material": "material:obi-silikat-innenweiss-matt-5-l",
+      "thickness": 0.001
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

@@ -94,75 +94,165 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.06,
-          "h": 0.11,
-          "stroke": "#7A3814",
-          "fill": "#D97A43"
-        },
-        {
-          "kind": "rect",
-          "x": -0.0217,
-          "y": 0,
-          "w": 0.0165,
-          "h": 0.1485,
-          "stroke": "#5D290C",
-          "fill": "#C0602A"
-        },
-        {
-          "kind": "rect",
-          "x": 0.0217,
-          "y": 0,
-          "w": 0.0165,
-          "h": 0.1485,
-          "stroke": "#5D290C",
-          "fill": "#C0602A"
-        },
-        {
-          "kind": "line",
-          "x": 0,
-          "y": -0.055,
-          "x2": 0,
-          "y2": 0.055,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": -0.0135,
-          "y": 0.0,
-          "x2": 0.0135,
-          "y2": 0.0,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.0135,
-          "y": 0.0,
-          "x2": 0.003,
-          "y2": 0.0073,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.0135,
-          "y": 0.0,
-          "x2": 0.003,
-          "y2": -0.0073,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": 0.1072,
-          "text": "KG Muffe DN 110",
-          "size": 0.032,
-          "stroke": "#4A1F08"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "coupling-body",
+            "name": "Überschiebmuffe KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0633,
+            "h": 0.06,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "bead-a",
+            "name": "Dichtsicke links KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0688,
+            "r_inner": 0.0594,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "bead-b",
+            "name": "Dichtsicke rechts KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              0.023,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0688,
+            "r_inner": 0.0594,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "seal-a",
+            "name": "Lippendichtung links KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.028,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0578,
+            "r_inner": 0.0478,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0036
+          },
+          {
+            "id": "seal-b",
+            "name": "Lippendichtung rechts KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              0.028,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0578,
+            "r_inner": 0.0478,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0036
+          },
+          {
+            "id": "bore-a",
+            "name": "Öffnung links",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.029,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0467,
+            "h": 0.0016,
+            "color": "#4A2210",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "bore-b",
+            "name": "Öffnung rechts",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.029,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0467,
+            "h": 0.0016,
+            "color": "#4A2210",
+            "stroke": "#111827",
+            "material": "matte"
+          }
+        ]
+      }
     }
   }
 }

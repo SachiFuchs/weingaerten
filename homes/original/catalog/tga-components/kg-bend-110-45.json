@@ -84,98 +84,225 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0,
-          "r": 0.055,
-          "stroke": "#7A3814",
-          "fill": "#D97A43"
-        },
-        {
-          "kind": "rect",
-          "x": -0.025,
-          "y": 0,
-          "w": 0.05,
-          "h": 0.11,
-          "stroke": "#7A3814",
-          "fill": "#D97A43"
-        },
-        {
-          "kind": "rect",
-          "x": -0.0363,
-          "y": 0,
-          "w": 0.0275,
-          "h": 0.1485,
-          "stroke": "#5D290C",
-          "fill": "#C0602A"
-        },
-        {
-          "kind": "line",
-          "x": -0.0389,
-          "y": 0.0389,
-          "x2": -0.0035,
-          "y2": 0.0742,
-          "stroke": "#7A3814"
-        },
-        {
-          "kind": "line",
-          "x": 0.0389,
-          "y": -0.0389,
-          "x2": 0.0742,
-          "y2": -0.0035,
-          "stroke": "#7A3814"
-        },
-        {
-          "kind": "line",
-          "x": 0.0742,
-          "y": -0.0035,
-          "x2": -0.0035,
-          "y2": 0.0742,
-          "stroke": "#7A3814"
-        },
-        {
-          "kind": "line",
-          "x": -0.0325,
-          "y": 0,
-          "x2": 0,
-          "y2": 0,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.0,
-          "y": 0.0,
-          "x2": 0.0318,
-          "y2": 0.0318,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.0318,
-          "y": 0.0318,
-          "x2": 0.0174,
-          "y2": 0.0293,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.0318,
-          "y": 0.0318,
-          "x2": 0.0293,
-          "y2": 0.0174,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": -0.1072,
-          "text": "KG 45° DN 110",
-          "size": 0.032,
-          "stroke": "#4A1F08"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "bend-elbow",
+            "name": "Bogenkörper KG DN 110",
+            "kind": "sphere",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.055,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "leg-a",
+            "name": "Einflussschenkel KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.025,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.055,
+            "h": 0.05,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "leg-b",
+            "name": "Ausflussschenkel KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0163,
+              0.0163,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              45.0
+            ],
+            "r": 0.055,
+            "h": 0.0461,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-sleeve",
+            "name": "Steckmuffe KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0349,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0627,
+            "h": 0.0303,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-bead",
+            "name": "Dichtsicke KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              -0.0445,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0682,
+            "r_inner": 0.0589,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-seal",
+            "name": "Lippendichtung EPDM KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.0482,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0572,
+            "r_inner": 0.0478,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0032
+          },
+          {
+            "id": "socket-a-bore",
+            "name": "Muffenöffnung KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0488,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0469,
+            "h": 0.0016,
+            "color": "#4A2210",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "socket-a-trans",
+            "name": "Muffenübergang KG DN 110",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              -0.0168,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_bottom": 0.055,
+            "r_top": 0.0627,
+            "h": 0.006,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-chamfer",
+            "name": "Spitzende Fase KG DN 110",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.034,
+              0.034,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              45.0
+            ],
+            "r_bottom": 0.055,
+            "r_top": 0.0512,
+            "h": 0.004,
+            "color": "#DF824E",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-bore",
+            "name": "Rohröffnung KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0348,
+              0.0348,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              45.0
+            ],
+            "r": 0.0462,
+            "h": 0.0012,
+            "color": "#4A2210",
+            "stroke": "#111827",
+            "material": "matte"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:kg-bend-110-45"

@@ -130,57 +130,210 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0.055,
-          "y": 0,
-          "w": 0.04,
-          "h": 0.05,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0,
-          "r": 0.045,
-          "stroke": "#455A64",
-          "fill": "#CFD8DC"
-        },
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0,
-          "r": 0.03,
-          "stroke": "#37474F",
-          "fill": "#ECEFF1"
-        },
-        {
-          "kind": "line",
-          "x": -0.02,
-          "y": 0,
-          "x2": 0.02,
-          "y2": 0,
-          "stroke": "#37474F"
-        },
-        {
-          "kind": "line",
-          "x": 0,
-          "y": -0.02,
-          "x2": 0,
-          "y2": 0.02,
-          "stroke": "#37474F"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": -0.068,
-          "text": "Duschablauf DN 50",
-          "size": 0.02,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "chrome-cap",
+            "name": "Abdeckhaube Chrom Ø 90 mm",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.026
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.045,
+            "h": 0.006,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "chrome"
+          },
+          {
+            "id": "cap-center-dot",
+            "name": "Zentrierpunkt Haube",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.0295
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.004,
+            "h": 0.0015,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "drain-flange",
+            "name": "Ablaufflansch Chrom",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0.0,
+              0.0,
+              0.018
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.046,
+            "r_inner": 0.035,
+            "color": "#CBD5E1",
+            "stroke": "#64748B",
+            "material": "chrome",
+            "h": 0.006
+          },
+          {
+            "id": "tray-gasket",
+            "name": "Dichtring Duschwanne EPDM",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0.0,
+              0.0,
+              0.011
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.047,
+            "r_inner": 0.034,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.008
+          },
+          {
+            "id": "siphon-body",
+            "name": "Siphongehäuse PP weiß",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              -0.011
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.044,
+            "h": 0.036,
+            "color": "#F1F5F9",
+            "stroke": "#94A3B8",
+            "material": "plastic"
+          },
+          {
+            "id": "siphon-bottom",
+            "name": "Siphonboden",
+            "kind": "cone",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              -0.034
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.028,
+            "r_top": 0.044,
+            "h": 0.01,
+            "color": "#F1F5F9",
+            "stroke": "#94A3B8",
+            "material": "plastic"
+          },
+          {
+            "id": "outlet-pipe",
+            "name": "Ablaufstutzen waagerecht DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.046,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.025,
+            "h": 0.052,
+            "color": "#F1F5F9",
+            "stroke": "#94A3B8",
+            "material": "plastic"
+          },
+          {
+            "id": "union-nut",
+            "name": "Überwurfmutter",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.046,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.03,
+            "h": 0.012,
+            "color": "#E2E8F0",
+            "stroke": "#94A3B8",
+            "material": "plastic",
+            "pattern": "ribs",
+            "pattern_color": "#94A3B8",
+            "pattern_scale": 0.5
+          },
+          {
+            "id": "spigot-chamfer",
+            "name": "Spitzende DN 50",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.073,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.025,
+            "r_top": 0.023,
+            "h": 0.004,
+            "color": "#F1F5F9",
+            "stroke": "#94A3B8",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:veporit-duschablauf-fuer-dusche-90-mm-h"

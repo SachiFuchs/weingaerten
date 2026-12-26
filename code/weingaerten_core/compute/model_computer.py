@@ -11,6 +11,7 @@ from ..validation.document_validator import DocumentValidator
 from ..validation.element_validator import ElementValidator
 from ..validation.schema_validator import SchemaValidator
 from .foundation_builder import FoundationBuilder
+from .foundation_checks import FoundationChecks
 from .storey_builder import StoreyBuilder
 from .waste_water_builder import WasteWaterBuilder
 from .water_supply_builder import WaterSupplyBuilder
@@ -63,6 +64,7 @@ class ModelComputer:
         HeatingConnector(model).connect()
         self._check_room_numbers()
         self._check_ceiling_floor_refs()
+        FoundationChecks.attach(model)
         logger.debug("model computed: %d errors, %d warnings", len(model["errors"]), len(model["warnings"]))
 
     def _check_connections(self, validator: ElementValidator) -> None:

@@ -40,50 +40,122 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0.0158,
-          "y": 0,
-          "w": 0.0315,
-          "h": 0.09,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "rect",
-          "x": 0.0355,
-          "y": 0,
-          "w": 0.008,
-          "h": 0.1125,
-          "stroke": "#37474F",
-          "fill": "#9AA0A6"
-        },
-        {
-          "kind": "line",
-          "x": 0.0079,
-          "y": -0.0315,
-          "x2": 0.0252,
-          "y2": 0.0315,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.0079,
-          "y": 0.0315,
-          "x2": 0.0252,
-          "y2": -0.0315,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "text",
-          "x": 0.0158,
-          "y": 0.0814,
-          "text": "HT Stopfen DN 90",
-          "size": 0.027,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "plug-chamfer",
+            "name": "Einsteckfase HT DN 90",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.002,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.0418,
+            "r_top": 0.045,
+            "h": 0.004,
+            "color": "#B6BCC2",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-barrel",
+            "name": "Stopfenkörper HT DN 90",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0182,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.045,
+            "h": 0.0284,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-flange",
+            "name": "Anschlagflansch HT DN 90",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0359,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0517,
+            "h": 0.007,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-end-rim",
+            "name": "Stirnrand",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              0.0404,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0473,
+            "r_inner": 0.0351,
+            "color": "#B6BCC2",
+            "stroke": "#37474F",
+            "material": "plastic",
+            "h": 0.0025
+          },
+          {
+            "id": "plug-grip-bar",
+            "name": "Griffsteg",
+            "kind": "box",
+            "pos": [
+              0.0424,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size": [
+              0.006,
+              0.0495,
+              0.0099
+            ],
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   },
   "connection": {

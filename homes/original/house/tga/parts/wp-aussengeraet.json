@@ -22,11 +22,10 @@
   "system": "heating-wp",
   "planned": true,
   "connections": {
-    "km2": "wp-km-aussen.a"
+    "km1": "wp-km-liq-aussen.a",
+    "km2": "wp-km-aussen.a",
+    "pwr": "wp-el-aussengeraet-aussen.b",
+    "bus": "wp-bus-liycy-aussen.b"
   },
-  "open_ok": [
-    "km1",
-    "pwr"
-  ],
   "note": "(1) Außengerät WSB 8-A-RME-A, 1,00 m R32-Abstand zu ls-ost, 32 cm Wandabstand"
 }

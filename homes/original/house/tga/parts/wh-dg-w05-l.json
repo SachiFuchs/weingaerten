@@ -15,6 +15,7 @@
     "plane": 180.0
   },
   "connections": {
+    "a": "wh-dg-hk03-l1-e2.a",
     "b": "wh-dg-w05-c1.a"
   }
 }

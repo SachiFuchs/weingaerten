@@ -1,0 +1,84 @@
+{
+  "id": "hmip-vdmot",
+  "name": "Homematic IP Stellantrieb motorisch inkl. VA80 (HmIP-VDMOT)",
+  "description": "Motorischer Stellantrieb (3,3 VDC SELV, 90 cm RJ10-Kabel) inkl. Ventiladapter VA80 (M30 × 1,5) zur Montage auf dem Kermi x-net Rücklaufbalken.",
+  "class": "tga-class:install-part",
+  "din276": "420",
+  "system_type": "Wandheizung",
+  "params": {
+    "part_type": "other",
+    "size": "M30x1,5 / VA80"
+  },
+  "note": "Geplanter motorischer Stellantrieb für wh-dg-hkv (4× Stück für HK1–HK4, Anschluss an HmIP-FALMOT-C12).",
+  "properties": {
+    "width": { "value": 0.044, "unit": "m", "source": "datasheet:homematic-ip-hmip-vdmot" },
+    "height": { "value": 0.054, "unit": "m", "source": "datasheet:homematic-ip-hmip-vdmot" },
+    "depth": { "value": 0.05, "unit": "m", "source": "datasheet:homematic-ip-hmip-vdmot" },
+    "manufacturer_article_no": { "value": "153309A0", "unit": null, "source": "datasheet:homematic-ip-hmip-vdmot" }
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Regelung",
+    "shape": "valve",
+    "size": [0.044, 0.054, 0.05],
+    "ports": [
+      {
+        "id": "valve",
+        "pos": [0.0, 0.0, -0.025],
+        "dir": [0, 0, -1],
+        "line": "thread",
+        "dn": 30,
+        "gender": "socket",
+        "label": "Ventiladapter VA80 (M30×1,5)"
+      }
+    ],
+    "layout": {
+      "symbol": "valve",
+      "size": [0.044, 0.054, 0.05],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "adapter-va80",
+            "name": "Ventiladapter VA80 (M30×1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0, 0.0, -0.018],
+            "rot": [0, 0, 0],
+            "r": 0.02,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic"
+          },
+          {
+            "id": "body",
+            "name": "Antriebsgehäuse HmIP-VDMOT",
+            "kind": "box",
+            "pos": [0.0, 0.002, 0.006],
+            "rot": [0, 0, 0],
+            "size": [0.044, 0.054, 0.036],
+            "color": "#F5F6F8",
+            "stroke": "#90A4AE",
+            "material": "plastic"
+          },
+          {
+            "id": "cap-front",
+            "name": "Hubanzeige / Frontkappe",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.0, 0.0, 0.025],
+            "rot": [0, 0, 0],
+            "r": 0.014,
+            "h": 0.004,
+            "color": "#E3ECF5",
+            "stroke": "#607D8B",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hmip-vdmot"
+}

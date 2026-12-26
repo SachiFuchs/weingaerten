@@ -4,7 +4,7 @@
   "storey": "upper",
   "position": [
     1.004,
-    2.325,
+    2.328,
     2.756
   ],
   "axes": {
@@ -25,5 +25,9 @@
     ]
   },
   "system": "heating-dg-hk04",
-  "note": "90°-Presskupplung wh-dg-w08-d"
+  "note": "90°-Presskupplung wh-dg-w08-d",
+  "connections": {
+    "a": "wh-dg-w08-d.b",
+    "b": "wh-dg-hk04-l1.b"
+  }
 }

@@ -1,0 +1,29 @@
+{
+  "id": "hmip-wth-1",
+  "name": "Homematic IP Wandthermostat mit Luftfeuchtigkeitssensor (HmIP-WTH-1)",
+  "category": "Heizung",
+  "planned": true,
+  "appearance": {
+    "color": "#F8FAFC",
+    "roughness": 0.45
+  },
+  "description": "Funk-Wandthermostat (868 MHz) mit beleuchtetem Display, Stellrad sowie Temperatur- und Luftfeuchtigkeitssensor zur direkten Verknüpfung mit HmIP-FALMOT-C12 (inkl. 55er-Wechselrahmen, Batteriebetrieb 2× AAA).",
+  "values_source": "Herstellerdatenblatt eQ-3 / Homematic IP",
+  "product": {
+    "manufacturer": "company:eq-3-homematic-ip",
+    "model": "HmIP-WTH-1",
+    "article_no": "156669A0",
+    "url": "https://homematic-ip.com/de/produkt/wandthermostat-mit-luftfeuchtigkeitssensor",
+    "details": {
+      "product_data": [
+        { "label": "Spannungsversorgung", "value": "2× 1,5 V LR03/Micro/AAA (ca. 2 Jahre)" },
+        { "label": "Sensorik", "value": "Temperatur + relative Luftfeuchtigkeit" },
+        { "label": "Funkfrequenz", "value": "868,0–868,6 MHz / 869,4–869,65 MHz" },
+        { "label": "Schutzart", "value": "IP20" }
+      ],
+      "dimensions_weight": [
+        { "label": "Abmessungen mit Rahmen (B × H × T)", "value": "86 × 86 × 25 mm (ohne Rahmen: 55 × 55 × 23,5 mm)" }
+      ]
+    }
+  }
+}

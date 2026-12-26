@@ -138,7 +138,220 @@
           "size": 0.024,
           "stroke": "#F5B041"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "p1",
+            "kind": "cone",
+            "name": "Kegel",
+            "pos": [
+              0.0,
+              0.006,
+              0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r_bottom": 0.047,
+            "r_top": 0.042,
+            "h": 0.115,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#1F2429",
+            "stroke": "#0D1117",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.35
+          },
+          {
+            "id": "p2",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.0,
+              -0.104,
+              0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.025,
+            "h": 0.095,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#B0BEC5",
+            "stroke": "#607D8B",
+            "pattern": "solid",
+            "material": "metal",
+            "metalness": 0.75,
+            "roughness": 0.25
+          },
+          {
+            "id": "p3",
+            "kind": "cone",
+            "name": "Kegel",
+            "pos": [
+              0.0,
+              -0.104,
+              0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r_bottom": 0.039,
+            "r_top": 0.043,
+            "h": 0.105,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#E6C200",
+            "stroke": "#B7950B",
+            "pattern": "solid",
+            "material": "glass",
+            "roughness": 0.15,
+            "opacity": 0.58
+          },
+          {
+            "id": "p4",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.0,
+              -0.172,
+              0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.04,
+            "h": 0.032,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#F57C00",
+            "stroke": "#E65100",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.35
+          },
+          {
+            "id": "p5",
+            "kind": "cone",
+            "name": "Kegel",
+            "pos": [
+              0.0,
+              -0.215,
+              0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r_bottom": 0.025,
+            "r_top": 0.038,
+            "h": 0.056,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#1F2429",
+            "stroke": "#0D1117",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.38
+          },
+          {
+            "id": "p6",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              0.012,
+              -0.215,
+              0.078
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.015,
+            "h": 0.018,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#FFA000",
+            "stroke": "#E65100",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.35
+          },
+          {
+            "id": "p7",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.0,
+              -0.264,
+              0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.022,
+            "h": 0.044,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#14171A",
+            "stroke": "#000000",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.4
+          },
+          {
+            "id": "p8",
+            "kind": "text",
+            "name": "Beschriftung",
+            "pos": [
+              0.0,
+              0.012,
+              0.096
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "DRUFI",
+            "font_size": 0.024,
+            "color": "#F5B041"
+          }
+        ]
+      }
     }
   },
   "properties": {

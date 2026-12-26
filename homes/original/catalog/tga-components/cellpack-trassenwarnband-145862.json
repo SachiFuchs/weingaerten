@@ -91,7 +91,56 @@
           "size": 0.016,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "tape",
+            "kind": "box",
+            "name": "Trassenwarnband gelb",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.3,
+              0.04,
+              0.0015
+            ],
+            "color": "#FACC15",
+            "stroke": "#CA8A04",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Warnaufdruck",
+            "pos": [
+              0.0,
+              0.0,
+              0.0015
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "ACHTUNG KABEL",
+            "font_size": 0.011,
+            "color": "#111827"
+          }
+        ]
+      }
     }
   },
   "properties": {

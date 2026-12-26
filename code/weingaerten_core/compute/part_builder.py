@@ -113,6 +113,8 @@ class PartBuilder:
                          "box": self._box_kind(ref, element) if install.get("shape") == "box" and not raw.get("assembly") else None,
                          "assembly": TgaAssembly.is_assembly(raw),
                          "placement": TgaTree.placement_of(element), "layout": install.get("layout"),
+                         "materials": element.get("materials"),
+                         "adhesive_thickness": (element.get("params") or {}).get("adhesive_thickness"),
                          "color": self._color(install, element, None), "estimated": bool(element.get("estimated")),
                          "planned": bool(element.get("planned"))})
         self._group_variants(rows)

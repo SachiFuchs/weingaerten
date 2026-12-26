@@ -12,6 +12,7 @@
   "system": "heating-dg-hk04",
   "note": "03_DG_Treppenzimmer 07 DA Wand Kniestock West (HK 04) – Platte I (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
   "connections": {
-    "a": "wh-dg-w07-c3.a"
+    "a": "wh-dg-w07-c3.a",
+    "b": "wh-dg-hk04-l1-e1.a"
   }
 }

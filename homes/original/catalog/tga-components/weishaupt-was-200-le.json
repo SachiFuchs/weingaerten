@@ -149,11 +149,154 @@
         0.648
       ],
       "shapes": [
-        {"kind": "rect", "x": 0, "y": 0, "z": 0, "w": 0.648, "h": 1.323, "cyl": "y", "fill": "#E5E7EB", "roughness": 0.45},
-        {"kind": "rect", "x": 0, "y": 0.65, "z": 0, "w": 0.652, "h": 0.03, "cyl": "y", "fill": "#374151", "roughness": 0.5},
-        {"kind": "circle", "x": 0, "y": -0.35, "z": 0.324, "r": 0.09, "d": 0.02, "fill": "#D1D5DB", "roughness": 0.4},
-        {"kind": "text", "x": 0, "y": 0.25, "z": 0.328, "text": "WAS 200 LE", "size": 0.06, "stroke": "#B91C1C"}
-      ]
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 0.648,
+          "h": 1.323,
+          "cyl": "y",
+          "fill": "#E5E7EB",
+          "roughness": 0.45
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.65,
+          "z": 0,
+          "w": 0.652,
+          "h": 0.03,
+          "cyl": "y",
+          "fill": "#374151",
+          "roughness": 0.5
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": -0.35,
+          "z": 0.324,
+          "r": 0.09,
+          "d": 0.02,
+          "fill": "#D1D5DB",
+          "roughness": 0.4
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": 0.25,
+          "z": 0.328,
+          "text": "WAS 200 LE",
+          "size": 0.06,
+          "stroke": "#B91C1C"
+        }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "p1",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.324,
+            "h": 1.323,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#E5E7EB",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.45
+          },
+          {
+            "id": "p2",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.0,
+              0.65,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.326,
+            "h": 0.03,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#374151",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.5
+          },
+          {
+            "id": "p3",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              0.0,
+              -0.35,
+              0.324
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.09,
+            "h": 0.02,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#D1D5DB",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.4
+          },
+          {
+            "id": "p4",
+            "kind": "text",
+            "name": "Beschriftung",
+            "pos": [
+              0.0,
+              0.25,
+              0.33
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "WAS 200 LE",
+            "font_size": 0.06,
+            "color": "#B91C1C"
+          }
+        ]
+      }
     }
   }
 }

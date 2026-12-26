@@ -9,6 +9,7 @@
   "product": {
     "manufacturer": "company:kermi",
     "model": "Kermi x-net Stellantrieb 230 V",
+    "article_no": "SFESA230000",
     "offers": [
       {
         "supplier": "company:boehringer-heizungsbau",

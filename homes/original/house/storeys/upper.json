@@ -717,13 +717,14 @@
       ],
       "linings": [
         {
-          "id": "id-dg-south-balkon",
-          "assembly": "assembly:interior-insulation-ii1",
+          "id": "id-dg-south-balkon-oben",
+          "assembly": "assembly:interior-insulation-naturbo-6cm",
           "face": "inside",
           "u0": 0.185,
-          "u1": 4.47,
+          "u1": 4.57,
+          "z0": 0.685,
           "z1": 2.4,
-          "note": "Innendämmung 6 cm Holzfaser Schlafzimmer Süd"
+          "note": "Zugeschnittene Naturbo Holzfaserplatten 6 cm oberhalb der Klimaplatten (ohne Putz/Farbe)"
         }
       ]
     },
@@ -1907,18 +1908,7 @@
       "shape": {
         "kind": "roof"
       },
-      "openings": [],
-      "linings": [
-        {
-          "id": "id-dg-schlaf-kammer2",
-          "assembly": "assembly:interior-insulation-ii1",
-          "face": "left",
-          "u0": 0.0,
-          "u1": 2.365,
-          "z1": 2.4,
-          "note": "Innendämmung 6 cm Holzfaser Schlafzimmer Süd (zum Balkonzimmer)"
-        }
-      ]
+      "openings": []
     },
     {
       "id": "iw-dg-balkon-trenn",

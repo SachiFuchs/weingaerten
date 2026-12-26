@@ -1,0 +1,26 @@
+{
+  "id": "interior-insulation-naturbo-6cm",
+  "name": "Innendämmung Naturbo Holzfaser 6 cm (ohne Putz/Farbe)",
+  "ifc": {
+    "entity": "IfcCovering",
+    "predefined_type": "INSULATION"
+  },
+  "category": "interior_lining",
+  "din276": "345",
+  "description": "Zugeschnittene Naturbo Holzfaser-Dämmplatten 6 cm mit Lehmkleber 3 mm in Bereichen ohne Klimaplatten (noch ohne Putz und Farbe); Schichten von der Wand zum Raum.",
+  "layer_order": "wall_out",
+  "layers": [
+    {
+      "material": "material:lehmkleber-naturbo",
+      "thickness": 0.003
+    },
+    {
+      "material": "material:naturbo-daemmplatte",
+      "thickness": 0.06
+    }
+  ],
+  "visualization": {
+    "view": "outer_layers",
+    "section": "all_layers"
+  }
+}

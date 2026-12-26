@@ -46,22 +46,26 @@
       -0.425
     ],
     [
-      0.4175,
+      0.4145,
       -1.35,
       -0.425
     ],
     [
-      0.4175,
+      0.4145,
       -1.35,
       -0.389
     ],
     [
-      0.4175,
+      0.4145,
       -1.4,
       -0.389
     ]
   ],
   "system": "heating-dg-hk03",
-  "medium": "heating_supply",
-  "note": "16-mm-Sockelleiste rl3 -> wh-dg-w05-i"
+  "medium": "heating_return",
+  "note": "16-mm-Sockelleiste rl3 -> wh-dg-w05-i",
+  "connections": {
+    "a": "wh-dg-hkv.rl3",
+    "b": "wh-dg-hk03-ad-rl.b"
+  }
 }

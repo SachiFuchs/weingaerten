@@ -1,0 +1,19 @@
+{
+  "id": "wp-waechter-f51",
+  "component": "tga-component:weishaupt-pumpenabschaltung-fbh-nachruesten",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.48,
+  "z": 1.88,
+  "depth": 0.11,
+  "rot": {},
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "pwr": "wp-el-waechter-f51.b"
+  },
+  "note": "NACHRÜSTEN (ROT markiert): Maximal-Temperaturwächter F51 am Vorlauf HK 1 (DG Naturbo-Lehmwandheizung), fehlt im Angebot Böhringer 25-0023 Pos. 1.12"
+}

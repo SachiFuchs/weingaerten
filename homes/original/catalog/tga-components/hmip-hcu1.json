@@ -1,0 +1,78 @@
+{
+  "id": "hmip-hcu1",
+  "name": "Homematic IP Home Control Unit (HmIP-HCU1)",
+  "description": "Lokale Smart-Home-Zentrale für Homematic IP (868 MHz) mit LAN/WLAN, Philips-Hue-Bridge-Integration, EEBUS und lokaler Plugin-API.",
+  "class": "tga-class:terminal",
+  "din276": "440",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "distribution_board",
+    "mounting": "surface",
+    "width": 0.096,
+    "height": 0.173,
+    "depth": 0.096
+  },
+  "note": "Geplante zentrale Smart-Home-Steuereinheit (DG + Perspektive EG-FBH + Philips Hue + EEBUS).",
+  "properties": {
+    "width": { "value": 0.096, "unit": "m", "source": "datasheet:homematic-ip-hmip-hcu1" },
+    "height": { "value": 0.173, "unit": "m", "source": "datasheet:homematic-ip-hmip-hcu1" },
+    "depth": { "value": 0.096, "unit": "m", "source": "datasheet:homematic-ip-hmip-hcu1" },
+    "manufacturer_article_no": { "value": "160322A0", "unit": null, "source": "datasheet:homematic-ip-hmip-hcu1" }
+  },
+  "placement": {
+    "hosts": ["wall", "floor"],
+    "modes": ["on"]
+  },
+  "install": {
+    "trade": "electrical",
+    "group": "Smart Home",
+    "shape": "box",
+    "size": [0.096, 0.173, 0.096],
+    "ports": [
+      {
+        "id": "pwr",
+        "pos": [0.0, -0.07, -0.096],
+        "dir": [0, 0, -1],
+        "line": "power",
+        "dn": 2,
+        "gender": "socket",
+        "label": "5,1 V Steckernetzteil / LAN"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [0.096, 0.173, 0.096],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "tower",
+            "name": "Gehäuse HmIP-HCU1",
+            "kind": "box",
+            "pos": [0.0, 0.0, -0.048],
+            "rot": [0, 0, 0],
+            "size": [0.096, 0.173, 0.096],
+            "color": "#F8FAFC",
+            "stroke": "#B0BEC5",
+            "material": "plastic"
+          },
+          {
+            "id": "led-ring",
+            "name": "LED-Statusring oben",
+            "kind": "ring",
+            "axis": "y",
+            "pos": [0.0, 0.087, -0.048],
+            "rot": [0, 0, 0],
+            "r_outer": 0.022,
+            "r_inner": 0.016,
+            "h": 0.002,
+            "color": "#1E88E5",
+            "material": "plastic"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hmip-hcu1"
+}

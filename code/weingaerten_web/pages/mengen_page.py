@@ -8,6 +8,7 @@ from ..rendering.html_tools import HtmlTools
 from ..rendering.page_context import PageContext
 from .facade_table import FacadeTable
 from .floor_heating_tables import FloorHeatingTables
+from .foundation_table import FoundationTable
 from .wall_heating_tables import WallHeatingTables
 from .lining_table import LiningTable
 from .room_tables import RoomTables
@@ -150,6 +151,8 @@ class MengenPage:
         for key, label, fn in optional:
             if bom.get(key):
                 tabs.append((key, label, fn(bom[key])))
+        if bom.get("foundation") and (bom["foundation"].get("zones") or bom["foundation"].get("footings")):
+            tabs.append(("foundation", "Fundament", FoundationTable.render(bom["foundation"])))
         if bom.get("roof_covering"):
             tabs.append(("roof_covering", "Dach", "".join(self._roof_covering(c) for c in bom["roof_covering"])))
         if bom.get("facade"):

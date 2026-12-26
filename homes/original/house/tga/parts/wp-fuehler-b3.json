@@ -12,8 +12,8 @@
   "rot": {},
   "system": "electrical-wp",
   "planned": true,
-  "open_ok": [
-    "bus"
-  ],
-  "note": "Trinkwasserfühler B3 (NTC 5k) in Tauchhülse Speicher (3)"
+  "note": "Trinkwasserfühler B3 (NTC 5k) in Tauchhülse Speicher (3)",
+  "connections": {
+    "bus": "wp-el-fuehler-b3.b"
+  }
 }

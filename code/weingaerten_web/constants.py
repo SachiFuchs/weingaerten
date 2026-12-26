@@ -12,7 +12,8 @@ EDIT_RE = re.compile(r"^(material|assembly|class|component|company|tga-class|tga
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CATALOG_TYPES = ("material", "assembly", "class", "component", "company", "document")
 
-PLANUNG_URLS = ("/grundriss", "/waende", "/raeume", "/decken", "/fotos")
+PLANUNG_URLS = ("/grundriss", "/waende", "/raeume", "/decken", "/planung/fundament")
+KATALOG_URLS = ("/fotos",)
 AUSWERTUNGEN_URLS = ("/mengen", "/kosten")
 ADMIN_URLS = ("/homes", "/ifc")
 
@@ -20,17 +21,19 @@ ADMIN_URLS = ("/homes", "/ifc")
 MENU = [("Start", "/", 0),
         ("Haus 3D", "/haus3d", 0),
         ("Planung", "/planung", 0),
-        ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1), ("Decken", "/decken", 1), ("Fotos", "/fotos", 1),
+        ("Grundriss", "/grundriss", 1), ("Wände", "/waende", 1), ("Räume", "/raeume", 1), ("Decken", "/decken", 1),
+        ("Fundament", "/planung/fundament", 1),
         ("Katalog", "/katalog", 0),
         ("Materialien", "/katalog/materialien", 1), ("Aufbauten", "/katalog/aufbauten", 1),
         ("Bauteile", "/katalog/bauteile", 1),
         ("Klassen", "/katalog/klassen", 1), ("Firmen & Adressen", "/katalog/firmen", 1),
-        ("Dokumente", "/katalog/dokumente", 1), ("TGA", "/katalog/tga", 1),
+        ("Dokumente", "/katalog/dokumente", 1), ("Fotos", "/fotos", 1), ("TGA", "/katalog/tga", 1),
         ("Smart Home", "/smarthome", 0),
         ("Geräte", "/smarthome/geraete", 1),
         ("Räume, Zonen & Szenen", "/smarthome/raeume", 1),
         ("Katalog-Abgleich", "/smarthome/katalog", 1),
         ("Verbindungen", "/smarthome/verbindungen", 1),
+        ("Heizung", "/heizung", 0),
         ("Auswertungen", "/auswertungen", 0),
         ("Mengen", "/mengen", 1), ("Kosten", "/kosten", 1),
         ("Administration", "/administration", 0),
@@ -45,6 +48,7 @@ CATALOG_PAGES = {"materialien": ("material", "Materialien", "+ Material"), "aufb
                  "dokumente": ("document", "Dokumente", "")}  # documents are read-only: no "new" button
 
 REDIRECTS = {"/start": "/", "/administration": "/homes", "/doku": "/handbuch",
+             "/fundament": "/planung/fundament",
              "/katalog/adressen": "/katalog/firmen",
              "/katalog/smarthome": "/smarthome/geraete",
              "/smarthome/hue": "/smarthome/geraete"}
@@ -62,6 +66,8 @@ SMARTHOME_API_ROUTES = ("/api/smarthome/status", "/api/smarthome/config/save",
                         "/api/smarthome/catalog/sync",
                         "/api/smarthome/catalog/link", "/api/smarthome/part/link",
                         "/api/smarthome/lights/state")
+HEATING_API_ROUTES = ("/api/heating/state", "/api/heating/save",
+                      "/api/heating/simulate", "/api/heating/live")
 
 API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve": "RESOLVE",
                 "/api/validate": "VALIDATE", "/api/bom": "BOM", "/api/usage": "USAGE",
@@ -72,6 +78,7 @@ API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve"
                 "/api/part/save": "PART_SAVE", "/api/part/delete": "PART_DELETE",
                 "/api/ceiling/floor": "CEILING_FLOOR_SAVE", "/api/ceiling/check": "CEILING_CHECK",
                 "/api/ceiling/joists": "CEILING_JOISTS_SAVE",
+                "/api/foundation/check": "FOUNDATION_CHECK", "/api/foundation/save": "FOUNDATION_SAVE",
                 "/api/ifc/list": "IFC_LIST", "/api/ifc/export": "IFC_EXPORT",
                 "/api/ifc/upload": "IFC_UPLOAD", "/api/ifc/preview": "IFC_PREVIEW",
                 "/api/ifc/import": "IFC_IMPORT", "/api/ifc/check": "IFC_CHECK",
@@ -80,4 +87,4 @@ API_COMMANDS = {"/api/house": "HOUSE", "/api/catalog": "CATALOG", "/api/resolve"
 MAX_BODY_BYTES = 65536
 MAX_IFC_BODY_BYTES = 32 * 1024 * 1024
 LARGE_BODY_ROUTES = ("/api/ifc/upload", "/api/ifc/preview", "/api/photos/upload", "/api/photos/thumb",
-                     "/api/ceiling/joists", "/api/ceiling/check")
+                     "/api/ceiling/joists", "/api/ceiling/check", "/api/foundation/save", "/api/foundation/check")

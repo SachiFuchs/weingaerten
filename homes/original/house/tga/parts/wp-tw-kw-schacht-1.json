@@ -1,0 +1,47 @@
+{
+  "id": "wp-tw-kw-schacht-1",
+  "component": "tga-component:cu-rohr-22x1-5",
+  "storey": "basement",
+  "position": [
+    6.687,
+    3.46,
+    -1.484
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.085,
+      0.0,
+      0.0
+    ],
+    [
+      0.085,
+      0.0,
+      -0.036
+    ],
+    [
+      0.085,
+      0.39,
+      -0.036
+    ]
+  ],
+  "system": "water-supply-kg",
+  "planned": true,
+  "connections": {
+    "a": "wp-tw-kw-t-abzweig.c",
+    "b": "wp-ve-t-abzweig.a"
+  },
+  "note": "Kaltwasser-Abgang Cu 22x1,5 ab T-Abzweig Schlauchhahn bis VE-T-Stück",
+  "medium": "cold_water"
+}

@@ -155,7 +155,197 @@
           "stroke": "#6D5116",
           "metalness": 0.7
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "p1",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.0,
+              0.0,
+              -0.072
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.195,
+              0.044,
+              0.008
+            ],
+            "color": "#C5B358",
+            "stroke": "#8A7B30",
+            "pattern": "solid",
+            "material": "metal",
+            "metalness": 0.6,
+            "roughness": 0.35
+          },
+          {
+            "id": "p2",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.095,
+              0.0,
+              -0.036
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.008,
+              0.044,
+              0.076
+            ],
+            "color": "#C5B358",
+            "stroke": "#8A7B30",
+            "pattern": "solid",
+            "material": "metal",
+            "metalness": 0.6,
+            "roughness": 0.35
+          },
+          {
+            "id": "p3",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              -0.095,
+              0.0,
+              -0.036
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.008,
+              0.044,
+              0.076
+            ],
+            "color": "#C5B358",
+            "stroke": "#8A7B30",
+            "pattern": "solid",
+            "material": "metal",
+            "metalness": 0.6,
+            "roughness": 0.35
+          },
+          {
+            "id": "p4",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.088,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.018,
+            "h": 0.044,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.68,
+            "roughness": 0.3
+          },
+          {
+            "id": "p5",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              -0.088,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.018,
+            "h": 0.044,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.68,
+            "roughness": 0.3
+          },
+          {
+            "id": "p6",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.072,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.044,
+              0.044
+            ],
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.7
+          },
+          {
+            "id": "p7",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              -0.072,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.044,
+              0.044
+            ],
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.7
+          }
+        ]
+      }
     }
   },
   "photos": [

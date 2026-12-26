@@ -12,8 +12,8 @@
   "rot": {},
   "system": "electrical-wp",
   "planned": true,
-  "open_ok": [
-    "bus"
-  ],
-  "note": "Außenfühler B1 (NTC 2k) schattig an Nord-Außenwand EG"
+  "note": "Außenfühler B1 (NTC 2k) schattig an Nord-Außenwand EG",
+  "connections": {
+    "bus": "wp-el-fuehler-b1.b"
+  }
 }

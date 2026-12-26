@@ -1,0 +1,56 @@
+{
+  "id": "wp-el-mischer-mm2",
+  "component": "tga-component:installations-elektro-und-stromkabel-nym-j-3-x-1-5-mm2-50-m",
+  "storey": "basement",
+  "position": [
+    6.445,
+    5.25,
+    -0.765
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.01
+    ],
+    [
+      0.341,
+      0.0,
+      0.01
+    ],
+    [
+      0.341,
+      -0.81,
+      0.01
+    ],
+    [
+      0.341,
+      -0.81,
+      -0.082
+    ],
+    [
+      0.306,
+      -0.81,
+      -0.082
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-em-hk.mm2",
+    "b": "wp-mischergruppe-eg.mm2"
+  },
+  "note": "Steuerleitung 3-Wege-Mischer MM2 (HK 2 EG) -> WP-EM HK"
+}

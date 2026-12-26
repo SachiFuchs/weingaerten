@@ -3,10 +3,11 @@ import logging
 from typing import Any, Dict, Optional, Tuple
 
 from ..constants import (
-    API_COMMANDS, CORE_MISSING, HOME_API_ROUTES, PHOTO_API_ROUTES,
-    SMARTHOME_API_ROUTES, VIEWPOINT_API_ROUTES,
+    API_COMMANDS, CORE_MISSING, HEATING_API_ROUTES, HOME_API_ROUTES,
+    PHOTO_API_ROUTES, SMARTHOME_API_ROUTES, VIEWPOINT_API_ROUTES,
 )
 from ..core_client import CoreClient
+from ..heating.heating_manager import HeatingManager
 from ..smarthome.smart_home_manager import SmartHomeManager
 from .api_arguments import ApiArguments
 from .home_manager import HomeManager
@@ -22,19 +23,22 @@ class ApiRouter:
     def __init__(self, core: CoreClient, homes: Optional[HomeManager] = None,
                  viewpoints: Optional[ViewpointStore] = None,
                  photos: Optional[HousePhotoStore] = None,
-                 smarthome: Optional[SmartHomeManager] = None) -> None:
+                 smarthome: Optional[SmartHomeManager] = None,
+                 heating: Optional[HeatingManager] = None) -> None:
         """Args:
             core: the core client.
             homes: optional HomeManager for `/api/homes/*` routes.
             viewpoints: optional ViewpointStore for `/api/viewpoints/*` routes.
             photos: optional HousePhotoStore for `/api/photos/*` routes.
             smarthome: optional SmartHomeManager for `/api/smarthome/*` routes.
+            heating: optional HeatingManager for `/api/heating/*` routes.
         """
         self._core = core
         self._homes = homes
         self._viewpoints = viewpoints
         self._photos = photos
         self._smarthome = smarthome
+        self._heating = heating
 
     def answer(self, path: str, request: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
         """Return (status, JSON body) of an API call.
@@ -57,6 +61,10 @@ class ApiRouter:
             if self._smarthome is None:
                 return 500, {"error": "Smart-Home-Verwaltung nicht verfügbar"}
             return self._smarthome.handle_api(path, request)
+        if path in HEATING_API_ROUTES:
+            if self._heating is None:
+                return 500, {"error": "Heizungs-Verwaltung nicht verfügbar"}
+            return self._heating.handle_api(path, request)
         if path not in API_COMMANDS:
             return 404, {"error": "not found"}
         if not self._core.available:

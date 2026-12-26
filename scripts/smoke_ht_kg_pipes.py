@@ -91,16 +91,15 @@ def check_catalog(tga, house):
               and pb["angle"] == "right" and pb["line"] == line and pb["dn"] == dn,
               ports)
         layout = row.get("layout") or {}
-        shapes = layout.get("shapes") or []
-        rects = [s for s in shapes if s.get("kind") == "rect"]
-        lines = [s for s in shapes if s.get("kind") == "line"]
-        texts = [s for s in shapes if s.get("kind") == "text"]
-        barrel = next((s for s in rects if abs(s["h"] - od) < 1e-6), None)
-        socket = next((s for s in rects if s["h"] > od and abs(s["x"] - s["w"] / 2.0) < 1e-4), None)
-        check("%s Darstellung (Rohr, Verdickung, Pfeil, DN)" % el["id"],
-              layout.get("symbol") == "pipe" and barrel is not None and socket is not None
-              and any(s["x2"] > s["x"] and s["y"] == 0 and s["y2"] == 0 for s in lines)
-              and any(t.get("text") == "%s DN %d" % (line.upper(), dn) for t in texts),
+        model3d = layout.get("model3d") or {}
+        prims = model3d.get("primitives") or []
+        barrel = next((s for s in prims if s.get("kind") == "tube" and s.get("from") == "a" and s.get("to") == "b"
+                       and abs(s.get("r", 0) - od / 2.0) < 1e-4), None)
+        socket = next((s for s in prims if s.get("kind") == "cylinder" and s.get("r", 0) > od / 2.0), None)
+        seal = next((s for s in prims if s.get("kind") == "ring" and s.get("profile") == "flat"), None)
+        check("%s 3D-Darstellung (Rohr, Steckmuffe, Dichtung)" % el["id"],
+              layout.get("symbol") == "pipe" and model3d.get("active") is True
+              and barrel is not None and socket is not None and seal is not None,
               layout)
 
 

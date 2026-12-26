@@ -17,12 +17,16 @@
     "rl": "wp-prim-rl.a",
     "wwvl": "wp-ww-lade-vl.a",
     "wwrl": "wp-ww-lade-rl.a",
+    "km1": "wp-km-liq-innen.b",
     "km2": "wp-km-innen.b",
     "pwr": "wp-el-innengeraet-400v.b",
-    "bus": "wp-bus-can.a"
+    "bus": "wp-bus-can.a",
+    "liycy": "wp-bus-liycy.a",
+    "b1": "wp-el-fuehler-b1.a",
+    "b2": "wp-el-fuehler-b2.a",
+    "b3": "wp-el-fuehler-b3.a",
+    "f51": "wp-el-waechter-f51.a",
+    "m1": "wp-el-pumpe-m1.a"
   },
-  "open_ok": [
-    "km1"
-  ],
   "note": "(2) Hydraulik-Innengerät WSB 8-A-RME-I links vom Fenster (Eck-Lösung A, OK 1,85 m)"
 }

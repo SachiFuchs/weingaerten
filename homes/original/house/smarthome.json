@@ -6,14 +6,14 @@
       "host": "192.168.2.33",
       "label": "Philips Hue Bridge",
       "bridge_id": "ecb5fafffe992a0a",
-      "last_sync": "2026-12-23T22:32:11"
+      "last_sync": "2026-12-25T14:51:12"
     },
     "tuya": {
       "enabled": true,
       "host": "https://openapi.tuyaeu.com",
       "label": "Tuya Cloud (Central Europe)",
       "bridge_id": "bay1766521892297AA6A",
-      "last_sync": "2026-12-23T22:32:11"
+      "last_sync": "2026-12-25T14:51:12"
     }
   },
   "catalog_links": {

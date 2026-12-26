@@ -4,7 +4,7 @@
   "storey": "upper",
   "position": [
     1.108,
-    2.325,
+    2.328,
     2.756
   ],
   "axes": {
@@ -25,5 +25,9 @@
     ]
   },
   "system": "heating-dg-hk04",
-  "note": "90°-Übergang 11,6/16 mm wh-dg-w08-e"
+  "note": "90°-Übergang 11,6/16 mm wh-dg-w08-e",
+  "connections": {
+    "a": "wh-dg-w08-e.b",
+    "b": "wh-dg-hk04-rl.b"
+  }
 }

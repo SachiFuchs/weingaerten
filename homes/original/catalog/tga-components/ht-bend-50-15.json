@@ -59,98 +59,225 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0,
-          "r": 0.025,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "rect",
-          "x": -0.015,
-          "y": 0,
-          "w": 0.03,
-          "h": 0.05,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "rect",
-          "x": -0.0217,
-          "y": 0,
-          "w": 0.0165,
-          "h": 0.0675,
-          "stroke": "#37474F",
-          "fill": "#9AA0A6"
-        },
-        {
-          "kind": "line",
-          "x": -0.0065,
-          "y": 0.0241,
-          "x2": 0.0225,
-          "y2": 0.0319,
-          "stroke": "#455A64"
-        },
-        {
-          "kind": "line",
-          "x": 0.0065,
-          "y": -0.0241,
-          "x2": 0.0354,
-          "y2": -0.0164,
-          "stroke": "#455A64"
-        },
-        {
-          "kind": "line",
-          "x": 0.0354,
-          "y": -0.0164,
-          "x2": 0.0225,
-          "y2": 0.0319,
-          "stroke": "#455A64"
-        },
-        {
-          "kind": "line",
-          "x": -0.0195,
-          "y": 0,
-          "x2": 0,
-          "y2": 0,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.0,
-          "y": 0.0,
-          "x2": 0.0261,
-          "y2": 0.007,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.0261,
-          "y": 0.007,
-          "x2": 0.0123,
-          "y2": 0.012,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.0261,
-          "y": 0.007,
-          "x2": 0.0167,
-          "y2": -0.0042,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": -0.0558,
-          "text": "HT 15° DN 50",
-          "size": 0.018,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "bend-elbow",
+            "name": "Bogenkörper HT DN 50",
+            "kind": "sphere",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.025,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "leg-a",
+            "name": "Einflussschenkel HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.015,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.025,
+            "h": 0.03,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "leg-b",
+            "name": "Ausflussschenkel HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0126,
+              0.0034,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              15.0
+            ],
+            "r": 0.025,
+            "h": 0.026,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-sleeve",
+            "name": "Steckmuffe HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.022,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0285,
+            "h": 0.016,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-bead",
+            "name": "Dichtsicke HT DN 50",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              -0.0255,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.031,
+            "r_inner": 0.0268,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-seal",
+            "name": "Lippendichtung EPDM HT DN 50",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.0282,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.026,
+            "r_inner": 0.0218,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0032
+          },
+          {
+            "id": "socket-a-bore",
+            "name": "Muffenöffnung HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0288,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0213,
+            "h": 0.0016,
+            "color": "#2B3238",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "socket-a-trans",
+            "name": "Muffenübergang HT DN 50",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              -0.011,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_bottom": 0.025,
+            "r_top": 0.0285,
+            "h": 0.006,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-chamfer",
+            "name": "Spitzende Fase HT DN 50",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.0271,
+              0.0073,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              15.0
+            ],
+            "r_bottom": 0.025,
+            "r_top": 0.0233,
+            "h": 0.004,
+            "color": "#B6BCC2",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "spigot-b-bore",
+            "name": "Rohröffnung HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0282,
+              0.0076,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              15.0
+            ],
+            "r": 0.021,
+            "h": 0.0012,
+            "color": "#2B3238",
+            "stroke": "#111827",
+            "material": "matte"
+          }
+        ]
+      }
     }
   },
   "connection": {

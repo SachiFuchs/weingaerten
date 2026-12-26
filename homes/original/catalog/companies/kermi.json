@@ -1,8 +1,12 @@
 {
   "id": "kermi",
-  "name": "Kermi",
+  "name": "Kermi GmbH",
   "roles": [
-    "manufacturer"
+    "manufacturer",
+    "supplier"
   ],
-  "description": "Hersteller laut Beleg: Kermi (Flächenheizung x-net, Heizkörper)"
+  "description": "Hersteller von Flächenheizung und -kühlung (x-net), Heizkreisverteilern, Regelungstechnik und Heizkörpern",
+  "address": "Pankofen-Bahnhof 1, 94447 Plattling, Deutschland",
+  "email": "info@kermi.de",
+  "web": "https://www.kermi.de"
 }

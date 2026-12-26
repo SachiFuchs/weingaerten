@@ -12,8 +12,8 @@
   "rot": {},
   "system": "electrical-wp",
   "planned": true,
-  "open_ok": [
-    "pwr"
-  ],
-  "note": "Temperaturwächter F52 (Pumpenabschaltung EG-FBH) am Vorlauf HK2; 2. Wächter F51 für DG-Lehmwandheizung empfohlen"
+  "note": "Temperaturwächter F52 (Pumpenabschaltung EG-FBH) am Vorlauf HK 2, verdrahtet an WP-EM HK",
+  "connections": {
+    "pwr": "wp-el-waechter-f52.b"
+  }
 }

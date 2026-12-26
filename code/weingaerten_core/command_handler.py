@@ -8,6 +8,7 @@ from .editing.ceiling_check_service import CeilingCheckService
 from .editing.ceiling_floor_editor import CeilingFloorEditor
 from .editing.ceiling_joists_editor import CeilingJoistsEditor
 from .editing.element_editor import ElementEditor
+from .editing.foundation_editor import FoundationEditor
 from .editing.lining_editor import LiningEditor
 from .editing.opening_editor import OpeningEditor
 from .editing.part_editor import PartEditor
@@ -46,6 +47,7 @@ class CommandHandler:
         self._parts = PartEditor(cache)
         self._ceiling_floor = CeilingFloorEditor(cache)
         self._ceiling_joists = CeilingJoistsEditor(cache)
+        self._foundation = FoundationEditor(cache)
         self._ifc = IfcCommandService(cache)
 
     def handle(self, command_json: str) -> str:
@@ -76,6 +78,8 @@ class CommandHandler:
                 return self._dump(self._ifc.handle(command, request, model))
             if command in WRITE_COMMANDS:
                 return self._dump(self._write(command, request))
+            if command == "FOUNDATION_CHECK":
+                return self._dump(self._foundation.check(request))
             return self._dump(self._read(command, request, model))
         except Exception as error:
             logger.exception("command %s failed", command)
@@ -121,6 +125,8 @@ class CommandHandler:
             return self._ceiling_floor.save(request)
         if command == "CEILING_JOISTS_SAVE":
             return self._ceiling_joists.save(request)
+        if command == "FOUNDATION_SAVE":
+            return self._foundation.save(request)
         return JsonValues.rounded(self._walls.save(request))
 
     @staticmethod

@@ -1,0 +1,56 @@
+{
+  "id": "wp-el-pumpe-m22",
+  "component": "tga-component:installations-elektro-und-stromkabel-nym-j-3-x-1-5-mm2-50-m",
+  "storey": "basement",
+  "position": [
+    6.495,
+    5.25,
+    -0.765
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.03
+    ],
+    [
+      0.297,
+      0.0,
+      0.03
+    ],
+    [
+      0.297,
+      -1.01,
+      0.03
+    ],
+    [
+      0.297,
+      -1.01,
+      -0.082
+    ],
+    [
+      0.256,
+      -1.01,
+      -0.082
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-em-hk.m22",
+    "b": "wp-mischergruppe-eg.m22"
+  },
+  "note": "Steuer-/Versorgungsleitung Umwälzpumpe M2.2 (HK 2 EG) -> WP-EM HK"
+}

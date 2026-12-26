@@ -65,51 +65,238 @@
         0.25,
         0.45
       ],
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0.03,
-          "w": 0.55,
-          "h": 0.2,
-          "stroke": "#455A64",
-          "fill": "#ECEFF1"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0.04,
-          "w": 0.45,
-          "h": 0.12,
-          "stroke": "#455A64",
-          "fill": "#CFD8DC"
-        },
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0.02,
-          "r": 0.025,
-          "stroke": "#37474F",
-          "fill": "#9AA0A6"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": -0.08,
-          "w": 0.05,
-          "h": 0.04,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": 0.165,
-          "text": "Waschbecken DN 50",
-          "size": 0.04,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "basin-rim",
+            "name": "Waschtisch Keramik oben",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.09,
+              0.225
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size": [
+              0.55,
+              0.08,
+              0.45
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#94A3B8",
+            "material": "plastic",
+            "roughness": 0.18
+          },
+          {
+            "id": "basin-bowl-outer",
+            "name": "Waschbeckenmulde unten",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.015,
+              0.215
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size": [
+              0.46,
+              0.08,
+              0.36
+            ],
+            "color": "#F1F5F9",
+            "stroke": "#94A3B8",
+            "material": "plastic",
+            "roughness": 0.2
+          },
+          {
+            "id": "basin-inner",
+            "name": "Beckeninnenfläche",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.128,
+              0.255
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size": [
+              0.44,
+              0.008,
+              0.28
+            ],
+            "color": "#E2E8F0",
+            "stroke": "#94A3B8",
+            "material": "plastic",
+            "roughness": 0.15
+          },
+          {
+            "id": "drain-plug",
+            "name": "Ablaufventil Chrom",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.133,
+              0.22
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.024,
+            "h": 0.006,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "material": "chrome"
+          },
+          {
+            "id": "faucet-body",
+            "name": "Einhebelmischer Chrom",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.185,
+              0.055
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.018,
+            "h": 0.11,
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "material": "chrome"
+          },
+          {
+            "id": "faucet-spout",
+            "name": "Armaturenauslauf",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.215,
+              0.11
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.011,
+            "h": 0.11,
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "material": "chrome"
+          },
+          {
+            "id": "siphon-drop",
+            "name": "Tauchrohr Chrom",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.045,
+              0.21
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.016,
+            "h": 0.08,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "material": "chrome"
+          },
+          {
+            "id": "siphon-trap",
+            "name": "Röhrensiphon",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.075,
+              0.21
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.028,
+            "h": 0.06,
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "material": "chrome"
+          },
+          {
+            "id": "siphon-wall-pipe",
+            "name": "Abgangsrohr Siphon",
+            "kind": "tube",
+            "r": 0.018,
+            "smooth": false,
+            "closed": false,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "material": "chrome",
+            "points": [
+              [
+                0.0,
+                -0.065,
+                0.21
+              ],
+              [
+                0.0,
+                -0.065,
+                0.015
+              ],
+              [
+                0.0,
+                -0.08,
+                0.0
+              ]
+            ]
+          },
+          {
+            "id": "outlet-spigot",
+            "name": "Ablaufstutzen DN 50",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.082,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.025,
+            "h": 0.036,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:sanitary-washbasin"

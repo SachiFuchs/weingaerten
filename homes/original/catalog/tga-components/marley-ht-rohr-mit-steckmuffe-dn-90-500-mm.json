@@ -108,58 +108,134 @@
     ],
     "layout": {
       "symbol": "pipe",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0.2792,
-          "y": 0,
-          "w": 0.4415,
-          "h": 0.09,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "rect",
-          "x": 0.0293,
-          "y": 0,
-          "w": 0.0585,
-          "h": 0.1215,
-          "stroke": "#37474F",
-          "fill": "#9AA0A6"
-        },
-        {
-          "kind": "line",
-          "x": 0.202,
-          "y": 0,
-          "x2": 0.3564,
-          "y2": 0,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.3564,
-          "y": 0,
-          "x2": 0.3276,
-          "y2": 0.0202,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.3564,
-          "y": 0,
-          "x2": 0.3276,
-          "y2": -0.0202,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "text",
-          "x": 0.2792,
-          "y": 0.0922,
-          "text": "HT DN 90",
-          "size": 0.0288,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "pipe-barrel",
+            "name": "Rohrschaft HT DN 90",
+            "kind": "tube",
+            "r": 0.045,
+            "smooth": false,
+            "closed": false,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic",
+            "from": "a",
+            "to": "b"
+          },
+          {
+            "id": "socket-a-sleeve",
+            "name": "Steckmuffe HT DN 90",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0207,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0513,
+            "h": 0.0414,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-bead",
+            "name": "Dichtsicke HT DN 90",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              0.0055,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0558,
+            "r_inner": 0.0481,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-seal",
+            "name": "Lippendichtung EPDM HT DN 90",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              0.0018,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0468,
+            "r_inner": 0.0391,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0032
+          },
+          {
+            "id": "socket-a-bore",
+            "name": "Muffenöffnung HT DN 90",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0012,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0384,
+            "h": 0.0016,
+            "color": "#2B3238",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "socket-a-trans",
+            "name": "Muffenübergang HT DN 90",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.0454,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_bottom": 0.045,
+            "r_top": 0.0513,
+            "h": 0.008,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   }
 }

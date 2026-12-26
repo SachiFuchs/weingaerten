@@ -40,50 +40,122 @@
     ],
     "layout": {
       "symbol": "fitting",
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0.0125,
-          "y": 0,
-          "w": 0.025,
-          "h": 0.05,
-          "stroke": "#455A64",
-          "fill": "#B0B6BC"
-        },
-        {
-          "kind": "rect",
-          "x": 0.029,
-          "y": 0,
-          "w": 0.008,
-          "h": 0.0625,
-          "stroke": "#37474F",
-          "fill": "#9AA0A6"
-        },
-        {
-          "kind": "line",
-          "x": 0.0063,
-          "y": -0.0175,
-          "x2": 0.02,
-          "y2": 0.0175,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "line",
-          "x": 0.0063,
-          "y": 0.0175,
-          "x2": 0.02,
-          "y2": -0.0175,
-          "stroke": "#263238"
-        },
-        {
-          "kind": "text",
-          "x": 0.0125,
-          "y": 0.0513,
-          "text": "HT Stopfen DN 50",
-          "size": 0.018,
-          "stroke": "#263238"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "plug-chamfer",
+            "name": "Einsteckfase HT DN 50",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.002,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.0233,
+            "r_top": 0.025,
+            "h": 0.004,
+            "color": "#B6BCC2",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-barrel",
+            "name": "Stopfenkörper HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.014,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.025,
+            "h": 0.02,
+            "color": "#A4AAB0",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-flange",
+            "name": "Anschlagflansch HT DN 50",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0275,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0287,
+            "h": 0.007,
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          },
+          {
+            "id": "plug-end-rim",
+            "name": "Stirnrand",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              0.032,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_outer": 0.0263,
+            "r_inner": 0.0195,
+            "color": "#B6BCC2",
+            "stroke": "#37474F",
+            "material": "plastic",
+            "h": 0.0025
+          },
+          {
+            "id": "plug-grip-bar",
+            "name": "Griffsteg",
+            "kind": "box",
+            "pos": [
+              0.034,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size": [
+              0.006,
+              0.0275,
+              0.006
+            ],
+            "color": "#8E959C",
+            "stroke": "#37474F",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   },
   "connection": {

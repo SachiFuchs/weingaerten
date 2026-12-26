@@ -46,27 +46,31 @@
       -0.403
     ],
     [
-      -2.8375,
+      -2.6635,
       4.382,
       -0.403
     ],
     [
-      -2.8375,
-      4.342,
+      -2.6635,
+      4.339,
       -0.403
     ],
     [
-      -2.8375,
-      4.342,
+      -2.6635,
+      4.339,
       -0.389
     ],
     [
-      -2.8875,
-      4.342,
+      -2.7135,
+      4.339,
       -0.389
     ]
   ],
   "system": "heating-dg-hk02",
   "medium": "heating_supply",
-  "note": "16-mm-Sockelleiste vl2 -> wh-dg-w01-hk02-d"
+  "note": "16-mm-Sockelleiste vl2 -> wh-dg-w01-hk02-d",
+  "connections": {
+    "a": "wh-dg-hkv.vl2",
+    "b": "wh-dg-hk02-ad-vl.b"
+  }
 }

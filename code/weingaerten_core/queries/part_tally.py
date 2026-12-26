@@ -5,6 +5,7 @@ from typing import Any, Dict, List, Optional
 from ..compute.pipe_cutter import PipeCutter
 from ..json_values import JsonValues
 from ..model.tga_products import TgaProducts
+from .material_tally import MaterialTally
 
 logger = logging.getLogger(__name__)
 
@@ -16,14 +17,17 @@ class PartTally:
     ZERO_TOTALS = {"installation_part_count": 0, "installation_pipe_length": 0.0, "installation_slot_volume": 0.0,
                    "installation_penetration_count": 0, "installation_price": 0.0}
 
-    def __init__(self, totals: Dict[str, Any], model: Dict[str, Any]) -> None:
+    def __init__(self, totals: Dict[str, Any], model: Dict[str, Any],
+                 material_tally: Optional[MaterialTally] = None) -> None:
         """Args:
             totals: the BOM totals; receives the installation_* totals.
             model: the computed model (TGA catalog for stock lengths, linked materials for prices).
+            material_tally: optional BOM material tally; receives panel adhesive volumes/areas.
         """
         self._totals = totals
         self._elements = (model.get("tga") or {}).get("elements") or {}
         self._materials = model.get("elements") or {}
+        self._material_tally = material_tally
         self._products = TgaProducts(model)
 
     def block(self, installation: Optional[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
@@ -55,6 +59,7 @@ class PartTally:
                         cable["parts"] += 1
             self._assembly_rows(rows, part)
             self._assembly_cables(cables, part)
+            self._panel_adhesive(part)
             for clamp in part.get("clamp_list") or []:
                 # one clamp per conductor and box (the wires share it)
                 row = rows.setdefault(clamp["clamp"], {
@@ -93,6 +98,21 @@ class PartTally:
             cable = cables.setdefault(ref, {"cable": ref, "name": self._name(ref), "length": 0.0, "parts": 0})
             cable["length"] += float(item["length"])
             cable["parts"] += 1
+
+    def _panel_adhesive(self, part: Dict[str, Any]) -> None:
+        # wall-heating panels mounted with adhesive (e.g. Lehmkleber 3 mm) contribute volume and inside area
+        if self._material_tally is None or part.get("shape") != "panel":
+            return
+        element = self._elements.get(part.get("component")) or {}
+        adhesive = (element.get("materials") or {}).get("adhesive")
+        thickness = (element.get("params") or {}).get("adhesive_thickness")
+        size = part.get("size")
+        if not (isinstance(adhesive, str) and JsonValues.is_number(thickness) and float(thickness) > 0
+                and isinstance(size, list) and len(size) >= 2):
+            return
+        area = float(size[0]) * float(size[1])
+        self._material_tally.add(adhesive, "volume", area * float(thickness))
+        self._material_tally.add(adhesive, "area_inside", area)
 
     def _pipes(self, parts: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
         # stock lengths: the pipe's `stock.lengths`, else a conduit's `stock_length` parameter

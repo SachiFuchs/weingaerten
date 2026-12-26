@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1960 1680" width="1960" height="1680" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 12.5px; fill: #475569; }
+      .band-title { font-size: 13.5px; font-weight: 700; fill: #0F172A; letter-spacing: 0.2px; }
+      .band-sub { font-size: 11px; fill: #475569; }
+      .box-title { font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .box-sub { font-size: 10px; fill: #334155; }
+      .lbl { font-size: 10px; fill: #1E293B; }
+      .lbl-b { font-size: 10.5px; font-weight: 700; fill: #0F172A; }
+      .lbl-sm { font-size: 9.5px; fill: #475569; }
+      .lbl-xs { font-size: 8.8px; fill: #64748B; }
+      .vl-txt { font-size: 9px; font-weight: 700; fill: #B91C1C; }
+      .rl-txt { font-size: 9px; font-weight: 700; fill: #1D4ED8; }
+      .km-txt { font-size: 9.5px; font-weight: 700; fill: #15803D; }
+      .ww-txt { font-size: 9.5px; font-weight: 700; fill: #C2410C; }
+      .kw-txt { font-size: 9.5px; font-weight: 700; fill: #0E7490; }
+      .el-txt { font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .bus-txt { font-size: 9.2px; font-weight: 700; fill: #6D28D9; }
+      .warn-txt { font-size: 9.5px; font-weight: 700; fill: #991B1B; }
+      .red-white { font-size: 9.8px; font-weight: 700; fill: #FFFFFF; }
+      .ok-txt { font-size: 9.5px; font-weight: 700; fill: #166534; }
+      .plan-txt { font-size: 9.5px; font-weight: 700; fill: #92400E; }
+      .pipe-vl { stroke: #DC2626; stroke-width: 3.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-rl { stroke: #2563EB; stroke-width: 3.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-vl-hk { stroke: #DC2626; stroke-width: 1.85; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-rl-hk { stroke: #2563EB; stroke-width: 1.85; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-km-gas { stroke: #15803D; stroke-width: 3.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-km-liq { stroke: #65A30D; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-ww { stroke: #EA580C; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-kw { stroke: #0891B2; stroke-width: 2.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .cable-el { stroke: #334155; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .cable-bus { stroke: #7C3AED; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .cable-red { stroke: #DC2626; stroke-width: 2.2; stroke-dasharray: 5 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .retrofit-box { fill: #DC2626; stroke: #7F1D1D; stroke-width: 2.2; }
+      .badge-warn { fill: #FEE2E2; stroke: #DC2626; stroke-width: 1.05; }
+      .badge-red { fill: #DC2626; stroke: #7F1D1D; stroke-width: 1.1; }
+      .badge-ok { fill: #DCFCE7; stroke: #16A34A; stroke-width: 1.05; }
+      .badge-plan { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.05; }
+      .dev-plan { fill: #FFFBEB; stroke: #B45309; stroke-width: 1.5; }
+      .dev-ist { fill: #F0FDF4; stroke: #15803D; stroke-width: 1.5; }
+      .room-box { fill: #FFFFFF; stroke: #94A3B8; stroke-width: 1.3; }
+    </style>
+    <marker id="arr-vl" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-vl-sm" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-rl" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rl-sm" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-km" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#15803D"/>
+    </marker>
+    <marker id="arr-kml" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#65A30D"/>
+    </marker>
+    <marker id="arr-ww" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#EA580C"/>
+    </marker>
+    <marker id="arr-kw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0891B2"/>
+    </marker>
+    <marker id="arr-el" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-bus" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1960" height="1680" fill="#F1F5F9"/>
+  <rect x="14" y="14" width="1932" height="1652" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <text x="34" y="45" class="title">Heizungssystem Weingärten 8 – Bereinigter Gesamtplan (Einzelventile, Hydraulik, Kältemittel, WW &amp; Steuerung)</text>
+  <text x="34" y="65" class="subtitle">Weishaupt Splitblock WSB 8-A-RME-AI · TGA-Modell bereinigt (0 Fehler · 0 Heizungs-Warnungen · Δ1, Δ4, Δ5, Δ6, Δ8 korrigiert · Δ3 F51 ROT zum Nachrüsten)</text>
+
+  <rect x="1350" y="31" width="185" height="18" rx="4" class="badge-ok"/><text x="1442.5" y="43.5" text-anchor="middle" class="ok-txt">BESTAND (Bau + TGA aktiv)</text>
+  <rect x="1545" y="31" width="185" height="18" rx="4" class="badge-plan"/><text x="1637.5" y="43.5" text-anchor="middle" class="plan-txt">GEPLANT (TGA planned: true)</text>
+  <rect x="1740" y="31" width="188" height="18" rx="4" class="badge-red"/><text x="1834.0" y="43.5" text-anchor="middle" class="red-white">ROT = NACHRÜSTEN (F51!)</text>
+  <line x1="34" y1="77" x2="1926" y2="77" stroke="#E2E8F0" stroke-width="1.5"/>
+  <!-- BAND 1: DG -->
+  <rect x="28" y="88" width="1904" height="390" rx="10" fill="#FFFBF5" stroke="#D97706" stroke-width="1.4"/>
+  <rect x="28" y="88" width="1904" height="30" rx="10" fill="#FEF3C7"/>
+  <rect x="28" y="108" width="1904" height="10" fill="#FEF3C7"/>
+  <text x="44" y="108" class="band-title">DACHGESCHOSS (+2,70 m OKFF) · Heizkreis 1 (ungemischt) · Naturbo Lehm-Wandheizung (Klima70, 38/33 °C, 32 Platten, 21,0 m², 1.823 W)</text>
+  <text x="1505" y="108" class="band-sub">TGA Δ8 korrigiert ✓: alle 91 Teile explizit verbunden · RL=heating_return</text>
+
+  <!-- HKV DG mit 4 einzelnen Stellventilen V1-V4 & 4 Topmetern T1-T4 -->
+  <rect x="86" y="132" width="320" height="258" rx="8" class="dev-ist"/>
+  <text x="98" y="151" class="box-title">HKV DG (wh-dg-hkv) – 4× Stellventile</text>
+  <text x="98" y="165" class="box-sub">Kermi x-net 4-fach · AP-Schrank Bad DG · 4× M30×1,5</text>
+
+  <rect x="98" y="172" width="144" height="18" rx="4" class="badge-ok"/><text x="170.0" y="184.5" text-anchor="middle" class="ok-txt">Bau: 4 HK @ 2,2 bar ✓</text>
+  <rect x="248" y="172" width="146" height="18" rx="4" class="badge-plan"/><text x="321.0" y="184.5" text-anchor="middle" class="plan-txt">Bau: Primär noch offen</text>
+  <text x="98" y="205" class="ok-txt">• TGA: 10/10 Hydraulik-Ports explizit connected ✓</text>
+  <text x="98" y="219" class="lbl-xs">• Smart-Home geplant: HmIP-FALMOT-C12 + 4× VDMOT</text>
+  <line x1="98" y1="227" x2="394" y2="227" stroke="#BBF7D0" stroke-width="1"/>
+  <text x="128" y="242" class="rl-txt">OBEN: Rücklauf (RL · 4× Stellventil V1–V4)</text>
+  <rect x="128" y="268" width="260" height="14" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="128" y="318" class="vl-txt">UNTEN: Vorlauf (VL · 4× Topmeter T1–T4)</text>
+  <rect x="128" y="338" width="260" height="14" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <circle cx="128" cy="275" r="4.5" fill="#2563EB"/><text x="94" y="268" class="rl-txt">wprl</text>
+  <circle cx="128" cy="345" r="4.5" fill="#DC2626"/><text x="94" y="338" class="vl-txt">wpvl</text>
+  <polygon points="159,277 166,282 159,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="173,277 166,282 173,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="166" y1="282" x2="166" y2="273" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="159" y="264" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="166" y="271" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V1</text>
+  <rect x="179" y="336" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="181" y1="345" x2="187" y2="345" stroke="#DC2626" stroke-width="2"/><text x="184" y="333" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T1</text>
+  <text x="160" y="383" text-anchor="end" class="rl-txt">rl1</text>
+  <text x="191" y="383" text-anchor="start" class="vl-txt">vl1</text>
+  <polygon points="217,277 224,282 217,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="231,277 224,282 231,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="224" y1="282" x2="224" y2="273" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="217" y="264" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="224" y="271" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V2</text>
+  <rect x="237" y="336" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="239" y1="345" x2="245" y2="345" stroke="#DC2626" stroke-width="2"/><text x="242" y="333" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T2</text>
+  <text x="218" y="383" text-anchor="end" class="rl-txt">rl2</text>
+  <text x="249" y="383" text-anchor="start" class="vl-txt">vl2</text>
+  <polygon points="275,277 282,282 275,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="289,277 282,282 289,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="282" y1="282" x2="282" y2="273" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="275" y="264" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="282" y="271" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V3</text>
+  <rect x="295" y="336" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="297" y1="345" x2="303" y2="345" stroke="#DC2626" stroke-width="2"/><text x="300" y="333" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T3</text>
+  <text x="276" y="383" text-anchor="end" class="rl-txt">rl3</text>
+  <text x="307" y="383" text-anchor="start" class="vl-txt">vl3</text>
+  <polygon points="333,277 340,282 333,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="347,277 340,282 347,287" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="340" y1="282" x2="340" y2="273" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="333" y="264" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="340" y="271" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V4</text>
+  <rect x="353" y="336" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="355" y1="345" x2="361" y2="345" stroke="#DC2626" stroke-width="2"/><text x="358" y="333" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T4</text>
+  <text x="334" y="383" text-anchor="end" class="rl-txt">rl4</text>
+  <text x="365" y="383" text-anchor="start" class="vl-txt">vl4</text>
+  <!-- DG Schlafzimmer -->
+  <rect x="436" y="132" width="744" height="258" rx="8" class="room-box"/>
+  <rect x="436" y="132" width="744" height="24" rx="8" fill="#F8FAFC"/>
+  <text x="450" y="148" class="box-title">Schlafzimmer (27,86 m²) · HK 01 &amp; HK 02 · 19 Naturbo-Platten · 12,46 m² · 1.082 W</text>
+
+  <rect x="448" y="164" width="720" height="104" rx="6" fill="#FFFDF9" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="458" y="180" class="lbl-b">HK 01 – Schlafzimmer West (10 Platten · 6,56 m² · 570 W · 1,6 l/min · 200 kg)</text>
+  <text x="458" y="254" class="lbl-sm">Rohr: 58,8 m (Platten 11,6) + 3,72 m (Brücken) = 62,5 m (&lt; 67 m) + 34,3 m 16 mm (VL 19,3 / RL 15,0) = 96,8 m · ~7,5 l</text>
+
+  <rect x="954" y="167" width="204" height="18" rx="4" class="badge-plan"/><text x="1056.0" y="179.5" text-anchor="middle" class="plan-txt">Limit: 10 Platten · 34,3 m 16 mm</text>
+  <rect x="482" y="191" width="196" height="44" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="580.0" y="203" text-anchor="middle" class="lbl-xs">W01 Süd-West (w-dg-south-balkon)</text>
+  <rect x="494.0" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="511.0" y="222" text-anchor="middle" class="lbl-b">L</text>
+  <line x1="528.0" y1="218" x2="540.0" y2="218" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="540.0" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="557.0" y="222" text-anchor="middle" class="lbl-b">G</text>
+  <line x1="574.0" y1="218" x2="586.0" y2="218" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="586.0" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="603.0" y="222" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="620.0" y1="218" x2="632.0" y2="218" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="632.0" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="649.0" y="222" text-anchor="middle" class="lbl-b">I</text>
+  <rect x="710" y="191" width="196" height="44" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="808.0" y="203" text-anchor="middle" class="lbl-xs">W02 Kniestock West G1</text>
+  <rect x="733.5" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="750.5" y="222" text-anchor="middle" class="lbl-b">D</text>
+  <line x1="767.5" y1="218" x2="791.0" y2="218" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="791.0" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="808.0" y="222" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="825.0" y1="218" x2="848.5" y2="218" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="848.5" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="865.5" y="222" text-anchor="middle" class="lbl-b">I</text>
+  <rect x="938" y="191" width="196" height="44" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="1036.0" y="203" text-anchor="middle" class="lbl-xs">W02 Kniestock West G2</text>
+  <rect x="961.5" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="978.5" y="222" text-anchor="middle" class="lbl-b">D</text>
+  <line x1="995.5" y1="218" x2="1019.0" y2="218" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1019.0" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1036.0" y="222" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="1053.0" y1="218" x2="1076.5" y2="218" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1076.5" y="207" width="34" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1093.5" y="222" text-anchor="middle" class="lbl-b">I</text>
+  <line x1="678" y1="215" x2="708" y2="215" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-vl-sm)"/><text x="693" y="209" text-anchor="middle" class="lbl-xs">1,98m</text>
+  <line x1="906" y1="215" x2="936" y2="215" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-vl-sm)"/><text x="921" y="209" text-anchor="middle" class="lbl-xs">1,74m</text>
+  <text x="466" y="210" text-anchor="middle" class="vl-txt">VL1→</text><text x="1150" y="210" text-anchor="middle" class="rl-txt">→RL1</text>
+  <rect x="448" y="276" width="720" height="104" rx="6" fill="#FFFDF9" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="458" y="292" class="lbl-b">HK 02 – Schlafzimmer Ost (9 Platten · 5,90 m² · 513 W · 1,5 l/min · 180 kg)</text>
+  <text x="458" y="366" class="lbl-sm">Rohr: 52,6 m (Platten 11,6) + 3,03 m (Brücken) = 55,6 m (&lt; 67 m) + 10,1 m 16 mm (VL 8,3 / RL 1,8) = 65,7 m · ~4,4 l</text>
+
+  <rect x="482" y="303" width="196" height="44" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="580.0" y="315" text-anchor="middle" class="lbl-xs">W01 Süd-Ost (gedreht)</text>
+  <rect x="502.5" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="521.5" y="334" text-anchor="middle" class="lbl-b">D</text>
+  <line x1="540.5" y1="330" x2="561.0" y2="330" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="561.0" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="580.0" y="334" text-anchor="middle" class="lbl-b">F</text>
+  <line x1="599.0" y1="330" x2="619.5" y2="330" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="619.5" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="638.5" y="334" text-anchor="middle" class="lbl-b">E</text>
+  <rect x="710" y="303" width="196" height="44" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="808.0" y="315" text-anchor="middle" class="lbl-xs">W03 Kniestock Ost G2</text>
+  <rect x="730.5" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="749.5" y="334" text-anchor="middle" class="lbl-b">I</text>
+  <line x1="768.5" y1="330" x2="789.0" y2="330" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="789.0" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="808.0" y="334" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="827.0" y1="330" x2="847.5" y2="330" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="847.5" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="866.5" y="334" text-anchor="middle" class="lbl-b">D</text>
+  <rect x="938" y="303" width="196" height="44" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="1036.0" y="315" text-anchor="middle" class="lbl-xs">W03 Kniestock Ost G1</text>
+  <rect x="958.5" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="977.5" y="334" text-anchor="middle" class="lbl-b">I</text>
+  <line x1="996.5" y1="330" x2="1017.0" y2="330" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1017.0" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1036.0" y="334" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="1055.0" y1="330" x2="1075.5" y2="330" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1075.5" y="319" width="38" height="22" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1094.5" y="334" text-anchor="middle" class="lbl-b">D</text>
+  <line x1="678" y1="327" x2="708" y2="327" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-vl-sm)"/><text x="693" y="321" text-anchor="middle" class="lbl-xs">1,30m</text>
+  <line x1="906" y1="327" x2="936" y2="327" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-vl-sm)"/><text x="921" y="321" text-anchor="middle" class="lbl-xs">1,74m</text>
+  <text x="466" y="322" text-anchor="middle" class="vl-txt">VL2→</text><text x="1150" y="322" text-anchor="middle" class="rl-txt">→RL2</text>
+  <!-- DG Bad -->
+  <rect x="1194" y="132" width="354" height="258" rx="8" class="room-box"/>
+  <rect x="1194" y="132" width="354" height="24" rx="8" fill="#F8FAFC"/>
+  <text x="1208" y="148" class="box-title">Bad DG (6,19 m²) · HK 03 · 7 Platten</text>
+  <text x="1208" y="174" class="lbl-b">HK 03 – Bad DG (4,59 m² · 399 W · 1,1 l/min)</text>
+
+  <rect x="1210" y="186" width="322" height="50" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="1371" y="199" text-anchor="middle" class="lbl-xs">W04 Nordwand Bad (w-dg-north) · VL3 →</text>
+  <rect x="1246" y="205" width="60" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1276" y="221" text-anchor="middle" class="lbl-b">D</text>
+  <line x1="1306" y1="217" x2="1338" y2="217" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1340" y="205" width="60" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1370" y="221" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="1400" y1="217" x2="1432" y2="217" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1434" y="205" width="60" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1464" y="221" text-anchor="middle" class="lbl-b">I</text>
+  <line x1="1371" y1="236" x2="1371" y2="256" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-vl-sm)"/><text x="1420" y="250" class="lbl-xs">11,6 mm: 2,69 m</text>
+  <rect x="1210" y="258" width="322" height="50" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="1371" y="271" text-anchor="middle" class="lbl-xs">W05 Kniestock Ost Bad (w-dg-east) · → RL3</text>
+  <rect x="1226" y="277" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1250" y="293" text-anchor="middle" class="lbl-b">L</text>
+  <line x1="1274" y1="289" x2="1298" y2="289" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1300" y="277" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1324" y="293" text-anchor="middle" class="lbl-b">G</text>
+  <line x1="1348" y1="289" x2="1372" y2="289" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1374" y="277" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1398" y="293" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="1422" y1="289" x2="1446" y2="289" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1448" y="277" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1472" y="293" text-anchor="middle" class="lbl-b">I</text>
+  <text x="1208" y="330" class="lbl-sm">Platten: 1×D, 1×G, 2×I, 2×K, 1×L · 140 kg</text>
+  <text x="1208" y="345" class="lbl-sm">Rohr: 41,2 + 2,69 = 43,9 m (&lt; 67 m) + 7,6 m 16 mm</text>
+  <text x="1208" y="360" class="lbl-sm">Gesamt: 51,5 m · ~3,4 l · VL3/RL3 von T3/V3</text>
+
+  <!-- DG Treppenzimmer -->
+  <rect x="1562" y="132" width="354" height="258" rx="8" class="room-box"/>
+  <rect x="1562" y="132" width="354" height="24" rx="8" fill="#F8FAFC"/>
+  <text x="1576" y="148" class="box-title">Treppenzimmer (13,83 m²) · HK 04 · 6 Pl.</text>
+  <text x="1576" y="174" class="lbl-b">HK 04 – Treppenz. (3,94 m² · 342 W · 1,0 l/min)</text>
+
+  <rect x="1578" y="186" width="322" height="50" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="1739" y="199" text-anchor="middle" class="lbl-xs">W07 Kniestock West (w-dg-west) · VL4 →</text>
+  <rect x="1594" y="205" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1618" y="221" text-anchor="middle" class="lbl-b">L</text>
+  <line x1="1642" y1="217" x2="1666" y2="217" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1668" y="205" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1692" y="221" text-anchor="middle" class="lbl-b">G</text>
+  <line x1="1716" y1="217" x2="1740" y2="217" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1742" y="205" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1766" y="221" text-anchor="middle" class="lbl-b">K</text>
+  <line x1="1790" y1="217" x2="1814" y2="217" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1816" y="205" width="48" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1840" y="221" text-anchor="middle" class="lbl-b">I</text>
+  <line x1="1739" y1="236" x2="1739" y2="256" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-vl-sm)"/><text x="1786" y="250" class="lbl-xs">11,6 mm: 2,08 m</text>
+  <rect x="1578" y="258" width="322" height="50" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="1739" y="271" text-anchor="middle" class="lbl-xs">W08 Nordwand Treppenzimmer (w-dg-north) · → RL4</text>
+  <rect x="1644" y="277" width="68" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1678" y="293" text-anchor="middle" class="lbl-b">D</text>
+  <line x1="1712" y1="289" x2="1762" y2="289" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr-vl-sm)"/>
+  <rect x="1764" y="277" width="68" height="24" rx="3" fill="#FFFBEB" stroke="#B45309" stroke-width="1"/>
+  <text x="1798" y="293" text-anchor="middle" class="lbl-b">E</text>
+  <text x="1576" y="330" class="lbl-sm">Platten: 1×D, 1×E, 1×G, 1×I, 1×K, 1×L · 120 kg</text>
+  <text x="1576" y="345" class="lbl-sm">Rohr: 35,2 + 2,08 = 37,3 m + 21,3 m (16 mm) = 58,6 m</text>
+  <rect x="1576" y="356" width="324" height="24" rx="4" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="1738" y="372" text-anchor="middle" class="lbl-xs">Balkonzimmer (7,05 m²): unbeheizt (keine Wandheizung)</text>
+
+  <path d="M 184,354 L 184,404 L 560,404 L 560,390" class="pipe-vl-hk"/>
+  <line x1="349.4" y1="404.0" x2="394.6" y2="404.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 620,390 L 620,412 L 166,412 L 166,287" class="pipe-rl-hk"/>
+  <line x1="420.2" y1="412.0" x2="365.8" y2="412.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <text x="556" y="400" text-anchor="end" class="vl-txt">VL1</text>
+  <text x="624" y="400" text-anchor="start" class="rl-txt">RL1</text>
+  <path d="M 242,354 L 242,420 L 860,420 L 860,390" class="pipe-vl-hk"/>
+  <line x1="513.9" y1="420.0" x2="588.1" y2="420.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 920,390 L 920,428 L 224,428 L 224,287" class="pipe-rl-hk"/>
+  <line x1="613.8" y1="428.0" x2="530.2" y2="428.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <text x="856" y="400" text-anchor="end" class="vl-txt">VL2</text>
+  <text x="924" y="400" text-anchor="start" class="rl-txt">RL2</text>
+  <path d="M 300,354 L 300,436 L 1330,436 L 1330,390" class="pipe-vl-hk"/>
+  <line x1="753.2" y1="436.0" x2="876.8" y2="436.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 1410,390 L 1410,444 L 282,444 L 282,287" class="pipe-rl-hk"/>
+  <line x1="913.7" y1="444.0" x2="778.3" y2="444.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <text x="1326" y="400" text-anchor="end" class="vl-txt">VL3</text>
+  <text x="1414" y="400" text-anchor="start" class="rl-txt">RL3</text>
+  <path d="M 358,354 L 358,452 L 1700,452 L 1700,390" class="pipe-vl-hk"/>
+  <line x1="948.5" y1="452.0" x2="1109.5" y2="452.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 1780,390 L 1780,460 L 340,460 L 340,287" class="pipe-rl-hk"/>
+  <line x1="1146.4" y1="460.0" x2="973.6" y2="460.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <text x="1696" y="400" text-anchor="end" class="vl-txt">VL4</text>
+  <text x="1784" y="400" text-anchor="start" class="rl-txt">RL4</text>
+  <!-- BAND 2: EG -->
+  <rect x="28" y="492" width="1904" height="334" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.4"/>
+  <rect x="28" y="492" width="1904" height="30" rx="10" fill="#E0F2FE"/>
+  <rect x="28" y="512" width="1904" height="10" fill="#E0F2FE"/>
+  <text x="86" y="512" class="band-title">ERDGESCHOSS (±0,00 m OKFF) · Heizkreis 2 (gemischt) · Schlüter Bekotec EN 23F Fußbodenheizung (PE-RT 14 × 2,0 mm · 7 Einzelleitungen ab HKV EG)</text>
+  <text x="1485" y="512" class="band-sub">Gesamt EG: 7 HK · 37,74 m² · 290,4 m (Modell) / 500 m (Ang.)</text>
+
+  <!-- SO-Schacht EG -->
+  <rect x="86" y="534" width="148" height="206" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="160" y="554" text-anchor="middle" class="box-title">SO-Schacht (EG)</text>
+  <text x="160" y="569" text-anchor="middle" class="lbl-xs">Durchgang Keller ↔ DG</text>
+  <line x1="98" y1="578" x2="222" y2="578" stroke="#E2E8F0"/>
+  <text x="160" y="595" text-anchor="middle" class="vl-txt">← HK1 VL (16 mm)</text>
+  <text x="160" y="609" text-anchor="middle" class="rl-txt">← HK1 RL (16 mm)</text>
+  <text x="160" y="623" text-anchor="middle" class="lbl-xs">wh-dg-wp-vl/rl (3,90 m)</text>
+  <line x1="98" y1="634" x2="222" y2="634" stroke="#E2E8F0"/>
+  <text x="160" y="650" text-anchor="middle" class="kw-txt">TW: PP-R DN 20 KW ✓</text>
+  <text x="160" y="664" text-anchor="middle" class="ww-txt">TW: PP-R DN 20 WW ✓</text>
+  <rect x="94" y="678" width="132" height="50" rx="5" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="160" y="693" text-anchor="middle" class="lbl-b">Übergang Keller:</text>
+  <text x="160" y="706" text-anchor="middle" class="lbl-xs">Cu 22 → Alu-VBR 16 mm</text>
+  <text x="160" y="719" text-anchor="middle" class="lbl-xs">(Δ7: wie geplant belassen)</text>
+
+  <!-- Außenfühler B1 (jetzt verbunden!) -->
+  <rect x="246" y="534" width="156" height="114" rx="8" class="dev-plan"/>
+  <text x="324" y="553" text-anchor="middle" class="box-title">Außenfühler B1</text>
+  <text x="324" y="568" text-anchor="middle" class="lbl-sm">wp-fuehler-b1 (NTC 2k)</text>
+  <text x="324" y="582" text-anchor="middle" class="lbl-sm">Nordwand außen EG</text>
+  <text x="324" y="596" text-anchor="middle" class="lbl-xs">(w-north · z = 1,85 m)</text>
+
+  <rect x="254" y="606" width="140" height="18" rx="4" class="badge-ok"/><text x="324.0" y="618.5" text-anchor="middle" class="ok-txt">Δ5: Kabel → (2).b1 ✓</text>
+  <rect x="254" y="626" width="140" height="18" rx="4" class="badge-plan"/><text x="324.0" y="638.5" text-anchor="middle" class="plan-txt">wp-el-fuehler-b1 (0 mm)</text>
+  <rect x="246" y="658" width="156" height="82" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="324" y="676" text-anchor="middle" class="lbl-b">Ohne FBH im EG:</text>
+  <text x="324" y="692" text-anchor="middle" class="lbl-xs">• Winterraum (7,96 m²)</text>
+  <text x="324" y="706" text-anchor="middle" class="lbl-xs">• Treppe (2,96 m²)</text>
+  <text x="324" y="720" text-anchor="middle" class="lbl-xs">• Kammer (2,28 m²)</text>
+
+  <!-- EG Wohnzimmer -->
+  <rect x="436" y="534" width="744" height="192" rx="8" class="room-box"/>
+  <rect x="436" y="534" width="744" height="24" rx="8" fill="#F0F9FF"/>
+  <text x="450" y="550" class="box-title">Wohnzimmer (29,95 m²) · 4 Heizkreise (HK 1–HK 4) · 23,55 m² beheizt · 190,1 m PE-RT 14×2</text>
+
+  <rect x="448" y="564" width="172" height="154" rx="6" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="534" y="580" text-anchor="middle" class="lbl-b">HK 1 – WZ Nord</text>
+  <text x="534" y="593" text-anchor="middle" class="lbl-xs">Spirale · VA 15 cm</text>
+  <path d="M 484,648 L 484,606 L 584,606 L 584,642 L 494,642 L 494,613 L 574,613 L 574,635 L 534.0,635" stroke="#DC2626" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M 534.0,635 L 534.0,620 L 566,620 L 566,648" stroke="#2563EB" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <text x="534" y="668" text-anchor="middle" class="lbl-sm">6,76 m² · 52,6 m</text>
+  <text x="534" y="682" text-anchor="middle" class="lbl-xs">Wasser: ~4,1 l · hk1vl/rl</text>
+  <text x="504" y="712" text-anchor="middle" class="vl-txt">↑VL1</text>
+  <text x="564" y="712" text-anchor="middle" class="rl-txt">↓RL1</text>
+  <rect x="630" y="564" width="172" height="154" rx="6" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="716" y="580" text-anchor="middle" class="lbl-b">HK 2 – WZ SW</text>
+  <text x="716" y="593" text-anchor="middle" class="lbl-xs">Mäander · VA 15 cm</text>
+  <path d="M 666,648 L 666,607 L 681,607 L 681,642 L 698,642 L 698,607 L 716.0,607" stroke="#DC2626" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M 716.0,607 L 716.0,642 L 751,642 L 751,607 L 766,607 L 766,648" stroke="#2563EB" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <text x="716" y="668" text-anchor="middle" class="lbl-sm">5,65 m² · 46,2 m</text>
+  <text x="716" y="682" text-anchor="middle" class="lbl-xs">Wasser: ~3,6 l · hk2vl/rl</text>
+  <text x="686" y="712" text-anchor="middle" class="vl-txt">↑VL2</text>
+  <text x="746" y="712" text-anchor="middle" class="rl-txt">↓RL2</text>
+  <rect x="812" y="564" width="172" height="154" rx="6" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="898" y="580" text-anchor="middle" class="lbl-b">HK 3 – WZ Süd</text>
+  <text x="898" y="593" text-anchor="middle" class="lbl-xs">Mäander · VA 15 cm</text>
+  <path d="M 848,648 L 848,607 L 863,607 L 863,642 L 880,642 L 880,607 L 898.0,607" stroke="#DC2626" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M 898.0,607 L 898.0,642 L 933,642 L 933,607 L 948,607 L 948,648" stroke="#2563EB" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <text x="898" y="668" text-anchor="middle" class="lbl-sm">5,65 m² · 44,7 m</text>
+  <text x="898" y="682" text-anchor="middle" class="lbl-xs">Wasser: ~3,5 l · hk3vl/rl</text>
+  <text x="868" y="712" text-anchor="middle" class="vl-txt">↑VL3</text>
+  <text x="928" y="712" text-anchor="middle" class="rl-txt">↓RL3</text>
+  <rect x="994" y="564" width="172" height="154" rx="6" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="1080" y="580" text-anchor="middle" class="lbl-b">HK 4 – WZ Ost</text>
+  <text x="1080" y="593" text-anchor="middle" class="lbl-xs">Spirale · VA 15 cm</text>
+  <path d="M 1030,648 L 1030,606 L 1130,606 L 1130,642 L 1040,642 L 1040,613 L 1120,613 L 1120,635 L 1080.0,635" stroke="#DC2626" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M 1080.0,635 L 1080.0,620 L 1112,620 L 1112,648" stroke="#2563EB" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <text x="1080" y="668" text-anchor="middle" class="lbl-sm">5,48 m² · 46,6 m</text>
+  <text x="1080" y="682" text-anchor="middle" class="lbl-xs">Wasser: ~3,7 l · hk4vl/rl</text>
+  <text x="1050" y="712" text-anchor="middle" class="vl-txt">↑VL4</text>
+  <text x="1110" y="712" text-anchor="middle" class="rl-txt">↓RL4</text>
+  <rect x="1194" y="534" width="232" height="192" rx="8" class="room-box"/>
+  <rect x="1194" y="534" width="232" height="24" rx="8" fill="#F0F9FF"/>
+  <text x="1310.0" y="550" text-anchor="middle" class="box-title">Küche (7,08 m²)</text>
+  <text x="1310.0" y="574" text-anchor="middle" class="lbl-b">HK 5 – Küche</text>
+  <text x="1310.0" y="588" text-anchor="middle" class="lbl-xs">Spirale · VA 15 cm</text>
+  <path d="M 1252,648 L 1252,604 L 1368,604 L 1368,642 L 1262,642 L 1262,611 L 1358,611 L 1358,635 L 1310.0,635" stroke="#DC2626" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M 1310.0,635 L 1310.0,618 L 1350,618 L 1350,648" stroke="#2563EB" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <text x="1310.0" y="670" text-anchor="middle" class="lbl-sm">6,59 m² · 42,7 m</text>
+  <text x="1310.0" y="684" text-anchor="middle" class="lbl-xs">Wasser: ~3,4 l · hk5vl/rl</text>
+  <text x="1270" y="716" text-anchor="middle" class="vl-txt">↑VL5</text>
+  <text x="1350" y="716" text-anchor="middle" class="rl-txt">↓RL5</text>
+  <rect x="1440" y="534" width="232" height="192" rx="8" class="room-box"/>
+  <rect x="1440" y="534" width="232" height="24" rx="8" fill="#F0F9FF"/>
+  <text x="1556.0" y="550" text-anchor="middle" class="box-title">Bad EG (4,11 m²)</text>
+  <text x="1556.0" y="574" text-anchor="middle" class="lbl-b">HK 6 – Bad EG</text>
+  <text x="1556.0" y="588" text-anchor="middle" class="lbl-xs">Spirale · VA 10 cm</text>
+  <path d="M 1498,648 L 1498,604 L 1614,604 L 1614,642 L 1508,642 L 1508,611 L 1604,611 L 1604,635 L 1556.0,635" stroke="#DC2626" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M 1556.0,635 L 1556.0,618 L 1596,618 L 1596,648" stroke="#2563EB" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <text x="1556.0" y="670" text-anchor="middle" class="lbl-sm">3,09 m² · 30,9 m</text>
+  <text x="1556.0" y="684" text-anchor="middle" class="lbl-xs">Wasser: ~2,4 l · hk6vl/rl</text>
+  <text x="1516" y="716" text-anchor="middle" class="vl-txt">↑VL6</text>
+  <text x="1596" y="716" text-anchor="middle" class="rl-txt">↓RL6</text>
+  <rect x="1686" y="534" width="230" height="192" rx="8" class="room-box"/>
+  <rect x="1686" y="534" width="230" height="24" rx="8" fill="#F0F9FF"/>
+  <text x="1801.0" y="550" text-anchor="middle" class="box-title">Flur (8,34 m²)</text>
+  <text x="1801.0" y="574" text-anchor="middle" class="lbl-b">HK 7 – Flur</text>
+  <text x="1801.0" y="588" text-anchor="middle" class="lbl-xs">Spirale · VA 15 cm</text>
+  <path d="M 1744,648 L 1744,604 L 1858,604 L 1858,642 L 1754,642 L 1754,611 L 1848,611 L 1848,635 L 1801.0,635" stroke="#DC2626" stroke-width="1.9" fill="none" stroke-linecap="round"/><path d="M 1801.0,635 L 1801.0,618 L 1840,618 L 1840,648" stroke="#2563EB" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+  <text x="1801.0" y="670" text-anchor="middle" class="lbl-sm">4,51 m² · 26,7 m</text>
+  <text x="1801.0" y="684" text-anchor="middle" class="lbl-xs">Wasser: ~2,1 l · hk7vl/rl</text>
+  <text x="1762" y="716" text-anchor="middle" class="vl-txt">↑VL7</text>
+  <text x="1840" y="716" text-anchor="middle" class="rl-txt">↓RL7</text>
+  <!-- AUSSEN -->
+  <rect x="28" y="882" width="332" height="656" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4"/>
+  <rect x="28" y="882" width="332" height="30" rx="10" fill="#DCFCE7"/>
+  <rect x="28" y="902" width="332" height="10" fill="#DCFCE7"/>
+  <text x="44" y="902" class="band-title">AUSSENBEREICH (Ostseite)</text>
+
+  <!-- (1) Außengerät -->
+  <rect x="46" y="932" width="296" height="334" rx="9" class="dev-plan"/>
+  <circle cx="70" cy="956" r="14" fill="#0F172A"/>
+  <text x="70" y="961" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="92" y="954" class="box-title">Außengerät Split WWP</text>
+  <text x="92" y="969" class="box-sub">Weishaupt WSB 8-A-RME-A</text>
+  <text x="92" y="983" class="lbl-xs">wp-aussengeraet · alle 4 Ports connected ✓</text>
+  <circle cx="194" cy="1056" r="50" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="194" cy="1056" r="10" fill="#475569"/>
+  <ellipse cx="194" cy="1028" rx="10" ry="22" fill="#CBD5E1" stroke="#64748B"/>
+  <ellipse cx="170" cy="1070" rx="10" ry="22" transform="rotate(-120 170 1070)" fill="#CBD5E1" stroke="#64748B"/>
+  <ellipse cx="218" cy="1070" rx="10" ry="22" transform="rotate(120 218 1070)" fill="#CBD5E1" stroke="#64748B"/>
+  <text x="58" y="1128" class="lbl-b">Technische Daten WSB 8 (R32):</text>
+  <text x="58" y="1144" class="lbl-sm">• A2/W35: 2,0–7,7 kW (Nenn 5,04 kW, COP 3,76)</text>
+  <text x="58" y="1159" class="lbl-sm">• A7/W35: 6,68 kW (COP 4,69) · A-7/W35: 5,91 kW</text>
+  <text x="58" y="1174" class="lbl-sm">• Kältemittel R32: 1,30 kg · Einsatz -20…+45 °C</text>
+  <text x="58" y="1189" class="lbl-sm">• Zubehör: Bodenkonsole + Verdampfer-Schutzgitter</text>
+  <text x="58" y="1204" class="lbl-sm">• Aufstellung: Ost, 1,0 m R32-Abstand zu ls-ost</text>
+
+  <rect x="58" y="1218" width="272" height="18" rx="4" class="badge-ok"/><text x="194.0" y="1230.5" text-anchor="middle" class="ok-txt">Δ1 &amp; Δ5 korrigiert ✓: km1, km2, bus, pwr verbunden</text>
+  <!-- KELLER -->
+  <rect x="378" y="882" width="1554" height="656" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+  <rect x="378" y="882" width="1554" height="30" rx="10" fill="#E2E8F0"/>
+  <rect x="378" y="902" width="1554" height="10" fill="#E2E8F0"/>
+  <text x="410" y="902" class="band-title">KELLER / TECHNIKRAUM (-2,25 m OKFF · 14,11 m²) · Wärmeerzeugung, Hydraulik, Warmwasser &amp; HKV EG</text>
+  <text x="1142" y="902" class="band-sub">0 Fehler · 0 Heizungs-Warnungen</text>
+
+  <!-- HRD 150 Wanddurchführung -->
+  <rect x="278" y="1318" width="122" height="96" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="339" y="1338" text-anchor="middle" class="lbl-b">Wanddurchf.</text>
+  <text x="339" y="1352" text-anchor="middle" class="lbl-b">HRD 150 (8/8 ✓)</text>
+  <text x="339" y="1366" text-anchor="middle" class="lbl-xs">wp-hrd-150 (SO-Eck)</text>
+  <text x="339" y="1380" text-anchor="middle" class="ok-txt">5/8" + 1/4" ✓</text>
+  <text x="339" y="1394" text-anchor="middle" class="ok-txt">LIYCY + 230 V ✓</text>
+
+  <!-- EV -->
+  <rect x="420" y="932" width="176" height="122" rx="7" class="dev-ist"/>
+  <text x="508" y="952" text-anchor="middle" class="box-title">EV – Sicherungskasten</text>
+  <text x="508" y="967" text-anchor="middle" class="lbl-sm">el-sicherungskasten-kg</text>
+  <text x="508" y="981" text-anchor="middle" class="lbl-xs">Spelsberg AK 56 (Südwand)</text>
+  <text x="430" y="1000" class="lbl-xs">• nym52 → (2) 400 V (5×2,5) ✓</text>
+  <text x="430" y="1014" class="lbl-xs">• nym54 → E9 400 V (5×2,5) ✓</text>
+  <text x="430" y="1028" class="lbl-xs">• nym304 → EM-HK 230 V ✓</text>
+  <text x="430" y="1042" class="ok-txt">• nym311 → (1) 230 V (3×2,5) ✓</text>
+
+  <!-- WP-EM HK -->
+  <rect x="632" y="932" width="212" height="122" rx="7" class="dev-plan"/>
+  <text x="738" y="952" text-anchor="middle" class="box-title">WP-EM HK (Erweit.-Modul)</text>
+  <text x="738" y="967" text-anchor="middle" class="lbl-sm">wp-em-hk · Südwand u=0,6 m</text>
+  <text x="642" y="985" class="lbl-xs">• CAN-Bus RJ11 (3,02 m) ↔ (2) ✓</text>
+  <text x="642" y="999" class="lbl-xs">• 230 V Zuleitung ab EV ✓</text>
+  <text x="642" y="1013" class="ok-txt">• b62, f52, m22, mm2 connected ✓</text>
+
+  <rect x="642" y="1024" width="192" height="18" rx="4" class="badge-ok"/><text x="738.0" y="1036.5" text-anchor="middle" class="ok-txt">Δ4/Δ5 korrigiert ✓ (6/6 Ports)</text>
+  <!-- (2) Innengerät -->
+  <rect x="426" y="1098" width="230" height="248" rx="8" class="dev-plan"/>
+  <circle cx="448" cy="1122" r="14" fill="#0F172A"/>
+  <text x="448" y="1127" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="470" y="1120" class="box-title">Innengerät WWP-HE</text>
+  <text x="470" y="1135" class="box-sub">Weishaupt WSB 8-A-RME-I</text>
+  <text x="470" y="1148" class="lbl-xs">wp-innengeraet · Ostwand u=1,0 m</text>
+  <line x1="438" y1="1158" x2="644" y2="1158" stroke="#E2E8F0"/>
+  <text x="438" y="1174" class="lbl-b">Integriert in (2):</text>
+  <text x="438" y="1189" class="lbl-sm">• Verflüssiger + PWM-Pumpe + B10</text>
+  <text x="438" y="1203" class="lbl-sm">• 3-Wege-Umschaltventil (Hzg / WW)</text>
+  <text x="438" y="1217" class="lbl-sm">• MAG 18 l (0,75 bar) + SV 3 bar</text>
+  <text x="438" y="1231" class="lbl-sm">• Schlamm-/Luftabscheider</text>
+  <text x="438" y="1245" class="lbl-sm">• E-Heizstab 2×3,5 kW (400 V)</text>
+  <text x="438" y="1259" class="lbl-sm">• WWP-CPU COM (SG Ready · LAN)</text>
+  <text x="438" y="1275" class="lbl-xs">Alle 14 Ports (Hydr., KM1/2, Bus, Fühler,</text>
+  <text x="438" y="1288" class="lbl-xs">F51, M1, 400 V) im TGA verbunden!</text>
+
+  <rect x="438" y="1298" width="206" height="18" rx="4" class="badge-ok"/><text x="541.0" y="1310.5" text-anchor="middle" class="ok-txt">14/14 Ports connected ✓ (0 mm)</text>
+  <rect x="438" y="1320" width="206" height="18" rx="4" class="badge-red"/><text x="541.0" y="1332.5" text-anchor="middle" class="red-white">F51-Eingang für DG-Schutz ✓</text>
+  <!-- F52 -->
+  <rect x="862" y="932" width="124" height="58" rx="6" class="dev-plan"/>
+  <text x="924" y="948" text-anchor="middle" class="lbl-b">Wächter F52</text>
+  <text x="924" y="960" text-anchor="middle" class="lbl-xs">wp-waechter-f52</text>
+
+  <rect x="868" y="966" width="112" height="18" rx="4" class="badge-ok"/><text x="924.0" y="978.5" text-anchor="middle" class="ok-txt">→ WP-EM HK ✓</text>
+  <!-- B6.2 (NEU & VERBUNDEN!) -->
+  <rect x="994" y="932" width="132" height="58" rx="6" class="dev-plan"/>
+  <text x="1060" y="948" text-anchor="middle" class="lbl-b">Vorlauffühler B6.2</text>
+  <text x="1060" y="960" text-anchor="middle" class="lbl-xs">wp-fuehler-b6-2 (NTC 5k)</text>
+
+  <rect x="1000" y="966" width="120" height="18" rx="4" class="badge-ok"/><text x="1060.0" y="978.5" text-anchor="middle" class="ok-txt">Δ4: → WP-EM HK ✓</text>
+  <!-- F51 NACHRÜSTEN (ROT MARKIERT!) -->
+  <rect x="1142" y="928" width="194" height="64" rx="7" class="retrofit-box"/>
+  <text x="1239" y="946" text-anchor="middle" class="red-white">NACHRÜSTEN: Wächter F51</text>
+  <text x="1239" y="961" text-anchor="middle" font-size="9" fill="#FEE2E2">wp-waechter-f51 (HK 1 DG-Lehmwand!)</text>
+  <text x="1239" y="975" text-anchor="middle" font-size="8.8" fill="#FEF2F2">im TGA ROT angelegt &amp; an (2).f51 verdrahtet</text>
+  <text x="1239" y="987" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FEF08A">!Δ3: Bei Fa. Böhringer nachbestellen!</text>
+
+  <!-- (5) Mischergruppe -->
+  <rect x="902" y="1044" width="208" height="142" rx="8" class="dev-plan"/>
+  <circle cx="922" cy="1065" r="13" fill="#0F172A"/>
+  <text x="922" y="1070" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="942" y="1063" class="box-title">Mischermodul WHM</text>
+  <text x="942" y="1077" class="lbl-sm">WHI mix 25-6-2,5 (HK 2 EG)</text>
+  <text x="912" y="1095" class="lbl-xs">• Pumpe M2.2: Alpha2.2 25-60</text>
+  <text x="912" y="1108" class="lbl-xs">• 3-Wege-Mischer MM2 (Kvs 2,5)</text>
+  <text x="912" y="1121" class="lbl-xs">• Kugelhähne, Thermom., Bremse</text>
+  <text x="912" y="1134" class="ok-txt">• m22 &amp; mm2 → WP-EM HK ✓</text>
+  <text x="912" y="1147" class="lbl-xs">• Hydr. 4/4 Ports connected ✓</text>
+  <circle cx="1084" cy="1116" r="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <polygon points="1084,1106 1092,1122 1076,1122" fill="#DC2626"/>
+  <text x="1084" y="1140" text-anchor="middle" class="lbl-xs">M2.2/MM2</text>
+
+  <rect x="910" y="1160" width="192" height="18" rx="4" class="badge-ok"/><text x="1006.0" y="1172.5" text-anchor="middle" class="ok-txt">Links auf Balken (Δ2: ok ✓)</text>
+  <!-- (6) Pumpengruppe -->
+  <rect x="1128" y="1044" width="208" height="142" rx="8" class="dev-plan"/>
+  <circle cx="1148" cy="1065" r="13" fill="#0F172A"/>
+  <text x="1148" y="1070" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">6</text>
+  <text x="1168" y="1063" class="box-title">Pumpengruppe WHP</text>
+  <text x="1168" y="1077" class="lbl-sm">WHI pump 25-6 (HK 1 DG)</text>
+  <text x="1138" y="1095" class="lbl-xs">• Pumpe M1: Alpha2.2 25-60</text>
+  <text x="1138" y="1108" class="lbl-xs">• Ungemischt (max. 1,7 m³/h)</text>
+  <text x="1138" y="1121" class="lbl-xs">• Kugelhähne, Thermom., Bremse</text>
+  <text x="1138" y="1134" class="ok-txt">• m1 → Innengerät (2).m1 ✓</text>
+  <text x="1138" y="1147" class="lbl-xs">• Hydr. 4/4 Ports connected ✓</text>
+  <circle cx="1310" cy="1116" r="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <polygon points="1310,1106 1318,1122 1302,1122" fill="#DC2626"/>
+  <text x="1310" y="1140" text-anchor="middle" class="lbl-xs">M1</text>
+
+  <rect x="1136" y="1160" width="192" height="18" rx="4" class="badge-ok"/><text x="1232.0" y="1172.5" text-anchor="middle" class="ok-txt">Rechts auf Balken (Δ2: ok ✓)</text>
+  <!-- (4) Verteilerbalken -->
+  <rect x="902" y="1226" width="434" height="82" rx="8" class="dev-plan"/>
+  <circle cx="924" cy="1250" r="14" fill="#0F172A"/>
+  <text x="924" y="1255" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="946" y="1248" class="box-title">Verteilerbalken WHI distri-comp 25-2 (integr. Weiche)</text>
+  <text x="946" y="1263" class="lbl-sm">wp-verteilerbalken · NW 25 bis 3,5 m³/h · Konsole WHÜ-A-O</text>
+  <text x="946" y="1278" class="lbl-xs">Primär Cu 28×1,5 · Sekundär HK2 (5) links / HK1 (6) rechts · VE-Nachfüllung (fill)</text>
+
+  <rect x="946" y="1285" width="190" height="18" rx="4" class="badge-ok"/><text x="1041.0" y="1297.5" text-anchor="middle" class="ok-txt">7/7 Hydraulik-Ports connected ✓</text>
+  <!-- B2 Weichenfühler -->
+  <rect x="902" y="1328" width="174" height="56" rx="6" class="dev-plan"/>
+  <text x="989" y="1345" text-anchor="middle" class="lbl-b">Weichenfühler B2</text>
+  <text x="989" y="1358" text-anchor="middle" class="lbl-xs">wp-fuehler-b2 (NTC 5k)</text>
+
+  <rect x="914" y="1363" width="150" height="18" rx="4" class="badge-ok"/><text x="989.0" y="1375.5" text-anchor="middle" class="ok-txt">Δ5: → (2).b2 connected ✓</text>
+  <!-- BESTE easyfil VE -->
+  <rect x="702" y="1334" width="166" height="82" rx="6" class="dev-plan"/>
+  <text x="785" y="1352" text-anchor="middle" class="lbl-b">BESTE easyfil VE</text>
+  <text x="785" y="1365" text-anchor="middle" class="lbl-xs">wp-easyfil-ve (VDI 2035)</text>
+  <text x="785" y="1378" text-anchor="middle" class="lbl-xs">out → Balken.fill (Cu 18) ✓</text>
+
+  <rect x="710" y="1388" width="150" height="18" rx="4" class="badge-ok"/><text x="785.0" y="1400.5" text-anchor="middle" class="ok-txt">Δ6: in ← VE-T-Abzweig ✓</text>
+  <!-- HKV EG (7-fach mit einzelnen Stellventilen V1-V7 & Topmetern T1-T7) -->
+  <rect x="1374" y="932" width="300" height="260" rx="8" class="dev-ist"/>
+  <!-- OBEN: VL (rot) at y=976, UNTEN: RL (blau) at y=1028 -->
+  <rect x="1392" y="970" width="264" height="14" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <rect x="1392" y="1024" width="264" height="14" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+
+  <rect x="1407" y="968" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="1409" y1="977" x2="1415" y2="977" stroke="#DC2626" stroke-width="2"/><text x="1412" y="965" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T1</text>
+  <polygon points="1417,1026 1424,1031 1417,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="1431,1026 1424,1031 1431,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="1424" y1="1031" x2="1424" y2="1040" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="1417" y="1040" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="1424" y="1047" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V1</text>
+  <rect x="1443" y="968" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="1445" y1="977" x2="1451" y2="977" stroke="#DC2626" stroke-width="2"/><text x="1448" y="965" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T2</text>
+  <polygon points="1453,1026 1460,1031 1453,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="1467,1026 1460,1031 1467,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="1460" y1="1031" x2="1460" y2="1040" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="1453" y="1040" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="1460" y="1047" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V2</text>
+  <rect x="1479" y="968" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="1481" y1="977" x2="1487" y2="977" stroke="#DC2626" stroke-width="2"/><text x="1484" y="965" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T3</text>
+  <polygon points="1489,1026 1496,1031 1489,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="1503,1026 1496,1031 1503,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="1496" y1="1031" x2="1496" y2="1040" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="1489" y="1040" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="1496" y="1047" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V3</text>
+  <rect x="1515" y="968" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="1517" y1="977" x2="1523" y2="977" stroke="#DC2626" stroke-width="2"/><text x="1520" y="965" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T4</text>
+  <polygon points="1525,1026 1532,1031 1525,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="1539,1026 1532,1031 1539,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="1532" y1="1031" x2="1532" y2="1040" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="1525" y="1040" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="1532" y="1047" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V4</text>
+  <rect x="1551" y="968" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="1553" y1="977" x2="1559" y2="977" stroke="#DC2626" stroke-width="2"/><text x="1556" y="965" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T5</text>
+  <polygon points="1561,1026 1568,1031 1561,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="1575,1026 1568,1031 1575,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="1568" y1="1031" x2="1568" y2="1040" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="1561" y="1040" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="1568" y="1047" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V5</text>
+  <rect x="1587" y="968" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="1589" y1="977" x2="1595" y2="977" stroke="#DC2626" stroke-width="2"/><text x="1592" y="965" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T6</text>
+  <polygon points="1597,1026 1604,1031 1597,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="1611,1026 1604,1031 1611,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="1604" y1="1031" x2="1604" y2="1040" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="1597" y="1040" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="1604" y="1047" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V6</text>
+  <rect x="1623" y="968" width="10" height="18" rx="2" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/><line x1="1625" y1="977" x2="1631" y2="977" stroke="#DC2626" stroke-width="2"/><text x="1628" y="965" text-anchor="middle" font-size="7.5" font-weight="700" fill="#991B1B">T7</text>
+  <polygon points="1633,1026 1640,1031 1633,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <polygon points="1647,1026 1640,1031 1647,1036" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+  <line x1="1640" y1="1031" x2="1640" y2="1040" stroke="#1E3A8A" stroke-width="1.3"/>
+  <rect x="1633" y="1040" width="14" height="9" rx="2" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  <text x="1640" y="1047" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1E3A8A">V7</text>
+  <line x1="1386" y1="1062" x2="1662" y2="1062" stroke="#BBF7D0" stroke-width="1"/>
+  <text x="1386" y="1080" class="box-title">HKV EG (hk-eg-hkv) – 7× Stellventile</text>
+  <text x="1386" y="1094" class="lbl-xs">7-fach Edelstahl · Keller Nordwand (VL oben T1–T7 / RL unten V1–V7)</text>
+
+  <rect x="1386" y="1102" width="132" height="18" rx="4" class="badge-ok"/><text x="1452.0" y="1114.5" text-anchor="middle" class="ok-txt">Bau: 7 HK dran ✓</text>
+  <rect x="1524" y="1102" width="138" height="18" rx="4" class="badge-plan"/><text x="1593.0" y="1114.5" text-anchor="middle" class="plan-txt">Bau: Primär noch offen</text>
+  <text x="1386" y="1136" class="lbl-xs">• 7× Einzel-Stellventil am RL (geplant HmIP-VDMOT)</text>
+  <text x="1386" y="1150" class="lbl-xs">• TGA: wpvl/wprl ↔ wp-hk2-eg (0,0 mm) ✓</text>
+  <text x="1386" y="1164" class="ok-txt">• TGA: hk1–hk7 ↔ ground.hk1–hk7 (14/14 ✓)</text>
+  <text x="1386" y="1178" class="lbl-xs">• Smart-Home geplant: FALMOT-C12 (pwr: open_ok)</text>
+
+  <!-- Trinkwasser & Aqua-Gruppe (Δ6 KORRIGIERT!) -->
+  <rect x="1374" y="1260" width="244" height="154" rx="8" class="dev-plan"/>
+  <text x="1496" y="1280" text-anchor="middle" class="box-title">TW-Zulauf &amp; Aqua-Gruppe (Δ6 ✓)</text>
+  <text x="1386" y="1298" class="ok-txt">• tw-kg-schlauchhahn → T-Abzweig ✓</text>
+  <text x="1386" y="1312" class="lbl-xs">  wp-tw-kw-t-abzweig (3/4" → 2× Cu 22)</text>
+  <text x="1386" y="1328" class="ok-txt">• wp-aqua-gruppe im Zulauf (in/out) ✓</text>
+  <text x="1386" y="1342" class="lbl-xs">  → wp-tw-kw-speicher → WAS 200.kw</text>
+  <text x="1386" y="1358" class="ok-txt">• VE-T-Abzweig (Cu 22/18/22) → easyfil ✓</text>
+  <text x="1386" y="1372" class="lbl-xs">  + KW-Schacht → tw-steig-eg-cold-u ✓</text>
+  <text x="1386" y="1388" class="ok-txt">• WW-Abgang → tw-steig-eg-hot-u ✓</text>
+  <text x="1386" y="1402" class="lbl-xs">• Zirkulation: nicht verbaut (open_ok)</text>
+
+  <!-- (3) WAS 200 LE -->
+  <rect x="1694" y="1110" width="222" height="320" rx="18" class="dev-plan"/>
+  <circle cx="1716" cy="1134" r="14" fill="#0F172A"/>
+  <text x="1716" y="1139" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="1738" y="1132" class="box-title">Speicher WAS 200 LE</text>
+  <text x="1738" y="1147" class="lbl-sm">wp-speicher-was200</text>
+  <text x="1738" y="1160" class="lbl-xs">202 l (190 l TW) · Eff.-Kl. A</text>
+  <path d="M 1718,1204 L 1838,1204 C 1856,1204 1856,1220 1838,1220 L 1744,1220 C 1726,1220 1726,1236 1744,1236 L 1838,1236 C 1856,1236 1856,1252 1838,1252 L 1744,1252 C 1726,1252 1726,1268 1744,1268 L 1838,1268 C 1856,1268 1856,1284 1838,1284 L 1718,1284" stroke="#94A3B8" stroke-width="3.2" fill="none"/>
+  <text x="1805" y="1188" text-anchor="middle" class="lbl-xs">Glattrohr-WT 1,9 m² · 10 bar · 42 W</text>
+  <rect x="1758" y="1312" width="146" height="44" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+  <text x="1831" y="1329" text-anchor="middle" class="lbl-b">Flanschheizung E9</text>
+  <text x="1831" y="1343" text-anchor="middle" class="lbl-xs">WEH F180 · 3,5 kW (400 V)</text>
+  <rect x="1704" y="1368" width="202" height="46" rx="5" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="1805" y="1384" text-anchor="middle" class="lbl-b">Trinkwasserfühler B3 (NTC 5k)</text>
+  <text x="1805" y="1399" text-anchor="middle" class="ok-txt">Δ5: wp-el-fuehler-b3 → (2).b3 ✓</text>
+
+  <path d="M 1412,968 L 1412,736 L 504,736 L 504,726" class="pipe-vl-hk"/>
+  <line x1="1012.5" y1="736.0" x2="903.5" y2="736.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 564,726 L 564,741 L 1424,741 L 1424,1024" class="pipe-rl-hk"/>
+  <line x1="942.4" y1="741.0" x2="1045.6" y2="741.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <path d="M 1448,968 L 1448,748 L 686,748 L 686,726" class="pipe-vl-hk"/>
+  <line x1="1112.7" y1="748.0" x2="1021.3" y2="748.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 746,726 L 746,753 L 1460,753 L 1460,1024" class="pipe-rl-hk"/>
+  <line x1="1060.2" y1="753.0" x2="1145.8" y2="753.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <path d="M 1484,968 L 1484,760 L 868,760 L 868,726" class="pipe-vl-hk"/>
+  <line x1="1213.0" y1="760.0" x2="1139.0" y2="760.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 928,726 L 928,765 L 1496,765 L 1496,1024" class="pipe-rl-hk"/>
+  <line x1="1177.9" y1="765.0" x2="1246.1" y2="765.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <path d="M 1520,968 L 1520,772 L 1050,772 L 1050,726" class="pipe-vl-hk"/>
+  <line x1="1313.2" y1="772.0" x2="1256.8" y2="772.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 1110,726 L 1110,777 L 1532,777 L 1532,1024" class="pipe-rl-hk"/>
+  <line x1="1295.7" y1="777.0" x2="1346.3" y2="777.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <path d="M 1556,968 L 1556,784 L 1270,784 L 1270,726" class="pipe-vl-hk"/>
+  <line x1="1430.2" y1="784.0" x2="1395.8" y2="784.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 1350,726 L 1350,789 L 1568,789 L 1568,1024" class="pipe-rl-hk"/>
+  <line x1="1445.9" y1="789.0" x2="1472.1" y2="789.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <path d="M 1592,968 L 1592,796 L 1516,796 L 1516,726" class="pipe-vl-hk"/>
+  <line x1="1558.6" y1="796.0" x2="1549.4" y2="796.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 1596,726 L 1596,801 L 1604,801 L 1604,1024" class="pipe-rl-hk"/>
+  <path d="M 1628,968 L 1628,808 L 1762,808 L 1762,726" class="pipe-vl-hk"/>
+  <line x1="1687.0" y1="808.0" x2="1703.0" y2="808.0" class="pipe-vl-hk" marker-end="url(#arr-vl-sm)"/>
+  <path d="M 1840,726 L 1840,813 L 1640,813 L 1640,1024" class="pipe-rl-hk"/>
+  <line x1="1752.0" y1="813.0" x2="1728.0" y2="813.0" class="pipe-rl-hk" marker-end="url(#arr-rl-sm)"/>
+  <text x="1690" y="866" text-anchor="start" class="lbl-xs">← 7× Einzel-VL (T1–T7) &amp; 7× Einzel-RL (V1–V7) · PE-RT 14×2</text>
+  <path d="M 156,1266 L 156,1344 L 278,1344" class="pipe-km-gas"/>
+  <line x1="209.7" y1="1344.0" x2="224.3" y2="1344.0" class="pipe-km-gas" marker-end="url(#arr-km)"/>
+  <path d="M 400,1344 L 452,1344 L 452,1346" class="pipe-km-gas"/>
+  <line x1="422.9" y1="1344.0" x2="429.1" y2="1344.0" class="pipe-km-gas" marker-end="url(#arr-km)"/>
+  <text x="217" y="1337" text-anchor="middle" class="km-txt">KM 5/8" (km2) ✓</text>
+  <path d="M 478,1346 L 478,1374 L 400,1374" class="pipe-km-liq"/>
+  <line x1="443.7" y1="1374.0" x2="434.3" y2="1374.0" class="pipe-km-liq" marker-end="url(#arr-kml)"/>
+  <path d="M 278,1374 L 118,1374 L 118,1266" class="pipe-km-liq"/>
+  <line x1="207.6" y1="1374.0" x2="188.4" y2="1374.0" class="pipe-km-liq" marker-end="url(#arr-kml)"/>
+  <text x="198" y="1388" text-anchor="middle" class="km-txt">KM 1/4" (km1) Δ1 ✓</text>
+  <path d="M 86,1266 L 86,1408 L 278,1408" class="cable-bus"/>
+  <line x1="170.5" y1="1408.0" x2="193.5" y2="1408.0" class="cable-bus" marker-end="url(#arr-bus)"/>
+  <path d="M 400,1408 L 504,1408 L 504,1346" class="cable-bus"/>
+  <text x="182" y="1421" text-anchor="middle" class="bus-txt">LIYCY 2×0,75 (Δ5 ✓)</text>
+  <path d="M 56,1266 L 56,1438 L 402,1438 L 402,1044 L 420,1044" class="cable-el"/>
+  <line x1="208.2" y1="1438.0" x2="249.8" y2="1438.0" class="cable-el" marker-end="url(#arr-el)"/>
+  <text x="220" y="1452" text-anchor="middle" class="el-txt">230 V Außengerät (NYM 3×2,5 ab EV.nym311 · Δ5 ✓)</text>
+  <path d="M 656,1248 L 902,1248" class="pipe-vl"/>
+  <line x1="764.2" y1="1248.0" x2="793.8" y2="1248.0" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <text x="779" y="1240" text-anchor="middle" class="vl-txt">Primär-VL · Cu 28×1,5 (1,61 m) ✓</text>
+  <path d="M 902,1274 L 656,1274" class="pipe-rl"/>
+  <line x1="793.8" y1="1274.0" x2="764.2" y2="1274.0" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <text x="779" y="1288" text-anchor="middle" class="rl-txt">Primär-RL · Cu 28×1,5 (1,64 m) ✓</text>
+  <path d="M 868,1352 L 886,1352 L 886,1292 L 902,1292" class="pipe-kw"/>
+  <line x1="886.0" y1="1325.6" x2="886.0" y2="1318.4" class="pipe-kw" marker-end="url(#arr-kw)"/>
+  <text x="880" y="1332" text-anchor="end" class="kw-txt">VE ✓</text>
+  <path d="M 1374,1404 L 868,1404" class="pipe-kw"/>
+  <line x1="1151.4" y1="1404.0" x2="1090.6" y2="1404.0" class="pipe-kw" marker-end="url(#arr-kw)"/>
+  <text x="1150" y="1400" text-anchor="middle" class="kw-txt">VE-Zulauf Cu 18 ← VE-T-Abzweig (Δ6 ✓)</text>
+  <path d="M 936,1328 L 936,1316 L 656,1316" class="cable-bus"/>
+  <line x1="812.8" y1="1316.0" x2="779.2" y2="1316.0" class="cable-bus" marker-end="url(#arr-bus)"/>
+  <text x="779" y="1310" text-anchor="middle" class="bus-txt">Fühler B2 → (2).b2 ✓</text>
+  <path d="M 562,1346 L 562,1482 L 1672,1482 L 1672,1204 L 1694,1204" class="pipe-vl"/>
+  <line x1="1050.4" y1="1482.0" x2="1183.6" y2="1482.0" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <line x1="1672.0" y1="1359.7" x2="1672.0" y2="1326.3" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <text x="1120" y="1475" text-anchor="middle" class="vl-txt">Speicherladekreis VL (wtvl) · Cu 28×1,5 (1,57 m) ✓</text>
+  <path d="M 1694,1284 L 1654,1284 L 1654,1508 L 534,1508 L 534,1346" class="pipe-rl"/>
+  <line x1="1654.0" y1="1382.6" x2="1654.0" y2="1409.4" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <line x1="1161.2" y1="1508.0" x2="1026.8" y2="1508.0" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <text x="1120" y="1523" text-anchor="middle" class="rl-txt">Speicherladekreis RL (wtrl) · Cu 28×1,5 (2,08 m) ✓</text>
+  <path d="M 972,1226 L 972,1186" class="pipe-vl"/>
+  <line x1="972.0" y1="1208.4" x2="972.0" y2="1203.6" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <path d="M 1028,1186 L 1028,1226" class="pipe-rl"/>
+  <line x1="1028.0" y1="1203.6" x2="1028.0" y2="1208.4" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <text x="954" y="1210" class="vl-txt">VL</text><text x="1036" y="1210" class="rl-txt">RL</text>
+  <path d="M 1198,1226 L 1198,1186" class="pipe-vl"/>
+  <line x1="1198.0" y1="1208.4" x2="1198.0" y2="1203.6" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <path d="M 1254,1186 L 1254,1226" class="pipe-rl"/>
+  <line x1="1254.0" y1="1203.6" x2="1254.0" y2="1208.4" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <text x="1180" y="1210" class="vl-txt">VL</text><text x="1262" y="1210" class="rl-txt">RL</text>
+  <path d="M 986,1044 L 986,1012 L 1362,1012 L 1362,977 L 1392,977" class="pipe-vl"/>
+  <line x1="1151.4" y1="1012.0" x2="1196.6" y2="1012.0" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <path d="M 1392,1031 L 1046,1031 L 1046,1044" class="pipe-rl"/>
+  <line x1="1239.8" y1="1031.0" x2="1198.2" y2="1031.0" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <text x="1205" y="1007" text-anchor="middle" class="vl-txt">HK2 VL/RL · Cu 22×1,5 (4,9 / 5,1 m) → HKV EG ✓</text>
+  <path d="M 1336,1064 L 1346,1064 L 1346,842 L 64,842 L 64,345 L 128,345" class="pipe-vl"/>
+  <line x1="781.9" y1="842.0" x2="628.1" y2="842.0" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <line x1="64.0" y1="623.3" x2="64.0" y2="563.7" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <path d="M 128,275 L 46,275 L 46,858 L 1356,858 L 1356,1078 L 1336,1078" class="pipe-rl"/>
+  <line x1="46.0" y1="531.5" x2="46.0" y2="601.5" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <line x1="622.4" y1="858.0" x2="779.6" y2="858.0" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <text x="690" y="837" text-anchor="middle" class="vl-txt">HK1 (DG) VL: Cu 22 (1,45 m) → Übergang → Alu-VBR 16 mm (3,90 m im Schacht) → HKV DG ✓</text>
+  <text x="690" y="872" text-anchor="middle" class="rl-txt">HK1 (DG) RL: HKV DG → Alu-VBR 16 mm (3,90 m) → Übergang → Cu 22 (1,28 m) → Pumpengruppe (6) ✓</text>
+  <path d="M 1805,1110 L 1805,950 L 1910,950" class="pipe-ww"/>
+  <line x1="1805.0" y1="1039.6" x2="1805.0" y2="1020.4" class="pipe-ww" marker-end="url(#arr-ww)"/>
+  <text x="1858" y="942" text-anchor="middle" class="ww-txt">WW → Schacht</text>
+  <text x="1858" y="964" text-anchor="middle" class="lbl-xs">Cu22→PP-R20 ✓</text>
+  <path d="M 1618,1384 L 1694,1384" class="pipe-kw"/>
+  <line x1="1651.4" y1="1384.0" x2="1660.6" y2="1384.0" class="pipe-kw" marker-end="url(#arr-kw)"/>
+  <text x="1636" y="1377" text-anchor="middle" class="kw-txt">KW ✓</text>
+  <path d="M 488,1054 L 488,1098" class="cable-el"/>
+  <line x1="488.0" y1="1073.4" x2="488.0" y2="1078.6" class="cable-el" marker-end="url(#arr-el)"/>
+  <text x="456" y="1080" class="el-txt">400 V ✓</text>
+  <path d="M 596,990 L 632,990" class="cable-el"/>
+  <line x1="611.8" y1="990.0" x2="616.2" y2="990.0" class="cable-el" marker-end="url(#arr-el)"/>
+  <text x="614" y="983" text-anchor="middle" class="el-txt">230 V</text>
+  <path d="M 626,1098 L 626,1072 L 738,1072 L 738,1054" class="cable-bus"/>
+  <line x1="675.3" y1="1072.0" x2="688.7" y2="1072.0" class="cable-bus" marker-end="url(#arr-bus)"/>
+  <text x="724" y="1086" text-anchor="middle" class="bus-txt">CAN-Bus RJ11 (3,02 m) ✓</text>
+  <path d="M 420,1018 L 410,1018 L 410,1456 L 1636,1456 L 1636,1334 L 1758,1334" class="cable-el" marker-end="url(#arr-el)"/>
+  <text x="1020" y="1450" text-anchor="middle" class="el-txt">EV → Flanschheizung E9: NYM-J 5×2,5 (400 V, 7,05 m) ✓ · Fühler B3 → (2).b3 ✓</text>
+  <path d="M 844,960 L 862,960 M 844,1048 L 902,1048" class="cable-bus"/>
+  <text x="873" y="1042" text-anchor="middle" class="bus-txt">M2.2/MM2 ✓</text>
+  <path d="M 402,590 L 414,590 L 414,1112 L 426,1112" class="cable-bus"/>
+  <text x="418" y="818" class="bus-txt">B1 ✓</text>
+  <path d="M 1142,992 L 1126,992 L 1126,1000 L 854,1000 L 854,1104 L 656,1104" class="cable-red"/>
+  <text x="774" y="1100" text-anchor="middle" class="warn-txt">F51 (NACHRÜSTEN) + M1 → (2) ✓</text>
+  <!-- LEGEND -->
+  <rect x="28" y="1552" width="1904" height="106" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="44" y="1572" class="box-title">Legende &amp; Status aller 8 Prüfpunkte (Δ1–Δ8):</text>
+
+  <line x1="44" y1="1592" x2="88" y2="1592" class="pipe-vl" marker-end="url(#arr-vl)"/>
+  <text x="96" y="1596" class="lbl-sm">Vorlauf (VL) + Strömung</text>
+
+  <line x1="242" y1="1592" x2="286" y2="1592" class="pipe-rl" marker-end="url(#arr-rl)"/>
+  <text x="294" y="1596" class="lbl-sm">Rücklauf (RL) + Strömung</text>
+
+  <line x1="448" y1="1592" x2="492" y2="1592" class="pipe-km-gas"/>
+  <text x="500" y="1596" class="lbl-sm">KM 5/8" Heißgas ✓</text>
+
+  <line x1="618" y1="1592" x2="662" y2="1592" class="pipe-km-liq"/>
+  <text x="670" y="1596" class="lbl-sm">KM 1/4" Flüssig (Δ1 ✓)</text>
+
+  <line x1="812" y1="1592" x2="856" y2="1592" class="pipe-ww" marker-end="url(#arr-ww)"/>
+  <text x="864" y="1596" class="lbl-sm">Warmwasser (WW)</text>
+
+  <line x1="974" y1="1592" x2="1018" y2="1592" class="pipe-kw" marker-end="url(#arr-kw)"/>
+  <text x="1026" y="1596" class="lbl-sm">Kaltwasser / VE (Δ6 ✓)</text>
+
+  <line x1="1156" y1="1592" x2="1200" y2="1592" class="cable-el"/>
+  <text x="1208" y="1596" class="lbl-sm">400 V / 230 V ✓</text>
+
+  <line x1="1312" y1="1592" x2="1356" y2="1592" class="cable-bus"/>
+  <text x="1364" y="1596" class="lbl-sm">Bus / Fühler / Steuerung ✓</text>
+
+  <line x1="1518" y1="1592" x2="1562" y2="1592" class="cable-red"/>
+  <text x="1570" y="1596" class="warn-txt">F51 Nachrüstung (ROT · Δ3)</text>
+
+  <text x="44" y="1622" class="ok-txt">Δ1 ✓</text><text x="72" y="1622" class="lbl-xs">KM 1/4" (km1) über HRD 150 verbunden</text>
+  <text x="272" y="1622" class="ok-txt">Δ2 ✓</text><text x="300" y="1622" class="lbl-xs">HK1/HK2 auf Balken (4) ok</text>
+  <text x="448" y="1622" class="warn-txt">Δ3 ROT</text><text x="490" y="1622" class="warn-txt">Wächter F51 (HK1 DG) im TGA ROT nachgerüstet – real nachbestellen!</text>
+  <text x="844" y="1622" class="ok-txt">Δ4 ✓</text><text x="872" y="1622" class="lbl-xs">Vorlauffühler B6.2 angelegt &amp; an WP-EM HK</text>
+  <text x="1100" y="1622" class="ok-txt">Δ5 ✓</text><text x="1128" y="1622" class="lbl-xs">B1/B2/B3/F52/LIYCY/230V-Außen/M1/M2.2/MM2 verbunden + EM-HK Warnung behoben</text>
+
+  <text x="44" y="1644" class="ok-txt">Δ6 ✓</text><text x="72" y="1644" class="lbl-xs">Schlauchhahn-T-Abzweig + Aqua-Gruppe im Zulauf + VE-T-Abzweig geschlossen</text>
+  <text x="448" y="1644" class="plan-txt">Δ7 ○</text><text x="476" y="1644" class="lbl-xs">HK1-Steigleitung DG (16 mm Alu-VBR) wie gewünscht unverändert belassen</text>
+  <text x="844" y="1644" class="ok-txt">Δ8 ✓</text><text x="872" y="1644" class="lbl-xs">DG RL-Rohre HK01–04 als heating_return korrigiert + alle 91 DG-Teile mit expliziten connections</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "id": "eq-3-homematic-ip",
+  "name": "eQ-3 AG (Homematic IP)",
+  "roles": [
+    "manufacturer"
+  ],
+  "description": "Hersteller des Smart-Home-Systems Homematic IP (868 MHz, Flächenheizungsregelung FALMOT/VDMOT, Raumthermostate WTH-1, Home Control Unit HCU1).",
+  "address": "Maiburger Straße 29, 26789 Leer, Deutschland",
+  "web": "https://homematic-ip.com"
+}

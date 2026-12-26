@@ -20,6 +20,247 @@
         0.35,
         0.3
       ]
+    ],
+    "site": {
+      "soil_type": "Bindiger Lehm-/Tonboden (Albvorland / Göppingen, geschätzt)",
+      "frost_depth": 1.0,
+      "water_class": "unknown",
+      "design_water_level": null,
+      "gok": -0.15,
+      "gok_sides": {
+        "north": -0.15,
+        "east": -0.15,
+        "south": -0.15,
+        "west": -0.15
+      },
+      "backflow_level": null,
+      "radon_zone": "elevated",
+      "geotechnical_report": false,
+      "note": "Standortdaten vorläufig geschätzt (Weingärten 8, Göppingen). Bauakte und Handschürfgruben noch offen."
+    },
+    "zones": [
+      {
+        "id": "zone-keller",
+        "name": "Teilkeller – Sohlplatte",
+        "kind": "basement_slab",
+        "verification": "assumed",
+        "build_phase": "Bestand",
+        "rect": [0.0, 2.08, 7.12, 3.506],
+        "z_top": -2.25,
+        "storey_floor_ref": {
+          "storey": "basement",
+          "floor": "f-kg"
+        },
+        "layers": [
+          { "material": "material:concrete-c25", "thickness": 0.2, "role": "slab" },
+          { "material": "material:kies-16-32", "thickness": 0.15, "role": "capillary_break" }
+        ],
+        "waterproofing": {
+          "present": false,
+          "kind": "",
+          "note": "Abdichtung unter Kellerboden im Bestand nicht nachgewiesen"
+        },
+        "note": "Verknüpft mit Kellerboden f-kg (keine Doppelzählung im BOM); Kellerdecke c-kg wird separat in /decken geführt."
+      },
+      {
+        "id": "zone-nord",
+        "name": "Flachdach-Anbau Nord",
+        "kind": "strip_with_slab",
+        "verification": "assumed",
+        "build_phase": "Anbau Nord (nachträglich)",
+        "rect": [1.09, 0.0, 6.03, 2.08],
+        "z_top": 0.0,
+        "layers": [
+          { "material": "material:concrete-c25", "thickness": 0.18, "role": "slab" },
+          { "material": "material:kies-16-32", "thickness": 0.15, "role": "capillary_break" }
+        ],
+        "waterproofing": {
+          "present": false,
+          "kind": "",
+          "note": "Nachträglicher Anbau (Flur/Bad + Eingangstür West) – Aufbau & Schwellenabdichtung prüfen"
+        },
+        "note": "Nachträglicher Flachdach-Anbau Nord; Anschluss- und Setzungsfuge zur Teilkeller-Nordwand beachten."
+      },
+      {
+        "id": "zone-sued-altbau",
+        "name": "Altbau Süd (Wohnzimmer)",
+        "kind": "strip_with_slab",
+        "verification": "assumed",
+        "build_phase": "Bestand",
+        "rect": [0.0, 5.586, 7.12, 4.354],
+        "z_top": 0.0,
+        "layers": [
+          { "material": "material:concrete-c25", "thickness": 0.15, "role": "slab" },
+          { "material": "material:kies-16-32", "thickness": 0.15, "role": "capillary_break" }
+        ],
+        "waterproofing": {
+          "present": false,
+          "kind": "",
+          "note": "Altbau-Dielen + geplante FBH – Unterbau zwingend öffnen und bauphysikalisch prüfen!"
+        },
+        "note": "Ursprünglicher nicht unterkellerter Südteil des Altbaus bis zur ehemaligen Süd-Außenwand (y = 9,94 m)."
+      },
+      {
+        "id": "zone-winterraum",
+        "name": "Anbau Süd (Winterraum)",
+        "kind": "strip_with_slab",
+        "verification": "assumed",
+        "build_phase": "Anbau Süd (nachträglich)",
+        "rect": [4.182, 9.94, 2.938, 3.19],
+        "z_top": 0.0,
+        "layers": [
+          { "material": "material:concrete-c25", "thickness": 0.18, "role": "slab" },
+          { "material": "material:kies-16-32", "thickness": 0.15, "role": "capillary_break" }
+        ],
+        "waterproofing": {
+          "present": false,
+          "kind": "",
+          "note": "Nachträglicher Anbau neben Terrasse – thermische Trennung zur Terrassenplatte und Bewegungsfuge zur Altbauwand prüfen!"
+        },
+        "note": "Nachträglich angebauter Winterraum (ew-ziegel-12-holz) südlich der ursprünglichen Altbau-Außenwand iw-wz-z2."
+      },
+      {
+        "id": "zone-terrasse",
+        "name": "Terrasse SW (Anbau)",
+        "kind": "terrace_slab",
+        "verification": "assumed",
+        "build_phase": "Anbau Süd (nachträglich)",
+        "rect": [0.0, 9.94, 4.182, 3.19],
+        "z_top": -0.05,
+        "layers": [
+          { "material": "material:concrete-c25", "thickness": 0.15, "role": "slab" },
+          { "material": "material:kies-16-32", "thickness": 0.2, "role": "capillary_break" }
+        ],
+        "waterproofing": {
+          "present": false,
+          "kind": "",
+          "note": "Außenbereich – thermisch und abdichtungstechnisch vom Altbau-Sockel und Winterraum trennen"
+        },
+        "note": "Nachträglich angebaute überdachte Terrasse; Gründung und Frostschürze / Stützenfundament geschätzt."
+      }
+    ],
+    "footings": [
+      {
+        "id": "sf-nord-aussen",
+        "name": "Streifenfundament Nordwand (Anbau Nord)",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [1.09, 0.0, 6.03, 0.4],
+        "z_top": -0.18,
+        "z_bottom": -1.15,
+        "note": "Geschätztes Streifenfundament unter Nord-Außenwand des Flachdach-Anbaus"
+      },
+      {
+        "id": "sf-west-eingang",
+        "name": "Streifenfundament West Eingang (Anbau Nord)",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [1.09, 0.4, 0.4, 1.68],
+        "z_top": -0.18,
+        "z_bottom": -1.15,
+        "note": "Unter w-west-eingang (neue Eingangstür) – Schwellenabdichtung W4-E und Anschluss an Teilkeller-Nordwand prüfen"
+      },
+      {
+        "id": "sf-ost-nord",
+        "name": "Streifenfundament Ost (Anbau Nord)",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [6.72, 0.4, 0.4, 1.68],
+        "z_top": -0.18,
+        "z_bottom": -1.15,
+        "note": "Geschätzt unter Ostwand des Flachdach-Anbaus bis Teilkeller-Nordwand"
+      },
+      {
+        "id": "sf-ost-altbau",
+        "name": "Streifenfundament Ostwand Altbau Süd",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [6.72, 5.586, 0.4, 4.354],
+        "z_top": -0.15,
+        "z_bottom": -1.15,
+        "note": "Altbau-Streifenfundament unter Ostwand w-1 zwischen Teilkeller und ehem. Süd-Außenwand"
+      },
+      {
+        "id": "sf-west-sued",
+        "name": "Streifenfundament Westwand Altbau Süd",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [0.0, 5.586, 0.4, 4.354],
+        "z_top": -0.15,
+        "z_bottom": -1.15,
+        "note": "Altbau-Streifenfundament unter Westwand Wohnzimmer zwischen Teilkeller und Terrasse"
+      },
+      {
+        "id": "sf-sued-altbau",
+        "name": "Streifenfundament ehem. Südwand Altbau",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [0.4, 9.54, 6.32, 0.4],
+        "z_top": -0.15,
+        "z_bottom": -1.15,
+        "note": "Durchlaufendes Altbau-Streifenfundament unter w-south-wz (Terrasse) und iw-wz-z2 (ehem. Außenwand vor Winterraum-Anbau)"
+      },
+      {
+        "id": "sf-west-winterraum",
+        "name": "Streifenfundament West Winterraum (Terrasse)",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [4.182, 9.94, 0.4, 3.19],
+        "z_top": -0.18,
+        "z_bottom": -1.15,
+        "note": "Unter w-west-z2 (Grenze beheizter Winterraum / kalte Terrasse SW) – thermische Trennung und reale Gründungstiefe prüfen!"
+      },
+      {
+        "id": "sf-ost-winterraum",
+        "name": "Streifenfundament Ost Winterraum (Anbau Süd)",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [6.72, 9.94, 0.4, 3.19],
+        "z_top": -0.18,
+        "z_bottom": -1.15,
+        "note": "Anbau-Streifenfundament unter Ostwand Winterraum (w-2)"
+      },
+      {
+        "id": "sf-sued-aussen",
+        "name": "Streifenfundament Südwand Winterraum (Anbau Süd)",
+        "kind": "strip",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [4.582, 12.73, 2.138, 0.4],
+        "z_top": -0.18,
+        "z_bottom": -1.15,
+        "note": "Anbau-Streifenfundament unter Südwand Winterraum (w-south-z2)"
+      },
+      {
+        "id": "ef-kamin",
+        "name": "Einzelfundament Kamin (unter KG-Sohle)",
+        "kind": "pad",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [4.312, 4.685, 0.7, 0.7],
+        "z_top": -2.45,
+        "z_bottom": -2.95,
+        "note": "Verstärktes Fundament unter p-kamin-fundament im Teilkeller (geschätzt)"
+      },
+      {
+        "id": "ef-terrasse-sw",
+        "name": "Einzelfundament Terrassenstütze SW",
+        "kind": "pad",
+        "verification": "assumed",
+        "material": "material:concrete-c25",
+        "rect": [0.0, 12.53, 0.6, 0.6],
+        "z_top": -0.2,
+        "z_bottom": -1.0,
+        "note": "Geschätztes Punktfundament unter SW-Terrassenstütze – reale Frosttiefe prüfen!"
+      }
     ]
   },
   "storeys": [

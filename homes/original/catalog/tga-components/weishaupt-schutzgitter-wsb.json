@@ -55,57 +55,412 @@
         0.86,
         0.05
       ],
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.96,
-          "h": 0.86,
-          "stroke": "#111827",
-          "fill": "none"
-        },
-        {
-          "kind": "line",
-          "x": -0.46,
-          "y": 0.25,
-          "x2": 0.46,
-          "y2": 0.25,
-          "stroke": "#374151"
-        },
-        {
-          "kind": "line",
-          "x": -0.46,
-          "y": 0.08,
-          "x2": 0.46,
-          "y2": 0.08,
-          "stroke": "#374151"
-        },
-        {
-          "kind": "line",
-          "x": -0.46,
-          "y": -0.08,
-          "x2": 0.46,
-          "y2": -0.08,
-          "stroke": "#374151"
-        },
-        {
-          "kind": "line",
-          "x": -0.46,
-          "y": -0.25,
-          "x2": 0.46,
-          "y2": -0.25,
-          "stroke": "#374151"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": -0.36,
-          "text": "Schutzgitter WSB",
-          "size": 0.05,
-          "stroke": "#111827"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "frame-top",
+            "name": "Rahmen oben",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.422,
+              -0.012
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.96,
+              0.016,
+              0.024
+            ],
+            "color": "#6B7280",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "frame-bot",
+            "name": "Rahmen unten",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.422,
+              -0.012
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.96,
+              0.016,
+              0.024
+            ],
+            "color": "#6B7280",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "frame-left",
+            "name": "Rahmen links",
+            "kind": "box",
+            "pos": [
+              -0.472,
+              0.0,
+              -0.012
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.86,
+              0.024
+            ],
+            "color": "#6B7280",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "frame-right",
+            "name": "Rahmen rechts",
+            "kind": "box",
+            "pos": [
+              0.472,
+              0.0,
+              -0.012
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.86,
+              0.024
+            ],
+            "color": "#6B7280",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "tab-tl",
+            "name": "Befestigungslasche oben links",
+            "kind": "box",
+            "pos": [
+              -0.46,
+              0.38,
+              -0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.032
+            ],
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "tab-tr",
+            "name": "Befestigungslasche oben rechts",
+            "kind": "box",
+            "pos": [
+              0.46,
+              0.38,
+              -0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.032
+            ],
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "tab-bl",
+            "name": "Befestigungslasche unten links",
+            "kind": "box",
+            "pos": [
+              -0.46,
+              -0.38,
+              -0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.032
+            ],
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "tab-br",
+            "name": "Befestigungslasche unten rechts",
+            "kind": "box",
+            "pos": [
+              0.46,
+              -0.38,
+              -0.032
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.024,
+              0.032
+            ],
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "mesh-panel",
+            "name": "Drahtgitterfläche",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              -0.006
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.928,
+              0.828,
+              0.006
+            ],
+            "color": "#D1D5DB",
+            "stroke": "#455A64",
+            "material": "metal",
+            "pattern": "grid",
+            "pattern_color": "#374151",
+            "pattern_scale": 2.2,
+            "opacity": 0.45
+          },
+          {
+            "id": "rod-h-1",
+            "name": "Querstab 1",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0,
+              -0.32,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.94,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-h-2",
+            "name": "Querstab 2",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0,
+              -0.16,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.94,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-h-3",
+            "name": "Querstab 3",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0,
+              0.0,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.94,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-h-4",
+            "name": "Querstab 4",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0,
+              0.16,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.94,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-h-5",
+            "name": "Querstab 5",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.0,
+              0.32,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.94,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-v-1",
+            "name": "Längsstab 1",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.3,
+              0.0,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.84,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-v-2",
+            "name": "Längsstab 2",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.1,
+              0.0,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.84,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-v-3",
+            "name": "Längsstab 3",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.1,
+              0.0,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.84,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "rod-v-4",
+            "name": "Längsstab 4",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.3,
+              0.0,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0035,
+            "h": 0.84,
+            "color": "#4B5563",
+            "stroke": "#455A64",
+            "material": "metal"
+          }
+        ]
+      }
     }
   }
 }

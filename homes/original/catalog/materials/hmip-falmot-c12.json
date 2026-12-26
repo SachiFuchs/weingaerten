@@ -1,0 +1,31 @@
+{
+  "id": "hmip-falmot-c12",
+  "name": "Homematic IP Fußbodenheizungscontroller 12-fach motorisch (HmIP-FALMOT-C12)",
+  "category": "Heizung",
+  "planned": true,
+  "appearance": {
+    "color": "#F4F6F8",
+    "roughness": 0.45
+  },
+  "description": "12-fach Fußboden-/Wandheizungscontroller für motorische Stellantriebe (HmIP-VDMOT) mit stetiger 0–100 %-Regelung, TÜV-zertifiziertem automatischem hydraulischem Abgleich, 868-MHz-Direktverknüpfung zu Wandthermostaten und integriertem 230-V-Netzteil (IP20).",
+  "values_source": "Herstellerdatenblatt eQ-3 / Homematic IP",
+  "product": {
+    "manufacturer": "company:eq-3-homematic-ip",
+    "model": "HmIP-FALMOT-C12",
+    "article_no": "153621A0",
+    "url": "https://homematic-ip.com/de/produkt/fussbodenheizungscontroller-12-fach-motorisch",
+    "details": {
+      "product_data": [
+        { "label": "Versorgungsspannung", "value": "230 V / 50 Hz (oder 24 VDC SELV)" },
+        { "label": "Stromaufnahme", "value": "max. 500 mA (Standby < 2 W)" },
+        { "label": "Heizzonen / Kanäle", "value": "12 (motorisch stetig 0–100 %)" },
+        { "label": "Funkfrequenz", "value": "868,0–868,6 MHz / 869,4–869,65 MHz" },
+        { "label": "Schutzart", "value": "IP20" },
+        { "label": "Hydraulischer Abgleich", "value": "Automatisch (TÜV-zertifiziert)" }
+      ],
+      "dimensions_weight": [
+        { "label": "Abmessungen (B × H × T)", "value": "242 × 85 × 52 mm" }
+      ]
+    }
+  }
+}

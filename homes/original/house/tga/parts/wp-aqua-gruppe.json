@@ -12,9 +12,9 @@
   "rot": {},
   "system": "water-supply-kg",
   "planned": true,
-  "open_ok": [
-    "in",
-    "out"
-  ],
-  "note": "Weishaupt Aqua-Anschlussgruppe am Kaltwasserzulauf WAS 200 LE (Sicherheitsventil über Auffangbehälter)"
+  "note": "Weishaupt Aqua-Anschlussgruppe am Kaltwasserzulauf WAS 200 LE (Sicherheitsventil über Auffangbehälter)",
+  "connections": {
+    "in": "wp-tw-kw-aqua-zulauf.b",
+    "out": "wp-tw-kw-speicher.a"
+  }
 }

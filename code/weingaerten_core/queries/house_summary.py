@@ -50,6 +50,13 @@ class HouseSummary:
         if foundation:
             assemblies.add(foundation["assembly"])
             materials.update(layer["material"] for layer in foundation["layers"])
+            for zone in foundation.get("zones") or []:
+                if zone.get("assembly"):
+                    assemblies.add(zone["assembly"])
+                materials.update(layer["material"] for layer in zone.get("layers") or [])
+            for footing in foundation.get("footings") or []:
+                if footing.get("material"):
+                    materials.add(footing["material"])
         for storey in self._model["storeys_out"]:
             for floor in storey["floors"]:
                 assemblies.add(floor["assembly"])

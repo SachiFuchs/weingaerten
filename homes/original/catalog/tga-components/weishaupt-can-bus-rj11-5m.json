@@ -108,7 +108,52 @@
           "y2": 0,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "bus-cable",
+            "kind": "tube",
+            "name": "CAN-Bus-Leitung",
+            "r": 0.003,
+            "smooth": false,
+            "closed": false,
+            "color": "#1F2937",
+            "stroke": "#0F172A",
+            "pattern": "solid",
+            "material": "plastic",
+            "from": "a",
+            "to": "b"
+          },
+          {
+            "id": "rj11-a",
+            "kind": "box",
+            "name": "RJ11-Stecker A",
+            "pos": [
+              0.008,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.016,
+              0.01,
+              0.008
+            ],
+            "color": "#E2E8F0",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "glass",
+            "opacity": 0.65
+          }
+        ]
+      }
     }
   }
 }

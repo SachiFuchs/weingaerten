@@ -9,6 +9,21 @@
   "u": 6.3975,
   "z": 0.72,
   "depth": 0.11,
+  "open_ok": [
+    "pwr"
+  ],
   "system": "heating-dg",
-  "note": "Heizkreisverteiler DG Aufputz Bad DG (Fotos 20260809_182655.jpg / 20260809_182642.jpg)"
+  "note": "Heizkreisverteiler DG Aufputz Bad DG (Fotos 20260809_182655.jpg / 20260809_182642.jpg)",
+  "connections": {
+    "rl1": "wh-dg-hk01-rl.a",
+    "rl2": "wh-dg-hk02-rl.a",
+    "rl3": "wh-dg-hk03-rl.a",
+    "rl4": "wh-dg-hk04-rl.a",
+    "vl1": "wh-dg-hk01-vl.a",
+    "vl2": "wh-dg-hk02-vl.a",
+    "vl3": "wh-dg-hk03-vl.a",
+    "vl4": "wh-dg-hk04-vl.a",
+    "wprl": "wh-dg-wp-rl.a",
+    "wpvl": "wh-dg-wp-vl.a"
+  }
 }

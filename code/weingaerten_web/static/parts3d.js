@@ -112,7 +112,7 @@ window.Parts3d=(function(){
   const parts=inst.parts.filter(p=>(!trade||tradeOf(p)===trade)&&(!shown||!p.storey||shown(p.storey))&&(showPlanned||!p.planned));
   parts.forEach(p=>{const r=(p.outer_diameter||0.02)/2;
    const layout=p.layout||(catByRef.get(p.component)||{}).layout,shapes=(layout&&layout.shapes)||[];
-   const hasModel3d=Boolean(window.TgaModel3dGeom&&TgaModel3dGeom.isActive(layout));
+   const hasModel3d=Boolean(window.TgaModel3dGeom&&TgaModel3dGeom.isActive(layout)&&!(p.shape==='pipe'&&p.path&&p.path.length));
    const custom3d=!hasModel3d&&Boolean(layout&&layout.render3d==='shapes'&&shapes.length);
    if(hasModel3d){
     const holder=TgaModel3dGeom.addPartMeshes(T,group,pick,p,layout.model3d,o);
@@ -140,12 +140,14 @@ window.Parts3d=(function(){
      const edge=new T.LineSegments(new T.EdgesGeometry(b.mesh.geometry),new T.LineBasicMaterial({color:b.stroke||'#6D4C41',transparent:true,opacity:0.55}));
      edge.quaternion.copy(b.mesh.quaternion);edge.position.copy(b.mesh.position);group.add(edge);
      if(shapes.length)addPanelShapes(T,group,pick,p,shapes,o)}}
-   p.legs.forEach(([a,b])=>add(group,pick,cylinder(T,a,b,r,p.color),{kind:'ip_part',p}));
-   // socket ends (Muffe) thicker: shows the flow direction of HT pipes (socket upstream)
-   p.ports.forEach(q=>{if(q.gender!=='socket')return;const leg=p.legs.find(l=>l.some(x=>Math.hypot(x[0]-q.position[0],x[1]-q.position[1],x[2]-q.position[2])<1e-6));if(!leg)return;
-    const o2=Math.hypot(leg[0][0]-q.position[0],leg[0][1]-q.position[1],leg[0][2]-q.position[2])<1e-6?leg[1]:leg[0];
-    const len=Math.hypot(o2[0]-q.position[0],o2[1]-q.position[1],o2[2]-q.position[2]);if(len<1e-6)return;const k=Math.min(3*r,len/2)/len;
-    add(group,pick,cylinder(T,q.position,q.position.map((v,i)=>v+(o2[i]-v)*k),r*1.35,p.color),{kind:'ip_part',p})});
+   if(!(hasModel3d&&(p.shape==='fitting'||p.shape==='pipe'||p.shape==='cap'))){
+    p.legs.forEach(([a,b])=>add(group,pick,cylinder(T,a,b,r,p.color),{kind:'ip_part',p}));
+    // socket ends (Muffe) thicker: shows the flow direction of HT pipes (socket upstream)
+    p.ports.forEach(q=>{if(q.gender!=='socket')return;const leg=p.legs.find(l=>l.some(x=>Math.hypot(x[0]-q.position[0],x[1]-q.position[1],x[2]-q.position[2])<1e-6));if(!leg)return;
+     const o2=Math.hypot(leg[0][0]-q.position[0],leg[0][1]-q.position[1],leg[0][2]-q.position[2])<1e-6?leg[1]:leg[0];
+     const len=Math.hypot(o2[0]-q.position[0],o2[1]-q.position[1],o2[2]-q.position[2]);if(len<1e-6)return;const k=Math.min(3*r,len/2)/len;
+     add(group,pick,cylinder(T,q.position,q.position.map((v,i)=>v+(o2[i]-v)*k),r*1.35,p.color),{kind:'ip_part',p})});
+   }
    if(!hasModel3d&&!custom3d&&p.shape==='valve'){const s=new T.Mesh(new T.SphereGeometry(r*1.8,16,12),mat(T,'#C62828',1));s.position.copy(v3(T,p.origin));add(group,pick,s,{kind:'ip_part',p})}
    p.ports.forEach(q=>{const s=new T.Mesh(new T.SphereGeometry(Math.max(0.008,r*0.6),12,8),mat(T,PORT[q.status],1));
     s.position.copy(v3(T,q.position));add(group,pick,s,{kind:'ip_port',p,q})})})}

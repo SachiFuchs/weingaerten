@@ -12,6 +12,7 @@
   "system": "heating-dg-hk03",
   "note": "02_DG_Bad 05 DA Wand Kniestock Ost (HK 03) – Platte I (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
   "connections": {
-    "a": "wh-dg-w05-c3.a"
+    "a": "wh-dg-w05-c3.a",
+    "b": "wh-dg-hk03-ad-rl.a"
   }
 }

@@ -12,6 +12,7 @@
   "system": "heating-dg-hk03",
   "note": "02_DG_Bad 04 DA Wand Nord (HK 03) – Platte D (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
   "connections": {
-    "a": "wh-dg-w04-c1.a"
+    "a": "wh-dg-w04-c1.a",
+    "b": "wh-dg-hk03-ad-vl.a"
   }
 }

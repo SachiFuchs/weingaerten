@@ -38,8 +38,16 @@
     "ports": [
       {
         "id": "a",
-        "pos": [0, 0, 0],
-        "dir": [-1, 0, 0],
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
         "line": "metal",
         "dn": 28,
         "gender": "any",
@@ -48,8 +56,16 @@
       },
       {
         "id": "b",
-        "pos": [0, 0, 0],
-        "dir": [1, 0, 0],
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
         "at_length": true,
         "line": "metal",
         "dn": 28,
@@ -61,8 +77,61 @@
     "layout": {
       "symbol": "pipe",
       "shapes": [
-        {"kind": "line", "x": 0, "y": 0, "x2": 1.0, "y2": 0, "stroke": "#B87333"}
-      ]
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 0,
+          "x2": 1.0,
+          "y2": 0,
+          "stroke": "#B87333"
+        }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "pipe-cu",
+            "kind": "tube",
+            "name": "Kupferrohr Cu 28×1,5",
+            "r": 0.014,
+            "smooth": false,
+            "closed": false,
+            "color": "#B87333",
+            "stroke": "#7C2D12",
+            "pattern": "solid",
+            "material": "copper",
+            "from": "a",
+            "to": "b"
+          },
+          {
+            "id": "ring-a",
+            "kind": "ring",
+            "name": "Rohrende A",
+            "pos": [
+              0.002,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "profile": "flat",
+            "r_outer": 0.0146,
+            "r_inner": 0.0115,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#D97706",
+            "stroke": "#7C2D12",
+            "pattern": "solid",
+            "material": "copper",
+            "h": 0.004
+          }
+        ]
+      }
     }
   }
 }

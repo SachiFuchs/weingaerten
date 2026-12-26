@@ -3,8 +3,8 @@
   "component": "tga-component:naturbo-alu-verbundrohr-11-6",
   "storey": "upper",
   "position": [
-    6.733,
-    9.572,
+    6.885,
+    9.547,
     2.756
   ],
   "axes": {
@@ -26,17 +26,26 @@
   },
   "path": [
     [
-      0.142,
       0.0,
+      -0.1,
       0.0
     ],
     [
-      0.142,
-      -1.308,
+      -0.013,
+      -0.1,
+      0.0
+    ],
+    [
+      -0.013,
+      -1.283,
       0.0
     ]
   ],
   "system": "heating-dg-hk02",
   "medium": "heating_supply",
-  "note": "11,6-mm-Verbindung wh-dg-w01-hk02-e -> wh-dg-w03-g2-i"
+  "note": "11,6-mm-Verbindung wh-dg-w01-hk02-e -> wh-dg-w03-g2-i",
+  "connections": {
+    "a": "wh-dg-hk02-l1-e1.b",
+    "b": "wh-dg-hk02-l1-e2.b"
+  }
 }

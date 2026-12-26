@@ -137,7 +137,162 @@
           "size": 0.007,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "jacket",
+            "kind": "cylinder",
+            "name": "Kabelmantel",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.0032,
+            "h": 0.0936,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#84CC16",
+            "stroke": "#374151",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "core-0-0",
+            "kind": "cylinder",
+            "name": "Ader PE",
+            "pos": [
+              -0.0521,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.002,
+            "h": 0.0106,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#A3E635",
+            "stroke": "#1E293B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "cu-0-0",
+            "kind": "cylinder",
+            "name": "Kupferleiter PE",
+            "pos": [
+              -0.0589,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.0013,
+            "h": 0.0034,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#B87333",
+            "stroke": "#7C2D12",
+            "pattern": "solid",
+            "material": "copper"
+          },
+          {
+            "id": "core-1-0",
+            "kind": "cylinder",
+            "name": "Ader PE",
+            "pos": [
+              0.0521,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.002,
+            "h": 0.0106,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#A3E635",
+            "stroke": "#1E293B",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "cu-1-0",
+            "kind": "cylinder",
+            "name": "Kupferleiter PE",
+            "pos": [
+              0.0589,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.0013,
+            "h": 0.0034,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#B87333",
+            "stroke": "#7C2D12",
+            "pattern": "solid",
+            "material": "copper"
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Typ",
+            "pos": [
+              0.0,
+              0.0112,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "H07V-K 1×10",
+            "font_size": 0.007,
+            "color": "#111827"
+          }
+        ]
+      }
     }
   },
   "properties": {

@@ -13,7 +13,7 @@ Die Anwendung läuft nur auf dem eigenen Rechner; andere Rechner im Netz können
 ### Bildschirmaufbau
 
 - **Kopfzeile** mit Haus-Symbol und „Haus Weingärten“; links davon ☰ zum Ein- und Ausklappen des Menüs (der Zustand bleibt gespeichert; bei schmalen Fenstern startet das Menü eingeklappt).
-- **Menü links:** Start, Haus 3D, Planung (Grundriss, Wände, Räume, Decken, Fotos), Katalog (Materialien, Aufbauten, Bauteile, Klassen, Firmen, Adressen, Dokumente, TGA), Auswertungen (Mengen, Kosten), Administration (Homes, Export/Import), Benutzerhandbuch, Tech.Doku, About.
+- **Menü links:** Start, Haus 3D, Planung (Grundriss, Wände, Räume, Decken, Fundament), Katalog (Materialien, Aufbauten, Bauteile, Klassen, Firmen & Adressen, Dokumente, Fotos, TGA), Auswertungen (Mengen, Kosten), Administration (Homes, Export/Import), Benutzerhandbuch, Tech.Doku, About.
 - **Roter Balken** „Modell ungültig – n Fehler, siehe Mengen“: das Modell hat Fehler; die Liste steht auf der Seite **Mengen**.
 
 ### Grundregeln
@@ -294,7 +294,7 @@ Die Seite **Katalog – TGA** zeigt Rohre, Formteile, Kabel, Klemmen, Dosen und 
 
 ## Fotos
 
-Unter **Planung → Fotos** (`/fotos`) werden reale Haus- und Renovierungsfotos des aktiven Homes verwaltet (`<home>/house/photos/`):
+Unter **Katalog → Fotos** (`/fotos`) werden reale Haus- und Renovierungsfotos des aktiven Homes verwaltet (`<home>/house/photos/`):
 - **Hochladen & Ordner einlesen:** Neue Fotos (`jpg`, `png`, `webp`) können im Browser hochgeladen oder direkt in den Ordner kopiert und über **Ordner einlesen** automatisch mit EXIF-Daten erkannt werden.
 - **Filtern & Zuordnen:** Suche, Filter nach Raum/Bereich, Jahr, 3D-Kamerastatus und Verweis, variable Thumbnail-Größe (S/M/L/XL) sowie Mehrfachauswahl für Bulk-Zuordnung (Räume, Bereiche, TGA-Gewerke, Katalogelemente) und Löschen.
 - **3D-Kamera & Standorte:** In **Haus 3D** lassen sich Kamerastandorte (`Viewpoints`) benannt oder als Standardansicht speichern (`house/viewpoints.json`) und reale Fotos im Detailpanel rechts mit der aktuellen 3D-Kameraperspektive verknüpfen (`photos3d` / `PhotoPanel3d`).

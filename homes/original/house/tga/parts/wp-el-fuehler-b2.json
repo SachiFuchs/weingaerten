@@ -1,0 +1,51 @@
+{
+  "id": "wp-el-fuehler-b2",
+  "component": "tga-component:cable-liycy-2x0-75",
+  "storey": "basement",
+  "position": [
+    6.759,
+    3.22,
+    -1.195
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.039,
+      0.0,
+      0.0
+    ],
+    [
+      0.039,
+      1.02,
+      0.0
+    ],
+    [
+      0.039,
+      1.02,
+      0.165
+    ],
+    [
+      -0.16,
+      1.02,
+      0.165
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-innengeraet.b2",
+    "b": "wp-fuehler-b2.bus"
+  },
+  "note": "Fühlerleitung Weichenfühler B2 (NTC 5k): Innengerät (2) -> Verteilerbalken (4)"
+}

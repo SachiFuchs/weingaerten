@@ -273,7 +273,308 @@
           "size": 0.008,
           "stroke": "#15803D"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "holder",
+            "kind": "box",
+            "name": "Klemmenträger",
+            "pos": [
+              0.0,
+              0.0,
+              -0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.058,
+              0.053,
+              0.0149
+            ],
+            "color": "#E5E7EB",
+            "stroke": "#4B5563",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "n-block",
+            "kind": "box",
+            "name": "N-Klemmenblock blau",
+            "pos": [
+              -0.014,
+              0.002,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.036,
+              0.014
+            ],
+            "color": "#2563EB",
+            "stroke": "#1E3A8A",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "pe-block",
+            "kind": "box",
+            "name": "PE-Klemmenblock gelb-grün",
+            "pos": [
+              0.014,
+              0.002,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.024,
+              0.036,
+              0.014
+            ],
+            "color": "#65A30D",
+            "stroke": "#365314",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "brass-n",
+            "kind": "box",
+            "name": "Messingschiene N",
+            "pos": [
+              -0.014,
+              0.002,
+              0.008
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.018,
+              0.03,
+              0.006
+            ],
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "brass-pe",
+            "kind": "box",
+            "name": "Messingschiene PE",
+            "pos": [
+              0.014,
+              0.002,
+              0.008
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.018,
+              0.03,
+              0.006
+            ],
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "scr-n-1",
+            "kind": "cylinder",
+            "name": "Klemmschraube N",
+            "pos": [
+              -0.014,
+              -0.01,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.004,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#D4AF37",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "scr-pe-1",
+            "kind": "cylinder",
+            "name": "Klemmschraube PE",
+            "pos": [
+              0.014,
+              -0.01,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.004,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#D4AF37",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "scr-n-2",
+            "kind": "cylinder",
+            "name": "Klemmschraube N",
+            "pos": [
+              -0.014,
+              0.0,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.004,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#D4AF37",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "scr-pe-2",
+            "kind": "cylinder",
+            "name": "Klemmschraube PE",
+            "pos": [
+              0.014,
+              0.0,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.004,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#D4AF37",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "scr-n-3",
+            "kind": "cylinder",
+            "name": "Klemmschraube N",
+            "pos": [
+              -0.014,
+              0.01,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.004,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#D4AF37",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "scr-pe-3",
+            "kind": "cylinder",
+            "name": "Klemmschraube PE",
+            "pos": [
+              0.014,
+              0.01,
+              0.011
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.0025,
+            "h": 0.004,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#D4AF37",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Typ",
+            "pos": [
+              0.0,
+              -0.021,
+              0.006
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "N / PE",
+            "font_size": 0.0055,
+            "color": "#111827"
+          }
+        ]
+      }
     }
   },
   "properties": {

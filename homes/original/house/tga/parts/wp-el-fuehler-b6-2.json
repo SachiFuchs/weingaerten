@@ -1,0 +1,56 @@
+{
+  "id": "wp-el-fuehler-b6-2",
+  "component": "tga-component:cable-liycy-2x0-75",
+  "storey": "basement",
+  "position": [
+    6.595,
+    5.25,
+    -0.765
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.0,
+      0.0,
+      0.085
+    ],
+    [
+      0.209,
+      0.0,
+      0.085
+    ],
+    [
+      0.209,
+      -1.02,
+      0.085
+    ],
+    [
+      0.209,
+      -1.02,
+      0.475
+    ],
+    [
+      0.114,
+      -1.02,
+      0.475
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-em-hk.b62",
+    "b": "wp-fuehler-b6-2.bus"
+  },
+  "note": "Fühlerleitung Vorlauffühler B6.2 (HK 2 EG) -> WP-EM HK"
+}

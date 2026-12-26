@@ -13,6 +13,14 @@
     "height": 0.23,
     "depth": 0.055
   },
+  "connection": {
+    "line": "power",
+    "accepts": [
+      "L",
+      "N",
+      "PE"
+    ]
+  },
   "placement": {
     "hosts": [
       "wall"
@@ -45,7 +53,9 @@
         ],
         "line": "conduit",
         "dn": 16,
-        "cores": [3],
+        "cores": [
+          3
+        ],
         "gender": "any",
         "angle": "any",
         "label": "Versorgung 230 V"
@@ -64,10 +74,96 @@
         ],
         "line": "conduit",
         "dn": 16,
-        "cores": [4],
+        "cores": [
+          4
+        ],
         "gender": "any",
         "angle": "any",
         "label": "CAN-Bus"
+      },
+      {
+        "id": "b62",
+        "pos": [
+          -0.075,
+          0.115,
+          -0.02
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          2
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Vorlauffühler B6.2 (HK2)"
+      },
+      {
+        "id": "f52",
+        "pos": [
+          -0.025,
+          0.115,
+          -0.02
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          3
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Temperaturwächter F52 (HK2)"
+      },
+      {
+        "id": "m22",
+        "pos": [
+          0.025,
+          0.115,
+          -0.02
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          3
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Umwälzpumpe M2.2 (HK2)"
+      },
+      {
+        "id": "mm2",
+        "pos": [
+          0.075,
+          0.115,
+          -0.02
+        ],
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          3
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Mischer MM2 (HK2)"
       }
     ],
     "layout": {
@@ -79,15 +175,288 @@
         0.055
       ],
       "shapes": [
-        {"kind": "rect", "x": 0, "y": 0, "z": -0.0275, "w": 0.223, "h": 0.23, "d": 0.055, "fill": "#F8FAFC", "roughness": 0.35},
-        {"kind": "rect", "x": 0, "y": 0.06, "z": 0.002, "w": 0.16, "h": 0.04, "d": 0.006, "fill": "#E5E7EB", "roughness": 0.4},
-        {"kind": "circle", "x": -0.05, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#16A34A"},
-        {"kind": "circle", "x": -0.025, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#F59E0B"},
-        {"kind": "circle", "x": 0, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#9CA3AF"},
-        {"kind": "circle", "x": 0.025, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#9CA3AF"},
-        {"kind": "circle", "x": 0.05, "y": -0.02, "z": 0.004, "r": 0.008, "d": 0.006, "fill": "#9CA3AF"},
-        {"kind": "text", "x": 0, "y": -0.08, "z": 0.004, "text": "EM-HK", "size": 0.032, "stroke": "#111827"}
-      ]
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "z": -0.0275,
+          "w": 0.223,
+          "h": 0.23,
+          "d": 0.055,
+          "fill": "#F8FAFC",
+          "roughness": 0.35
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0.06,
+          "z": 0.002,
+          "w": 0.16,
+          "h": 0.04,
+          "d": 0.006,
+          "fill": "#E5E7EB",
+          "roughness": 0.4
+        },
+        {
+          "kind": "circle",
+          "x": -0.05,
+          "y": -0.02,
+          "z": 0.004,
+          "r": 0.008,
+          "d": 0.006,
+          "fill": "#16A34A"
+        },
+        {
+          "kind": "circle",
+          "x": -0.025,
+          "y": -0.02,
+          "z": 0.004,
+          "r": 0.008,
+          "d": 0.006,
+          "fill": "#F59E0B"
+        },
+        {
+          "kind": "circle",
+          "x": 0,
+          "y": -0.02,
+          "z": 0.004,
+          "r": 0.008,
+          "d": 0.006,
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "circle",
+          "x": 0.025,
+          "y": -0.02,
+          "z": 0.004,
+          "r": 0.008,
+          "d": 0.006,
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "circle",
+          "x": 0.05,
+          "y": -0.02,
+          "z": 0.004,
+          "r": 0.008,
+          "d": 0.006,
+          "fill": "#9CA3AF"
+        },
+        {
+          "kind": "text",
+          "x": 0,
+          "y": -0.08,
+          "z": 0.004,
+          "text": "EM-HK",
+          "size": 0.032,
+          "stroke": "#111827"
+        }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "p1",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.0,
+              0.0,
+              -0.0275
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.223,
+              0.23,
+              0.055
+            ],
+            "color": "#F8FAFC",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.35
+          },
+          {
+            "id": "p2",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.0,
+              0.06,
+              0.002
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.16,
+              0.04,
+              0.006
+            ],
+            "color": "#E5E7EB",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.4
+          },
+          {
+            "id": "p3",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              -0.05,
+              -0.02,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.008,
+            "h": 0.006,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#16A34A",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "p4",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              -0.025,
+              -0.02,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.008,
+            "h": 0.006,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#F59E0B",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "p5",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              0.0,
+              -0.02,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.008,
+            "h": 0.006,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#9CA3AF",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "p6",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              0.025,
+              -0.02,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.008,
+            "h": 0.006,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#9CA3AF",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "p7",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              0.05,
+              -0.02,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.008,
+            "h": 0.006,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#9CA3AF",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "p8",
+            "kind": "text",
+            "name": "Beschriftung",
+            "pos": [
+              0.0,
+              -0.08,
+              0.006
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "EM-HK",
+            "font_size": 0.032,
+            "color": "#111827"
+          }
+        ]
+      }
     }
   }
 }

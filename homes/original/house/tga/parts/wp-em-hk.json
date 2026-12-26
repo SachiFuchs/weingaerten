@@ -14,7 +14,11 @@
   "planned": true,
   "connections": {
     "pwr": "wp-el-em-hk.b",
-    "bus": "wp-bus-can.b"
+    "bus": "wp-bus-can.b",
+    "b62": "wp-el-fuehler-b6-2.a",
+    "f52": "wp-el-waechter-f52.a",
+    "m22": "wp-el-pumpe-m22.a",
+    "mm2": "wp-el-mischer-mm2.a"
   },
   "note": "Erweiterungsmodul WP-EM HK an Südwand zwischen SO-Eck und Spelsberg AK 56"
 }

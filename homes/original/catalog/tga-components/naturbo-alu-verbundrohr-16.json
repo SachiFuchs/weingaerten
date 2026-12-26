@@ -107,7 +107,53 @@
             ]
           ]
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "pipe-mvr",
+            "kind": "tube",
+            "name": "Alu-Verbundrohr Ø 16 mm",
+            "r": 0.008,
+            "smooth": false,
+            "closed": false,
+            "color": "#F1F5F9",
+            "stroke": "#64748B",
+            "pattern": "solid",
+            "material": "plastic",
+            "from": "a",
+            "to": "b"
+          },
+          {
+            "id": "ring-a",
+            "kind": "ring",
+            "name": "Rohrende A",
+            "pos": [
+              0.002,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "profile": "flat",
+            "r_outer": 0.0083,
+            "r_inner": 0.006,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "metal",
+            "h": 0.003
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:naturbo-alu-verbundrohr-16"

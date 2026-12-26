@@ -12,8 +12,8 @@
   "rot": {},
   "system": "electrical-wp",
   "planned": true,
-  "open_ok": [
-    "bus"
-  ],
-  "note": "Weichenfühler B2 (NTC 5k) in Tauchhülse Balken (4)"
+  "note": "Weichenfühler B2 (NTC 5k) in Tauchhülse Balken (4)",
+  "connections": {
+    "bus": "wp-el-fuehler-b2.b"
+  }
 }

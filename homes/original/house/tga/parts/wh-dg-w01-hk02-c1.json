@@ -6,9 +6,9 @@
     "wall": "w-dg-south-balkon",
     "face": "inside"
   },
-  "u": 1.411,
+  "u": 1.237,
   "z": 0.11,
-  "depth": 0.06,
+  "depth": 0.063,
   "system": "heating-dg-hk02",
   "connections": {
     "a": "wh-dg-w01-hk02-e.b",

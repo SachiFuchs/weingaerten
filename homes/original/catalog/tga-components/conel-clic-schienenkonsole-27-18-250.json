@@ -64,7 +64,65 @@
           "metalness": 0.7,
           "roughness": 0.35
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "p1",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.0,
+              0.0,
+              0.004
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.032,
+              0.09,
+              0.008
+            ],
+            "color": "#90A4AE",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "metal",
+            "metalness": 0.7,
+            "roughness": 0.35
+          },
+          {
+            "id": "p2",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.0,
+              0.0,
+              0.042
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.027,
+              0.018,
+              0.075
+            ],
+            "color": "#B0BEC5",
+            "stroke": "#455A64",
+            "pattern": "solid",
+            "material": "metal",
+            "metalness": 0.7,
+            "roughness": 0.35
+          }
+        ]
+      }
     }
   },
   "photos": [

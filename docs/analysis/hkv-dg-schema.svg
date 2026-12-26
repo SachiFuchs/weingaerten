@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 820" width="1160" height="820" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 19px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 12px; fill: #475569; }
+      .sec-title { font-size: 13px; font-weight: 700; fill: #1E293B; }
+      .lbl { font-size: 11px; fill: #1E293B; }
+      .lbl-bold { font-size: 11px; font-weight: 700; fill: #0F172A; }
+      .lbl-sm { font-size: 10px; fill: #475569; }
+      .dim { font-size: 10px; fill: #64748B; }
+      .badge-vl { font-size: 10px; font-weight: 700; fill: #B91C1C; }
+      .badge-rl { font-size: 10px; font-weight: 700; fill: #1D4ED8; }
+      .badge-rf { font-size: 10px; font-weight: 700; fill: #0F766E; }
+      .pipe-vl { stroke: #DC2626; stroke-width: 5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-rl { stroke: #2563EB; stroke-width: 5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-wp-vl { stroke: #B91C1C; stroke-width: 6.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pipe-wp-rl { stroke: #1D4ED8; stroke-width: 6.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .cable-230 { stroke: #111827; stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .cable-selv { stroke: #0284C7; stroke-width: 2; stroke-dasharray: 5 3; fill: none; stroke-linecap: round; }
+      .rf-link { stroke: #0D9488; stroke-width: 2; stroke-dasharray: 6 4; fill: none; }
+      .dim-line { stroke: #94A3B8; stroke-width: 1; }
+    </style>
+    <marker id="arr-rf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-vl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arr-rl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1160" height="820" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1128" height="788" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="48" class="title">Heizkreisverteiler DG (Kermi x-net 4-fach) – Aufbau-, Hydraulik- &amp; Steuerungsschema</text>
+  <text x="36" y="67" class="subtitle">Standort: Bad DG (iw-dg-durchgang-schlaf, Blick Richtung Süden) · Ziel-Regelung: Homematic IP HmIP-FALMOT-C12 + 4× HmIP-VDMOT (VA80) + 3× HmIP-WTH-1 + HmIP-HCU1</text>
+  <line x1="36" y1="80" x2="1124" y2="80" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Wall Reference (Lehm-Wandheizung Ostwand) -->
+  <rect x="36" y="105" width="76" height="585" fill="#EDE4D5" stroke="#B6A389" stroke-width="1.5"/>
+  <text x="74" y="130" text-anchor="middle" class="lbl-bold">Ostwand</text>
+  <text x="74" y="144" text-anchor="middle" class="lbl-sm">w-dg-east</text>
+  <text x="74" y="160" text-anchor="middle" class="lbl-sm">(Lehm-WH)</text>
+  <!-- Stylized wall heating loops -->
+  <path d="M 48 190 H 98 V 210 H 48 V 230 H 98 V 250 H 48" stroke="#C2410C" stroke-width="2" fill="none" opacity="0.55"/>
+  <path d="M 48 480 H 98 V 500 H 48 V 520 H 98 V 540 H 48" stroke="#C2410C" stroke-width="2" fill="none" opacity="0.55"/>
+
+  <!-- Electrical Junction Box el-dg-bad-dose -->
+  <rect x="128" y="340" width="54" height="54" rx="4" fill="#CBD5E1" stroke="#475569" stroke-width="1.8"/>
+  <circle cx="143" cy="355" r="3" fill="#B91C1C"/>
+  <circle cx="155" cy="355" r="3" fill="#2563EB"/>
+  <circle cx="167" cy="355" r="3" fill="#16A34A"/>
+  <text x="155" y="376" text-anchor="middle" class="lbl-bold">230 V</text>
+  <text x="155" y="389" text-anchor="middle" class="lbl-sm">AP-Dose</text>
+  <text x="155" y="408" text-anchor="middle" class="lbl-sm">el-dg-bad-dose</text>
+  <text x="155" y="421" text-anchor="middle" class="dim">(z = 0,70 m)</text>
+  <!-- Existing riser conduits down -->
+  <line x1="145" y1="394" x2="145" y2="690" stroke="#64748B" stroke-width="4"/>
+  <line x1="165" y1="394" x2="165" y2="690" stroke="#64748B" stroke-width="4"/>
+
+  <!-- 230V Power cable from el-dg-bad-dose to HmIP-FALMOT-C12 -->
+  <path d="M 155 340 V 142 H 264" class="cable-230"/>
+  <rect x="130" y="196" width="84" height="36" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="172" y="211" text-anchor="middle" class="lbl-bold">NYM-J 3×1,5</text>
+  <text x="172" y="224" text-anchor="middle" class="lbl-sm">230 V / L,N,PE</text>
+
+  <!-- HmIP-FALMOT-C12 mounted ABOVE the metal cabinet -->
+  <rect x="264" y="106" width="242" height="72" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="2"/>
+  <rect x="280" y="120" width="64" height="28" rx="3" fill="#DCE5EC" stroke="#475569" stroke-width="1"/>
+  <text x="312" y="138" text-anchor="middle" class="lbl-sm">21,5° / K1-4</text>
+  <circle cx="364" cy="134" r="9" fill="#E2E8F0" stroke="#64748B" stroke-width="1.2"/>
+  <text x="436" y="129" text-anchor="middle" class="lbl-bold">HmIP-FALMOT-C12</text>
+  <text x="436" y="143" text-anchor="middle" class="lbl-sm">12-fach motorisch (IP20)</text>
+  <text x="436" y="156" text-anchor="middle" class="dim">242 × 85 × 52 mm · 868 MHz</text>
+  <!-- RJ10 port strip -->
+  <rect x="292" y="164" width="186" height="12" rx="2" fill="#334155"/>
+  <text x="385" y="173" text-anchor="middle" font-size="8.5" fill="#F8FAFC">K1  K2  K3  K4  |  K5–K12 Reserve (3,3 V SELV RJ10)</text>
+  <text x="385" y="99" text-anchor="middle" class="lbl-bold" fill="#0F766E">Montage oberhalb Metallschrank (~1,55–1,65 m OKFF) → optimaler Funkempfang</text>
+
+  <!-- 4x SELV 3.3V RJ10 actuator cables from FALMOT into cabinet -->
+  <path d="M 316 178 V 225 C 316 250, 355 250, 355 280 V 332" class="cable-selv"/>
+  <path d="M 332 178 V 225 C 332 246, 405 246, 405 280 V 332" class="cable-selv"/>
+  <path d="M 348 178 V 225 C 348 242, 455 242, 455 280 V 332" class="cable-selv"/>
+  <path d="M 364 178 V 225 C 364 238, 505 238, 505 280 V 332" class="cable-selv"/>
+  <rect x="442" y="186" width="142" height="22" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="1"/>
+  <text x="513" y="201" text-anchor="middle" class="lbl-sm">4× RJ10 SELV (90 cm, 3,3 V)</text>
+
+  <!-- Kermi Aufputz-Verteilerschrank (535 x 550 mm scaled ~0.75px/mm -> 402 x 412 px) -->
+  <rect x="210" y="218" width="402" height="398" rx="4" fill="#FFFFFF" stroke="#475569" stroke-width="2.5"/>
+  <!-- Inner recessed opening -->
+  <rect x="234" y="244" width="354" height="328" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Lower front apron -->
+  <rect x="210" y="572" width="402" height="44" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2"/>
+  <text x="411" y="598" text-anchor="middle" class="lbl-sm">Kermi Aufputz-Verteilerschrank (535 × 550 × 110 mm · UK 0,45 m / OK 1,00 m OKFF)</text>
+
+  <!-- Vertical mounting rails -->
+  <rect x="315" y="250" width="12" height="295" fill="#CBD5E1" stroke="#64748B" stroke-width="1"/>
+  <rect x="528" y="250" width="12" height="295" fill="#CBD5E1" stroke="#64748B" stroke-width="1"/>
+
+  <!-- TOP BAR = RÜCKLAUF (BLUE RING) -->
+  <rect x="304" y="294" width="256" height="24" rx="4" fill="#E2E8F0" stroke="#475569" stroke-width="1.8"/>
+  <!-- Blue identification ring -->
+  <rect x="424" y="293" width="12" height="26" fill="#2563EB"/>
+  <text x="430" y="286" text-anchor="middle" class="badge-rl">RÜCKLAUF-BALKEN (OBEN · BLAU)</text>
+
+  <!-- Left RL Ball Valve (WP Primary RL) -->
+  <rect x="260" y="296" width="44" height="20" rx="3" fill="#D4AF37" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="264" y="282" width="22" height="12" rx="2" fill="#DC2626" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="276" y="275" text-anchor="middle" class="lbl-sm">KH RL</text>
+  <!-- Right RL KFE / Vent -->
+  <rect x="536" y="268" width="14" height="26" rx="2" fill="#D4AF37" stroke="#78350F" stroke-width="1.2"/>
+  <text x="568" y="284" class="lbl-sm">KFE</text>
+
+  <!-- 4x HmIP-VDMOT Actuators on Top RL Bar (M30x1.5 VA80) -->
+  <!-- HK 1 -->
+  <rect x="344" y="318" width="22" height="14" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+  <rect x="339" y="332" width="32" height="34" rx="5" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="355" y="347" text-anchor="middle" class="lbl-bold">VD1</text>
+  <text x="355" y="359" text-anchor="middle" font-size="8.5" fill="#0369A1">VA80</text>
+  <text x="355" y="310" text-anchor="middle" class="lbl-bold">1</text>
+  <!-- HK 2 -->
+  <rect x="394" y="318" width="22" height="14" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+  <rect x="389" y="332" width="32" height="34" rx="5" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="405" y="347" text-anchor="middle" class="lbl-bold">VD2</text>
+  <text x="405" y="359" text-anchor="middle" font-size="8.5" fill="#0369A1">VA80</text>
+  <text x="405" y="310" text-anchor="middle" class="lbl-bold">2</text>
+  <!-- HK 3 -->
+  <rect x="444" y="318" width="22" height="14" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+  <rect x="439" y="332" width="32" height="34" rx="5" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="455" y="347" text-anchor="middle" class="lbl-bold">VD3</text>
+  <text x="455" y="359" text-anchor="middle" font-size="8.5" fill="#0369A1">VA80</text>
+  <text x="455" y="310" text-anchor="middle" class="lbl-bold">3</text>
+  <!-- HK 4 -->
+  <rect x="494" y="318" width="22" height="14" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+  <rect x="489" y="332" width="32" height="34" rx="5" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="505" y="347" text-anchor="middle" class="lbl-bold">VD4</text>
+  <text x="505" y="359" text-anchor="middle" font-size="8.5" fill="#0369A1">VA80</text>
+  <text x="505" y="310" text-anchor="middle" class="lbl-bold">4</text>
+
+  <!-- RL Pipes running down behind VL Bar -->
+  <path d="M 362 366 V 675" class="pipe-rl" opacity="0.82"/>
+  <path d="M 412 366 V 675" class="pipe-rl" opacity="0.82"/>
+  <path d="M 462 366 V 675" class="pipe-rl" opacity="0.82"/>
+  <path d="M 512 366 V 675" class="pipe-rl" opacity="0.82"/>
+
+  <!-- BOTTOM BAR = VORLAUF (RED RING) -->
+  <rect x="304" y="454" width="272" height="24" rx="4" fill="#E2E8F0" stroke="#475569" stroke-width="1.8"/>
+  <!-- Red identification ring -->
+  <rect x="424" y="453" width="12" height="26" fill="#DC2626"/>
+  <text x="430" y="446" text-anchor="middle" class="badge-vl">VORLAUF-BALKEN (UNTEN · ROT · TOPMETER)</text>
+
+  <!-- Left VL Elbow + Ball Valve (WP Primary VL) -->
+  <rect x="272" y="456" width="32" height="20" rx="3" fill="#D4AF37" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="268" y="476" width="22" height="36" rx="3" fill="#D4AF37" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="255" y="484" width="12" height="20" rx="2" fill="#DC2626" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="246" y="472" text-anchor="end" class="lbl-sm">KH VL</text>
+  <!-- Right VL KFE / Vent -->
+  <rect x="554" y="428" width="14" height="26" rx="2" fill="#D4AF37" stroke="#78350F" stroke-width="1.2"/>
+  <text x="572" y="444" class="lbl-sm">KFE</text>
+
+  <!-- 4x Glass Topmeters on Bottom VL Bar -->
+  <g>
+    <rect x="348" y="416" width="14" height="38" rx="3" fill="#EFF6FF" stroke="#475569" stroke-width="1.2"/>
+    <rect x="350" y="428" width="10" height="8" fill="#DC2626"/>
+    <rect x="398" y="416" width="14" height="38" rx="3" fill="#EFF6FF" stroke="#475569" stroke-width="1.2"/>
+    <rect x="400" y="428" width="10" height="8" fill="#DC2626"/>
+    <rect x="448" y="416" width="14" height="38" rx="3" fill="#EFF6FF" stroke="#475569" stroke-width="1.2"/>
+    <rect x="450" y="431" width="10" height="8" fill="#DC2626"/>
+    <rect x="498" y="416" width="14" height="38" rx="3" fill="#EFF6FF" stroke="#475569" stroke-width="1.2"/>
+    <rect x="500" y="430" width="10" height="8" fill="#DC2626"/>
+  </g>
+
+  <!-- 4x VL Compression Fittings & Pipes down -->
+  <rect x="347" y="478" width="16" height="18" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+  <rect x="397" y="478" width="16" height="18" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+  <rect x="447" y="478" width="16" height="18" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+  <rect x="497" y="478" width="16" height="18" fill="#D4AF37" stroke="#78350F" stroke-width="1"/>
+
+  <path d="M 352 496 V 675" class="pipe-vl"/>
+  <path d="M 402 496 V 675" class="pipe-vl"/>
+  <path d="M 452 496 V 675" class="pipe-vl"/>
+  <path d="M 502 496 V 675" class="pipe-vl"/>
+
+  <!-- Primary WP Supply & Return Lines into Shaft (to Basement) -->
+  <path d="M 279 512 V 690" class="pipe-wp-vl" marker-end="url(#arr-vl)"/>
+  <path d="M 260 306 H 250 V 690" class="pipe-wp-rl" marker-end="url(#arr-rl)"/>
+
+  <!-- Primary WP Box at Bottom Left -->
+  <rect x="200" y="694" width="118" height="58" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <text x="259" y="712" text-anchor="middle" class="lbl-bold">WP HK 1 (Keller)</text>
+  <text x="259" y="726" text-anchor="middle" class="lbl-sm">Pumpengruppe WHP</text>
+  <text x="259" y="740" text-anchor="middle" class="lbl-sm">über hydr. Weiche</text>
+
+  <!-- Circuit Labels at Bottom -->
+  <rect x="330" y="680" width="54" height="52" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="357" y="696" text-anchor="middle" class="lbl-bold">HK 1</text>
+  <text x="357" y="710" text-anchor="middle" font-size="9.5" fill="#1E293B">Schlafz.</text>
+  <text x="357" y="723" text-anchor="middle" font-size="9" fill="#475569">West (Z1)</text>
+
+  <rect x="386" y="680" width="54" height="52" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <text x="413" y="696" text-anchor="middle" class="lbl-bold">HK 2</text>
+  <text x="413" y="710" text-anchor="middle" font-size="9.5" fill="#1E293B">Schlafz.</text>
+  <text x="413" y="723" text-anchor="middle" font-size="9" fill="#475569">Ost (Z1)</text>
+
+  <rect x="442" y="680" width="54" height="52" rx="5" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+  <text x="469" y="696" text-anchor="middle" class="lbl-bold">HK 3</text>
+  <text x="469" y="710" text-anchor="middle" font-size="9.5" fill="#1E293B">Bad DG</text>
+  <text x="469" y="723" text-anchor="middle" font-size="9" fill="#475569">W04/05 (Z2)</text>
+
+  <rect x="498" y="680" width="54" height="52" rx="5" fill="#FEFCE8" stroke="#CA8A04" stroke-width="1.2"/>
+  <text x="525" y="696" text-anchor="middle" class="lbl-bold">HK 4</text>
+  <text x="525" y="710" text-anchor="middle" font-size="9.5" fill="#1E293B">Treppe</text>
+  <text x="525" y="723" text-anchor="middle" font-size="9" fill="#475569">W07/08 (Z3)</text>
+
+  <!-- Right Side: Smart Home Wireless Architecture (868 MHz Direct-Link + HCU1) -->
+  <rect x="650" y="102" width="474" height="474" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="670" y="128" class="sec-title" fill="#0F766E">Steuerungs- &amp; Zonenlogik (Homematic IP · 868 MHz Direct-Link)</text>
+
+  <!-- RF Arrow from FALMOT to Zone Bus -->
+  <path d="M 506 142 H 678" class="rf-link" marker-end="url(#arr-rf)"/>
+  <rect x="540" y="122" width="98" height="18" rx="4" fill="#CCFBF1"/>
+  <text x="589" y="135" text-anchor="middle" class="badge-rf">868 MHz Funk</text>
+
+  <!-- Zone 1: Schlafzimmer -->
+  <rect x="678" y="148" width="424" height="82" rx="6" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+  <rect x="692" y="164" width="48" height="48" rx="5" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+  <rect x="700" y="172" width="32" height="18" rx="2" fill="#DCE5EC" stroke="#64748B" stroke-width="1"/>
+  <circle cx="716" cy="201" r="6" fill="#E2E8F0" stroke="#64748B"/>
+  <text x="756" y="170" class="lbl-bold">Zone 1: Schlafzimmer (HmIP-WTH-1 · 156669A0)</text>
+  <text x="756" y="186" class="lbl-sm">Direct-Link → FALMOT Kanal 1 + Kanal 2 (synchron gekoppelt)</text>
+  <text x="756" y="201" class="lbl-sm">Steuert HK 1 (Nord-West/West) + HK 2 (Nord-Ost/Ost) stetig 0–100 %</text>
+  <text x="756" y="216" class="dim">Temp + rF-Überwachung (Lehm-Raumklima), sanfte Nachtabsenkung</text>
+
+  <!-- Zone 2: Bad DG -->
+  <rect x="678" y="246" width="424" height="82" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+  <rect x="692" y="262" width="48" height="48" rx="5" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+  <rect x="700" y="270" width="32" height="18" rx="2" fill="#DCE5EC" stroke="#64748B" stroke-width="1"/>
+  <circle cx="716" cy="299" r="6" fill="#E2E8F0" stroke="#64748B"/>
+  <text x="756" y="268" class="lbl-bold">Zone 2: Bad DG (HmIP-WTH-1 · 156669A0)</text>
+  <text x="756" y="284" class="lbl-sm">Direct-Link → FALMOT Kanal 3 (HK 3: Wand W04 + W05)</text>
+  <text x="756" y="299" class="lbl-sm">Höhere Solltemperatur (~22–23 °C) + Luftfeuchte-Monitoring nach Duschen</text>
+  <text x="756" y="314" class="dim">Montage außerhalb Schutzbereich 0/1/2 (z. B. Türnähe, 1,50 m OKFF)</text>
+
+  <!-- Zone 3: Treppenzimmer -->
+  <rect x="678" y="344" width="424" height="82" rx="6" fill="#FFFFFF" stroke="#CA8A04" stroke-width="1.5"/>
+  <rect x="692" y="360" width="48" height="48" rx="5" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+  <rect x="700" y="368" width="32" height="18" rx="2" fill="#DCE5EC" stroke="#64748B" stroke-width="1"/>
+  <circle cx="716" cy="397" r="6" fill="#E2E8F0" stroke="#64748B"/>
+  <text x="756" y="366" class="lbl-bold">Zone 3: Treppenzimmer (HmIP-WTH-1 · 156669A0)</text>
+  <text x="756" y="382" class="lbl-sm">Direct-Link → FALMOT Kanal 4 (HK 4: Wand W07 + W08)</text>
+  <text x="756" y="397" class="lbl-sm">Eigenständige Übergangs-/Arbeitszimmer-Temperatur, stetig geregelt</text>
+  <text x="756" y="412" class="dim">Autarker Heizbetrieb auch bei Ausfall von WLAN, Internet oder Zentrale</text>
+
+  <!-- Zentrale: HmIP-HCU1 -->
+  <rect x="678" y="446" width="424" height="114" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="696" y="462" width="40" height="72" rx="5" fill="#F8FAFC" stroke="#334155" stroke-width="1.5"/>
+  <ellipse cx="716" cy="472" rx="12" ry="4" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="756" y="470" class="lbl-bold">Zentrale: Homematic IP Home Control Unit (HmIP-HCU1 · 160322A0)</text>
+  <text x="756" y="486" class="lbl-sm">• Lokaler Betrieb (Offline-fähig) + App-Steuerung + Zeitprofile</text>
+  <text x="756" y="501" class="lbl-sm">• Philips-Hue-Bridge-Plugin (bestehende Hue-Geräte direkt koppelbar)</text>
+  <text x="756" y="516" class="lbl-sm">• EEBUS-Schnittstelle (Energiemanagement / WP) + lokale Plugin-API</text>
+  <text x="756" y="531" class="lbl-sm">• Erweiterbar: 7-fach FBH-Verteiler EG (hk-eg-hkv) mit 2. FALMOT-C12</text>
+  <text x="756" y="547" class="dim">Standort: zentral beim Router/Patchfeld (LAN + 5,1 V Steckernetzteil, 2 W)</text>
+
+  <!-- Reference Box: WC Spülkasten (Spatial Anchor right of HKV) -->
+  <rect x="650" y="596" width="136" height="92" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="718" y="622" text-anchor="middle" class="lbl-bold" fill="#475569">WC-Spülkasten</text>
+  <text x="718" y="638" text-anchor="middle" class="lbl-sm">(räumlicher Anker</text>
+  <text x="718" y="652" text-anchor="middle" class="lbl-sm">rechts vom HKV)</text>
+  <text x="718" y="672" text-anchor="middle" class="dim">ca. 0,35 m Abstand</text>
+
+  <!-- Legend / Status Note Box -->
+  <rect x="802" y="596" width="322" height="176" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4"/>
+  <text x="818" y="618" class="sec-title" fill="#92400E">Legende &amp; wichtige Inbetriebnahme-Hinweise</text>
+  <line x1="818" y1="636" x2="852" y2="636" class="pipe-vl"/>
+  <text x="862" y="640" class="lbl-sm">Vorlauf (VL, 16 mm Xtraconnect, unten am Balken)</text>
+  <line x1="818" y1="654" x2="852" y2="654" class="pipe-rl"/>
+  <text x="862" y="658" class="lbl-sm">Rücklauf (RL, 16 mm Xtraconnect, oben mit VD1–4)</text>
+  <line x1="818" y1="672" x2="852" y2="672" class="cable-230"/>
+  <text x="862" y="676" class="lbl-sm">230 V Festanschluss ab el-dg-bad-dose (NYM-J 3×1,5)</text>
+  <line x1="818" y1="690" x2="852" y2="690" class="cable-selv"/>
+  <text x="862" y="694" class="lbl-sm">3,3 V SELV Steckkabel RJ10 (90 cm, an HmIP-VDMOT)</text>
+  <line x1="818" y1="708" x2="852" y2="708" class="rf-link"/>
+  <text x="862" y="712" class="lbl-sm">868 MHz Funk (Direct-Link, ohne Cloud funktionsfähig)</text>
+  <text x="818" y="734" class="lbl-bold" fill="#92400E">Offener Schritt vor Betrieb:</text>
+  <text x="818" y="748" class="lbl-sm">1) Druckprüf-Manometer demontieren, WP HK1 VL/RL</text>
+  <text x="818" y="761" class="lbl-sm">   anklemmen &amp; spülen · 2) Bauschutzkappen → VA80/VDMOT</text>
+
+  <!-- Dimension Lines -->
+  <line x1="210" y1="636" x2="612" y2="636" class="dim-line"/>
+  <line x1="210" y1="630" x2="210" y2="642" class="dim-line"/>
+  <line x1="612" y1="630" x2="612" y2="642" class="dim-line"/>
+  <text x="411" y="650" text-anchor="middle" class="dim">535 mm (Schrankbreite)</text>
+
+  <!-- Footer -->
+  <text x="36" y="792" class="dim">DigitalTwin4PrivateHomes · Weingärten 8 (DG) · Stand 2026-12-25 · Modellreferenz: wh-dg-hkv / kermi-x-net-verteiler-4</text>
+</svg>

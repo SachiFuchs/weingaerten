@@ -1,4 +1,4 @@
-"""Page /fotos (under Planung): real house photos with variable thumbnails, multi-select and tagging."""
+"""Page /fotos (under Katalog): real house photos with variable thumbnails, multi-select and tagging."""
 import logging
 from typing import Any, Dict
 

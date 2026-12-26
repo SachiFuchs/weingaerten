@@ -34,8 +34,13 @@ class IfcArchExporter:
         self._parts = IfcArchPartsExporter(geom, self._add_product, self._bind_material)
 
     def export_foundation(self, foundation: Optional[Dict[str, Any]], container_id: int) -> None:
-        """Export the foundation slab (`IfcSlab` `BASESLAB`) with `IfcOpeningElement` cutouts and material layer set."""
-        if not foundation or not foundation.get("polygon"):
+        """Export foundation slabs (`IfcSlab` `BASESLAB`) and footings (`IfcFooting`)."""
+        if not foundation:
+            return
+        if foundation.get("zoned"):
+            self._export_zoned_foundation(foundation, container_id)
+            return
+        if not foundation.get("polygon"):
             return
         z_top = float(foundation["top"])
         z_bot = z_top - float(foundation["thickness"])
@@ -45,6 +50,32 @@ class IfcArchExporter:
                                                "Volume": foundation.get("volume")})
         self._bind_material(eid, foundation["assembly"])
         self._export_slab_cutouts(foundation.get("cutouts"), eid, "foundation:cutout", z_bot, z_top)
+
+    def _export_zoned_foundation(self, foundation: Dict[str, Any], container_id: int) -> None:
+        for zone in foundation.get("zones") or []:
+            if zone.get("storey_floor_ref") or not zone.get("polygon"):
+                continue
+            z_bot, z_top = float(zone["z_bottom"]), float(zone["z_top"])
+            shape = self._g.extruded_polygon(zone["polygon"], z_bot, z_top)
+            eid = self._add_product("IFCSLAB", "foundation:zone:%s" % zone["id"], zone["name"], "BASESLAB", shape,
+                                    container_id, {"ZoneKind": zone["kind"], "Verification": zone.get("verification"),
+                                                   "Area": zone.get("area"), "Volume": zone.get("volume")})
+            if zone.get("assembly"):
+                self._bind_material(eid, zone["assembly"])
+            elif zone.get("layers"):
+                self._bind_material(eid, zone["layers"][0]["material"])
+            self._export_slab_cutouts(zone.get("cutouts"), eid, "foundation:zone:%s:cutout" % zone["id"], z_bot, z_top)
+        footing_types = {"strip": "STRIP_FOOTING", "pad": "PAD_FOOTING", "frost_apron": "STRIP_FOOTING"}
+        for footing in foundation.get("footings") or []:
+            if not footing.get("polygon"):
+                continue
+            shape = self._g.extruded_polygon(footing["polygon"], float(footing["z_bottom"]), float(footing["z_top"]))
+            predef = footing_types.get(footing.get("kind") or "", "NOTDEFINED")
+            eid = self._add_product("IFCFOOTING", "foundation:footing:%s" % footing["id"], footing["name"], predef,
+                                    shape, container_id, {"FootingKind": footing.get("kind"),
+                                                          "Verification": footing.get("verification"),
+                                                          "Volume": footing.get("volume")})
+            self._bind_material(eid, footing["material"])
 
     def export_storey_elements(self, storey: Dict[str, Any], storey_id: int) -> None:
         """Export all KG 300 architectural elements belonging to one computed storey."""

@@ -100,33 +100,484 @@
         "gender": "any",
         "angle": "right",
         "label": "Rücklauf unten G 1 1/2\""
+      },
+      {
+        "id": "m1",
+        "pos": [
+          0.0,
+          -0.1775,
+          -0.18
+        ],
+        "dir": [
+          0,
+          -1,
+          0
+        ],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          3
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Steuerleitung Pumpe M1"
       }
     ],
     "layout": {
       "symbol": "valve",
-      "render3d": "shapes",
       "size": [
         0.28,
         0.355,
         0.248
       ],
-      "shapes": [
-        {"kind": "rect", "x": 0, "y": 0, "z": -0.124, "w": 0.248, "h": 0.34, "d": 0.24, "stroke": "#111827", "fill": "#F8FAFC", "roughness": 0.35},
-        {"kind": "rect", "x": 0, "y": -0.035, "z": -0.002, "w": 0.20, "h": 0.205, "d": 0.012, "fill": "#E5E7EB", "roughness": 0.4},
-        {"kind": "circle", "x": -0.06, "y": 0.11, "z": 0.006, "r": 0.032, "d": 0.016, "fill": "#DC2626", "roughness": 0.3},
-        {"kind": "circle", "x": -0.06, "y": 0.11, "z": 0.015, "r": 0.024, "d": 0.004, "fill": "#FFFFFF", "roughness": 0.2},
-        {"kind": "circle", "x": 0.06, "y": 0.11, "z": 0.006, "r": 0.032, "d": 0.016, "fill": "#2563EB", "roughness": 0.3},
-        {"kind": "circle", "x": 0.06, "y": 0.11, "z": 0.015, "r": 0.024, "d": 0.004, "fill": "#FFFFFF", "roughness": 0.2},
-        {"kind": "circle", "x": -0.055, "y": -0.02, "z": 0.01, "r": 0.04, "d": 0.022, "fill": "#374151", "roughness": 0.35},
-        {"kind": "circle", "x": -0.055, "y": -0.02, "z": 0.022, "r": 0.018, "d": 0.006, "fill": "#111827", "roughness": 0.4},
-        {"kind": "rect", "x": -0.06, "y": -0.194, "z": -0.139, "w": 0.034, "h": 0.048, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
-        {"kind": "rect", "x": -0.06, "y": -0.205, "z": -0.139, "w": 0.046, "h": 0.02, "cyl": "y", "fill": "#B8860B", "metalness": 0.65, "roughness": 0.3},
-        {"kind": "rect", "x": 0.06, "y": -0.194, "z": -0.139, "w": 0.034, "h": 0.048, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
-        {"kind": "rect", "x": 0.06, "y": -0.205, "z": -0.139, "w": 0.046, "h": 0.02, "cyl": "y", "fill": "#B8860B", "metalness": 0.65, "roughness": 0.3},
-        {"kind": "rect", "x": -0.06, "y": 0.189, "z": -0.139, "w": 0.032, "h": 0.038, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
-        {"kind": "rect", "x": 0.06, "y": 0.189, "z": -0.139, "w": 0.032, "h": 0.038, "cyl": "y", "fill": "#C8A14B", "metalness": 0.6, "roughness": 0.35},
-        {"kind": "text", "x": 0, "y": -0.145, "z": 0.006, "text": "WHI pump", "size": 0.024, "stroke": "#B91C1C"}
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "epp-back",
+            "name": "Dämmschale Rückteil",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              -0.184
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.256,
+              0.346,
+              0.124
+            ],
+            "color": "#374151",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "epp-front",
+            "name": "Frontgehäuse weiß",
+            "kind": "box",
+            "pos": [
+              0.0,
+              0.0,
+              -0.062
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.264,
+              0.35,
+              0.12
+            ],
+            "color": "#F4F6F8",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "front-recess",
+            "name": "Frontdeckel-Einlage",
+            "kind": "box",
+            "pos": [
+              0.0,
+              -0.042,
+              0.001
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.215,
+              0.215,
+              0.008
+            ],
+            "color": "#E5E7EB",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "vent-l",
+            "name": "Lüftungsschlitze oben links",
+            "kind": "box",
+            "pos": [
+              -0.045,
+              0.176,
+              -0.058
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.065,
+              0.004,
+              0.07
+            ],
+            "color": "#D1D5DB",
+            "stroke": "#455A64",
+            "material": "plastic",
+            "pattern": "ribs",
+            "pattern_color": "#4B5563"
+          },
+          {
+            "id": "vent-r",
+            "name": "Lüftungsschlitze oben rechts",
+            "kind": "box",
+            "pos": [
+              0.045,
+              0.176,
+              -0.058
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.065,
+              0.004,
+              0.07
+            ],
+            "color": "#D1D5DB",
+            "stroke": "#455A64",
+            "material": "plastic",
+            "pattern": "ribs",
+            "pattern_color": "#4B5563"
+          },
+          {
+            "id": "therm-vl-ring",
+            "name": "Thermometer-Ring Vorlauf rot",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              -0.06,
+              0.112,
+              0.006
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.033,
+            "r_inner": 0.025,
+            "color": "#DC2626",
+            "stroke": "#455A64",
+            "material": "plastic",
+            "h": 0.014
+          },
+          {
+            "id": "therm-vl-dial",
+            "name": "Thermometer-Skala Vorlauf",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.06,
+              0.112,
+              0.008
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.025,
+            "h": 0.008,
+            "color": "#FFFFFF",
+            "stroke": "#455A64",
+            "material": "glass",
+            "opacity": 0.9
+          },
+          {
+            "id": "therm-rl-ring",
+            "name": "Thermometer-Ring Rücklauf blau",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0.06,
+              0.112,
+              0.006
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.033,
+            "r_inner": 0.025,
+            "color": "#2563EB",
+            "stroke": "#455A64",
+            "material": "plastic",
+            "h": 0.014
+          },
+          {
+            "id": "therm-rl-dial",
+            "name": "Thermometer-Skala Rücklauf",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.06,
+              0.112,
+              0.008
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.025,
+            "h": 0.008,
+            "color": "#FFFFFF",
+            "stroke": "#455A64",
+            "material": "glass",
+            "opacity": 0.9
+          },
+          {
+            "id": "pump-body",
+            "name": "Umwälzpumpe Grundfos Alpha",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.055,
+              -0.018,
+              0.01
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.04,
+            "h": 0.02,
+            "color": "#374151",
+            "stroke": "#455A64",
+            "material": "metal"
+          },
+          {
+            "id": "pump-dial",
+            "name": "Pumpen-Bedienelement",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.055,
+              -0.018,
+              0.022
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.019,
+            "h": 0.006,
+            "color": "#111827",
+            "stroke": "#455A64",
+            "material": "plastic"
+          },
+          {
+            "id": "stub-vltop",
+            "name": "Anschluss Vorlauf oben",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.06,
+              0.188,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.015,
+            "h": 0.04,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "nut-vltop",
+            "name": "Sechskant Vorlauf oben",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [
+              -0.06,
+              0.195,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.022,
+            "h": 0.016,
+            "color": "#C8A14B",
+            "stroke": "#6D4C2F",
+            "material": "brass"
+          },
+          {
+            "id": "stub-rltop",
+            "name": "Anschluss Rücklauf oben",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.06,
+              0.188,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.015,
+            "h": 0.04,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "nut-rltop",
+            "name": "Sechskant Rücklauf oben",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [
+              0.06,
+              0.195,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.022,
+            "h": 0.016,
+            "color": "#C8A14B",
+            "stroke": "#6D4C2F",
+            "material": "brass"
+          },
+          {
+            "id": "stub-vlbot",
+            "name": "Anschluss Vorlauf unten",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              -0.06,
+              -0.194,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.016,
+            "h": 0.048,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "nut-vlbot",
+            "name": "Überwurfmutter Vorlauf unten",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [
+              -0.06,
+              -0.205,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.024,
+            "h": 0.02,
+            "color": "#C8A14B",
+            "stroke": "#6D4C2F",
+            "material": "brass"
+          },
+          {
+            "id": "stub-rlbot",
+            "name": "Anschluss Rücklauf unten",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.06,
+              -0.194,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.016,
+            "h": 0.048,
+            "color": "#C8A14B",
+            "stroke": "#455A64",
+            "material": "brass"
+          },
+          {
+            "id": "nut-rlbot",
+            "name": "Überwurfmutter Rücklauf unten",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [
+              0.06,
+              -0.205,
+              -0.139
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.024,
+            "h": 0.02,
+            "color": "#C8A14B",
+            "stroke": "#6D4C2F",
+            "material": "brass"
+          },
+          {
+            "id": "lbl-whi",
+            "name": "Beschriftung WHI pump",
+            "kind": "text",
+            "face": "front",
+            "pos": [
+              -0.028,
+              -0.132,
+              0.008
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "text": "weishaupt WHI pump",
+            "font_size": 0.018,
+            "color": "#B91C1C"
+          }
+        ]
+      }
     }
   }
 }

@@ -110,7 +110,98 @@
           "size": 0.015,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "pipe-body",
+            "kind": "tube",
+            "name": "Installationsrohr KuPa M25",
+            "r": 0.0125,
+            "smooth": false,
+            "closed": false,
+            "color": "#CBD5E1",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "plastic",
+            "from": "a",
+            "to": "b"
+          },
+          {
+            "id": "socket-a",
+            "kind": "cylinder",
+            "name": "Steckmuffe",
+            "pos": [
+              -0.225,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.0144,
+            "h": 0.05,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#94A3B8",
+            "stroke": "#334155",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-rim",
+            "kind": "ring",
+            "name": "Muffenrand",
+            "pos": [
+              -0.25,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "profile": "flat",
+            "r_outer": 0.0147,
+            "r_inner": 0.012,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "color": "#64748B",
+            "stroke": "#334155",
+            "pattern": "solid",
+            "material": "plastic",
+            "h": 0.004
+          },
+          {
+            "id": "lbl",
+            "kind": "text",
+            "name": "Beschriftung",
+            "pos": [
+              0.0,
+              0.0245,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "KuPa M25",
+            "font_size": 0.012,
+            "color": "#1E293B"
+          }
+        ]
+      }
     }
   },
   "properties": {

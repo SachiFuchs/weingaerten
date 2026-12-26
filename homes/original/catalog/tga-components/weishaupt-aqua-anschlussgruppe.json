@@ -40,10 +40,10 @@
           0,
           0
         ],
-        "line": "thread",
-        "dn": 25,
+        "line": "metal",
+        "dn": 22,
         "gender": "any",
-        "angle": "right",
+        "angle": "any",
         "label": "Kaltwasserzulauf"
       },
       {
@@ -58,10 +58,10 @@
           0,
           0
         ],
-        "line": "thread",
-        "dn": 25,
+        "line": "metal",
+        "dn": 22,
         "gender": "any",
-        "angle": "right",
+        "angle": "any",
         "label": "Zum Speicher"
       }
     ],
@@ -106,7 +106,239 @@
           "size": 0.025,
           "stroke": "#111827"
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "main-bar",
+            "kind": "cylinder",
+            "name": "Anschlussrohr Messing",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.016,
+            "h": 0.22,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "nut-in",
+            "kind": "prism",
+            "name": "Überwurfmutter Eingang",
+            "pos": [
+              -0.1,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "sides": 6,
+            "r": 0.022,
+            "h": 0.018,
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "nut-out",
+            "kind": "prism",
+            "name": "Überwurfmutter Ausgang",
+            "pos": [
+              0.1,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "sides": 6,
+            "r": 0.022,
+            "h": 0.018,
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "sv-body",
+            "kind": "cylinder",
+            "name": "Sicherheitsventil Körper",
+            "pos": [
+              -0.04,
+              0.045,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.018,
+            "h": 0.065,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "sv-cap",
+            "kind": "cylinder",
+            "name": "Sicherheitsventil Kappe blau",
+            "pos": [
+              -0.04,
+              0.088,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.02,
+            "h": 0.028,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#2563EB",
+            "stroke": "#1E3A8A",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "shutoff",
+            "kind": "cylinder",
+            "name": "Absperrventil Spindel",
+            "pos": [
+              0.045,
+              0.04,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.012,
+            "h": 0.055,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass"
+          },
+          {
+            "id": "handwheel",
+            "kind": "cylinder",
+            "name": "Handrad",
+            "pos": [
+              0.045,
+              0.072,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.028,
+            "h": 0.01,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#16A34A",
+            "stroke": "#14532D",
+            "pattern": "solid",
+            "material": "plastic"
+          },
+          {
+            "id": "gauge",
+            "kind": "cylinder",
+            "name": "Manometer",
+            "pos": [
+              0.0,
+              0.028,
+              0.036
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.026,
+            "h": 0.02,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#F8FAFC",
+            "stroke": "#475569",
+            "pattern": "solid",
+            "material": "chrome"
+          },
+          {
+            "id": "insul-back",
+            "kind": "box",
+            "name": "Wandhalterung",
+            "pos": [
+              0.0,
+              -0.025,
+              -0.045
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.18,
+              0.12,
+              0.015
+            ],
+            "color": "#64748B",
+            "stroke": "#334155",
+            "pattern": "solid",
+            "material": "metal"
+          }
+        ]
+      }
     }
   }
 }

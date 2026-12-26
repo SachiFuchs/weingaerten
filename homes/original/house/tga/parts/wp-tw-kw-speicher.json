@@ -3,9 +3,9 @@
   "component": "tga-component:cu-rohr-22x1-5",
   "storey": "basement",
   "position": [
-    6.651,
-    3.46,
-    -1.52
+    5.61,
+    2.461,
+    -1.8
   ],
   "axes": {
     "x": [
@@ -21,49 +21,27 @@
   },
   "path": [
     [
+      0.07,
       0.0,
+      0.0
+    ],
+    [
+      0.07,
       0.0,
-      0.072
+      -0.2885
     ],
     [
+      0.19,
       0.0,
-      0.0,
-      -0.05
-    ],
-    [
-      0.064,
-      0.0,
-      -0.05
-    ],
-    [
-      0.064,
-      -0.999,
-      -0.05
-    ],
-    [
-      -0.701,
-      -0.999,
-      -0.05
-    ],
-    [
-      -0.701,
-      -0.999,
-      -0.5685
-    ],
-    [
-      -0.851,
-      -0.999,
-      -0.5685
+      -0.2885
     ]
   ],
   "system": "water-supply-kg",
   "planned": true,
-  "medium": "cold_water",
   "connections": {
+    "a": "wp-aqua-gruppe.out",
     "b": "wp-speicher-was200.kw"
   },
-  "open_ok": [
-    "a"
-  ],
-  "note": "Kaltwasser-Zulauf ab Schlauchhahn (tw-kg-schlauchhahn) über Aqua-Gruppe zum Speicher (3)"
+  "note": "Kaltwasser-Zulauf Cu 22x1,5 ab Weishaupt Aqua-Anschlussgruppe in Trinkwasserspeicher WAS 200 LE",
+  "medium": "cold_water"
 }

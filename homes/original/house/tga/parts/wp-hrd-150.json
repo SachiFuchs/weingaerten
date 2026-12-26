@@ -14,7 +14,13 @@
   "planned": true,
   "connections": {
     "in": "wp-km-aussen.b",
-    "out": "wp-km-innen.a"
+    "out": "wp-km-innen.a",
+    "km1in": "wp-km-liq-aussen.b",
+    "km1out": "wp-km-liq-innen.a",
+    "busin": "wp-bus-liycy-aussen.a",
+    "busout": "wp-bus-liycy.b",
+    "pwrin": "wp-el-aussengeraet-aussen.a",
+    "pwrout": "wp-el-aussengeraet-innen.b"
   },
   "note": "Wanddurchführung HRD 150 im SO-Eck für Kältemittel 1/4\" & 5/8\", LIYCY und 230 V Außengerät"
 }

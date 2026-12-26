@@ -11,8 +11,11 @@ ASSET_NAMES = ("page.html", "style.css", "roundel.svg", "hatch_defs.svg", "tip.j
                "lining.js", "timber_frame_geo.js", "timber_frame.js", "tga_wall.js", "techdoku.js", "waste3d.js", "water3d.js", "electric3d.js", "room3d.js", "raum.js",
                "install_tree.js", "install.js", "parts3d.js", "install3d.js", "wallheat3d.js", "railing3d.js",
                "ifc.js", "homes.js", "fotos.js", "fotos_dialog.js", "photos3d.js", "photopanel3d.js",
-               "decken_geo.js", "decken_svg.js", "decken_panels.js", "decken.js", "kosten.js", "katalog_adressen.js",
-               "smarthome_catalog.js", "smarthome.js")
+               "decken_geo.js", "decken_svg.js", "decken_panels.js", "decken.js",
+               "fundament_svg.js", "fundament_panels.js", "fundament.js",
+               "kosten.js", "katalog_adressen.js",
+               "smarthome_catalog.js", "smarthome.js",
+               "heizung_svg.js", "heizung_layout.js", "heizung.js")
 
 
 class StaticAssets:

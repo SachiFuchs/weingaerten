@@ -12,6 +12,7 @@
   "system": "heating-dg-hk04",
   "note": "03_DG_Treppenzimmer 08 DA Wand Nord (HK 04) – Platte E (Verlegeskizze naturbo S03806 (08.05.2026_B_))",
   "connections": {
-    "a": "wh-dg-w08-c1.b"
+    "a": "wh-dg-w08-c1.b",
+    "b": "wh-dg-hk04-ad-rl.a"
   }
 }

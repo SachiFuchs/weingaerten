@@ -1,0 +1,19 @@
+{
+  "id": "wp-fuehler-b6-2",
+  "component": "tga-component:weishaupt-temperaturfuehler-ntc5k",
+  "storey": "basement",
+  "host": {
+    "wall": "w-kg-ost",
+    "face": "inside"
+  },
+  "u": 2.15,
+  "z": 1.98,
+  "depth": 0.11,
+  "rot": {},
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "bus": "wp-el-fuehler-b6-2.b"
+  },
+  "note": "Vorlauffühler B6.2 (NTC 5k, im Lieferumfang WP-EM HK) am Vorlauf HK 2 (EG-FBH) über F52"
+}

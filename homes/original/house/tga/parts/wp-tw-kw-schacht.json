@@ -3,8 +3,8 @@
   "component": "tga-component:cu-rohr-22x1-5",
   "storey": "basement",
   "position": [
-    6.651,
-    3.46,
+    6.772,
+    3.91,
     -1.52
   ],
   "axes": {
@@ -21,37 +21,32 @@
   },
   "path": [
     [
-      0.121,
       0.0,
+      1.11,
       0.0
     ],
     [
-      0.121,
-      1.56,
-      0.0
-    ],
-    [
-      0.121,
-      1.56,
+      0.0,
+      1.11,
       0.89
     ],
     [
-      0.111,
-      1.56,
+      -0.01,
+      1.11,
       0.89
     ],
     [
-      0.111,
-      1.56,
+      -0.01,
+      1.11,
       0.93
     ]
   ],
   "system": "water-supply-kg",
   "planned": true,
-  "medium": "cold_water",
   "connections": {
-    "a": "wp-tw-kw-speicher.a",
+    "a": "wp-ve-t-abzweig.b",
     "b": "wp-uebergang-kw-schacht.b"
   },
-  "note": "Kaltwasser-Abgang ab Schlauchhahn (tw-kg-schlauchhahn) hinter SYR Drufi in den SO-Schacht (Übergang auf tw-steig-eg-cold-u)"
+  "note": "Kaltwasser-Abgang Cu 22x1,5 ab VE-T-Stück in den SO-Schacht (Übergang auf tw-steig-eg-cold-u)",
+  "medium": "cold_water"
 }

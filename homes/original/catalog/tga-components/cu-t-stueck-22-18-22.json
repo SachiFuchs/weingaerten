@@ -1,0 +1,92 @@
+{
+  "id": "cu-t-stueck-22-18-22",
+  "name": "Kupfer Press-T-Stück reduziert 22 × 18 × 22 mm",
+  "description": "Kupfer-Press-T-Stück für VE-Nachfüll-Abzweig (Cu 18 mm) ab Kaltwasserleitung (Cu 22 mm)",
+  "class": "tga-class:pipe-fitting",
+  "din276": "412",
+  "system_type": "Trinkwasser",
+  "catalog_material": "material:cu-rohr-22x1-5",
+  "params": {
+    "fitting_type": "branch",
+    "system_line": "metal",
+    "dn": 22,
+    "dn_branch": 18
+  },
+  "placement": {
+    "hosts": ["wall"],
+    "modes": ["on"]
+  },
+  "install": {
+    "trade": "water_supply",
+    "group": "Formteile",
+    "shape": "fitting",
+    "outer_diameter": 0.026,
+    "ports": [
+      {
+        "id": "a",
+        "pos": [0, -0.03, 0],
+        "dir": [0, -1, 0],
+        "line": "metal",
+        "dn": 22,
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchgang Cu 22 Nord"
+      },
+      {
+        "id": "b",
+        "pos": [0, 0.03, 0],
+        "dir": [0, 1, 0],
+        "line": "metal",
+        "dn": 22,
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchgang Cu 22 Süd"
+      },
+      {
+        "id": "c",
+        "pos": [0, 0, 0.03],
+        "dir": [0, 0, 1],
+        "line": "metal",
+        "dn": 18,
+        "gender": "any",
+        "angle": "any",
+        "label": "Abgang Cu 18 nach oben (VE-Nachfüllung)"
+      }
+    ],
+    "layout": {
+      "symbol": "fitting",
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "run",
+            "kind": "cylinder",
+            "name": "Durchgang Cu 22",
+            "axis": "y",
+            "pos": [0, 0, 0],
+            "rot": [0, 0, 0],
+            "r": 0.013,
+            "h": 0.06,
+            "color": "#B87333",
+            "stroke": "#6D4C2F",
+            "material": "copper"
+          },
+          {
+            "id": "branch",
+            "kind": "cylinder",
+            "name": "Abzweig Cu 18",
+            "axis": "w",
+            "pos": [0, 0, 0.015],
+            "rot": [0, 0, 0],
+            "r": 0.011,
+            "h": 0.03,
+            "color": "#B87333",
+            "stroke": "#6D4C2F",
+            "material": "copper"
+          }
+        ]
+      }
+    }
+  }
+}

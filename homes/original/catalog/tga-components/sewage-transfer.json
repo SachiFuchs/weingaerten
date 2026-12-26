@@ -55,57 +55,187 @@
     ],
     "layout": {
       "symbol": "other",
-      "shapes": [
-        {
-          "kind": "circle",
-          "x": 0.04,
-          "y": 0,
-          "r": 0.1,
-          "stroke": "#5D290C",
-          "fill": "#ECEFF1"
-        },
-        {
-          "kind": "rect",
-          "x": -0.045,
-          "y": 0,
-          "w": 0.07,
-          "h": 0.1485,
-          "stroke": "#5D290C",
-          "fill": "#C0602A"
-        },
-        {
-          "kind": "line",
-          "x": -0.06,
-          "y": 0.0,
-          "x2": 0.09,
-          "y2": 0.0,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.09,
-          "y": 0.0,
-          "x2": 0.055,
-          "y2": 0.0245,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "line",
-          "x": 0.09,
-          "y": 0.0,
-          "x2": 0.055,
-          "y2": -0.0245,
-          "stroke": "#4A1F08"
-        },
-        {
-          "kind": "text",
-          "x": 0.02,
-          "y": -0.145,
-          "text": "Übergabe KG DN 110",
-          "size": 0.035,
-          "stroke": "#4A1F08"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "transfer-shaft",
+            "name": "Übergabeschacht",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.045,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.105,
+            "h": 0.18,
+            "color": "#CFD8DC",
+            "stroke": "#546E7A",
+            "material": "matte"
+          },
+          {
+            "id": "transfer-cover",
+            "name": "Schachtdeckel Guss",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.045,
+              0.098,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.112,
+            "h": 0.02,
+            "color": "#37474F",
+            "stroke": "#1F2937",
+            "material": "metal",
+            "pattern": "grid",
+            "pattern_color": "#1F2937",
+            "pattern_scale": 0.8
+          },
+          {
+            "id": "transfer-inlet",
+            "name": "Anschlussstutzen KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.04,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.055,
+            "h": 0.08,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-sleeve",
+            "name": "Steckmuffe KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.062,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0627,
+            "h": 0.036,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-bead",
+            "name": "Dichtsicke KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              -0.0745,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0682,
+            "r_inner": 0.0589,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "socket-a-seal",
+            "name": "Lippendichtung EPDM KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.0782,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0572,
+            "r_inner": 0.0478,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0032
+          },
+          {
+            "id": "socket-a-bore",
+            "name": "Muffenöffnung KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.0788,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0469,
+            "h": 0.0016,
+            "color": "#4A2210",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "socket-a-trans",
+            "name": "Muffenübergang KG DN 110",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              -0.04,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_bottom": 0.055,
+            "r_top": 0.0627,
+            "h": 0.008,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:sewage-transfer"

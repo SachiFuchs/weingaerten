@@ -227,7 +227,7 @@ const PhotoPanel3d = (function () {
     const list = preFiltered || filtered();
     wrap.innerHTML = '';
     if (!list.length) {
-      wrap.innerHTML = '<div class="pp3d-empty">Keine Fotos vorhanden.<br><a href="/fotos">Fotos unter Planung → Fotos hinzufügen</a></div>';
+      wrap.innerHTML = '<div class="pp3d-empty">Keine Fotos vorhanden.<br><a href="/fotos">Fotos unter Katalog → Fotos hinzufügen</a></div>';
       return;
     }
     list.forEach(p => {

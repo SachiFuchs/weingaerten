@@ -90,76 +90,337 @@
         1.5,
         1.6
       ],
-      "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 1.5,
-          "h": 1.4,
-          "stroke": "#2D4F38",
-          "fill": "#4E7A5B"
-        },
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0.72,
-          "w": 0.6,
-          "h": 0.12,
-          "stroke": "#263238",
-          "fill": "#37474F"
-        },
-        {
-          "kind": "line",
-          "x": 0,
-          "y": -0.65,
-          "x2": 0,
-          "y2": 0.55,
-          "stroke": "#2D4F38"
-        },
-        {
-          "kind": "circle",
-          "x": -0.35,
-          "y": -0.15,
-          "r": 0.22,
-          "stroke": "#ECEFF1",
-          "fill": "#6A9B78"
-        },
-        {
-          "kind": "circle",
-          "x": 0.35,
-          "y": -0.15,
-          "r": 0.22,
-          "stroke": "#ECEFF1",
-          "fill": "#6A9B78"
-        },
-        {
-          "kind": "rect",
-          "x": -0.76,
-          "y": 0.25,
-          "w": 0.08,
-          "h": 0.1485,
-          "stroke": "#5D290C",
-          "fill": "#C0602A"
-        },
-        {
-          "kind": "rect",
-          "x": 0.76,
-          "y": 0.15,
-          "w": 0.08,
-          "h": 0.11,
-          "stroke": "#7A3814",
-          "fill": "#D97A43"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": -0.52,
-          "text": "BioTopp OK 4 EW",
-          "size": 0.1,
-          "stroke": "#ECEFF1"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "tank-body",
+            "name": "PE-Klärbehälter 4 EW",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.09,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.76,
+            "h": 1.28,
+            "color": "#3F6E50",
+            "stroke": "#244230",
+            "material": "plastic",
+            "pattern": "ribs",
+            "pattern_color": "#2D523B",
+            "pattern_scale": 1.6
+          },
+          {
+            "id": "tank-base",
+            "name": "Behälterboden",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              -0.74,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.78,
+            "h": 0.04,
+            "color": "#2D523B",
+            "stroke": "#1E3828",
+            "material": "plastic"
+          },
+          {
+            "id": "tank-dome",
+            "name": "Behälterkonus oben",
+            "kind": "cone",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.61,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.76,
+            "r_top": 0.34,
+            "h": 0.14,
+            "color": "#3F6E50",
+            "stroke": "#244230",
+            "material": "plastic"
+          },
+          {
+            "id": "dome-shaft",
+            "name": "Einstiegsdom DN 600",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.7,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.32,
+            "h": 0.08,
+            "color": "#37474F",
+            "stroke": "#263238",
+            "material": "plastic"
+          },
+          {
+            "id": "dome-lid",
+            "name": "Schachtabdeckung begehbar",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [
+              0.0,
+              0.75,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.34,
+            "h": 0.03,
+            "color": "#263238",
+            "stroke": "#111827",
+            "material": "plastic",
+            "pattern": "grid",
+            "pattern_color": "#37474F",
+            "pattern_scale": 1.4
+          },
+          {
+            "id": "inlet-barrel",
+            "name": "Zulaufstutzen KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.75,
+              0.25,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.055,
+            "h": 0.1,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "outlet-barrel",
+            "name": "Ablaufstutzen KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.74,
+              0.15,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.055,
+            "h": 0.11,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "tank-label",
+            "name": "Typenschild",
+            "kind": "text",
+            "pos": [
+              0.0,
+              -0.1,
+              0.768
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "face": "front",
+            "text": "BioTopp OK 4 EW",
+            "font_size": 0.075,
+            "color": "#ECEFF1"
+          },
+          {
+            "id": "inlet-sock-sleeve",
+            "name": "Steckmuffe KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.78,
+              0.25,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0627,
+            "h": 0.04,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "inlet-sock-bead",
+            "name": "Dichtsicke KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "round",
+            "pos": [
+              -0.7945,
+              0.25,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0682,
+            "r_inner": 0.0589,
+            "color": "#BD5B26",
+            "stroke": "#5D290C",
+            "material": "plastic"
+          },
+          {
+            "id": "inlet-sock-seal",
+            "name": "Lippendichtung EPDM KG DN 110",
+            "kind": "ring",
+            "axis": "x",
+            "profile": "flat",
+            "pos": [
+              -0.7982,
+              0.25,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_outer": 0.0572,
+            "r_inner": 0.0478,
+            "color": "#1F2937",
+            "stroke": "#111827",
+            "material": "matte",
+            "h": 0.0032
+          },
+          {
+            "id": "inlet-sock-bore",
+            "name": "Muffenöffnung KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              -0.7988,
+              0.25,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r": 0.0469,
+            "h": 0.0016,
+            "color": "#4A2210",
+            "stroke": "#111827",
+            "material": "matte"
+          },
+          {
+            "id": "inlet-sock-trans",
+            "name": "Muffenübergang KG DN 110",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              -0.756,
+              0.25,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              180.0
+            ],
+            "r_bottom": 0.055,
+            "r_top": 0.0627,
+            "h": 0.008,
+            "color": "#D46F38",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "outlet-spigot-chamfer",
+            "name": "Spitzende Fase KG DN 110",
+            "kind": "cone",
+            "axis": "x",
+            "pos": [
+              0.798,
+              0.15,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r_bottom": 0.055,
+            "r_top": 0.0512,
+            "h": 0.004,
+            "color": "#DF824E",
+            "stroke": "#7A3814",
+            "material": "plastic"
+          },
+          {
+            "id": "outlet-spigot-bore",
+            "name": "Rohröffnung KG DN 110",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [
+              0.7992,
+              0.15,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "r": 0.0462,
+            "h": 0.0012,
+            "color": "#4A2210",
+            "stroke": "#111827",
+            "material": "matte"
+          }
+        ]
+      }
     }
   },
   "catalog_material": "material:biotopp-ok-4-ew"

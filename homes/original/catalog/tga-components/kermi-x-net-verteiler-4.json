@@ -1,16 +1,79 @@
 {
   "id": "kermi-x-net-verteiler-4",
-  "name": "Kermi x-net Verteiler 4 Heizkreise (Aufputzschrank)",
-  "description": "4-fach Heizkreisverteiler im Aufputz-Verteilerschrank mit 4× Vor-/Rücklauf (16 mm) sowie 2× Primäranschluss (16 mm) Richtung Wärmepumpe/Keller.",
+  "name": "Kermi x-net Verteiler 4 Heizkreise (Aufputzschrank, smarte Baugruppe)",
+  "description": "TGA-Baugruppe 4-fach Edelstahl-Heizkreisverteiler Kermi x-net im weißen Aufputz-Verteilerschrank (535 × 550 × 110 mm) mit smarter Homematic-IP-Regelleiste (HmIP-FALMOT-C12, 230-V-Stromanschluss, 868 MHz) und 4 einzeln markierbaren motorischen Stellantrieben (HmIP-VDMOT + VA80) inkl. Steuerleitungen auf dem oberen Rücklaufbalken.",
   "class": "tga-class:terminal",
   "din276": "420",
   "system_type": "Wandheizung",
   "params": {
     "terminal_type": "manifold",
     "mounting": "surface",
-    "circuits": 4
+    "circuits": 4,
+    "width": 0.535,
+    "height": 0.55,
+    "depth": 0.11
   },
-  "note": "aus Fotos 20260809_182655.jpg / 20260809_182642.jpg: 4-fach Verteiler im Aufputzschrank mit 2×4 Heizkreis-Anschlüssen (16 mm) und 2 Primär-Anschlüssen (16 mm) Richtung Keller",
+  "assembly": {
+    "parts": [
+      {
+        "id": "schrank",
+        "ref": "material:kermi-verteilerschrank-u-xl-l2"
+      },
+      {
+        "id": "verteiler",
+        "ref": "material:kermi-x-net-verteiler-4"
+      },
+      {
+        "id": "regelleiste",
+        "ref": "tga-component:hmip-falmot-c12"
+      },
+      {
+        "id": "sa1",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa2",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa3",
+        "ref": "tga-component:hmip-vdmot"
+      },
+      {
+        "id": "sa4",
+        "ref": "tga-component:hmip-vdmot"
+      }
+    ],
+    "connections": [
+      {
+        "from": "pwr",
+        "to": "regelleiste",
+        "conductors": ["L", "N", "PE"],
+        "note": "230 V Stromanschluss smarte Regelleiste (NYM-J 3×1,5 mm² ab el-dg-bad-dose)"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa1",
+        "note": "Kanal 1 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – HK 1 Schlafzimmer West"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa2",
+        "note": "Kanal 2 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – HK 2 Schlafzimmer Ost"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa3",
+        "note": "Kanal 3 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – HK 3 Bad DG"
+      },
+      {
+        "from": "regelleiste",
+        "to": "sa4",
+        "note": "Kanal 4 · 3,3 V SELV Steuerleitung RJ10 (0,9 m) – HK 4 Treppenzimmer"
+      }
+    ]
+  },
+  "note": "TGA-Baugruppe laut Fotos 20261225_hkv_dg_angeschlossen.jpg / 20260809_182655.jpg + Smart-Home-Ausbau: Kermi x-net 4-fach Edelstahl-Verteiler im weißen Aufputzschrank, smarte Regelleiste HmIP-FALMOT-C12 oberhalb des Schranks (230-V-Anschluss pwr) und 4 markierbare motorische Stellantriebe HmIP-VDMOT (sa1–sa4) inkl. RJ10-Verbindungen.",
   "placement": {
     "hosts": [
       "wall"
@@ -22,56 +85,16 @@
   "connection": {
     "line": "alu_composite",
     "ends": [
-      {
-        "id": "wpvl",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "wprl",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "vl1",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "rl1",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "vl2",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "rl2",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "vl3",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "rl3",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "vl4",
-        "dn": 16.0,
-        "gender": "socket"
-      },
-      {
-        "id": "rl4",
-        "dn": 16.0,
-        "gender": "socket"
-      }
+      { "id": "wpvl", "dn": 16.0, "gender": "socket" },
+      { "id": "wprl", "dn": 16.0, "gender": "socket" },
+      { "id": "vl1", "dn": 16.0, "gender": "socket" },
+      { "id": "rl1", "dn": 16.0, "gender": "socket" },
+      { "id": "vl2", "dn": 16.0, "gender": "socket" },
+      { "id": "rl2", "dn": 16.0, "gender": "socket" },
+      { "id": "vl3", "dn": 16.0, "gender": "socket" },
+      { "id": "rl3", "dn": 16.0, "gender": "socket" },
+      { "id": "vl4", "dn": 16.0, "gender": "socket" },
+      { "id": "rl4", "dn": 16.0, "gender": "socket" }
     ]
   },
   "install": {
@@ -86,16 +109,8 @@
     "ports": [
       {
         "id": "wpvl",
-        "pos": [
-          0.2,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [0.2, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -104,16 +119,8 @@
       },
       {
         "id": "wprl",
-        "pos": [
-          0.15,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [0.15, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -122,16 +129,8 @@
       },
       {
         "id": "vl1",
-        "pos": [
-          0.05,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [0.05, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -140,16 +139,8 @@
       },
       {
         "id": "rl1",
-        "pos": [
-          0.015,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [0.015, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -158,16 +149,8 @@
       },
       {
         "id": "vl2",
-        "pos": [
-          -0.02,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [-0.02, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -176,16 +159,8 @@
       },
       {
         "id": "rl2",
-        "pos": [
-          -0.055,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [-0.055, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -194,16 +169,8 @@
       },
       {
         "id": "vl3",
-        "pos": [
-          -0.09,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [-0.09, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -212,16 +179,8 @@
       },
       {
         "id": "rl3",
-        "pos": [
-          -0.125,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [-0.125, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -230,16 +189,8 @@
       },
       {
         "id": "vl4",
-        "pos": [
-          -0.16,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [-0.16, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
@@ -248,63 +199,1263 @@
       },
       {
         "id": "rl4",
-        "pos": [
-          -0.195,
-          -0.275,
-          -0.055
-        ],
-        "dir": [
-          0,
-          -1,
-          0
-        ],
+        "pos": [-0.195, -0.275, -0.055],
+        "dir": [0, -1, 0],
         "line": "alu_composite",
         "dn": 16.0,
         "gender": "socket",
         "angle": "right",
         "label": "HK 04 Rücklauf (16 mm)"
+      },
+      {
+        "id": "pwr",
+        "pos": [0.101, 0.345, -0.084],
+        "dir": [1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "cores": [3],
+        "cable_types": ["NYM-J"],
+        "gender": "any",
+        "angle": "any",
+        "label": "230 V Stromanschluss smarte Regelleiste (NYM-J 3×1,5)"
       }
     ],
     "layout": {
       "symbol": "box",
+      "size": [
+        0.535,
+        0.55,
+        0.11
+      ],
       "shapes": [
-        {
-          "kind": "rect",
-          "x": 0,
-          "y": 0,
-          "w": 0.535,
-          "h": 0.55,
-          "stroke": "#455A64",
-          "fill": "#ECEFF1"
-        },
-        {
-          "kind": "rect",
-          "x": -0.04,
-          "y": 0.09,
-          "w": 0.34,
-          "h": 0.04,
-          "stroke": "#1E88E5",
-          "fill": "#90CAF9"
-        },
-        {
-          "kind": "rect",
-          "x": -0.04,
-          "y": -0.08,
-          "w": 0.34,
-          "h": 0.04,
-          "stroke": "#E53935",
-          "fill": "#EF9A9A"
-        },
-        {
-          "kind": "text",
-          "x": 0,
-          "y": 0.21,
-          "text": "HKV 4×",
-          "size": 0.06,
-          "stroke": "#263238"
-        }
-      ]
+        { "kind": "rect", "x": 0, "y": 0, "w": 0.535, "h": 0.55, "stroke": "#455A64", "fill": "#ECEFF1" },
+        { "kind": "rect", "x": -0.02, "y": 0.345, "w": 0.242, "h": 0.085, "stroke": "#1565C0", "fill": "#E3F2FD" },
+        { "kind": "rect", "x": -0.03, "y": 0.115, "w": 0.275, "h": 0.036, "stroke": "#1E88E5", "fill": "#90CAF9" },
+        { "kind": "rect", "x": -0.042, "y": -0.045, "w": 0.3, "h": 0.036, "stroke": "#E53935", "fill": "#EF9A9A" },
+        { "kind": "text", "x": 0, "y": 0.21, "text": "HKV 4×", "size": 0.055, "stroke": "#263238" }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "cab-back",
+            "name": "Verteilerschrank Rückwand weiß",
+            "kind": "box",
+            "pos": [0.0, 0.0, -0.107],
+            "rot": [0, 0, 0],
+            "size": [0.535, 0.55, 0.006],
+            "color": "#F2F4F6",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-top",
+            "name": "Verteilerschrank Deckel oben",
+            "kind": "box",
+            "pos": [0.0, 0.271, -0.055],
+            "rot": [0, 0, 0],
+            "size": [0.535, 0.008, 0.11],
+            "color": "#F7F8FA",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-left",
+            "name": "Verteilerschrank Seitenwand links",
+            "kind": "box",
+            "pos": [0.2635, 0.0, -0.055],
+            "rot": [0, 0, 0],
+            "size": [0.008, 0.55, 0.11],
+            "color": "#F5F6F8",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-right",
+            "name": "Verteilerschrank Seitenwand rechts",
+            "kind": "box",
+            "pos": [-0.2635, 0.0, -0.055],
+            "rot": [0, 0, 0],
+            "size": [0.008, 0.55, 0.11],
+            "color": "#F5F6F8",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-frame-top",
+            "name": "Frontrahmen oben",
+            "kind": "box",
+            "pos": [0.0, 0.251, -0.006],
+            "rot": [0, 0, 0],
+            "size": [0.535, 0.048, 0.012],
+            "color": "#FFFFFF",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-frame-left",
+            "name": "Frontrahmen links",
+            "kind": "box",
+            "pos": [0.2445, 0.0, -0.006],
+            "rot": [0, 0, 0],
+            "size": [0.046, 0.55, 0.012],
+            "color": "#FFFFFF",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-frame-right",
+            "name": "Frontrahmen rechts",
+            "kind": "box",
+            "pos": [-0.2445, 0.0, -0.006],
+            "rot": [0, 0, 0],
+            "size": [0.046, 0.55, 0.012],
+            "color": "#FFFFFF",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-frame-bot",
+            "name": "Frontblende unten (Sockel)",
+            "kind": "box",
+            "pos": [0.0, -0.238, -0.006],
+            "rot": [0, 0, 0],
+            "size": [0.535, 0.074, 0.012],
+            "color": "#FFFFFF",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-lip-l",
+            "name": "Innenfalz links",
+            "kind": "box",
+            "pos": [0.218, 0.012, -0.015],
+            "rot": [0, 0, 0],
+            "size": [0.01, 0.43, 0.01],
+            "color": "#E2E6EA",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-lip-r",
+            "name": "Innenfalz rechts",
+            "kind": "box",
+            "pos": [-0.218, 0.012, -0.015],
+            "rot": [0, 0, 0],
+            "size": [0.01, 0.43, 0.01],
+            "color": "#E2E6EA",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-lip-t",
+            "name": "Innenfalz oben",
+            "kind": "box",
+            "pos": [0.0, 0.223, -0.015],
+            "rot": [0, 0, 0],
+            "size": [0.446, 0.01, 0.01],
+            "color": "#E2E6EA",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "cab-lip-b",
+            "name": "Innenfalz unten",
+            "kind": "box",
+            "pos": [0.0, -0.197, -0.015],
+            "rot": [0, 0, 0],
+            "size": [0.446, 0.01, 0.01],
+            "color": "#E2E6EA",
+            "stroke": "#B0BEC5",
+            "material": "metal",
+            "assembly_part": "schrank"
+          },
+          {
+            "id": "rl-ctrl-body",
+            "name": "Smarte Regelleiste HmIP-FALMOT-C12",
+            "kind": "box",
+            "pos": [-0.02, 0.345, -0.086],
+            "rot": [0, 0, 0],
+            "size": [0.242, 0.085, 0.048],
+            "color": "#F4F6F8",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-cover",
+            "name": "Klarsicht-Abdeckung Regelleiste",
+            "kind": "box",
+            "pos": [-0.02, 0.347, -0.06],
+            "rot": [0, 0, 0],
+            "size": [0.228, 0.072, 0.005],
+            "color": "#EEF4F8",
+            "stroke": "#94A3B8",
+            "material": "glass",
+            "opacity": 0.45,
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-clip-l",
+            "name": "Hutschienen-Clip links",
+            "kind": "box",
+            "pos": [0.106, 0.345, -0.09],
+            "rot": [0, 0, 0],
+            "size": [0.012, 0.062, 0.026],
+            "color": "#65A30D",
+            "stroke": "#4D7C0F",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-clip-r",
+            "name": "Hutschienen-Clip rechts",
+            "kind": "box",
+            "pos": [-0.146, 0.345, -0.09],
+            "rot": [0, 0, 0],
+            "size": [0.012, 0.062, 0.026],
+            "color": "#65A30D",
+            "stroke": "#4D7C0F",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-display",
+            "name": "Statusdisplay & Funkmodul (868 MHz)",
+            "kind": "box",
+            "pos": [0.04, 0.352, -0.063],
+            "rot": [0, 0, 0],
+            "size": [0.056, 0.028, 0.004],
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "glass",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-ledbar",
+            "name": "LED-Funktionsanzeige Smart-Regelleiste",
+            "kind": "box",
+            "pos": [-0.045, 0.372, -0.063],
+            "rot": [0, 0, 0],
+            "size": [0.095, 0.008, 0.003],
+            "color": "#22C55E",
+            "stroke": "#15803D",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-rj10",
+            "name": "Buchsenleiste 12× RJ10 (3,3 V SELV)",
+            "kind": "box",
+            "pos": [-0.028, 0.305, -0.084],
+            "rot": [0, 0, 0],
+            "size": [0.165, 0.012, 0.02],
+            "color": "#37474F",
+            "stroke": "#263238",
+            "material": "matte",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rl-ctrl-pwr-gland",
+            "name": "230-V-Stromanschluss Kabelverschraubung",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [0.101, 0.345, -0.084],
+            "rot": [0, 0, 0],
+            "r": 0.009,
+            "h": 0.018,
+            "color": "#37474F",
+            "stroke": "#263238",
+            "material": "plastic",
+            "assembly_part": "regelleiste"
+          },
+          {
+            "id": "rail-l",
+            "name": "Montageschiene Edelstahl links",
+            "kind": "box",
+            "pos": [0.088, 0.025, -0.098],
+            "rot": [0, 0, 0],
+            "size": [0.02, 0.43, 0.01],
+            "color": "#B8C0C8",
+            "material": "chrome",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rail-r",
+            "name": "Montageschiene Edelstahl rechts",
+            "kind": "box",
+            "pos": [-0.145, 0.025, -0.098],
+            "rot": [0, 0, 0],
+            "size": [0.02, 0.43, 0.01],
+            "color": "#B8C0C8",
+            "material": "chrome",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bracket-l-top",
+            "name": "Konsolenarm links oben (RL)",
+            "kind": "box",
+            "pos": [0.088, 0.115, -0.075],
+            "rot": [0, 0, 0],
+            "size": [0.018, 0.024, 0.046],
+            "color": "#AEB6BE",
+            "material": "metal",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bracket-l-bot",
+            "name": "Konsolenarm links unten (VL)",
+            "kind": "box",
+            "pos": [0.088, -0.045, -0.075],
+            "rot": [0, 0, 0],
+            "size": [0.018, 0.024, 0.046],
+            "color": "#AEB6BE",
+            "material": "metal",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bracket-r-top",
+            "name": "Konsolenarm rechts oben (RL)",
+            "kind": "box",
+            "pos": [-0.145, 0.115, -0.075],
+            "rot": [0, 0, 0],
+            "size": [0.018, 0.024, 0.046],
+            "color": "#AEB6BE",
+            "material": "metal",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bracket-r-bot",
+            "name": "Konsolenarm rechts unten (VL)",
+            "kind": "box",
+            "pos": [-0.145, -0.045, -0.075],
+            "rot": [0, 0, 0],
+            "size": [0.018, 0.024, 0.046],
+            "color": "#AEB6BE",
+            "material": "metal",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "clamp-l-top",
+            "name": "Rohrschelle links oben",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [0.088, 0.115, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.021,
+            "h": 0.015,
+            "color": "#22262A",
+            "material": "matte",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "clamp-l-bot",
+            "name": "Rohrschelle links unten",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [0.088, -0.045, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.021,
+            "h": 0.015,
+            "color": "#22262A",
+            "material": "matte",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "clamp-r-top",
+            "name": "Rohrschelle rechts oben",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.145, 0.115, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.021,
+            "h": 0.015,
+            "color": "#22262A",
+            "material": "matte",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "clamp-r-bot",
+            "name": "Rohrschelle rechts unten",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.145, -0.045, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.021,
+            "h": 0.015,
+            "color": "#22262A",
+            "material": "matte",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bar-rl",
+            "name": "Rücklaufbalken Edelstahl (oben)",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.03, 0.115, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.018,
+            "h": 0.275,
+            "color": "#D8DDE3",
+            "material": "chrome",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "ring-rl-blue",
+            "name": "Markierungsring Rücklauf blau",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.028, 0.115, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0195,
+            "h": 0.014,
+            "color": "#1E66D0",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bv-rl-body",
+            "name": "Kugelhahn Rücklauf links (Messing)",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [0.142, 0.115, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.02,
+            "h": 0.068,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bv-rl-handle",
+            "name": "Flügelgriff Kugelhahn Rücklauf rot",
+            "kind": "box",
+            "pos": [0.155, 0.145, -0.048],
+            "rot": [0, 0, 0],
+            "size": [0.036, 0.018, 0.012],
+            "color": "#C62828",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "cap-rl-r",
+            "name": "Endstopfen Rücklauf rechts",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.174, 0.115, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.019,
+            "h": 0.014,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "kfe-rl-r",
+            "name": "Entlüfter/KFE-Hahn Rücklauf rechts",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.125, 0.152, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.011,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bar-vl",
+            "name": "Vorlaufbalken Edelstahl (unten)",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.042, -0.045, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.018,
+            "h": 0.3,
+            "color": "#D8DDE3",
+            "material": "chrome",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "ring-vl-red",
+            "name": "Markierungsring Vorlauf rot",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.028, -0.045, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0195,
+            "h": 0.014,
+            "color": "#D32F2F",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bv-vl-elbow",
+            "name": "Eckwinkel Vorlauf links (Messing)",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [0.132, -0.045, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.02,
+            "h": 0.048,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bv-vl-body",
+            "name": "Eck-Kugelhahn Vorlauf links",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [0.15, -0.088, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.02,
+            "h": 0.072,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "bv-vl-handle",
+            "name": "Griff Kugelhahn Vorlauf rot",
+            "kind": "box",
+            "pos": [0.15, -0.095, -0.022],
+            "rot": [0, 0, 0],
+            "size": [0.014, 0.034, 0.012],
+            "color": "#C62828",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "cap-vl-r",
+            "name": "Endstopfen Vorlauf rechts",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [-0.198, -0.045, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.019,
+            "h": 0.016,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "kfe-vl-r",
+            "name": "Entlüfter/KFE-Hahn Vorlauf rechts",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.172, -0.008, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.011,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-valve-1",
+            "name": "HK1 Rücklauf-Ventilkörper M30x1,5",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [0.048, 0.078, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0125,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "sa1-va80",
+            "name": "HK1 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.048, 0.07, -0.031],
+            "rot": [0, 0, 0],
+            "r": 0.017,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "sa1-body",
+            "name": "Stellantrieb HK1 (Schlafzimmer West · HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.048, 0.07, -0.006],
+            "rot": [0, 0, 0],
+            "r": 0.019,
+            "h": 0.038,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "sa1-ring",
+            "name": "HK1 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.048, 0.07, 0.014],
+            "rot": [0, 0, 0],
+            "r": 0.0185,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "sa1-cable",
+            "name": "HK1 Steuerleitung RJ10 (Regelleiste → sa1)",
+            "kind": "tube",
+            "points": [
+              [0.024, 0.302, -0.084],
+              [0.036, 0.255, -0.088],
+              [0.058, 0.165, -0.086],
+              [0.062, 0.095, -0.056],
+              [0.048, 0.07, -0.018]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa1"
+          },
+          {
+            "id": "rl-pipe-1",
+            "name": "HK1 Rücklaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[0.048, 0.056, -0.056], [0.042, 0.005, -0.074], [0.028, -0.145, -0.074]],
+            "to": "rl1",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-sleeve-1",
+            "name": "HK1 Rücklauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[0.028, -0.145, -0.074]],
+            "to": "rl1",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-1",
+            "name": "HK1 Durchflussmesser (Topmeter)",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [0.048, -0.004, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0085,
+            "h": 0.05,
+            "color": "#E3F2FD",
+            "material": "glass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-ring-1",
+            "name": "HK1 Topmeter Schwebekörper rot",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [0.048, -0.002, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.006,
+            "h": 0.014,
+            "color": "#D32F2F",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fit-1",
+            "name": "HK1 Vorlauf Klemmringverschraubung",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [0.048, -0.084, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0135,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-pipe-1",
+            "name": "HK1 Vorlaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[0.048, -0.106, -0.048], [0.049, -0.155, -0.052]],
+            "to": "vl1",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-sleeve-1",
+            "name": "HK1 Vorlauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[0.049, -0.155, -0.052]],
+            "to": "vl1",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-valve-2",
+            "name": "HK2 Rücklauf-Ventilkörper M30x1,5",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.002, 0.078, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0125,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "sa2-va80",
+            "name": "HK2 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.002, 0.07, -0.031],
+            "rot": [0, 0, 0],
+            "r": 0.017,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "sa2-body",
+            "name": "Stellantrieb HK2 (Schlafzimmer Ost · HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.002, 0.07, -0.006],
+            "rot": [0, 0, 0],
+            "r": 0.019,
+            "h": 0.038,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "sa2-ring",
+            "name": "HK2 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.002, 0.07, 0.014],
+            "rot": [0, 0, 0],
+            "r": 0.0185,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "sa2-cable",
+            "name": "HK2 Steuerleitung RJ10 (Regelleiste → sa2)",
+            "kind": "tube",
+            "points": [
+              [0.004, 0.302, -0.084],
+              [0.002, 0.255, -0.088],
+              [0.002, 0.165, -0.086],
+              [0.004, 0.095, -0.056],
+              [-0.002, 0.07, -0.018]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa2"
+          },
+          {
+            "id": "rl-pipe-2",
+            "name": "HK2 Rücklaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[-0.002, 0.056, -0.056], [-0.015, 0.005, -0.074], [-0.036, -0.145, -0.074]],
+            "to": "rl2",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-sleeve-2",
+            "name": "HK2 Rücklauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[-0.036, -0.145, -0.074]],
+            "to": "rl2",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-2",
+            "name": "HK2 Durchflussmesser (Topmeter)",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.002, -0.004, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0085,
+            "h": 0.05,
+            "color": "#E3F2FD",
+            "material": "glass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-ring-2",
+            "name": "HK2 Topmeter Schwebekörper rot",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.002, -0.002, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.006,
+            "h": 0.014,
+            "color": "#D32F2F",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fit-2",
+            "name": "HK2 Vorlauf Klemmringverschraubung",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [-0.002, -0.084, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0135,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-pipe-2",
+            "name": "HK2 Vorlaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[-0.002, -0.106, -0.048], [-0.012, -0.155, -0.052]],
+            "to": "vl2",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-sleeve-2",
+            "name": "HK2 Vorlauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[-0.012, -0.155, -0.052]],
+            "to": "vl2",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-valve-3",
+            "name": "HK3 Rücklauf-Ventilkörper M30x1,5",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.052, 0.078, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0125,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "sa3-va80",
+            "name": "HK3 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.052, 0.07, -0.031],
+            "rot": [0, 0, 0],
+            "r": 0.017,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "sa3-body",
+            "name": "Stellantrieb HK3 (Bad DG · HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.052, 0.07, -0.006],
+            "rot": [0, 0, 0],
+            "r": 0.019,
+            "h": 0.038,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "sa3-ring",
+            "name": "HK3 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.052, 0.07, 0.014],
+            "rot": [0, 0, 0],
+            "r": 0.0185,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "sa3-cable",
+            "name": "HK3 Steuerleitung RJ10 (Regelleiste → sa3)",
+            "kind": "tube",
+            "points": [
+              [-0.032, 0.302, -0.084],
+              [-0.042, 0.255, -0.088],
+              [-0.054, 0.165, -0.086],
+              [-0.056, 0.095, -0.056],
+              [-0.052, 0.07, -0.018]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa3"
+          },
+          {
+            "id": "rl-pipe-3",
+            "name": "HK3 Rücklaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[-0.052, 0.056, -0.056], [-0.068, 0.005, -0.074], [-0.098, -0.145, -0.074]],
+            "to": "rl3",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-sleeve-3",
+            "name": "HK3 Rücklauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[-0.098, -0.145, -0.074]],
+            "to": "rl3",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-3",
+            "name": "HK3 Durchflussmesser (Topmeter)",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.052, -0.004, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0085,
+            "h": 0.05,
+            "color": "#E3F2FD",
+            "material": "glass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-ring-3",
+            "name": "HK3 Topmeter Schwebekörper rot",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.052, -0.002, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.006,
+            "h": 0.014,
+            "color": "#D32F2F",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fit-3",
+            "name": "HK3 Vorlauf Klemmringverschraubung",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [-0.052, -0.084, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0135,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-pipe-3",
+            "name": "HK3 Vorlaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[-0.052, -0.106, -0.048], [-0.072, -0.155, -0.052]],
+            "to": "vl3",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-sleeve-3",
+            "name": "HK3 Vorlauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[-0.072, -0.155, -0.052]],
+            "to": "vl3",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-valve-4",
+            "name": "HK4 Rücklauf-Ventilkörper M30x1,5",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.102, 0.078, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0125,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "sa4-va80",
+            "name": "HK4 Ventiladapter VA80 (M30x1,5)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.102, 0.07, -0.031],
+            "rot": [0, 0, 0],
+            "r": 0.017,
+            "h": 0.014,
+            "color": "#B0BEC5",
+            "stroke": "#546E7A",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "sa4-body",
+            "name": "Stellantrieb HK4 (Treppenzimmer · HmIP-VDMOT)",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.102, 0.07, -0.006],
+            "rot": [0, 0, 0],
+            "r": 0.019,
+            "h": 0.038,
+            "color": "#F8FAFC",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "sa4-ring",
+            "name": "HK4 Hub-/Funktionsanzeige blau",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [-0.102, 0.07, 0.014],
+            "rot": [0, 0, 0],
+            "r": 0.0185,
+            "h": 0.005,
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "sa4-cable",
+            "name": "HK4 Steuerleitung RJ10 (Regelleiste → sa4)",
+            "kind": "tube",
+            "points": [
+              [-0.068, 0.302, -0.084],
+              [-0.088, 0.255, -0.088],
+              [-0.108, 0.165, -0.086],
+              [-0.112, 0.095, -0.056],
+              [-0.102, 0.07, -0.018]
+            ],
+            "r": 0.0028,
+            "smooth": true,
+            "closed": false,
+            "color": "#E2E8F0",
+            "stroke": "#64748B",
+            "material": "plastic",
+            "assembly_part": "sa4"
+          },
+          {
+            "id": "rl-pipe-4",
+            "name": "HK4 Rücklaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[-0.102, 0.056, -0.056], [-0.125, 0.005, -0.074], [-0.165, -0.145, -0.074]],
+            "to": "rl4",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "rl-sleeve-4",
+            "name": "HK4 Rücklauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[-0.165, -0.145, -0.074]],
+            "to": "rl4",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-4",
+            "name": "HK4 Durchflussmesser (Topmeter)",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.102, -0.004, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0085,
+            "h": 0.05,
+            "color": "#E3F2FD",
+            "material": "glass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fm-ring-4",
+            "name": "HK4 Topmeter Schwebekörper rot",
+            "kind": "cylinder",
+            "axis": "y",
+            "pos": [-0.102, -0.002, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.006,
+            "h": 0.014,
+            "color": "#D32F2F",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-fit-4",
+            "name": "HK4 Vorlauf Klemmringverschraubung",
+            "kind": "prism",
+            "axis": "y",
+            "sides": 6,
+            "pos": [-0.102, -0.084, -0.048],
+            "rot": [0, 0, 0],
+            "r": 0.0135,
+            "h": 0.044,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-pipe-4",
+            "name": "HK4 Vorlaufrohr Xtraconnect weiß",
+            "kind": "tube",
+            "points": [[-0.102, -0.106, -0.048], [-0.132, -0.155, -0.052]],
+            "to": "vl4",
+            "r": 0.008,
+            "smooth": true,
+            "closed": false,
+            "color": "#F4F5F6",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "vl-sleeve-4",
+            "name": "HK4 Vorlauf Schutzrohr rot",
+            "kind": "tube",
+            "points": [[-0.132, -0.155, -0.052]],
+            "to": "vl4",
+            "r": 0.0115,
+            "smooth": false,
+            "closed": false,
+            "color": "#E53935",
+            "material": "plastic",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "wpvl-stub",
+            "name": "Primäranschluss Vorlauf nach unten",
+            "kind": "tube",
+            "points": [[0.15, -0.124, -0.048], [0.185, -0.17, -0.055]],
+            "to": "wpvl",
+            "r": 0.0085,
+            "smooth": true,
+            "closed": false,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          },
+          {
+            "id": "wprl-stub",
+            "name": "Primäranschluss Rücklauf nach unten",
+            "kind": "tube",
+            "points": [[0.172, 0.115, -0.048], [0.175, 0.02, -0.078], [0.155, -0.16, -0.072]],
+            "to": "wprl",
+            "r": 0.0085,
+            "smooth": true,
+            "closed": false,
+            "color": "#C49A45",
+            "material": "brass",
+            "assembly_part": "verteiler"
+          }
+        ]
+      }
     }
-  },
-  "catalog_material": "material:kermi-x-net-verteiler-4"
+  }
 }

@@ -1,0 +1,56 @@
+{
+  "id": "wp-bus-liycy-aussen",
+  "component": "tga-component:cable-liycy-2x0-75",
+  "storey": "basement",
+  "position": [
+    7.009,
+    5.088,
+    -1.95
+  ],
+  "axes": {
+    "x": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "path": [
+    [
+      0.411,
+      0.0,
+      0.0
+    ],
+    [
+      0.411,
+      0.0,
+      1.63
+    ],
+    [
+      0.411,
+      0.995,
+      1.63
+    ],
+    [
+      0.789,
+      0.995,
+      1.63
+    ],
+    [
+      0.789,
+      0.995,
+      2.713
+    ]
+  ],
+  "system": "electrical-wp",
+  "planned": true,
+  "connections": {
+    "a": "wp-hrd-150.busin",
+    "b": "wp-aussengeraet.bus"
+  },
+  "note": "Steuerleitung LIYCY 2x0,75 mm² außen: HRD 150 -> Außengerät (1)"
+}

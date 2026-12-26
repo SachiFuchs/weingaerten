@@ -39,6 +39,14 @@
       "required": true
     },
     {
+      "key": "adhesive_thickness",
+      "name": "Kleberschichtdicke",
+      "type": "length",
+      "min": 0.001,
+      "max": 0.03,
+      "required": false
+    },
+    {
       "key": "pipe_direction",
       "name": "Rohrverlauf",
       "type": "choice",
@@ -98,6 +106,11 @@
     }
   ],
   "material_roles": [
+    {
+      "key": "adhesive",
+      "name": "Lehmkleber (3 mm)",
+      "default": "material:lehmkleber-naturbo"
+    },
     {
       "key": "board",
       "name": "Holzweichfaserplatte (60 mm)",

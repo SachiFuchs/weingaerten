@@ -144,7 +144,226 @@
           "stroke": "#6D5116",
           "metalness": 0.68
         }
-      ]
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "p1",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "x",
+            "r": 0.018,
+            "h": 0.12,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.65,
+            "roughness": 0.32
+          },
+          {
+            "id": "p2",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              0.048,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.018,
+              0.044,
+              0.044
+            ],
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.68,
+            "roughness": 0.3
+          },
+          {
+            "id": "p3",
+            "kind": "box",
+            "name": "Quader",
+            "pos": [
+              -0.048,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "size": [
+              0.018,
+              0.044,
+              0.044
+            ],
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.68,
+            "roughness": 0.3
+          },
+          {
+            "id": "p4",
+            "kind": "tube",
+            "name": "Strebe",
+            "r": 0.014,
+            "smooth": false,
+            "closed": false,
+            "color": "#C8A14B",
+            "stroke": "#C8A14B",
+            "pattern": "solid",
+            "material": "brass",
+            "points": [
+              [
+                0.008,
+                0.006,
+                0.0
+              ],
+              [
+                -0.028,
+                0.056,
+                0.0
+              ]
+            ],
+            "metalness": 0.65,
+            "roughness": 0.32
+          },
+          {
+            "id": "p5",
+            "kind": "tube",
+            "name": "Strebe",
+            "r": 0.006,
+            "smooth": false,
+            "closed": false,
+            "color": "#B0BEC5",
+            "stroke": "#B0BEC5",
+            "pattern": "solid",
+            "material": "metal",
+            "points": [
+              [
+                -0.026,
+                0.054,
+                0.0
+              ],
+              [
+                -0.048,
+                0.084,
+                0.0
+              ]
+            ],
+            "metalness": 0.75,
+            "roughness": 0.25
+          },
+          {
+            "id": "p6",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              -0.052,
+              0.09,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.03,
+            "h": 0.01,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#2E7D32",
+            "stroke": "#1B5E20",
+            "pattern": "solid",
+            "material": "plastic",
+            "roughness": 0.4
+          },
+          {
+            "id": "p7",
+            "kind": "cylinder",
+            "name": "Scheibe",
+            "pos": [
+              -0.052,
+              0.09,
+              0.006
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "w",
+            "r": 0.009,
+            "h": 0.008,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#C8A14B",
+            "stroke": "#7C5E1A",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.7
+          },
+          {
+            "id": "p8",
+            "kind": "cylinder",
+            "name": "Zylinder",
+            "pos": [
+              0.016,
+              -0.024,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "axis": "y",
+            "r": 0.008,
+            "h": 0.018,
+            "arc_start": 0,
+            "arc_angle": 360,
+            "cut_start": 0,
+            "cut_end": 0,
+            "color": "#B88A2E",
+            "stroke": "#6D5116",
+            "pattern": "solid",
+            "material": "brass",
+            "metalness": 0.68
+          }
+        ]
+      }
     }
   },
   "properties": {

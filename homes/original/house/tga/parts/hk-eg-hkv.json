@@ -10,6 +10,9 @@
   "z": 1.575,
   "depth": 0.129,
   "rot": {},
+  "open_ok": [
+    "pwr"
+  ],
   "system": "heating-wp",
   "connections": {
     "wpvl": "wp-hk2-eg-vl.b",

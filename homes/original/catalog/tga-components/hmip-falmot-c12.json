@@ -1,0 +1,165 @@
+{
+  "id": "hmip-falmot-c12",
+  "name": "Homematic IP Smart-Regelleiste 12-fach motorisch (HmIP-FALMOT-C12)",
+  "description": "Smarte 12-fach Flächenheizungs-Regelleiste (868 MHz, Homematic IP HCU1/App, automatischer hydraulischer Abgleich) für motorische Stellantriebe (HmIP-VDMOT) mit 230-V-Netzanschluss (NYM-J 3×1,5 mm²) und 12× 3,3-V-SELV-Steuerabgängen (RJ10).",
+  "class": "tga-class:terminal",
+  "din276": "420",
+  "system_type": "Smart Home",
+  "params": {
+    "terminal_type": "distribution_board",
+    "mounting": "surface",
+    "width": 0.242,
+    "height": 0.085,
+    "depth": 0.052
+  },
+  "note": "Smarte Regelleiste (868 MHz, Direct-Link + HmIP-HCU1, stetige 0–100 %-Regelung, TÜV-geprüfter automatischer hydraulischer Abgleich) mit 230-V-Stromanschluss (pwr) und 12× RJ10-Abgängen für motorische Stellantriebe (HmIP-VDMOT).",
+  "properties": {
+    "width": { "value": 0.242, "unit": "m", "source": "datasheet:homematic-ip-hmip-falmot-c12" },
+    "height": { "value": 0.085, "unit": "m", "source": "datasheet:homematic-ip-hmip-falmot-c12" },
+    "depth": { "value": 0.052, "unit": "m", "source": "datasheet:homematic-ip-hmip-falmot-c12" },
+    "manufacturer_article_no": { "value": "153621A0", "unit": null, "source": "datasheet:homematic-ip-hmip-falmot-c12" }
+  },
+  "placement": {
+    "hosts": ["wall"],
+    "modes": ["on"]
+  },
+  "connection": {
+    "line": "power",
+    "accepts": ["L", "N", "PE"]
+  },
+  "install": {
+    "trade": "heating",
+    "group": "Regelung",
+    "shape": "box",
+    "size": [0.242, 0.085, 0.052],
+    "ports": [
+      {
+        "id": "pwr",
+        "pos": [0.121, 0.0, -0.026],
+        "dir": [1, 0, 0],
+        "line": "conduit",
+        "dn": 20,
+        "cores": [3],
+        "cable_types": ["NYM-J"],
+        "gender": "any",
+        "angle": "any",
+        "label": "230 V Stromanschluss Regelleiste (NYM-J 3×1,5)"
+      }
+    ],
+    "layout": {
+      "symbol": "box",
+      "size": [0.242, 0.085, 0.052],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "body",
+            "name": "Gehäuse Smart-Regelleiste HmIP-FALMOT-C12",
+            "kind": "box",
+            "pos": [0.0, 0.0, -0.028],
+            "rot": [0, 0, 0],
+            "size": [0.242, 0.085, 0.046],
+            "color": "#F4F6F8",
+            "stroke": "#90A4AE",
+            "material": "plastic"
+          },
+          {
+            "id": "cover",
+            "name": "Klarsicht-Schutzabdeckung",
+            "kind": "box",
+            "pos": [0.0, 0.002, -0.002],
+            "rot": [0, 0, 0],
+            "size": [0.232, 0.072, 0.006],
+            "color": "#EEF4F8",
+            "stroke": "#94A3B8",
+            "material": "glass",
+            "opacity": 0.45
+          },
+          {
+            "id": "clip-l",
+            "name": "Hutschienen-Clip links",
+            "kind": "box",
+            "pos": [0.126, 0.0, -0.032],
+            "rot": [0, 0, 0],
+            "size": [0.012, 0.064, 0.028],
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic"
+          },
+          {
+            "id": "clip-r",
+            "name": "Hutschienen-Clip rechts",
+            "kind": "box",
+            "pos": [-0.126, 0.0, -0.032],
+            "rot": [0, 0, 0],
+            "size": [0.012, 0.064, 0.028],
+            "color": "#1E88E5",
+            "stroke": "#1565C0",
+            "material": "plastic"
+          },
+          {
+            "id": "pwr-gland",
+            "name": "230-V-Kabelverschraubung / Netzanschluss",
+            "kind": "cylinder",
+            "axis": "x",
+            "pos": [0.121, 0.0, -0.026],
+            "rot": [0, 0, 0],
+            "r": 0.009,
+            "h": 0.018,
+            "color": "#37474F",
+            "stroke": "#263238",
+            "material": "plastic"
+          },
+          {
+            "id": "display",
+            "name": "LC-Statusdisplay",
+            "kind": "box",
+            "pos": [-0.048, 0.012, -0.005],
+            "rot": [0, 0, 0],
+            "size": [0.056, 0.026, 0.003],
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "glass"
+          },
+          {
+            "id": "smart-led",
+            "name": "Smart-LED-Funktionsleiste (868 MHz)",
+            "kind": "box",
+            "pos": [0.035, 0.028, -0.004],
+            "rot": [0, 0, 0],
+            "size": [0.095, 0.007, 0.003],
+            "color": "#22C55E",
+            "stroke": "#15803D",
+            "material": "plastic"
+          },
+          {
+            "id": "btn-sys",
+            "name": "Systemtaste / Funk-Pairing",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [0.006, 0.012, -0.004],
+            "rot": [0, 0, 0],
+            "r": 0.0085,
+            "h": 0.004,
+            "color": "#DCE3E8",
+            "stroke": "#607D8B",
+            "material": "plastic"
+          },
+          {
+            "id": "rj-strip",
+            "name": "Buchsenleiste 12× RJ10 (3,3 V SELV)",
+            "kind": "box",
+            "pos": [-0.01, -0.036, -0.026],
+            "rot": [0, 0, 0],
+            "size": [0.175, 0.012, 0.018],
+            "color": "#37474F",
+            "stroke": "#263238",
+            "material": "matte"
+          }
+        ]
+      }
+    }
+  },
+  "catalog_material": "material:hmip-falmot-c12"
+}

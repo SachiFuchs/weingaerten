@@ -13,12 +13,10 @@
     "plane": 0.0,
     "turn": 0.0
   },
-  "open_ok": [
-    "b"
-  ],
   "system": "water-supply-kg",
   "medium": "cold_water",
   "connections": {
-    "a": "tw-kg-mepla-abgang.b"
+    "a": "tw-kg-mepla-abgang.b",
+    "b": "wp-tw-kw-t-abzweig.a"
   }
 }

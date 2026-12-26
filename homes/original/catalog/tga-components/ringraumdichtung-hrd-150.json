@@ -63,7 +63,129 @@
         "dn": 16,
         "gender": "any",
         "angle": "any",
-        "label": "Durchführung außen"
+        "label": "Durchführung 5/8\" innen"
+      },
+      {
+        "id": "km1in",
+        "pos": [
+          0.042,
+          0,
+          -0.04
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "metal",
+        "dn": 6,
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung 1/4\" außen"
+      },
+      {
+        "id": "km1out",
+        "pos": [
+          0.042,
+          0,
+          0.04
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "metal",
+        "dn": 6,
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung 1/4\" innen"
+      },
+      {
+        "id": "busin",
+        "pos": [
+          -0.042,
+          0,
+          -0.04
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          2
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung LIYCY außen"
+      },
+      {
+        "id": "busout",
+        "pos": [
+          -0.042,
+          0,
+          0.04
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "conduit",
+        "dn": 16,
+        "cores": [
+          2
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung LIYCY innen"
+      },
+      {
+        "id": "pwrin",
+        "pos": [
+          0.021,
+          0.0364,
+          -0.04
+        ],
+        "dir": [
+          0,
+          0,
+          -1
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "cores": [
+          3,
+          5
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung 230 V außen"
+      },
+      {
+        "id": "pwrout",
+        "pos": [
+          0.021,
+          0.0364,
+          0.04
+        ],
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "line": "conduit",
+        "dn": 20,
+        "cores": [
+          3,
+          5
+        ],
+        "gender": "any",
+        "angle": "any",
+        "label": "Durchführung 230 V innen"
       }
     ],
     "layout": {
@@ -73,40 +195,512 @@
         0.15,
         0.08
       ],
-      "shapes": [
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": 0,
-          "r": 0.075,
-          "stroke": "#111827",
-          "fill": "#374151"
-        },
-        {
-          "kind": "circle",
-          "x": -0.03,
-          "y": 0.02,
-          "r": 0.012,
-          "stroke": "#F8FAFC",
-          "fill": "#111827"
-        },
-        {
-          "kind": "circle",
-          "x": 0.03,
-          "y": 0.02,
-          "r": 0.012,
-          "stroke": "#F8FAFC",
-          "fill": "#111827"
-        },
-        {
-          "kind": "circle",
-          "x": 0,
-          "y": -0.03,
-          "r": 0.012,
-          "stroke": "#F8FAFC",
-          "fill": "#111827"
-        }
-      ]
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "epdm-core",
+            "name": "EPDM-Dichtkörper DN 150",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.075,
+            "h": 0.07,
+            "color": "#2D333B",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "plate-front",
+            "name": "Pressplatte Edelstahl vorne",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.036
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.073,
+            "h": 0.004,
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "chrome",
+            "pattern": "brushed",
+            "pattern_color": "#90A4AE"
+          },
+          {
+            "id": "plate-back",
+            "name": "Pressplatte Edelstahl hinten",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              -0.036
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.073,
+            "h": 0.004,
+            "color": "#CFD8DC",
+            "stroke": "#455A64",
+            "material": "chrome",
+            "pattern": "brushed",
+            "pattern_color": "#90A4AE"
+          },
+          {
+            "id": "bolt-center",
+            "name": "Spannschraube Mitte",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.0,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.008,
+            "h": 0.009,
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "bolt-center-hex",
+            "name": "Innensechskant Mitte",
+            "kind": "prism",
+            "axis": "w",
+            "sides": 6,
+            "pos": [
+              0.0,
+              0.0,
+              0.046
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0045,
+            "h": 0.002,
+            "color": "#263238",
+            "stroke": "#6D4C2F",
+            "material": "metal"
+          },
+          {
+            "id": "bolt-1",
+            "name": "Spannschraube 1",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0502,
+              0.029,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.007,
+            "h": 0.008,
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "bolt-2",
+            "name": "Spannschraube 2",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0,
+              0.058,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.007,
+            "h": 0.008,
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "bolt-3",
+            "name": "Spannschraube 3",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.0502,
+              0.029,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.007,
+            "h": 0.008,
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "bolt-4",
+            "name": "Spannschraube 4",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.0502,
+              -0.029,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.007,
+            "h": 0.008,
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "bolt-5",
+            "name": "Spannschraube 5",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.0,
+              -0.058,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.007,
+            "h": 0.008,
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "bolt-6",
+            "name": "Spannschraube 6",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.0502,
+              -0.029,
+              0.041
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.007,
+            "h": 0.008,
+            "color": "#9AA3AB",
+            "stroke": "#455A64",
+            "material": "chrome"
+          },
+          {
+            "id": "seal-ring-1",
+            "name": "Zwiebelring Öffnung 1",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0.042,
+              0.0,
+              0.0385
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.015,
+            "r_inner": 0.009,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte",
+            "h": 0.004
+          },
+          {
+            "id": "seal-hole-1",
+            "name": "Durchführung 1",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.042,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0085,
+            "h": 0.079,
+            "color": "#111827",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "seal-ring-2",
+            "name": "Zwiebelring Öffnung 2",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0.021,
+              0.0364,
+              0.0385
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.015,
+            "r_inner": 0.009,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte",
+            "h": 0.004
+          },
+          {
+            "id": "seal-hole-2",
+            "name": "Durchführung 2",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.021,
+              0.0364,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0085,
+            "h": 0.079,
+            "color": "#111827",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "seal-ring-3",
+            "name": "Zwiebelring Öffnung 3",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              -0.021,
+              0.0364,
+              0.0385
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.015,
+            "r_inner": 0.009,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte",
+            "h": 0.004
+          },
+          {
+            "id": "seal-hole-3",
+            "name": "Durchführung 3",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.021,
+              0.0364,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0085,
+            "h": 0.079,
+            "color": "#111827",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "seal-ring-4",
+            "name": "Zwiebelring Öffnung 4",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              -0.042,
+              0.0,
+              0.0385
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.015,
+            "r_inner": 0.009,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte",
+            "h": 0.004
+          },
+          {
+            "id": "seal-hole-4",
+            "name": "Durchführung 4",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.042,
+              0.0,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0085,
+            "h": 0.079,
+            "color": "#111827",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "seal-ring-5",
+            "name": "Zwiebelring Öffnung 5",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              -0.021,
+              -0.0364,
+              0.0385
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.015,
+            "r_inner": 0.009,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte",
+            "h": 0.004
+          },
+          {
+            "id": "seal-hole-5",
+            "name": "Durchführung 5",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              -0.021,
+              -0.0364,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0085,
+            "h": 0.079,
+            "color": "#111827",
+            "stroke": "#455A64",
+            "material": "matte"
+          },
+          {
+            "id": "seal-ring-6",
+            "name": "Zwiebelring Öffnung 6",
+            "kind": "ring",
+            "axis": "w",
+            "profile": "flat",
+            "pos": [
+              0.021,
+              -0.0364,
+              0.0385
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r_outer": 0.015,
+            "r_inner": 0.009,
+            "color": "#1F2937",
+            "stroke": "#455A64",
+            "material": "matte",
+            "h": 0.004
+          },
+          {
+            "id": "seal-hole-6",
+            "name": "Durchführung 6",
+            "kind": "cylinder",
+            "axis": "w",
+            "pos": [
+              0.021,
+              -0.0364,
+              0.0
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "r": 0.0085,
+            "h": 0.079,
+            "color": "#111827",
+            "stroke": "#455A64",
+            "material": "matte"
+          }
+        ]
+      }
     }
   }
 }

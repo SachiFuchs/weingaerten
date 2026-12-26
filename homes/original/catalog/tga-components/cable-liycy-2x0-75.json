@@ -40,8 +40,16 @@
     "ports": [
       {
         "id": "a",
-        "pos": [0, 0, 0],
-        "dir": [-1, 0, 0],
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          -1,
+          0,
+          0
+        ],
         "line": "power",
         "dn": 2,
         "gender": "any",
@@ -50,8 +58,16 @@
       },
       {
         "id": "b",
-        "pos": [0, 0, 0],
-        "dir": [1, 0, 0],
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "dir": [
+          1,
+          0,
+          0
+        ],
         "at_length": true,
         "line": "power",
         "dn": 2,
@@ -63,8 +79,35 @@
     "layout": {
       "symbol": "cable",
       "shapes": [
-        {"kind": "line", "x": 0, "y": 0, "x2": 1.0, "y2": 0, "stroke": "#6B7280"}
-      ]
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 0,
+          "x2": 1.0,
+          "y2": 0,
+          "stroke": "#6B7280"
+        }
+      ],
+      "model3d": {
+        "version": 1,
+        "active": true,
+        "primitives": [
+          {
+            "id": "cable-liycy",
+            "kind": "tube",
+            "name": "LIYCY 2×0,75 mm²",
+            "r": 0.003,
+            "smooth": false,
+            "closed": false,
+            "color": "#6B7280",
+            "stroke": "#374151",
+            "pattern": "solid",
+            "material": "plastic",
+            "from": "a",
+            "to": "b"
+          }
+        ]
+      }
     }
   }
 }

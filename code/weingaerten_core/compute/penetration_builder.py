@@ -54,7 +54,8 @@ class PenetrationBuilder:
                                          wall.get("category") == "exterior_wall", storey))
             for ceiling in storey.get("ceilings") or []:
                 joists = ceiling.get("joists") or {}
-                top = ceiling["z_top"] + float(joists.get("height") or 0.0)
+                conc_top = max((float(c["z1"]) for c in (ceiling.get("concrete_areas") or [])), default=ceiling["z_top"])
+                top = max(ceiling["z_top"] + float(joists.get("height") or 0.0), conc_top)
                 bodies.append(self._body("ceiling:%s/%s" % (sid, ceiling["id"]), ceiling.get("name") or ceiling["id"],
                                          "ceiling", ceiling["polygon"], ceiling["z_bottom"], top,
                                          top - ceiling["z_bottom"], "dach" in (ceiling.get("name") or "").lower(),
@@ -65,9 +66,7 @@ class PenetrationBuilder:
                         bodies.append(self._body("floor:%s/%s" % (sid, floor["id"]), floor.get("name") or floor["id"],
                                                  "floor", [(x, y), (x + w, y), (x + w, y + h), (x, y + h)],
                                                  floor["z_bottom"], floor["z_top"], floor["thickness"], False, storey))
-        slab = self._foundation_body()
-        if slab:
-            bodies.append(slab)
+        bodies.extend(self._foundation_bodies())
         return bodies
 
     @staticmethod
@@ -77,18 +76,29 @@ class PenetrationBuilder:
                 "z0": float(z0), "z1": float(z1), "thickness": float(thickness), "exterior": exterior,
                 "storey": storey["id"], "cutouts": []}
 
-    def _foundation_body(self) -> Optional[Dict[str, Any]]:
+    def _foundation_bodies(self) -> List[Dict[str, Any]]:
         spec = self._model.get("foundation_spec")
         if not spec:
-            return None
+            return []
         built = self._model.get("foundation")
+        if built and built.get("zoned"):
+            out: List[Dict[str, Any]] = []
+            for zone in built.get("zones") or []:
+                if zone.get("storey_floor_ref"):
+                    continue
+                cutouts = [[tuple(p) for p in c] for c in (zone.get("cutouts") or [])]
+                out.append({"element": "foundation:%s" % zone["id"], "name": zone["name"], "kind": "foundation",
+                            "polygon": [tuple(p) for p in zone["polygon"]], "z0": float(zone["z_bottom"]),
+                            "z1": float(zone["z_top"]), "thickness": float(zone["thickness"]),
+                            "exterior": True, "storey": None, "cutouts": cutouts})
+            return out
         polygon = built["polygon"] if built else (spec.get("poly") or self._ground_bbox())
         if not polygon:
-            return None
+            return []
         thickness = float(spec["info"]["thickness"])
-        return {"element": "foundation:main", "name": spec.get("name") or "Bodenplatte", "kind": "foundation",
-                "polygon": [tuple(p) for p in polygon], "z0": spec["top"] - thickness, "z1": spec["top"],
-                "thickness": thickness, "exterior": True, "storey": None, "cutouts": spec.get("cutouts") or []}
+        return [{"element": "foundation:main", "name": spec.get("name") or "Bodenplatte", "kind": "foundation",
+                 "polygon": [tuple(p) for p in polygon], "z0": spec["top"] - thickness, "z1": spec["top"],
+                 "thickness": thickness, "exterior": True, "storey": None, "cutouts": spec.get("cutouts") or []}]
 
     def _ground_bbox(self) -> Optional[List[tuple]]:
         # the foundation follows the outline; when the outline is not closed the exterior walls give its extent
