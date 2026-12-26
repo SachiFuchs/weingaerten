@@ -7,7 +7,9 @@ from .heating_svg_helpers import HeatingSvgHelpers
 
 logger = logging.getLogger(__name__)
 
+# Ordered right-to-left (4..1) so U-channels to DG rooms (1..4) nest without crossings.
 DG_COLS = (166, 224, 282, 340)
+DG_CIRCUIT_ORDER = (4, 3, 2, 1)
 
 
 class HeatingSvgDg:
@@ -59,13 +61,13 @@ class HeatingSvgDg:
             '    <circle cx="128" cy="345" r="4.5" fill="#DC2626"/><text x="94" y="338" class="vl-txt">wpvl</text>',
             '  </g>',
         ]
-        for idx, cx in enumerate(DG_COLS, 1):
-            node_id = "dg-hk0%d" % idx
-            vkey = "dg_v%d" % idx
-            out.append("  " + h.valve_icon(cx, 282, "V%d" % idx, vkey, node_id, is_top=True))
-            out.append("  " + h.topmeter_icon(cx + 18, 345, "T%d" % idx, vkey, node_id))
-            out.append('  <text x="%d" y="384" text-anchor="end" class="rl-txt">rl%d</text>' % (cx - 6, idx))
-            out.append('  <text x="%d" y="384" text-anchor="start" class="vl-txt">vl%d</text>' % (cx + 25, idx))
+        for cx, hk_num in zip(DG_COLS, DG_CIRCUIT_ORDER):
+            node_id = "dg-hk0%d" % hk_num
+            vkey = "dg_v%d" % hk_num
+            out.append("  " + h.valve_icon(cx, 282, "V%d" % hk_num, vkey, node_id, is_top=True))
+            out.append("  " + h.topmeter_icon(cx + 18, 345, "T%d" % hk_num, vkey, node_id))
+            out.append('  <text x="%d" y="384" text-anchor="end" class="rl-txt">rl%d</text>' % (cx - 6, hk_num))
+            out.append('  <text x="%d" y="384" text-anchor="start" class="vl-txt">vl%d</text>' % (cx + 25, hk_num))
         return "\n".join(out)
 
     @classmethod
@@ -199,19 +201,22 @@ class HeatingSvgDg:
 
     @staticmethod
     def _dg_pipes() -> str:
+        """Route HK 1–4 U-channels nested from inner (HK 1) to outer (HK 4) without crossings."""
         h = HeatingSvgHelpers
+        col_by_hk = dict(zip(DG_CIRCUIT_ORDER, DG_COLS))
         targets = [
-            (560, 620, 404, 412, "dg-hk01"),
-            (860, 920, 420, 428, "dg-hk02"),
-            (1330, 1410, 436, 444, "dg-hk03"),
-            (1700, 1780, 452, 460, "dg-hk04"),
+            (1, 560, 620, 404, 412, "dg-hk01"),
+            (2, 860, 920, 420, 428, "dg-hk02"),
+            (3, 1330, 1410, 436, 444, "dg-hk03"),
+            (4, 1700, 1780, 452, 460, "dg-hk04"),
         ]
         out: List[str] = []
-        for idx, ((x_vl, x_rl, y_vl, y_rl, pid), cx) in enumerate(zip(targets, DG_COLS), 1):
+        for hk_num, x_vl, x_rl, y_vl, y_rl, pid in targets:
+            cx = col_by_hk[hk_num]
             out.append("  " + h.flow_pts([(cx + 18, 354), (cx + 18, y_vl), (x_vl, y_vl), (x_vl, 390)],
                                          "pipe-vl-hk", "arr-vl-sm", [1], pid))
             out.append("  " + h.flow_pts([(x_rl, 390), (x_rl, y_rl), (cx, y_rl), (cx, 287)],
                                          "pipe-rl-hk", "arr-rl-sm", [1], pid))
-            out.append('  <text x="%d" y="400" text-anchor="end" class="vl-txt">VL%d</text>' % (x_vl - 4, idx))
-            out.append('  <text x="%d" y="400" text-anchor="start" class="rl-txt">RL%d</text>' % (x_rl + 4, idx))
+            out.append('  <text x="%d" y="400" text-anchor="end" class="vl-txt">VL%d</text>' % (x_vl - 4, hk_num))
+            out.append('  <text x="%d" y="400" text-anchor="start" class="rl-txt">RL%d</text>' % (x_rl + 4, hk_num))
         return "\n".join(out)

@@ -137,6 +137,7 @@
     });
 
     setPipeFlow(svg, "km", wp.modulation_pct > 0, wp.modulation_pct >= 70);
+    setPipeFlow(svg, "wp-int", wp.b10_m3h > 0.15, wp.b10_m3h >= 0.8);
     setPipeFlow(svg, "primary", !isDhw && wp.b10_m3h > 0.15, wp.b10_m3h >= 0.8);
     setPipeFlow(svg, "dhw", isDhw, true);
     setPipeFlow(svg, "hk1", hk1.pump_running && hk1.flow_lpm > 0.05, hk1.flow_lpm >= 3.5);
@@ -144,6 +145,21 @@
     setPipeFlow(svg, "ve", Boolean(ctrl.ve_ball_valve), false);
     setPipeFlow(svg, "ww", true, isDhw);
     setPipeFlow(svg, "kw", true, false);
+
+    var vHz = svg.getElementById("hz-3way-hz");
+    var vWw = svg.getElementById("hz-3way-ww");
+    if (vHz && vWw) {
+      vHz.setAttribute("fill", isDhw ? "#F1F5F9" : "#DC2626");
+      vHz.setAttribute("stroke", isDhw ? "#94A3B8" : "#991B1B");
+      vWw.setAttribute("fill", isDhw ? "#EA580C" : "#F1F5F9");
+      vWw.setAttribute("stroke", isDhw ? "#9A3412" : "#94A3B8");
+    }
+    var mm2Byp = svg.getElementById("hz-mm2-bypass");
+    if (mm2Byp) {
+      var mixing = Number(hk2.mm2_pct || 0) < 95;
+      mm2Byp.setAttribute("fill", mixing ? "#2563EB" : "#F1F5F9");
+      mm2Byp.setAttribute("stroke", mixing ? "#1D4ED8" : "#94A3B8");
+    }
 
     setSpin(svg, "hz-fan-blades", wp.modulation_pct > 0, wp.modulation_pct >= 70);
     setSpin(svg, "hz-comp-rotor", Boolean(cyc.running), wp.modulation_pct >= 70);

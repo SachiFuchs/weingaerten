@@ -219,29 +219,28 @@ class HeatingSvgHelpers:
 
     @staticmethod
     def fbh_coil(x: float, y: float, w: float, h: float, pattern: str = "spiral") -> str:
-        """Render a compact spiral or meander underfloor heating loop glyph."""
-        cx = x + w / 2.0
-        if pattern == "spiral":
-            return (
-                '<path d="M %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f" '
-                'stroke="#DC2626" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
-                '<path d="M %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f" '
-                'stroke="#2563EB" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
-                % (
-                    x + 10, y + h - 4, x + 10, y + 6, x + w - 10, y + 6, x + w - 10, y + h - 10,
-                    x + 20, y + h - 10, x + 20, y + 13, x + w - 20, y + 13, x + w - 20, y + h - 17, cx, y + h - 17,
-                    cx, y + h - 17, cx, y + 20, x + w - 28, y + 20, x + w - 28, y + h - 4,
-                )
-            )
+        """Render a bifilar spiral underfloor heating loop (Vorlauf red, Rücklauf blue)."""
+        _ = pattern  # All FBH circuits use bifilar spiral (schneckenförmige Verlegung).
+        sx = min(9.0, (w - 20.0) / 7.0)
+        sy = (h - 10.0) / 5.0
+        xl0, xl1, xl2, xl3 = x + 10.0, x + 10.0 + sx, x + 10.0 + 2.0 * sx, x + 10.0 + 3.0 * sx
+        xr0, xr1, xr2 = x + w - 10.0, x + w - 10.0 - sx, x + w - 10.0 - 2.0 * sx
+        yt0, yt1, yt2 = y + 4.0, y + 4.0 + sy, y + 4.0 + 2.0 * sy
+        yb2, yb1, yb0 = y + 4.0 + 3.0 * sy, y + 4.0 + 4.0 * sy, y + 4.0 + 5.0 * sy
+        y_entry = y + h - 1.5
+        vl_pts = [
+            (xl0, y_entry), (xl0, yt0), (xr0, yt0), (xr0, yb0),
+            (xl2, yb0), (xl2, yt2), (xr2, yt2), (xr2, yb2), (xl3, yb2),
+        ]
+        rl_pts = [
+            (xl3, yb2), (xl3, yb1), (xr1, yb1), (xr1, yt1), (xl1, yt1), (xl1, y_entry),
+        ]
+        vl_d = "M " + " L ".join("%.1f,%.1f" % p for p in vl_pts)
+        rl_d = "M " + " L ".join("%.1f,%.1f" % p for p in rl_pts)
         return (
-            '<path d="M %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f" '
-            'stroke="#DC2626" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
-            '<path d="M %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f L %.1f,%.1f" '
-            'stroke="#2563EB" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
-            % (
-                x + 10, y + h - 4, x + 10, y + 7, x + 25, y + 7, x + 25, y + h - 10,
-                x + 42, y + h - 10, x + 42, y + 7, cx, y + 7,
-                cx, y + 7, cx, y + h - 10, x + w - 25, y + h - 10, x + w - 25, y + 7,
-                x + w - 10, y + 7, x + w - 10, y + h - 4,
-            )
+            '<path d="%s" stroke="#DC2626" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+            '<path d="%s" stroke="#2563EB" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+            '<circle cx="%.1f" cy="%.1f" r="2.1" fill="#DC2626"/>'
+            '<circle cx="%.1f" cy="%.1f" r="2.1" fill="#2563EB"/>'
+            % (vl_d, rl_d, xl0, y_entry, xl1, y_entry)
         )

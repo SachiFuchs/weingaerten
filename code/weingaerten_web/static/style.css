@@ -540,6 +540,9 @@ html.embed #sh-detail-pane{width:100%!important;max-width:none;max-height:none;p
 .hz-kpi-lbl{font-size:.72rem;color:#64748B;text-transform:uppercase;letter-spacing:.03em}
 .hz-kpi-val{font-size:1.02rem;color:#0F172A;font-variant-numeric:tabular-nums}
 .hz-kpi-sub{font-size:.74rem;color:#475569}
+.hz-kpi-inp{display:inline-flex;align-items:center;gap:.25rem;margin-top:.12rem;font-size:.73rem;color:#475569}
+.hz-kpi-inp input{width:4.3rem;padding:1px 4px;border:1px solid #CBD5E1;border-radius:4px;font:inherit;font-weight:600;color:#0F172A;background:#F8FAFC;font-variant-numeric:tabular-nums}
+.hz-kpi-inp input:focus{outline:none;border-color:#1C69D4;background:#fff}
 .hz-alerts{display:flex;flex-direction:column;gap:.28rem}
 .hz-alert{padding:.32rem .65rem;border-radius:5px;font-size:.82rem;border-left:4px solid #64748B}
 .hz-alert-alarm{background:#FEE2E2;border-left-color:#DC2626;color:#7F1D1D}

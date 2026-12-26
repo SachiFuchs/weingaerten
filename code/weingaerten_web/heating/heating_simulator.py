@@ -3,6 +3,7 @@ import logging
 from typing import Any, Dict, List, Tuple
 
 from .heating_defaults import HeatingDefaults
+from .heating_power_estimator import HeatingPowerEstimator
 from .refrigerant_cycle_model import RefrigerantCycleModel
 
 logger = logging.getLogger(__name__)
@@ -59,9 +60,11 @@ class HeatingSimulator:
         )
 
         dhw_state = self._simulate_dhw(controls, is_dhw, dhw_target, primary_vl)
+        live_room_sensors, modbus_live = self._live_telemetry_flags(live_snapshot)
         hyd = self._compute_primary_and_cop(
             t_out, primary_vl, dg_flow, eg_flow, dg_power, eg_power,
-            dhw_state["charge_w"], is_dhw, controls,
+            dhw_state["charge_w"], is_dhw, controls, m1_running, m22_running,
+            live_room_sensors, modbus_live,
         )
         alerts = self._build_alerts(
             f51_alarm, f52_alarm, f51_limit, f52_limit, hyd["b10_m3h"],
@@ -91,6 +94,19 @@ class HeatingSimulator:
             "eg_circuits": eg_rows,
             "alerts": alerts,
         }
+
+    @staticmethod
+    def _live_telemetry_flags(live_snapshot: Dict[str, Any]) -> Tuple[int, bool]:
+        """Count active live room sensors and detect whether Weishaupt Modbus is active."""
+        room_sensors = sum(
+            1 for s in (live_snapshot.get("room_readings") or {}).values()
+            if isinstance(s, dict) and s.get("temperature_c") is not None
+        )
+        modbus_live = any(
+            isinstance(p, dict) and p.get("id") == "weishaupt_modbus" and p.get("state") == "active"
+            for p in (live_snapshot.get("providers") or [])
+        )
+        return room_sensors, modbus_live
 
     @staticmethod
     def _curve_temp(t_out: float, slope: float, base_c: float, low_c: float, high_c: float) -> float:
@@ -167,7 +183,9 @@ class HeatingSimulator:
     @staticmethod
     def _compute_primary_and_cop(t_out: float, primary_vl: float, dg_flow: float, eg_flow: float,
                                  dg_power: float, eg_power: float, dhw_charge_w: float,
-                                 is_dhw: bool, controls: Dict[str, Any]) -> Dict[str, Any]:
+                                 is_dhw: bool, controls: Dict[str, Any], m1_running: bool,
+                                 m22_running: bool, live_room_sensors: int,
+                                 modbus_live: bool) -> Dict[str, Any]:
         sec_flow_m3h = (dg_flow + eg_flow) * 0.06
         b10_m3h = round(max(0.85 if is_dhw else sec_flow_m3h * 1.08, 0.12), 2)
         e_heater_kw = float(controls.get("e_heater_kw", 0.0))
@@ -181,9 +199,18 @@ class HeatingSimulator:
         wp_cop = max(1.6, min(5.6, cop_w35 - (primary_vl - 35.0) * 0.055))
         hp_th_kw = max(0.0, total_th_kw - e_heater_kw - e9_kw)
         hp_el_kw = hp_th_kw / wp_cop if hp_th_kw > 0.05 else 0.04
-        total_el_kw = hp_el_kw + e_heater_kw + e9_kw
-        sys_cop = round(total_th_kw / total_el_kw, 2) if total_el_kw > 0.05 else 0.0
         mod_pct = min(100, max(0, int(round((hp_th_kw / 7.7) * 100.0)))) if hp_th_kw > 0.1 else 0
+        cycle = RefrigerantCycleModel.compute(t_out, primary_vl, mod_pct, is_dhw)
+        price_eur_kwh = float(controls.get("electricity_price_eur_kwh", 0.35))
+        power_est = HeatingPowerEstimator.estimate(
+            hp_el_kw=hp_el_kw, e_heater_kw=e_heater_kw, e9_kw=e9_kw,
+            modulation_pct=mod_pct, defrost_risk=bool(cycle.get("defrost_risk", False)),
+            m1_running=m1_running, dg_flow_lpm=dg_flow, m22_running=m22_running,
+            eg_flow_lpm=eg_flow, live_room_sensors=live_room_sensors, modbus_live=modbus_live,
+            electricity_price_eur_kwh=price_eur_kwh,
+        )
+        total_el_kw = float(power_est["nominal_kw"])
+        sys_cop = round(total_th_kw / total_el_kw, 2) if total_el_kw > 0.05 else 0.0
         delta_p = (total_th_kw * 1000.0) / max(1.0, (b10_m3h / 0.06) * WATER_HEAT_CAP_W_PER_LPM_K)
         return {
             "mode": "Warmwasser-Ladung" if is_dhw else "Heizbetrieb",
@@ -193,12 +220,13 @@ class HeatingSimulator:
             "modulation_pct": mod_pct,
             "thermal_kw": round(total_th_kw, 2),
             "electric_kw": round(total_el_kw, 2),
+            "power_estimate": power_est,
             "cop": sys_cop,
             "primary_rl_c": round(max(18.0, primary_vl - min(8.0, delta_p)), 1),
             "e_heater_kw": e_heater_kw,
             "e9_kw": e9_kw,
             "sg_ready": int(controls.get("sg_ready", 2)),
-            "cycle": RefrigerantCycleModel.compute(t_out, primary_vl, mod_pct, is_dhw),
+            "cycle": cycle,
         }
 
     @staticmethod

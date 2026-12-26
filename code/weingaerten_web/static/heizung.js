@@ -63,7 +63,10 @@
   function applyPreset(presetId) {
     app.state.mode = "simulation";
     app.state.active_preset = presetId;
-    apiPost("/api/heating/simulate", { preset_id: presetId }).then(function (res) {
+    apiPost("/api/heating/simulate", {
+      preset_id: presetId,
+      controls: { electricity_price_eur_kwh: currentElectricityPrice() },
+    }).then(function (res) {
       app.state.controls = res.controls;
       app.telemetry = res.telemetry;
       renderAll(true);
@@ -110,32 +113,111 @@
     });
   }
 
+  function formatPowerPct(pe) {
+    if (!pe) return "±15 %";
+    if (pe.is_symmetric) return "±" + pe.symmetric_pct + " %";
+    return "−" + pe.minus_pct + "/+" + pe.plus_pct + " %";
+  }
+
+  function currentElectricityPrice() {
+    var ctrl = app.state.controls || {};
+    var raw = ctrl.electricity_price_eur_kwh;
+    if (raw === undefined || raw === null || Number.isNaN(Number(raw))) {
+      var pe = (app.telemetry && app.telemetry.wp && app.telemetry.wp.power_estimate) || {};
+      return pe.price_eur_kwh !== undefined ? Number(pe.price_eur_kwh) : 0.35;
+    }
+    return Number(raw);
+  }
+
+  function bindKpiPriceInput() {
+    var inp = document.getElementById("hz-el-price");
+    if (!inp) return;
+    inp.addEventListener("input", function () {
+      var parsed = Number(String(inp.value || "").replace(",", "."));
+      if (Number.isNaN(parsed) || parsed < 0) return;
+      var clamped = Math.min(5, parsed);
+      app.state.controls.electricity_price_eur_kwh = clamped;
+      scheduleSimulate();
+    });
+  }
+
   function renderKpis() {
     var t = app.telemetry || {};
     var hk1 = t.hk1_dg || {};
     var hk2 = t.hk2_eg || {};
     var wp = t.wp || {};
+    var pe = wp.power_estimate || {};
+    var brk = pe.breakdown || {};
+    var pctTxt = formatPowerPct(pe);
+    var elVal = "~" + fmt(pe.nominal_kw !== undefined ? pe.nominal_kw : wp.electric_kw, 2) + " kW";
+    var elSub = (pe.min_kw !== undefined && pe.max_kw !== undefined)
+      ? (fmt(pe.min_kw, 2) + "–" + fmt(pe.max_kw, 2) + " kW (" + pctTxt + ") · ~" + fmt(pe.kwh_24h, 1) + " kWh/24h")
+      : (fmt(wp.electric_kw, 2) + " kW el");
+    var elTitle = pe.basis_label
+      ? (pe.basis_label + " · WP ~" + fmt(brk.hp_kw, 2) + " kW, Pumpen/Steuerung ~" + (brk.aux_w || 0) +
+        " W, E-Heizstab/E9 " + fmt(brk.direct_el_kw, 2) + " kW" +
+        ((pe.factors && pe.factors.length) ? (" | " + pe.factors.join(", ")) : ""))
+      : "";
+    var priceVal = currentElectricityPrice();
+    var costVal = "~" + fmt(pe.eur_24h !== undefined ? pe.eur_24h : 0, 2) + " €/24h";
+    var costSub = (pe.eur_24h_min !== undefined && pe.eur_24h_max !== undefined)
+      ? (fmt(pe.eur_24h_min, 2) + "–" + fmt(pe.eur_24h_max, 2) + " € (" + pctTxt + ") · ~" + fmt(pe.eur_h, 2) + " €/h")
+      : ("~" + fmt(pe.eur_h, 2) + " €/h");
+    var costTitle = "Geschätzte Stromkosten bei konstanter aktueller Last und " + fmt(priceVal, 3) + " €/kWh";
     var b10Warn = wp.b10_low_warning ? " hz-kpi-alarm" : "";
     var f51Warn = hk1.f51_alarm ? " hz-kpi-alarm" : "";
     var cards = [
-      { lbl: "Außen B1", val: fmt(t.outside_b1_c, 1) + " °C", sub: "SG Ready: Stufe " + (wp.sg_ready || 2) },
-      { lbl: "Weiche B2", val: fmt(t.weiche_b2_c, 1) + " °C", sub: "Primär " + fmt(t.primary_vl_c, 1) + " / " + fmt(t.primary_rl_c, 1) + " °C" },
-      { lbl: "HK 1 DG (Naturbo)", val: fmt(hk1.vl_c, 1) + " °C", sub: fmt(hk1.flow_lpm, 1) + " l/min · " + (hk1.power_w || 0) + " W", cls: f51Warn },
-      { lbl: "HK 2 EG (FBH)", val: fmt(hk2.vl_c, 1) + " °C", sub: "MM2 " + (hk2.mm2_pct || 0) + "% · " + fmt(hk2.flow_lpm, 1) + " l/min · " + (hk2.power_w || 0) + " W" },
-      { lbl: "Speicher B3", val: fmt(t.dhw_b3_c, 1) + " °C", sub: "Soll " + fmt(t.dhw_target_c, 0) + " °C · E9 " + fmt(wp.e9_kw, 1) + " kW" },
-      { lbl: "Durchfluss B10", val: fmt(wp.b10_m3h, 2) + " m³/h", sub: wp.b10_low_warning ? "UNTER 0,50 m³/h!" : "Min. 0,50 m³/h OK", cls: b10Warn },
-      { lbl: "Effizienz / Leistung", val: "COP " + fmt(wp.cop, 2), sub: fmt(wp.thermal_kw, 2) + " kW th / " + fmt(wp.electric_kw, 2) + " kW el" },
+      { id: "b1", lbl: "Außen B1", val: fmt(t.outside_b1_c, 1) + " °C", sub: "SG Ready: Stufe " + (wp.sg_ready || 2) },
+      { id: "b2", lbl: "Weiche B2", val: fmt(t.weiche_b2_c, 1) + " °C", sub: "Primär " + fmt(t.primary_vl_c, 1) + " / " + fmt(t.primary_rl_c, 1) + " °C" },
+      { id: "hk1", lbl: "HK 1 DG (Naturbo)", val: fmt(hk1.vl_c, 1) + " °C", sub: fmt(hk1.flow_lpm, 1) + " l/min · " + (hk1.power_w || 0) + " W", cls: f51Warn },
+      { id: "hk2", lbl: "HK 2 EG (FBH)", val: fmt(hk2.vl_c, 1) + " °C", sub: "MM2 " + (hk2.mm2_pct || 0) + "% · " + fmt(hk2.flow_lpm, 1) + " l/min · " + (hk2.power_w || 0) + " W" },
+      { id: "b3", lbl: "Speicher B3", val: fmt(t.dhw_b3_c, 1) + " °C", sub: "Soll " + fmt(t.dhw_target_c, 0) + " °C · E9 " + fmt(wp.e9_kw, 1) + " kW" },
+      { id: "b10", lbl: "Durchfluss B10", val: fmt(wp.b10_m3h, 2) + " m³/h", sub: wp.b10_low_warning ? "UNTER 0,50 m³/h!" : "Min. 0,50 m³/h OK", cls: b10Warn },
+      { id: "cop", lbl: "Effizienz / Leistung", val: "COP " + fmt(wp.cop, 2), sub: fmt(wp.thermal_kw, 2) + " kW th / " + fmt(wp.electric_kw, 2) + " kW el" },
+      { id: "power", lbl: "Stromverbrauch (Schätzung)", val: elVal, sub: elSub, title: elTitle },
+      {
+        id: "cost",
+        lbl: "Stromkosten (Schätzung)",
+        val: costVal,
+        sub: costSub,
+        title: costTitle,
+        extra: '<label class="hz-kpi-inp">Tarif <input type="number" id="hz-el-price" step="0.01" min="0" max="5" value="' +
+          esc(priceVal) + '" aria-label="Strompreis in EUR pro kWh"> €/kWh</label>',
+      },
     ];
-    document.getElementById("hz-kpis").innerHTML = cards.map(function (c) {
-      return '<div class="hz-kpi' + (c.cls || "") + '"><span class="hz-kpi-lbl">' + esc(c.lbl) +
-        '</span><strong class="hz-kpi-val">' + esc(c.val) + '</strong><span class="hz-kpi-sub">' + esc(c.sub) + '</span></div>';
-    }).join("");
+    var wrap = document.getElementById("hz-kpis");
+    var priceInputActive = document.activeElement && document.activeElement.id === "hz-el-price";
+    if (priceInputActive && wrap.querySelector('[data-kpi="cost"]')) {
+      cards.forEach(function (c) {
+        var el = wrap.querySelector('[data-kpi="' + c.id + '"]');
+        if (!el) return;
+        var vEl = el.querySelector(".hz-kpi-val");
+        var sEl = el.querySelector(".hz-kpi-sub");
+        if (vEl) vEl.textContent = c.val;
+        if (sEl) sEl.textContent = c.sub;
+        if (c.title) el.setAttribute("title", c.title);
+      });
+    } else {
+      wrap.innerHTML = cards.map(function (c) {
+        var ttl = c.title ? (' title="' + esc(c.title) + '"') : "";
+        return '<div class="hz-kpi' + (c.cls || "") + '" data-kpi="' + esc(c.id) + '"' + ttl + '><span class="hz-kpi-lbl">' + esc(c.lbl) +
+          '</span><strong class="hz-kpi-val">' + esc(c.val) + '</strong><span class="hz-kpi-sub">' + esc(c.sub) + '</span>' +
+          (c.extra || "") + '</div>';
+      }).join("");
+      bindKpiPriceInput();
+    }
+    var inspCost = document.querySelector("[data-pe-cost]");
+    if (inspCost && pe.eur_24h !== undefined) {
+      inspCost.innerHTML = '<b>~' + fmt(pe.eur_24h, 2) + ' €</b> (' + fmt(pe.eur_24h_min, 2) + '–' +
+        fmt(pe.eur_24h_max, 2) + ' € · ~' + fmt(pe.eur_h, 2) + ' €/h bei ' + fmt(pe.price_eur_kwh, 3) + ' €/kWh)';
+    }
     var mini = document.getElementById("hz-kpi-mini");
     if (mini) {
       var alerts = t.alerts || [];
       var alarmCnt = alerts.filter(function (a) { return a.level === "alarm"; }).length;
       mini.textContent = "AT " + fmt(t.outside_b1_c, 1) + " °C · B2 " + fmt(t.weiche_b2_c, 1) +
         " °C · DG " + fmt(hk1.vl_c, 1) + " °C · EG " + fmt(hk2.vl_c, 1) + " °C · COP " + fmt(wp.cop, 2) +
+        " · " + elVal + " (" + pctTxt + ") · " + costVal +
         (alarmCnt ? (" · ⚠ " + alarmCnt + " ALARM") : (" · " + alerts.length + " Hinweis(e)"));
     }
   }
@@ -273,6 +355,18 @@
         '<dt>Expander (EEV)</dt><dd>' + (cyc.running ? (cyc.eev_pct + '% offen · Flüssig ' + fmt(cyc.t_liquid_c, 1) + ' °C') : 'Geschlossen (0%)') + '</dd>' +
         '<dt>4-Wege-Ventil</dt><dd>' + esc(cyc.four_way_mode || "Heizen") + (cyc.defrost_risk ? ' · <span class="sh-badge">Vereisungsbereich</span>' : '') + '</dd>' +
         '</dl></div>');
+      var pe = wp.power_estimate || {};
+      var brk = pe.breakdown || {};
+      if (pe.nominal_kw !== undefined) {
+        html.push('<div class="hz-card"><h4>Stromverbrauch &amp; Kosten (Intervall)</h4>');
+        html.push('<dl class="sh-kv">' +
+          '<dt>Aktuelle Leistung</dt><dd><b>~' + fmt(pe.nominal_kw, 2) + ' kW</b> (' + fmt(pe.min_kw, 2) + '–' + fmt(pe.max_kw, 2) + ' kW · ' + esc(formatPowerPct(pe)) + ')</dd>' +
+          '<dt>Aufschlüsselung</dt><dd>WP ~' + fmt(brk.hp_kw, 2) + ' kW · Pumpen/Steuerung ~' + (brk.aux_w || 0) + ' W (M1 ' + (brk.m1_w || 0) + ' W, M2.2 ' + (brk.m22_w || 0) + ' W) · Heizstab/E9 ' + fmt(brk.direct_el_kw, 2) + ' kW</dd>' +
+          '<dt>Hochrechnung (24 h)</dt><dd>~' + fmt(pe.kwh_24h, 1) + ' kWh (' + fmt(pe.kwh_24h_min, 1) + '–' + fmt(pe.kwh_24h_max, 1) + ' kWh bei konstanter Last)</dd>' +
+          '<dt>Stromkosten (24 h)</dt><dd data-pe-cost="1"><b>~' + fmt(pe.eur_24h, 2) + ' €</b> (' + fmt(pe.eur_24h_min, 2) + '–' + fmt(pe.eur_24h_max, 2) + ' € · ~' + fmt(pe.eur_h, 2) + ' €/h bei ' + fmt(pe.price_eur_kwh, 3) + ' €/kWh)</dd>' +
+          '<dt>Basis &amp; Faktoren</dt><dd>' + esc(pe.basis_label || "Simulation") + ((pe.factors && pe.factors.length) ? (' · ' + esc(pe.factors.join(", "))) : '') + '</dd>' +
+          '</dl></div>');
+      }
     }
     html.push('<div class="hz-card hz-card-links"><a href="/katalog/tga">TGA-Katalog öffnen</a> · <a href="/smarthome/geraete">Smart Home Geräte</a> · <a href="/haus3d">Haus 3D</a></div>');
     return html.join("");
@@ -282,7 +376,7 @@
     var c = app.state.controls;
     function groupHtml(title, rows) {
       return '<div class="hz-card"><h4>' + esc(title) + '</h4>' + rows.map(function (r) {
-        return '<div class="hz-vrow"><div class="hz-vhead"><b>' + esc(r.label) + '</b><span>' +
+        return '<div class="hz-vrow"><div class="hz-vhead"><b>' + esc(r.label) + '</b><span data-valve-info="' + esc(r.valve) + '">' +
           r.valve_pct + '% · ' + fmt(r.flow_lpm, 2) + ' l/min · ' + r.power_w + ' W</span></div>' +
           '<input type="range" class="sh-range" data-ctrl="' + esc(r.valve) + '" min="0" max="100" step="5" value="' + c[r.valve] + '"></div>';
       }).join("") + '</div>';
@@ -418,6 +512,18 @@
     if (gotoValves) gotoValves.addEventListener("click", function () { app.activeTab = "valves"; renderDrawer(); });
   }
 
+  function updateValvesTabValues() {
+    var body = document.getElementById("hz-drawer-body");
+    if (!body) return;
+    var all = (app.telemetry.dg_circuits || []).concat(app.telemetry.eg_circuits || []);
+    all.forEach(function (r) {
+      var span = body.querySelector('[data-valve-info="' + r.valve + '"]');
+      if (span) {
+        span.textContent = r.valve_pct + '% · ' + fmt(r.flow_lpm, 2) + ' l/min · ' + r.power_w + ' W';
+      }
+    });
+  }
+
   function renderAll(rebuildDrawer) {
     renderPresetsAndModes();
     renderKpis();
@@ -425,6 +531,7 @@
     window.HzSvg.updateSvg(svg, app.state, app.telemetry, app.live);
     window.HzSvg.highlightNode(svg, app.selectedNode);
     if (rebuildDrawer) renderDrawer();
+    else if (app.activeTab === "valves") updateValvesTabValues();
   }
 
   if (svg) {

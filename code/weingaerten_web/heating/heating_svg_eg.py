@@ -75,8 +75,8 @@ class HeatingSvgEg:
         ports: List[Tuple[int, int, int]] = []
         wz_specs = [
             (1, "HK 1 – WZ Nord", "6,76 m² · 52,6 m", "spiral"),
-            (2, "HK 2 – WZ SW", "5,65 m² · 46,2 m", "meander"),
-            (3, "HK 3 – WZ Süd", "5,65 m² · 44,7 m", "meander"),
+            (2, "HK 2 – WZ SW", "5,65 m² · 46,2 m", "spiral"),
+            (3, "HK 3 – WZ Süd", "5,65 m² · 44,7 m", "spiral"),
             (4, "HK 4 – WZ Ost", "5,48 m² · 46,6 m", "spiral"),
         ]
         exp_cards: List[str] = []

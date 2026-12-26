@@ -116,7 +116,7 @@ class HeatingStateStore:
                     pass
             elif isinstance(default_val, float):
                 try:
-                    merged[key] = round(float(val), 2)
+                    merged[key] = round(float(val), 4)
                 except (TypeError, ValueError):
                     pass
             elif isinstance(default_val, str):

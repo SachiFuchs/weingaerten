@@ -41,6 +41,7 @@ DEFAULT_CONTROLS: Dict[str, Any] = {
     "wp_modulation_pct": 58,
     "e_heater_kw": 0.0,
     "e9_kw": 0.0,
+    "electricity_price_eur_kwh": 0.35,
     "dhw_target_c": 48.0,
     "dhw_current_c": 46.5,
     "hk1_curve_slope": 0.55,
